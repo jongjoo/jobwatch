@@ -101,7 +101,7 @@
       "urls": [
         "https://career.hyundaicapital.com/"
       ],
-      "detail_pattern": "/job_posting/[A-Za-z0-9_-]+",
+      "detail_pattern": "(?:/job_posting/[A-Za-z0-9_-]+|/jobs/RC\\d+(?:[/?#]|$))",
       "max_pages": 5
     },
     {
@@ -131,6 +131,7 @@
       "group": "플랫폼",
       "name": "NAVER 계열",
       "urls": [
+        "https://recruit.navercorp.com/rcrt/list.do?subJobCdArr=1010004",
         "https://recruit.navercorp.com/rcrt/list.do?srchClassCd=1000000",
         "https://recruit.navercorp.com/rcrt/list.do?lang=ko"
       ],

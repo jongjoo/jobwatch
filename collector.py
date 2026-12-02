@@ -1,0 +1,281 @@
+"""Conservative public job collector. Source-specific patterns are hypotheses until live-validated.
+No login, CAPTCHA evasion, private API, paid API, or application submission.
+"""
+import argparse, hashlib, json, re, sys, time
+from datetime import datetime, timedelta
+from pathlib import Path
+from urllib.parse import urljoin, urlsplit, urlunsplit, parse_qsl, urlencode
+from zoneinfo import ZoneInfo
+from concurrent.futures import ThreadPoolExecutor
+from bs4 import BeautifulSoup
+import requests
+from requests.exceptions import RequestException
+
+KST = ZoneInfo('Asia/Seoul')
+ROOT = Path(__file__).resolve().parent
+TECH = re.compile(r'백\s*엔드|서버|플랫폼|개발|아키텍|클라우드|데이터|디지털|전산|인프라|원장|매매|정산|신용|채권|시스템|솔루션|\b(?:IT|ICT|SW|AI|MSA|SRE|DevOps|DBA)\b|back[- ]?end|server|platform|architect|engineer|software|경력\s*(?:사원|직원|직)?\s*(?:공개)?\s*채용', re.I)
+BOILER = re.compile(r'^(?:지원하기|지원서 작성|자세히 보기|채용공고|채용 정보|채용 안내|공고 보기|바로가기|보기|more|apply|jobs|recruit|채용|상세보기|지원|신입|경력|이전|다음|\d+)$', re.I)
+BLOCK = re.compile(r'verify (?:you are|that you are) human|access denied|captcha challenge|보안문자를 입력|자동입력 방지문자|로봇이 아닙니다|request blocked|just a moment|비정상적인 접근',re.I)
+DATE = re.compile(r'(?<!\d)(20\d{2})[.\-/년 ]\s*(\d{1,2})[.\-/월 ]\s*(\d{1,2})(?:일)?(?!\d)')
+DATE_RANGE = re.compile(r'(20\d{2}[.\-/년 ]\s*\d{1,2}[.\-/월 ]\s*\d{1,2}(?:일)?(?:\s+\d{1,2}:\d{2})?)\s*(?:~|～|–|부터|to)\s*(20\d{2}[.\-/년 ]\s*\d{1,2}[.\-/월 ]\s*\d{1,2}(?:일)?(?:\s+\d{1,2}:\d{2})?)',re.I)
+ID_KEYS={'id','no','seq','job_id','gh_jid','jobnoticeSn','jobNoticeSn','recruitNoticeSn','recruitId','jobId','idx','zz_jo_num','jo_num'}
+
+def now(): return datetime.now(KST)
+def iso(): return now().isoformat(timespec='seconds')
+def clean(s): return re.sub(r'\s+',' ',s or '').strip()
+def digest(s): return hashlib.sha256(s.encode()).hexdigest()[:20]
+def canonical(url):
+    p=urlsplit(url); q=parse_qsl(p.query,keep_blank_values=False)
+    # Keep unknown identity parameters rather than collapsing different detail URLs.
+    keep=[(k,v) for k,v in q if not k.lower().startswith('utm_') and k.lower() not in {'ref','source','fbclid','gclid'}]
+    return urlunsplit((p.scheme.lower(),p.netloc.lower(),p.path.rstrip('/') or '/',urlencode(sorted(keep)),''))
+def job_key(source,url):
+    p=urlsplit(url); q=dict(parse_qsl(p.query))
+    if source=='kofia' and 'seq' in q: return 'kofia:'+q['seq']
+    if source=='samsung' and 'no' in q: return 'samsung:no:'+q['no']
+    if source=='lg' and 'id' in q: return 'lg:'+q['id']
+    if source=='toss' and 'job_id' in q: return 'toss:'+q['job_id']
+    if source=='coupang':
+        m=re.search(r'/jobs/(\d+)',p.path)
+        if m:return 'coupang:'+m[1]
+    # Samsung no and seq may differ, do not conflate without evidence.
+    return source+':'+canonical(url)
+def allowed(url,source):
+    p=urlsplit(url); hosts={urlsplit(x).netloc.lower() for x in source['urls']}
+    return p.scheme in ('http','https') and p.netloc.lower() in hosts and not p.username and not p.password
+
+def parse_html(html): return BeautifulSoup(html,'html.parser')
+def block_reason(status,text):
+    if status in (401,403,429): return 'http_'+str(status)
+    if status is not None and status>=400: return 'http_'+str(status)
+    if BLOCK.search(clean(text)[:2000]): return 'challenge_or_block'
+    return None
+
+def visible_text(soup):
+    # HTTP HTML is not proof of browser visibility.
+    for x in soup.select('script,style,noscript,template,[hidden],[aria-hidden="true"]'): x.decompose()
+    return clean(soup.get_text(' ',strip=True))
+
+def extract_links(html,base,source):
+    soup=parse_html(html); pattern=re.compile(source['detail_pattern'],re.I); out={}
+    for a in soup.select('a[href]'):
+        raw=a.get('href',''); url=urljoin(base,raw)
+        if not allowed(url,source) or not pattern.search(url): continue
+        title=clean(a.get_text(' ',strip=True) or a.get('aria-label','') or a.get('title',''))
+        if not title or BOILER.fullmatch(title): continue
+        # For row/card context only; never use entire list as a detail page.
+        parent=a.find_parent(['tr','li','article']) or a
+        context=clean(parent.get_text(' ',strip=True))[:600]
+        key=job_key(source['id'],url)
+        out[key]={'id':key,'source':source['id'],'group':source['group'],'source_name':source['name'],'title':title[:240],'url':url.split('#')[0], 'list_context_hash':digest(context), 'related':bool(TECH.search(title+' '+context)), 'listed':True, 'list_url':base,'discovery':'list','list_date_hint':date_iso(context) if source.get('association') else None}
+    return list(out.values())
+
+def next_links(html,base,source):
+    soup=parse_html(html); links=[]
+    for a in soup.select('a[href]'):
+        txt=clean(a.get_text(' ',strip=True)); rel=a.get('rel',[]); label=clean(a.get('aria-label','')+' '+a.get('title',''))
+        if not ('next' in rel or re.fullmatch(r'다음(?: 페이지)?|Next|›|»|[2-9]|\d{2}',txt,re.I) or re.search('다음 페이지|next page',label,re.I)): continue
+        url=urljoin(base,a['href']); p=urlsplit(url); b=urlsplit(base)
+        if allowed(url,source) and p.path==b.path and p.query and url!=base: links.append(url)
+    return list(dict.fromkeys(links))
+
+class Fetcher:
+    def __init__(self,browser=True): self.browser=browser; self.pw=None; self.chromium=None
+    def close(self):
+        if self.chromium: self.chromium.close()
+        if self.pw: self.pw.stop()
+    def http(self,url):
+        try:
+            r=requests.get(url,timeout=(6,12),headers={'User-Agent':'JobWatch/0.1 (public recruitment monitoring)'})
+            return {'url':r.url,'html':r.text,'status':r.status_code,'method':'http','error':block_reason(r.status_code,BeautifulSoup(r.text,'html.parser').get_text(' ',strip=True))}
+        except RequestException as e: return {'url':url,'html':'','status':None,'method':'http','error':type(e).__name__}
+    def render(self,url):
+        if not self.browser: return {'url':url,'html':'','status':None,'method':'js','error':'browser_disabled'}
+        page=None
+        try:
+            if not self.chromium:
+                from playwright.sync_api import sync_playwright
+                self.pw=sync_playwright().start();self.chromium=self.pw.chromium.launch(headless=True)
+            page=self.chromium.new_page(); response=page.goto(url,wait_until='domcontentloaded',timeout=20000)
+            # Wait for genuine visible links/fields, not networkidle alone. SPA content can update after DOMContentLoaded.
+            try: page.wait_for_function("() => document.body && (document.querySelectorAll('a[href]').length > 8 || document.body.innerText.length > 500)",timeout=6000)
+            except Exception: pass
+            # A short bounded settling period for async hydration, no challenge handling.
+            page.wait_for_timeout(1800)
+            text=page.locator('body').inner_text(timeout=3000)
+            status=response.status if response else None; error=block_reason(status,text)
+            return {'url':page.url,'html':page.content(),'status':status,'method':'js','error':error,'visible':text}
+        except Exception as e: return {'url':url,'html':'','status':None,'method':'js','error':str(e).split('\n')[0][:160]}
+        finally:
+            if page: page.close()
+    def fetch(self,url,accept):
+        h=self.http(url)
+        if h['error'] and (h['error'] in ('http_401','http_403','http_429','challenge_or_block')): return h, [h['method']+':'+h['error']]
+        if not h['error'] and accept(h): return h,['http:accepted']
+        if not self.browser: return h,['http:'+str(h['error'] or 'insufficient_content'),'js:disabled']
+        j=self.render(url)
+        return j,['http:'+str(h['error'] or 'insufficient_content'),'js:'+str(j['error'] or ('accepted' if accept(j) else 'insufficient_content'))]
+
+def collect_source(source,browser=True):
+    f=Fetcher(browser); records={}; audit=[]; pages=0; pagination_unverified=True
+    try:
+        queue=list(source['urls']); visited=set(); limit=source.get('max_pages',4)+len(queue)-1; deadline=time.monotonic()+90
+        while queue and pages<limit and time.monotonic()<deadline:
+            url=queue.pop(0)
+            if url in visited: continue
+            visited.add(url); pages+=1
+            accept=lambda x: allowed(x['url'],source) and bool(extract_links(x['html'],x['url'],source))
+            result,attempts=f.fetch(url,accept)
+            found=extract_links(result['html'],result['url'],source) if not result['error'] and allowed(result['url'],source) else []
+            for j in found: records[j['id']]=j
+            nxt=next_links(result['html'],result['url'],source) if found else []
+            if source.get('association') and found:
+                # The official board's page query parameter is documented by visible pagination links.
+                # Continue only if it was observed or the next page link is already present.
+                nxt=sorted(nxt,key=lambda u:int(dict(parse_qsl(urlsplit(u).query)).get('page','999')) if dict(parse_qsl(urlsplit(u).query)).get('page','999').isdigit() else 999)
+            queue += [v for v in nxt if v not in visited and v not in queue]
+            audit.append({'url':url,'final_url':result['url'],'attempts':attempts,'items':len(found),'list_fingerprint':digest('|'.join(sorted(j['id'] for j in found))) if found else None,'error':result['error'] or ('no_identifiable_job_links' if not found else None)})
+            time.sleep(.5)
+        # No count/absence guarantee: link-based page traversal can miss JS-only pagination or titles.
+        return list(records.values()), {'source':source['id'],'name':source['name'],'group':source['group'],'pages_attempted':pages,'identified':len(records),'related':sum(j['related'] for j in records.values()),'status':'partial_list' if records else 'not_collected','pagination_exhaustive':False,'queue_remaining':len(queue),'attempts':audit,'minimum_pages_target':source.get('min_pages'),'minimum_pages_with_items_met':len({a['list_fingerprint'] for a in audit if a['items']>0})>=source.get('min_pages',1)}
+    finally: f.close()
+
+def date_iso(s):
+    m=DATE.search(s)
+    if not m: return None
+    try: return datetime(int(m[1]),int(m[2]),int(m[3]),tzinfo=KST).date().isoformat()
+    except ValueError: return None
+
+def detail_metadata(result,job,source):
+    html=result['html']; soup=parse_html(html); text=visible_text(parse_html(html)); out={'detail_status':'unverified','employment':'unknown','deadline':None,'deadline_time':None,'posted_date':None,'start_date':None,'workplace':None,'technologies':[], 'experience':None,'application':'unverified','review_needed':True,'detail_hash':None}
+    if result['error'] or not allowed(result['url'],source): return out
+    if job_key(source['id'],result['url'])!=job['id']: return out|{'detail_status':'identity_mismatch'}
+    # Use JobPosting JSON-LD only if URL/identity is compatible with current detail. Never infer from footer.
+    schemas=[]
+    for script in soup.find_all('script',type='application/ld+json'):
+        try:
+            obj=json.loads(script.string or script.get_text())
+            vals=obj if isinstance(obj,list) else obj.get('@graph',[obj]) if isinstance(obj,dict) else []
+            schemas += [x for x in vals if isinstance(x,dict) and ('JobPosting' in ([x.get('@type')] if isinstance(x.get('@type'),str) else x.get('@type',[])))]
+        except (ValueError,TypeError): pass
+    # Normalize title matching; if the candidate came from a list, require it in a real heading or JobPosting title.
+    norm=lambda s: re.sub(r'[^0-9a-z가-힣]','',s.lower())
+    target=norm(job['title']); headings=[clean(h.get_text(' ',strip=True)) for h in soup.select('main h1,main h2,article h1,article h2,h1,h2')]
+    matches=lambda s: bool(target and len(target)>=5 and (target in norm(s) or (len(norm(s))>=10 and norm(s) in target)))
+    schema=next((x for x in schemas if matches(str(x.get('title',''))) and (not x.get('url') or job_key(source['id'],urljoin(result['url'],str(x['url'])))==job['id'])),None)
+    if not (schema or any(matches(h) for h in headings)): return out|{'detail_status':'identity_unproven'}
+    # Visible DOM text can still include hidden/common menu text; do not assert live apply button here.
+    scope=next((h.find_parent('article') or h.find_parent('main') for h in soup.select('h1,h2') if matches(h.get_text(' ',strip=True)) and (h.find_parent('article') or h.find_parent('main'))),None)
+    body=clean(scope.get_text(' ',strip=True)) if scope else ''
+    if schema: body=clean(BeautifulSoup(str(schema.get('description','')),'html.parser').get_text(' ',strip=True)) or body
+    if len(body)<80: return out|{'detail_status':'detail_scope_unproven'}
+    employment='unknown'
+    e=str(schema.get('employmentType','')) if schema else ''
+    if re.search(r'계약직|기간제|정규직\s*전환|시용.{0,30}평가|\b(?:CONTRACTOR|TEMPORARY|INTERN)\b',e+' '+body,re.I): employment='nonpermanent_or_mixed'
+    elif re.search(r'정규직|(?:고용형태|직원유형|근로조건)\s*[:：]?\s*정규',body): employment='permanent_text'
+    elif 'FULL_TIME' in e: employment='full_time_only_not_permanent_proof'
+    start=deadline=posted=deadline_time=None
+    if schema:
+        posted=date_iso(str(schema.get('datePosted','')));deadline=date_iso(str(schema.get('validThrough','')))
+        raw_deadline=str(schema.get('validThrough',''))
+        if 'T' in raw_deadline:
+            try:
+                dt=datetime.fromisoformat(raw_deadline.replace('Z','+00:00'))
+                if dt.tzinfo: dt=dt.astimezone(KST); deadline=dt.date().isoformat();deadline_time=dt.strftime('%H:%M KST')
+            except ValueError:pass
+    m=DATE_RANGE.search(body)
+    if m:
+        start=date_iso(m[1]);deadline=deadline or date_iso(m[2])
+        tm=re.search(r'(\d{1,2}:\d{2})',m[2]);deadline_time=deadline_time or (tm[1] if tm else None)
+    tech=[t for t in ['Java','Kotlin','Spring','Kafka','AWS','EKS','Kubernetes','MSA','DDD','Redis','SQL','Terraform','Prometheus','Grafana'] if re.search(r'(?<!\w)'+re.escape(t)+r'(?!\w)',body,re.I)]
+    exp=re.search(r'(?:경력|유관경력|관련경력)\s*(?:약\s*)?\d+\s*(?:~\s*\d+\s*)?년\s*(?:이상|이하|내외)?',body)
+    location=None
+    if schema:
+        loc=schema.get('jobLocation');loc=loc[0] if isinstance(loc,list) and loc else loc
+        if isinstance(loc,dict):
+            addr=loc.get('address',{});location=clean(' '.join(str(addr.get(k,'')) for k in ('addressRegion','addressLocality','streetAddress'))) if isinstance(addr,dict) else clean(str(addr))
+    out.update(detail_status='matched_detail_review',employment=employment,deadline=deadline,deadline_time=deadline_time,posted_date=posted,start_date=start,workplace=location or None,technologies=tech,experience=exp[0] if exp else None,detail_hash=digest(body))
+    if deadline and deadline<now().date().isoformat(): out['application']='deadline_passed_extension_unverified'
+    # Every machine extracted job stays review_needed; scope cannot prove active application control.
+    return out
+
+def verify_jobs(source,jobs,browser,cap):
+    f=Fetcher(browser); out=[]
+    try:
+        deadline=time.monotonic()+90
+        for j in jobs[:cap]:
+            if time.monotonic()>deadline:break
+            accept=lambda r: detail_metadata(r,j,source)['detail_status']=='matched_detail_review'
+            result,attempts=f.fetch(j['url'],accept)
+            meta=detail_metadata(result,j,source)
+            out.append(j|meta|{'detail_attempts':attempts,'detail_checked_at':iso(),'final_url':result['url']});time.sleep(.4)
+        return out
+    finally: f.close()
+
+def merge_state(old,current,stamp):
+    records=dict(old.get('jobs',{})); changes=[]
+    for j in current:
+        key=j['id']; prev=records.get(key); n=dict(j)
+        n['first_seen']=prev['first_seen'] if prev else stamp
+        n['last_seen']=stamp if j.get('listed') else (prev or {}).get('last_seen')
+        if prev and j.get('detail_status')!='matched_detail_review' and prev.get('detail_status')=='matched_detail_review':
+            # Retain historical evidence separately, never mistake it for current proof.
+            n['previous_verified']={k:prev.get(k) for k in ('detail_checked_at','employment','deadline','deadline_time','technologies','workplace','experience','detail_hash')}
+        elif prev and prev.get('previous_verified') and j.get('detail_status')!='matched_detail_review':
+            n['previous_verified']=prev['previous_verified']
+        if prev is None: event='first_discovered' if j.get('listed') else 'seed_first_checked'
+        elif j.get('detail_hash') and prev.get('detail_hash') and j['detail_hash']!=prev['detail_hash']: event='detail_changed_review'
+        elif j.get('detail_status')=='matched_detail_review' and prev.get('detail_status')!='matched_detail_review': event='detail_recovered'
+        elif j.get('listed') and not prev.get('last_seen'): event='first_list_discovery'
+        else: event=None
+        if event: changes.append({'event':event,'id':key,'title':n['title'],'url':n['url']})
+        records[key]=n
+    # No destructive deletions or closure inference if a source fails or list is partial.
+    return {'jobs':records,'updated_at':stamp},changes
+
+def atomic_json(path,obj):
+    path.parent.mkdir(parents=True,exist_ok=True);tmp=path.with_suffix('.tmp');tmp.write_text(json.dumps(obj,ensure_ascii=False,indent=2),encoding='utf-8');tmp.replace(path)
+
+def run(args):
+    cfg=json.loads(Path(args.config).read_text());sources=cfg['sources'];stamp=iso();outdir=Path(args.output);outdir.mkdir(parents=True,exist_ok=True)
+    statefile=outdir/'state.json';old=json.loads(statefile.read_text()) if statefile.exists() else {'jobs':{}}
+    alljobs=[];audits=[]
+    def collect(s):
+        try:return collect_source(s,not args.no_browser)
+        except Exception as e:return [],{'source':s['id'],'name':s['name'],'group':s['group'],'status':'failed','error':str(e)[:200],'identified':0,'related':0,'pagination_exhaustive':False}
+    with ThreadPoolExecutor(max_workers=args.workers) as pool:
+        for records,audit in pool.map(collect,sources):alljobs+=records;audits.append(audit)
+    # Exact known links are independent checks, never labelled newly posted or listed unless actually seen.
+    by_id={j['id']:j for j in alljobs};sm={s['id']:s for s in sources}
+    for seed in cfg.get('seed_details',[]):
+        s=sm[seed['source']];key=job_key(s['id'],seed['url']);by_id.setdefault(key,{'id':key,'source':s['id'],'group':s['group'],'source_name':s['name'],'title':seed['title'],'url':seed['url'],'related':True,'listed':False,'discovery':'seed'})
+    alljobs=list(by_id.values());by_source={s['id']:[] for s in sources}
+    for j in alljobs:
+        if j['related']:by_source[j['source']].append(j)
+    for j in by_source.values():j.sort(key=lambda x:(x['id'] in old.get('jobs',{}),not x['listed'],x['title']))
+    def check(s):
+        try:return verify_jobs(s,by_source[s['id']],not args.no_browser,args.detail_cap)
+        except Exception:return []
+    with ThreadPoolExecutor(max_workers=args.workers) as pool:
+        checked=[j for batch in pool.map(check,sources) for j in batch]
+    for j in checked: by_id[j['id']]=j
+    # Record a capped/unattempted detail distinctly.
+    current=list(by_id.values()); checked_ids={j['id'] for j in checked}
+    for j in current:
+        if j['id'] not in checked_ids:j['detail_status']='not_attempted'
+    state,changes=merge_state(old,current,stamp);atomic_json(statefile,state)
+    report={'generated_at':iso(),'started_at':stamp,'mode':args.mode,'source_count':len(sources),'list_sources_with_items':sum(a.get('identified',0)>0 for a in audits),'list_coverage_proven':False,'overall_recall':None,'unconfigured':cfg.get('unconfigured',[]),'audits':audits,'changes':changes,'candidates':[state['jobs'][j['id']] for j in current if j['related']],'baseline':not bool(old.get('jobs')),'verification_policy':'All candidates require human/AI official detail and current application review; no automated confirmed-active assertions.'}
+    atomic_json(outdir/'latest.json',report)
+    lines=[f"# 채용 수집 스냅샷 — {report['generated_at']}",f"- 소스: {report['list_sources_with_items']}/{len(sources)}에서 개별 링크 발견 (목록 전수 확인율 아님)",f"- 기준선 첫 실행: {report['baseline']}",'- 전체 공고 발견율: 측정 불가 / 모든 후보는 공식 재검증 필요','', '## 신규 발견 및 변경 후보']
+    index={c['id']:c for c in report['candidates']}
+    for e in changes:
+        if e['id'] in index:lines.append(f"- {e['event']} | [{e['title']}]({e['url']})")
+    lines+=['','## 전체 관련 후보 (현재 실행에서 관찰)']
+    for j in report['candidates']:lines.append(f"- [{j['title']}]({j['url']}) | {j['source_name']} | {j.get('detail_status')} | {j.get('employment','unknown')} | 마감 {j.get('deadline') or '미확인'}")
+    lines+=['','## 정보원 실패/확인 상태']+[f"- {a['name']}: {a['status']} / {a.get('identified',0)}건" for a in audits]+['','## 별도 공식 소스 미구성']+['- '+x for x in report['unconfigured']]
+    (outdir/'latest.md').write_text('\n'.join(lines)+'\n',encoding='utf-8');print('\n'.join(lines[:12]))
+    # Fail CI visibly if no source yielded records, but persist audit output before caller exits.
+    return 2 if not report['list_sources_with_items'] else 0
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser();p.add_argument('--config',default=str(ROOT/'sources.json'));p.add_argument('--output',default=str(ROOT/'data'));p.add_argument('--mode',choices=['morning','evening','manual'],default='manual');p.add_argument('--workers',type=int,default=4);p.add_argument('--detail-cap',type=int,default=6);p.add_argument('--no-browser',action='store_true');sys.exit(run(p.parse_args()))

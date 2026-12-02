@@ -207,7 +207,7 @@ class Fetcher:
             try:
                 if page.url!=base:page.goto(base,wait_until='domcontentloaded',timeout=9000)
                 if not allowed(page.url,source) or block_reason(None,page.locator('body').inner_text(timeout=2500)):break
-                locator=page.locator(selector).filter(has_text=re.compile(r'\A\s*'+r'\s+'.join(re.escape(x) for x in text.split())+r'\s*\Z'))
+                locator=page.locator(selector).filter(has_text=re.compile(r'^\s*'+r'\s+'.join(re.escape(x) for x in text.split())+r'\s*$'))
                 if locator.count()!=1 or not locator.first.is_visible():continue
                 if locator.first.evaluate("e=>!!e.closest('form')||!!e.querySelector('button,input,[role=button]')"):continue
                 href=locator.first.get_attribute('href') or ''

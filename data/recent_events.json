@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T13:42:07+09:00",
+  "generated_at": "2026-12-02T14:04:00+09:00",
   "window_days": 7,
   "events": [
     {
@@ -2577,6 +2577,181 @@
       "title": "[KB데이타시스템] 인재풀 등록 Experience irrelevant Fixed-term contract KB데이타시스템",
       "url": "https://kbds.career.greetinghr.com/en/o/150877",
       "observed_at": "2026-12-02T13:37:14+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "woorifis:https://careers.woorifis.com/job_posting/MC7Udsm4",
+      "title": "PCMS/원장 정정 운영 경력 채용",
+      "url": "https://careers.woorifis.com/job_posting/MC7Udsm4",
+      "observed_at": "2026-12-02T13:58:28+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "woorifis:https://careers.woorifis.com/job_posting/Vw1Zh7nE",
+      "title": "RPA 개발/운영 경력(계약직) 채용",
+      "url": "https://careers.woorifis.com/job_posting/Vw1Zh7nE",
+      "observed_at": "2026-12-02T13:58:28+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "woorifis:https://careers.woorifis.com/job_posting/WXI3Fr76",
+      "title": "x86서버 운영/관리 경력 채용",
+      "url": "https://careers.woorifis.com/job_posting/WXI3Fr76",
+      "observed_at": "2026-12-02T13:58:28+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "woorifis:https://careers.woorifis.com/job_posting/DsJt5G2F",
+      "title": "VDI 운영/관리 경력 채용",
+      "url": "https://careers.woorifis.com/job_posting/DsJt5G2F",
+      "observed_at": "2026-12-02T13:58:28+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/iytpdOlF",
+      "title": "프로덕트 백엔드 개발자(시니어)",
+      "url": "https://career.kakaopaysec.com/job_posting/iytpdOlF",
+      "observed_at": "2026-12-02T13:58:28+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "toss:7478795003",
+      "title": "Card Operations Specialist 체크카드 ・ 운영 ・ 정산 ・ 사후관리 뱅크",
+      "url": "https://toss.im/career/job-detail?job_id=7478795003",
+      "observed_at": "2026-12-02T13:58:28+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "toss:8206880003",
+      "title": "Commerce Seller Compliance Manager Operation ・ 셀러정책 ・ 품질관리 ・ 데이터분석 토스",
+      "url": "https://toss.im/career/job-detail?job_id=8206880003",
+      "observed_at": "2026-12-02T13:58:28+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "toss:5340733003",
+      "title": "Commission Manager 수수료 ・ 정산 ・ 환수 ・ 검증 인슈어런스",
+      "url": "https://toss.im/career/job-detail?job_id=5340733003",
+      "observed_at": "2026-12-02T13:58:28+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "toss:7690345003",
+      "title": "Credit Rating Modeler 신용모형 ・ 기업금융 ・ 리스크 뱅크",
+      "url": "https://toss.im/career/job-detail?job_id=7690345003",
+      "observed_at": "2026-12-02T13:58:28+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "naver:30005648",
+      "title": "[2027 상반기 채용연계형 인턴십] 네이버웹툰 백엔드 서버 개발 (Backend Software Development)",
+      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005648&sw=&subJobCdArr=1010004&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=",
+      "observed_at": "2026-12-02T13:58:28+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "naver:30005710",
+      "title": "[네이버웹툰] Jr. IT Ops Engineer (경력)",
+      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005710&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=",
+      "observed_at": "2026-12-02T13:58:28+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "naver:30005757",
+      "title": "[2027 상반기 채용연계형 인턴십] 네이버웹툰 AI Researcher",
+      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005757&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=",
+      "observed_at": "2026-12-02T13:58:28+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "naver:30005756",
+      "title": "[2027 상반기 채용연계형 인턴십] 네이버웹툰 Search Intelligence Engineer",
+      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005756&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=",
+      "observed_at": "2026-12-02T13:58:28+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "naver:30005755",
+      "title": "[네이버웹툰] AI Engineer (웹툰/웹소설 자동 번역) (경력)",
+      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005755&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=",
+      "observed_at": "2026-12-02T13:58:28+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "naver:30005751",
+      "title": "[네이버웹툰] IT Ops Engineer (경력)",
+      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005751&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=",
+      "observed_at": "2026-12-02T13:58:28+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "naver:30005773",
+      "title": "[NAVER Cloud] LINE WORKS AI Infrastructure Operations Engineer (경력)",
+      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005773&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=",
+      "observed_at": "2026-12-02T13:58:28+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "naver:30005745",
+      "title": "[NAVER] N배송 주문/배송 플랫폼 기획 (리더급)",
+      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005745&sw=&subJobCdArr=&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=",
+      "observed_at": "2026-12-02T13:58:28+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "naver:30005770",
+      "title": "[NAVER] AI 콘텐츠 제작 및 기획 (계약)",
+      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005770&sw=&subJobCdArr=&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=",
+      "observed_at": "2026-12-02T13:58:28+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "naver:30005713",
+      "title": "[NAVER Cloud] 클라우드 비즈니스 영업/파트너 지원 (계약)",
+      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005713&sw=&subJobCdArr=&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=",
+      "observed_at": "2026-12-02T13:58:28+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8428864",
+      "title": "[쿠팡로지스틱스서비스] 서브허브 물류 자동화 설비보전 엔지니어 모집",
+      "url": "https://www.coupang.jobs/kr/jobs/8428864/쿠팡로지스틱스서비스-서브허브-물류-자동화-설비보전-엔지니어-모집/?gh_jid=8428864",
+      "observed_at": "2026-12-02T13:58:28+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "coupang:8436068",
+      "title": "Staff IT Operations Engineer (대구3 물류센터)",
+      "url": "https://www.coupang.jobs/kr/jobs/8436068/staff-it-operations-engineer-대구3-물류센터/?gh_jid=8436068",
+      "observed_at": "2026-12-02T13:58:28+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "coupang:8416347",
+      "title": "Senior Enterprise Data Governance Operations Engineer",
+      "url": "https://www.coupang.jobs/kr/jobs/8416347/senior-enterprise-data-governance-operations-engineer/?gh_jid=8416347",
+      "observed_at": "2026-12-02T13:58:28+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "coupang:8356962",
+      "title": "Staff Machine Learning Engineer, Offsite Ads",
+      "url": "https://www.coupang.jobs/kr/jobs/8356962/staff-machine-learning-engineer-offsite-ads/?gh_jid=8356962",
+      "observed_at": "2026-12-02T13:58:28+09:00"
+    },
+    {
+      "event": "web_first_checked",
+      "id": "kakao:S-4752",
+      "title": "[공동체] 카카오모빌리티 백엔드 개발자(내비 서비스)",
+      "url": "https://careers.kakao.com/jobs/S-4752",
+      "observed_at": "2026-12-02T13:58:28+09:00"
+    },
+    {
+      "event": "web_first_checked",
+      "id": "lg:1002372",
+      "title": "[비즈테크아이] 데이터엔지니어링 PL 모집 (경력)",
+      "url": "https://careers.lg.com/apply/detail?id=1002372",
+      "observed_at": "2026-12-02T13:58:28+09:00"
     }
   ]
 }

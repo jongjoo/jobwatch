@@ -266,12 +266,12 @@ def test_samsung_list_evidence_not_fake_detail_link():
     from collector import listing_observation
     s=S['samsung']; title='삼성생명 플랫폼 개발 경력사원 채용'
     context=title+' 경력 2026.11.25 ~ 2026.12.07'
-    o=listing_observation(title,context,s['urls'][0],title+' 모집직무 디지털플랫폼 개발')
+    o=listing_observation(title,context,s['urls'][0],s,title+' 모집직무 디지털플랫폼 개발')
     assert o['detail_url'] is None and o['application']=='unverified'
     assert o['status']=='visible_dialog_title_matched_review'
     assert o['deadline']=='2026-12-07'
-    assert listing_observation(title,context,s['urls'][0],'다른회사 채용 모집직무')['status']=='list_only'
-    assert listing_observation(title,title,s['urls'][0]) is None
+    assert listing_observation(title,context,s['urls'][0],s,'다른회사 채용 모집직무')['status']=='list_only'
+    assert listing_observation(title,title,s['urls'][0],s) is None
 
 def test_priority_preserves_broad_recruitment_but_defers_interns():
     from collector import candidate_priority,prioritize_jobs

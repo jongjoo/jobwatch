@@ -4,6 +4,10 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/collect.yml'
+      - 'collector.py'
+      - 'sources.json'
+      - 'tests/**'
+      - 'requirements.txt'
   schedule:
     - cron: '20 22 * * *' # 07:20 KST
     - cron: '20 8 * * *'  # 17:20 KST

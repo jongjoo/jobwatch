@@ -1,0 +1,38 @@
+name: Site migration contracts and structural probes
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'migration/**'
+      - '.github/workflows/migration.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: jobwatch-migration-probes
+  cancel-in-progress: false
+jobs:
+  contracts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q migration
+      - run: python -m playwright install --with-deps chromium
+      - run: python migration/structure.py --workers 3 --output migration-output
+      - name: Publish evidence
+        if: always()
+        run: |
+          if [ -f migration-output/structure.md ]; then cat migration-output/structure.md >> "$GITHUB_STEP_SUMMARY"; fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: migration-structure-evidence
+          path: migration-output/
+          if-no-files-found: warn
+          retention-days: 14

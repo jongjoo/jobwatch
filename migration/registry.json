@@ -1,0 +1,467 @@
+{
+  "version": 1,
+  "baseline_run": "46840235619",
+  "baseline_generated_at": "2026-12-02T17:25:53+09:00",
+  "policy": "Every source has a contract. Synthetic fixture paths are never fetched. Historical leads are not active jobs. No source can be promoted by passing only contract tests. List and detail coverage, field accuracy and application state are separate.",
+  "sources": [
+    {
+      "id": "samsung",
+      "family": "samsung_modal",
+      "production_links": 0,
+      "detail_failure_count": 0,
+      "stage": "structure_probe_required",
+      "test_plan": "modal and list-card identity; verify unique title and date; test detail scope, not common shell",
+      "synthetic_detail_path": "/hr/?no=999001",
+      "list_url": "https://www.samsungcareers.com/hr/?ty=B",
+      "detail_leads": [
+        {
+          "url": "https://www.samsungcareers.com/hr/?no=23523",
+          "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
+          "kind": "historical_production_sample"
+        }
+      ],
+      "cross_source_fallback": null,
+      "live_probe": true
+    },
+    {
+      "id": "lg",
+      "family": "lg_channel",
+      "production_links": 12,
+      "detail_failure_count": 6,
+      "stage": "structure_probe_required",
+      "test_plan": "channel links; distinguish list/detail paths; check section and affiliate identity",
+      "synthetic_detail_path": "/apply/detail?id=999001",
+      "list_url": "https://careers.lg.com/channel/detail/cns",
+      "detail_leads": [
+        {
+          "url": "https://careers.lg.com/apply/detail?id=1002035",
+          "title": "[CTO] ixi O mVoIP 내재화 개발 PM 경력 채용",
+          "kind": "observed_production_failure"
+        }
+      ],
+      "cross_source_fallback": null,
+      "live_probe": true
+    },
+    {
+      "id": "kofia",
+      "family": "association_table",
+      "production_links": 0,
+      "detail_failure_count": 2,
+      "stage": "structure_probe_required",
+      "test_plan": "connectivity; publication order and unique page fingerprints; never use stale index as current",
+      "synthetic_detail_path": "/brd/m_96/view.do?seq=999001",
+      "list_url": "https://kofia.or.kr/brd/m_96/list.do",
+      "detail_leads": [
+        {
+          "url": "https://www.kofia.or.kr/brd/m_96/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43191&srchFr=&srchTo=&srchTp=&srchWord=",
+          "title": "[우리투자증권] IT본부 인프라운영부 경력직 채용",
+          "kind": "observed_production_failure"
+        }
+      ],
+      "cross_source_fallback": null,
+      "live_probe": true
+    },
+    {
+      "id": "woorifis",
+      "family": "ninehire",
+      "production_links": 15,
+      "detail_failure_count": 0,
+      "stage": "generic_verified_partial",
+      "test_plan": "Ninehire semantic heading and employment metadata; exclude common interview footer",
+      "synthetic_detail_path": "/job_posting/fixture99",
+      "list_url": "https://careers.woorifis.com/jobpositions",
+      "detail_leads": [
+        {
+          "url": "https://careers.woorifis.com/job_posting/95TSWFxh",
+          "title": "시스템 개발 및 운영(책임급) 경력 채용",
+          "kind": "historical_production_sample"
+        }
+      ],
+      "cross_source_fallback": null,
+      "live_probe": false
+    },
+    {
+      "id": "shinhanbank",
+      "family": "recruiter",
+      "production_links": 11,
+      "detail_failure_count": 1,
+      "stage": "structure_probe_required",
+      "test_plan": "Recruiter new and old route; title/header labels; reject stale redirects",
+      "synthetic_detail_path": "/career/jobs/999001",
+      "list_url": "https://shinhan.recruiter.co.kr/career/jobs",
+      "detail_leads": [
+        {
+          "url": "https://shinhan.recruiter.co.kr/career/jobs/135618",
+          "title": "접수중 [신한은행] 2026년 운전원 경력직 채용 공고 D-6 2026.12.01 ~ 2026.12.08 23:00 상시 일반채용 경력 (새 창)",
+          "kind": "observed_production_failure"
+        }
+      ],
+      "cross_source_fallback": null,
+      "live_probe": true
+    },
+    {
+      "id": "shinhands",
+      "family": "recruiter",
+      "production_links": 4,
+      "detail_failure_count": 1,
+      "stage": "structure_probe_required",
+      "test_plan": "Recruiter root route; differentiate HTTP 500 and valid empty list",
+      "synthetic_detail_path": "/app/jobnotice/view?jobnoticeSn=999001",
+      "list_url": "https://shinhands.recruiter.co.kr/",
+      "detail_leads": [
+        {
+          "url": "https://shinhands.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=271677",
+          "title": "프레임웍 시스템 운영 경력직 채용 (~채용 시 마감)",
+          "kind": "observed_production_failure"
+        }
+      ],
+      "cross_source_fallback": null,
+      "live_probe": true
+    },
+    {
+      "id": "kbbank",
+      "family": "bank_unknown",
+      "production_links": 0,
+      "detail_failure_count": 0,
+      "stage": "structure_probe_required",
+      "test_plan": "public root shell; alternative KB group discovery is separate source, not successful bank-direct fetch",
+      "synthetic_detail_path": "/job/view?id=999001",
+      "list_url": "https://kbstar.careerlink.kr/",
+      "detail_leads": [],
+      "cross_source_fallback": "kbfg",
+      "live_probe": true
+    },
+    {
+      "id": "hanati",
+      "family": "recruiter",
+      "production_links": 3,
+      "detail_failure_count": 1,
+      "stage": "structure_probe_required",
+      "test_plan": "Recruiter root; entry-level vs senior and employment tests",
+      "synthetic_detail_path": "/app/jobnotice/view?jobnoticeSn=999001",
+      "list_url": "https://hanati.recruiter.co.kr/",
+      "detail_leads": [
+        {
+          "url": "https://hanati.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=269478",
+          "title": "[하나금융융합기술원] 2027년 상반기 AI 박사 신입사원 모집 2026.11.09",
+          "kind": "observed_production_failure"
+        }
+      ],
+      "cross_source_fallback": null,
+      "live_probe": true
+    },
+    {
+      "id": "hyundaicapital",
+      "family": "ninehire",
+      "production_links": 0,
+      "detail_failure_count": 0,
+      "stage": "structure_probe_required",
+      "test_plan": "official /apply route and observed RC ID; distinguish list shell from detail",
+      "synthetic_detail_path": "/jobs/RC999001",
+      "list_url": "https://career.hyundaicapital.com/",
+      "detail_leads": [
+        {
+          "url": "https://career.hyundaicapital.com/jobs/RC20260828033757",
+          "kind": "historical_official_index_url_only",
+          "evidence": "https://career.hyundaicapital.com/jobs/RC20260828033757"
+        }
+      ],
+      "cross_source_fallback": null,
+      "live_probe": true
+    },
+    {
+      "id": "kakaopaysec",
+      "family": "ninehire",
+      "production_links": 20,
+      "detail_failure_count": 0,
+      "stage": "generic_verified_partial",
+      "test_plan": "Ninehire identity and section boundary; distinguish brokerage domain-specific roles",
+      "synthetic_detail_path": "/job_posting/fixture99",
+      "list_url": "https://career.kakaopaysec.com/job_posting",
+      "detail_leads": [
+        {
+          "url": "https://career.kakaopaysec.com/job_posting/rRc98jGW",
+          "title": "매매 백엔드 개발자(시니어)",
+          "kind": "historical_production_sample"
+        }
+      ],
+      "cross_source_fallback": null,
+      "live_probe": false
+    },
+    {
+      "id": "toss",
+      "family": "toss_subposition",
+      "production_links": 291,
+      "detail_failure_count": 2,
+      "stage": "structure_probe_required",
+      "test_plan": "sub-position and company identity; title bilingual; parent not a job",
+      "synthetic_detail_path": "/career/job-detail?job_id=999001",
+      "list_url": "https://toss.im/career/jobs",
+      "detail_leads": [
+        {
+          "url": "https://toss.im/career/job-detail?job_id=4071141003",
+          "title": "Server Developer Kotlin ・ Java ・ Spring ・ Backend 토스 외 6개 계열사",
+          "kind": "observed_production_failure"
+        }
+      ],
+      "cross_source_fallback": null,
+      "live_probe": true
+    },
+    {
+      "id": "naver",
+      "family": "naver_card",
+      "production_links": 9,
+      "detail_failure_count": 1,
+      "stage": "structure_probe_required",
+      "test_plan": "annoId and public card navigation; pagination coverage and exact detail scope",
+      "synthetic_detail_path": "/rcrt/view.do?annoId=999001",
+      "list_url": "https://recruit.navercorp.com/rcrt/list.do?subJobCdArr=1010004",
+      "detail_leads": [
+        {
+          "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005745&sw=&subJobCdArr=&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=",
+          "title": "[NAVER] N배송 주문/배송 플랫폼 기획 (리더급)",
+          "kind": "observed_production_failure"
+        }
+      ],
+      "cross_source_fallback": null,
+      "live_probe": true
+    },
+    {
+      "id": "kakao",
+      "family": "kakao_group",
+      "production_links": 24,
+      "detail_failure_count": 6,
+      "stage": "structure_probe_required",
+      "test_plan": "P-/S- identity; external affiliate relationship; do not merge by title alone",
+      "synthetic_detail_path": "/jobs/S-999001",
+      "list_url": "https://careers.kakao.com/jobs?company=SUBSIDIARY&page=1",
+      "detail_leads": [
+        {
+          "url": "https://careers.kakao.com/jobs/S-4757?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1",
+          "title": "[공동체] 카카오모빌리티 백엔드 개발자(공간정보 시스템 개발)",
+          "kind": "observed_production_failure"
+        }
+      ],
+      "cross_source_fallback": null,
+      "live_probe": true
+    },
+    {
+      "id": "coupang",
+      "family": "coupang_list",
+      "production_links": 20,
+      "detail_failure_count": 0,
+      "stage": "generic_verified_partial",
+      "test_plan": "locale and repeated page IDs; verify country; blocked page is failure",
+      "synthetic_detail_path": "/kr/jobs/999001",
+      "list_url": "https://www.coupang.jobs/kr/jobs/?location=Seoul%2C+South+Korea&location=South+Korea",
+      "detail_leads": [
+        {
+          "url": "https://www.coupang.jobs/kr/jobs/8124210/senior-staff-security-engineer/?gh_jid=8124210",
+          "title": "Senior Staff, Security Engineer",
+          "kind": "historical_production_sample"
+        }
+      ],
+      "cross_source_fallback": null,
+      "live_probe": false
+    },
+    {
+      "id": "autoever",
+      "family": "greeting_or_unknown",
+      "production_links": 0,
+      "detail_failure_count": 0,
+      "stage": "structure_probe_required",
+      "test_plan": "observed historical employer-linked detail URLs; root shell; do not infer current vacancies",
+      "synthetic_detail_path": "/ko/o/999001",
+      "list_url": "https://career.hyundai-autoever.com/",
+      "detail_leads": [
+        {
+          "url": "https://career.hyundai-autoever.com/ko/o/188490",
+          "kind": "historical_employer_post_link_only",
+          "evidence": "https://kr.linkedin.com/jobs/view/tech-platform-engineer-kafka-%ED%81%B4%EB%9F%AC%EC%8A%A4%ED%84%B0-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84-%EA%B5%AC%EC%B6%95-%EC%9A%B4%EC%98%81-at-hyundai-autoever-4322774549"
+        },
+        {
+          "url": "https://career.hyundai-autoever.com/ko/o/146602",
+          "kind": "historical_employer_post_link_only",
+          "evidence": "https://kr.linkedin.com/jobs/view/data-engineer-%EC%82%AC%EB%82%B4-%EC%A0%84%EC%82%AC-bi-%EA%B5%AC%EC%B6%95-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%82%B4-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8-%EA%B5%AC%EC%B6%95-at-hyundai-autoever-4255536316"
+        }
+      ],
+      "cross_source_fallback": null,
+      "live_probe": true
+    },
+    {
+      "id": "mobility",
+      "family": "greeting",
+      "production_links": 0,
+      "detail_failure_count": 2,
+      "stage": "structure_probe_required",
+      "test_plan": "Greeting detail links and official group relation; do not merge unverifiable aliases",
+      "synthetic_detail_path": "/ko/o/999001",
+      "list_url": "https://kakaomobility.career.greetinghr.com/",
+      "detail_leads": [
+        {
+          "url": "https://kakaomobility.career.greetinghr.com/ko/o/236791",
+          "title": "백엔드 개발자(공간정보 시스템 개발)",
+          "kind": "observed_production_failure"
+        }
+      ],
+      "cross_source_fallback": "kakao",
+      "live_probe": true
+    },
+    {
+      "id": "oliveyoung",
+      "family": "greeting",
+      "production_links": 0,
+      "detail_failure_count": 0,
+      "stage": "structure_probe_required",
+      "test_plan": "own blog/list route vs official CJ recruiting; do not treat blog as complete listing",
+      "synthetic_detail_path": "/ko/o/999001",
+      "list_url": "https://career.oliveyoung.com/",
+      "detail_leads": [],
+      "cross_source_fallback": "cj",
+      "live_probe": true
+    },
+    {
+      "id": "cj",
+      "family": "cj_group",
+      "production_links": 1,
+      "detail_failure_count": 1,
+      "stage": "structure_probe_required",
+      "test_plan": "group URL and alphanumeric IDs; job preview is not recruitment; affiliate identity",
+      "synthetic_detail_path": "/recruit/ko/recruit/recruit/detail.fo?zz_jo_num=999001",
+      "list_url": "https://recruit.cj.net/recruit/ko/main/main/main.fo",
+      "detail_leads": [
+        {
+          "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/detail.fo?zz_jo_num=8634",
+          "title": "상시 CJ올리브영 경력 올리브영 경력채용 2026.04.13 ~ 채용시까지",
+          "kind": "observed_production_failure"
+        }
+      ],
+      "cross_source_fallback": null,
+      "live_probe": true
+    },
+    {
+      "id": "kbfg",
+      "family": "kb_group",
+      "production_links": 0,
+      "detail_failure_count": 0,
+      "stage": "structure_probe_required",
+      "test_plan": "official group historical detail probes; connectivity and distinct company metadata",
+      "synthetic_detail_path": "/apply/999001",
+      "list_url": "https://careers.kbfg.com/APPLY/apply",
+      "detail_leads": [
+        {
+          "url": "https://careers.kbfg.com/apply/926",
+          "kind": "historical_official_index_url_only",
+          "evidence": "https://careers.kbfg.com/apply/926"
+        }
+      ],
+      "cross_source_fallback": null,
+      "live_probe": true
+    },
+    {
+      "id": "kbds",
+      "family": "greeting",
+      "production_links": 9,
+      "detail_failure_count": 0,
+      "stage": "generic_verified_partial",
+      "test_plan": "Greeting language redirect; historical fixed-term controls; employment must remain distinct",
+      "synthetic_detail_path": "/en/o/999001",
+      "list_url": "https://kbds.career.greetinghr.com/en/openposition",
+      "detail_leads": [
+        {
+          "url": "https://kbds.career.greetinghr.com/en/o/240526",
+          "title": "데이터베이스 운영(DBA) 인프라/보안 Experienced 2-8 years Fixed-term contract 서울 영등포구",
+          "kind": "historical_production_sample"
+        }
+      ],
+      "cross_source_fallback": null,
+      "live_probe": false
+    },
+    {
+      "id": "hanwha",
+      "family": "hanwha_group",
+      "production_links": 6,
+      "detail_failure_count": 2,
+      "stage": "structure_probe_required",
+      "test_plan": "official embedded JSON links with rtSeq; identity and company scope",
+      "synthetic_detail_path": "/portal/apply/recruit/detail?rtSeq=999001",
+      "list_url": "https://www.hanwha.co.kr/careers.do",
+      "detail_leads": [
+        {
+          "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20213",
+          "title": "[한화생명] 데이터전략팀 'Data Scientist' 경력채용 (대리~과장)",
+          "kind": "observed_production_failure"
+        }
+      ],
+      "cross_source_fallback": null,
+      "live_probe": true
+    },
+    {
+      "id": "shinhansec",
+      "family": "shinhansec_card",
+      "production_links": 0,
+      "detail_failure_count": 0,
+      "stage": "structure_probe_required",
+      "test_plan": "public cards share link; historical closed contract detail; avoid application click",
+      "synthetic_detail_path": "/recruit/view.do?annoId=999001",
+      "list_url": "https://recruit.shinhansec.com/recruit/list.do",
+      "detail_leads": [
+        {
+          "url": "https://recruit.shinhansec.com/recruit/view.do?annoId=4052114",
+          "kind": "historical_closed_official_detail",
+          "evidence": "https://recruit.shinhansec.com/recruit/view.do?annoId=4052114"
+        }
+      ],
+      "cross_source_fallback": null,
+      "live_probe": true
+    },
+    {
+      "id": "bnksec",
+      "family": "greeting",
+      "production_links": 1,
+      "detail_failure_count": 1,
+      "stage": "structure_probe_required",
+      "test_plan": "Greeting title and date metadata, 404 alternate path",
+      "synthetic_detail_path": "/ko/o/999001",
+      "list_url": "https://careers.bnkfn.co.kr/",
+      "detail_leads": [
+        {
+          "url": "https://careers.bnkfn.co.kr/ko/o/245906",
+          "title": "IT솔루션부 경력직 채용 관리 IT/디지털 IT운영 경력 2년 이상 BNK투자증권 2026. 12. 06, 14:59까지 D -4",
+          "kind": "observed_production_failure"
+        }
+      ],
+      "cross_source_fallback": null,
+      "live_probe": true
+    },
+    {
+      "id": "kakaostyle",
+      "family": "ninehire",
+      "production_links": 17,
+      "detail_failure_count": 4,
+      "stage": "production_candidate_pending_run",
+      "test_plan": "promoted strict bounded sections, min/max years, unknown current application",
+      "synthetic_detail_path": "/job_posting/fixture99",
+      "list_url": "https://career.kakaostyle.com/jobs",
+      "detail_leads": [
+        {
+          "url": "https://career.kakaostyle.com/job_posting/1nvcIqTA",
+          "title": "백엔드 개발자 (글로벌뷰티)",
+          "kind": "observed_production_failure"
+        }
+      ],
+      "cross_source_fallback": null,
+      "live_probe": false
+    }
+  ],
+  "unconfigured": [
+    "KB금융그룹 통합 목록과 별개인 KB 계열사 독립 채용 경로",
+    "신한카드·신한라이프",
+    "우리은행·우리카드·우리투자증권",
+    "하나은행·하나카드·하나증권·하나손해보험",
+    "현대카드·현대커머셜·현대차증권·현대해상",
+    "NH·IBK·미래에셋·한국투자·교보·한화 금융IT 자회사 별도 공식 목록",
+    "삼성·LG 통합 목록 외 계열사별 독립 채용 페이지",
+    "NAVER·카카오 주요 계열사 별도 채용 페이지"
+  ]
+}

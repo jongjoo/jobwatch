@@ -1,0 +1,5 @@
+# Adapter migration contracts
+
+Each registered source has its own identity and failure contract in registry.json. The synthetic paths are offline test fixtures, not real postings and are never fetched. The source-specific live probes use only known public URLs and preserve structural category counts, not page bodies. Historical employer-linked URLs are test leads only. For blocked sources, missing detail evidence is a failure, not a successful empty list. The matrix distinguishes production candidate, existing partial generic parser, and structure-probe-needed stages. Promotion requires actual live source comparisons and independently verified fields, plus no false identity/contract/closure assertions. Existing morning/evening schedules are unchanged.
+
+`python -m pytest -q migration` validates all configured identity and security contracts; `python migration/structure.py` runs targeted structural probes for remaining failed sources. This workflow is read-only and writes its results only to a GitHub Actions artifact. It does not claim full recall or support an application submission.

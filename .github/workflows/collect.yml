@@ -5,6 +5,7 @@ on:
     paths:
       - '.github/workflows/collect.yml'
       - 'collector.py'
+      - 'reliability.py'
       - 'adapters/**'
       - 'sources.json'
       - 'tests/**'

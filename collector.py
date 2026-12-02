@@ -10,6 +10,7 @@ from concurrent.futures import ThreadPoolExecutor
 from bs4 import BeautifulSoup
 import requests
 from requests.exceptions import RequestException
+from reliability import baseline_counts, collect_reliable, health_summary
 
 KST = ZoneInfo('Asia/Seoul')
 ROOT = Path(__file__).resolve().parent
@@ -618,7 +619,7 @@ def merge_state(old,current,stamp):
         n['last_record_update_at']=stamp
         if prev and j.get('detail_status')!='matched_detail_review' and prev.get('detail_status')=='matched_detail_review':
             # Retain historical evidence separately, never mistake it for current proof.
-            n['previous_verified']={k:prev.get(k) for k in ('detail_checked_at','employment','deadline','deadline_time','technologies','workplace','workplace_country','geography','experience','posted_date','detail_hash','detail_hash_version')}
+            n['previous_verified']={k:prev.get(k) for k in ('detail_checked_at','employment','deadline','deadline_time','technologies','workplace','workplace_country','geography','experience','experience_years','experience_bound','detail_adapter','posted_date','detail_hash','detail_hash_version')}
         elif prev and prev.get('previous_verified') and j.get('detail_status')!='matched_detail_review':
             n['previous_verified']=prev['previous_verified']
         if prev is None: event='first_discovered' if j.get('listed') else 'web_first_checked' if j.get('discovery')=='web_discovery' else 'seed_first_checked'
@@ -640,9 +641,10 @@ def run(args):
     cfg=json.loads(Path(args.config).read_text());sources=cfg['sources'];stamp=iso();outdir=Path(args.output);outdir.mkdir(parents=True,exist_ok=True)
     statefile=outdir/'state.json';old=json.loads(statefile.read_text()) if statefile.exists() else {'jobs':{}}
     alljobs=[];audits=[]
+    baselines=baseline_counts(outdir,stamp)
     def collect(s):
-        try:return collect_source(s,not args.no_browser)
-        except Exception as e:return [],{'source':s['id'],'name':s['name'],'group':s['group'],'status':'failed','error':str(e)[:200],'identified':0,'related':0,'pagination_exhaustive':False}
+        try:return collect_reliable(s,not args.no_browser,baselines.get(s['id']),collect_source)
+        except Exception as e:return [],{'source':s['id'],'name':s['name'],'group':s['group'],'status':'failed','error':str(e)[:200],'identified':0,'related':0,'pagination_exhaustive':False,'health':{'status':'worker_failed','retry_allowed':False}}
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
         for records,audit in pool.map(collect,sources):alljobs+=records;audits.append(audit)
     # Exact known links are independent checks, never labelled newly posted or listed unless actually seen.
@@ -721,6 +723,9 @@ def run(args):
     report['candidates']=[j|{'verification_priority':candidate_priority(j)} for j in report['candidates'] if previous_geography(j)!='outside_korea']
     report['candidates'].sort(key=lambda j:(j['verification_priority'],j.get('detail_status')!='matched_detail_review',j.get('source',''),j.get('title','')))
     report['collection_status']='partial' if report['list_sources_with_items'] else 'no_lists_collected'
+    report['source_health_counts']=health_summary(audits)
+    report['degraded_sources']=[{'source':a['source'],'name':a['name'],'health':a.get('health')} for a in audits if a.get('health',{}).get('status') in ('degraded','restricted','no_links','partial_missing_routes','worker_failed')]
+    report['recovered_sources']=[a['source'] for a in audits if a.get('health',{}).get('initial',{}).get('status')=='degraded' and a.get('health',{}).get('status')=='observed_partial']
     report['source_link_coverage']=round(report['list_sources_with_items']/len(sources),4) if sources else None
     report['detail_match_rate']=round(report['detail_matched_count']/report['detail_attempt_count'],4) if report['detail_attempt_count'] else None
     report['watchlist']=[{'id':j['id'],'title':j['title'],'url':j['url'],'source':j['source'],'first_seen':j.get('first_seen'),'last_seen':j.get('last_seen'),'last_detail_attempt_at':j.get('last_detail_attempt_at') or j.get('detail_checked_at'),'status':'not_observed_this_run'} for j in state['jobs'].values() if j.get('related') and j['id'] not in by_id]
@@ -735,6 +740,13 @@ def run(args):
     index['list_only_observations']=report['list_only_observations']
     index['list_only_source_count']=report['list_only_source_count']
     index['detail_worker_errors']=report['detail_worker_errors']
+    for k in ('source_health_counts','degraded_sources','recovered_sources'):index[k]=report[k]
+    for i,a in enumerate(audits):
+        health=a.get('health',{})
+        # Compact retry evidence; full attempt metadata remains in latest/history.
+        index['audits'][i]['health']={k:v for k,v in health.items() if k!='retry'}
+        retry=health.get('retry')
+        index['audits'][i]['health']['retry']={k:v for k,v in retry.items() if k!='attempts'} if retry else None
     for key in ('list_observation_ledger_count','list_index_correlated_count','priority_detail_eligible','priority_detail_attempt_count','priority_detail_matched_count','detail_failure_counts'):
         index[key]=report[key]
     index['verification_deprioritized_count']=report['verification_deprioritized_count']
@@ -773,7 +785,7 @@ def run(args):
     lines+=['','## 개별 주소 미확보 공식 목록 관찰']+[f"- {o['title']} | {o['start_date']}~{o['deadline']} | {o['status']} | 목록: {o['list_url']}" for o in report['list_only_observations']]
     lines+=['','## 전체 관련 후보 (현재 실행에서 관찰)']
     for j in report['candidates']:lines.append(f"- [{j['title']}]({j['url']}) | {j['source_name']} | {j.get('detail_status')} | {j.get('employment','unknown')} | 마감 {j.get('deadline') or '미확인'}")
-    lines+=['','## 정보원 실패/확인 상태']+[f"- {a['name']}: {a['status']} / {a.get('identified',0)}건" for a in audits]+['','## 별도 공식 소스 미구성']+['- '+x for x in report['unconfigured']]
+    lines+=['','## 수집 안정성']+[f"- {a['name']}: {a.get('health',{}).get('status')} | 최근 기준 {a.get('health',{}).get('baseline_count')} / 이번 {a.get('identified',0)} | 재시도 {bool(a.get('health',{}).get('retry'))}" for a in audits]+['','## 정보원 실패/확인 상태']+[f"- {a['name']}: {a['status']} / {a.get('identified',0)}건" for a in audits]+['','## 별도 공식 소스 미구성']+['- '+x for x in report['unconfigured']]
     (outdir/'latest.md').write_text('\n'.join(lines)+'\n',encoding='utf-8');print('\n'.join(lines[:12]))
     # Fail CI visibly if no source yielded records, but persist audit output before caller exits.
     return 2 if not report['list_sources_with_items'] else 0

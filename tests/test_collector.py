@@ -104,3 +104,43 @@ def test_not_attempted_does_not_erase_rotation_timestamp():
     s,e=merge_state({},[j],'t1')
     s,e=merge_state(s,[job()|{'detail_status':'not_attempted'}],'t2')
     assert s['jobs'][j['id']]['last_detail_attempt_at']=='t1'
+
+
+def test_kakao_alphanumeric_detail_id():
+    s=S['kakao']
+    u='https://careers.kakao.com/jobs/S-4757?company=SUBSIDIARY&page=1'
+    h='<a href="'+u+'">백엔드 개발자(공간정보 시스템 개발)</a>'
+    jobs=extract_links(h,s['urls'][0],s)
+    assert len(jobs)==1
+    assert job_key('kakao',u)==job_key('kakao','https://careers.kakao.com/jobs/S-4757')
+
+def test_public_json_explicit_url_only():
+    from collector import json_job_links
+    s=S['naver']
+    payload={'jobs':[
+        {'annoSubject':'백엔드 개발자','jobDetailLink':'https://recruit.navercorp.com/rcrt/view.do?annoId=300001&lang=ko'},
+        {'annoSubject':'서버 개발자','annoId':300002},
+        {'annoSubject':'서버 개발자','jobDetailLink':'https://outside.example/rcrt/view.do?annoId=300003'},
+        {'annoSubject':'서버 개발자','jobDetailLink':'https://recruit.navercorp.com/rcrt/view.do?annoId=300004&token=private'}
+    ]}
+    items=json_job_links(payload,s['urls'][0],s)
+    assert len(items)==1 and items[0]['id']=='naver:300001'
+
+def test_repeated_page_fingerprint_order_independent():
+    from collector import page_fingerprint
+    assert page_fingerprint([{'id':'a'},{'id':'b'}])==page_fingerprint([{'id':'b'},{'id':'a'}])
+    assert page_fingerprint([{'id':'a'}])!=page_fingerprint([{'id':'b'}])
+
+def test_generic_contract_interview_in_permanent_job():
+    h='<main><h1>백엔드 개발자 시니어</h1>고용형태: 정규직 경력 7년 이상. 업무 Java Spring Kafka Kubernetes 기반 시스템 개발 및 운영. 지원자격 설계 경험. 전형 절차 (정규직) 면접 (계약직) 면접. 지원하기</main>'
+    assert detail_metadata(res(h),job(),S['kakaopaysec'])['employment']=='permanent_text'
+
+def test_foreign_country_not_korean_candidate():
+    from json import dumps
+    d={'@type':'JobPosting','title':'백엔드 개발자 시니어','url':job()['url'],'description':'Job duties and qualifications. Backend design and implementation, system operations and distributed systems experience.','jobLocation':{'address':{'addressCountry':'US','addressLocality':'Seattle'}}}
+    h='<script type="application/ld+json">'+dumps(d)+'</script>'
+    assert detail_metadata(res(h),job(),S['kakaopaysec'])['geography']=='outside_korea'
+
+def test_h4_heading_detail_scope():
+    h='<div><h4>백엔드 개발자 시니어</h4><p>정규직 경력 7년 이상</p><h5>주요 업무</h5>Java Spring Kafka Kubernetes 기반 시스템 개발 및 운영. 기술 설계와 개발 협업.<h5>지원 자격</h5>경력 7년 이상 분산 시스템 운영 경험.</div>'
+    assert detail_metadata(res(h),job(),S['kakaopaysec'])['detail_status']=='matched_detail_review'

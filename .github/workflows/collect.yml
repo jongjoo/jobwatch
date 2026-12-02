@@ -44,9 +44,10 @@ jobs:
         run: |
           git config user.name 'jobwatch-bot'
           git config user.email 'jobwatch-bot@users.noreply.github.com'
-          git add data/state.json data/latest.json data/latest.md
+          git add data/state.json data/latest.json data/latest.md data/history
           if ! git diff --cached --quiet; then
             git commit -m 'Update public recruitment snapshot'
+            git pull --rebase origin main
             git push
           fi
       - name: Fail visibly when nothing was collected

@@ -19,9 +19,12 @@
       "name": "LG Careers",
       "urls": [
         "https://careers.lg.com/jobnotice",
-        "https://careers.lg.com/jobnotice/"
+        "https://careers.lg.com/jobnotice/",
+        "https://careers.lg.com/channel/detail/cns",
+        "https://careers.lg.com/channel/detail/lgu",
+        "https://careers.lg.com/channel/detail/lge"
       ],
-      "detail_pattern": "/apply/detail\\?id=\\d+",
+      "detail_pattern": "/(?:apply/detail\\?[^#]*\\bid=\\d+|channel/detail/[^/]+/job_openings/\\d+)(?:[&#/?]|$)",
       "max_pages": 12
     },
     {
@@ -52,9 +55,10 @@
       "group": "금융",
       "name": "신한은행",
       "urls": [
+        "https://shinhan.recruiter.co.kr/career/jobs",
         "https://shinhan.recruiter.co.kr/"
       ],
-      "detail_pattern": "(?:jobnotice|jobNotice|recruitNotice|jobnoticeView).*(?:[?&](?:jobnoticeSn|jobNoticeSn|recruitNoticeSn|seq|id)=\\d+|/\\d+)",
+      "detail_pattern": "(?:(?:jobnotice|jobNotice|recruitNotice|jobnoticeView).*(?:[?&](?:jobnoticeSn|jobNoticeSn|recruitNoticeSn|seq|id)=\\d+|/\\d+))|/career/jobs/\\d+(?:[/?#]|$)",
       "max_pages": 4
     },
     {
@@ -62,9 +66,10 @@
       "group": "금융",
       "name": "신한DS",
       "urls": [
+        "https://shinhands.recruiter.co.kr/career/jobs",
         "https://shinhands.recruiter.co.kr/"
       ],
-      "detail_pattern": "(?:jobnotice|jobNotice|recruitNotice|jobnoticeView).*(?:[?&](?:jobnoticeSn|jobNoticeSn|recruitNoticeSn|seq|id)=\\d+|/\\d+)",
+      "detail_pattern": "(?:(?:jobnotice|jobNotice|recruitNotice|jobnoticeView).*(?:[?&](?:jobnoticeSn|jobNoticeSn|recruitNoticeSn|seq|id)=\\d+|/\\d+))|/career/jobs/\\d+(?:[/?#]|$)",
       "max_pages": 4
     },
     {
@@ -82,9 +87,10 @@
       "group": "금융",
       "name": "하나금융TI",
       "urls": [
+        "https://hanati.recruiter.co.kr/career/jobs",
         "https://hanati.recruiter.co.kr/"
       ],
-      "detail_pattern": "(?:jobnotice|jobNotice|recruitNotice|jobnoticeView).*(?:[?&](?:jobnoticeSn|jobNoticeSn|recruitNoticeSn|seq|id)=\\d+|/\\d+)",
+      "detail_pattern": "(?:(?:jobnotice|jobNotice|recruitNotice|jobnoticeView).*(?:[?&](?:jobnoticeSn|jobNoticeSn|recruitNoticeSn|seq|id)=\\d+|/\\d+))|/career/jobs/\\d+(?:[/?#]|$)",
       "max_pages": 4
     },
     {
@@ -190,6 +196,38 @@
       ],
       "detail_pattern": "[?&](?:zz_jo_num|jo_num|jobId|recruitId)=\\d+",
       "max_pages": 5
+    },
+    {
+      "id": "kbfg",
+      "group": "금융",
+      "name": "KB금융그룹 통합 채용",
+      "urls": [
+        "https://careers.kbfg.com/APPLY/apply",
+        "https://careers.kbfg.com/"
+      ],
+      "detail_pattern": "/apply/\\d+(?:[/?#]|$)",
+      "max_pages": 6
+    },
+    {
+      "id": "kbds",
+      "group": "금융",
+      "name": "KB데이타시스템",
+      "urls": [
+        "https://kbds.career.greetinghr.com/en/openposition",
+        "https://kbds.career.greetinghr.com/"
+      ],
+      "detail_pattern": "/(?:en|ko)/o/\\d+(?:[/?#]|$)",
+      "max_pages": 6
+    },
+    {
+      "id": "hanwha",
+      "group": "금융/대기업",
+      "name": "한화인 통합 채용",
+      "urls": [
+        "https://www.hanwhain.com/"
+      ],
+      "detail_pattern": "/(?:portal/)?apply/recruit/detail\\?[^#]*rtSeq=\\d+",
+      "max_pages": 6
     }
   ],
   "seed_details": [
@@ -230,13 +268,12 @@
     }
   ],
   "unconfigured": [
-    "KB데이타시스템",
-    "KB국민카드·KB증권·KB손해보험·KB라이프",
+    "KB금융그룹 통합 목록과 별개인 KB 계열사 독립 채용 경로",
     "신한카드·신한라이프·신한투자증권",
     "우리은행·우리카드·우리투자증권",
     "하나은행·하나카드·하나증권·하나손해보험",
     "현대카드·현대커머셜·현대차증권·현대해상",
-    "NH·IBK·미래에셋·한국투자·교보·한화 및 금융IT 자회사 별도 공식 목록",
+    "NH·IBK·미래에셋·한국투자·교보·한화 금융IT 자회사 별도 공식 목록",
     "삼성·LG 통합 목록 외 계열사별 독립 채용 페이지",
     "NAVER·카카오 주요 계열사 별도 채용 페이지"
   ]

@@ -182,3 +182,20 @@ def test_first_list_discovery_not_lost_by_detail_recovery():
     old,_=merge_state({},[j],'t1')
     _,events=merge_state(old,[job()|{'detail_status':'matched_detail_review','detail_hash':'abc'}],'t2')
     assert {e['event'] for e in events}=={'detail_recovered','first_list_discovery'}
+
+
+def test_card_title_drops_kakao_metadata():
+    s=S['kakao']
+    h='<a href="/jobs/S-4757">백엔드 개발자(공간정보 시스템 개발) 영입마감일 영입종료시 근무지 회사정보 카카오모빌리티 직원유형 정규직</a>'
+    assert extract_links(h,s['urls'][0],s)[0]['title']=='백엔드 개발자(공간정보 시스템 개발)'
+
+def test_card_nested_heading_preferred():
+    s=S['woorifis']
+    h='<a href="/job_posting/example"><h3>시스템 개발 및 운영</h3>경력 정규직 상암</a>'
+    assert extract_links(h,s['urls'][0],s)[0]['title']=='시스템 개발 및 운영'
+
+def test_toss_vendor_section_labels():
+    s=S['toss'];u='https://toss.im/career/job-detail?job_id=4076131003'
+    j={'id':job_key('toss',u),'url':u,'title':'Server Developer (Platform) 토스인슈어런스'}
+    h='<div><h1>Server Developer (Platform)</h1><p>정규직</p>합류하면 함께할 업무예요 보험 시스템 설계 및 개발, Java Spring Kafka 분산 시스템 운영. 이런 분과 함께하고 싶어요 Kotlin 및 시스템 설계 경험, 장애 분석과 품질 개선 경험을 갖춘 분.</div>'
+    assert detail_metadata({'html':h,'url':u,'error':None,'status':200},j,s)['detail_status']=='matched_detail_review'

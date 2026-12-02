@@ -44,9 +44,13 @@ def job_key(source,url):
         if m:return 'coupang:'+m[1]
     # Samsung no and seq may differ, do not conflate without evidence.
     return source+':'+canonical(url)
+def public_url(url):
+    p=urlsplit(url)
+    return not p.username and not p.password and not any(re.search(r'token|secret|password|csrf|session|signature|credential|auth|api.?key',k,re.I) for k,v in parse_qsl(p.query))
+
 def allowed(url,source):
     p=urlsplit(url); hosts={urlsplit(x).netloc.lower() for x in source['urls']}
-    return p.scheme in ('http','https') and p.netloc.lower() in hosts and not p.username and not p.password
+    return p.scheme in ('http','https') and p.netloc.lower() in hosts and public_url(url)
 
 def parse_html(html): return BeautifulSoup(html,'html.parser')
 def block_reason(status,text):
@@ -304,11 +308,14 @@ def verify_jobs(source,jobs,browser,cap):
         return out
     finally: f.close()
 
+def previous_geography(j):
+    return j.get('geography') or (j.get('previous_verified') or {}).get('geography')
+
 def carry_watchlist(old, by_id, sources, today):
     """Recheck older related jobs even when missing from an incomplete listing."""
     cutoff=(today-timedelta(days=7)).isoformat()
     for key,prev in old.get('jobs',{}).items():
-        if key in by_id or not prev.get('related') or prev.get('source') not in sources or prev.get('geography')=='outside_korea':
+        if key in by_id or not prev.get('related') or prev.get('source') not in sources or previous_geography(prev)=='outside_korea':
             continue
         source=sources[prev['source']]
         if not allowed(prev.get('url',''),source):
@@ -338,14 +345,14 @@ def merge_state(old,current,stamp):
         n['first_seen']=prev['first_seen'] if prev else stamp
         n['last_seen']=stamp if j.get('listed') else (prev or {}).get('last_seen')
         n['last_detail_attempt_at']=j.get('detail_checked_at') or (prev or {}).get('last_detail_attempt_at') or (prev or {}).get('detail_checked_at')
-        n['last_observed_at']=stamp if j.get('listed') or j.get('detail_checked_at') else (prev or {}).get('last_observed_at') or (prev or {}).get('last_seen')
+        n['last_observed_at']=stamp if j.get('listed') or j.get('detail_status')=='matched_detail_review' else (prev or {}).get('last_observed_at') or (prev or {}).get('last_seen')
         n['last_record_update_at']=stamp
         if prev and j.get('detail_status')!='matched_detail_review' and prev.get('detail_status')=='matched_detail_review':
             # Retain historical evidence separately, never mistake it for current proof.
-            n['previous_verified']={k:prev.get(k) for k in ('detail_checked_at','employment','deadline','deadline_time','technologies','workplace','experience','detail_hash')}
+            n['previous_verified']={k:prev.get(k) for k in ('detail_checked_at','employment','deadline','deadline_time','technologies','workplace','workplace_country','geography','experience','posted_date','detail_hash')}
         elif prev and prev.get('previous_verified') and j.get('detail_status')!='matched_detail_review':
             n['previous_verified']=prev['previous_verified']
-        if prev is None: event='first_discovered' if j.get('listed') else 'seed_first_checked'
+        if prev is None: event='first_discovered' if j.get('listed') else 'web_first_checked' if j.get('discovery')=='web_discovery' else 'seed_first_checked'
         elif j.get('detail_hash') and (prev.get('detail_hash') or (prev.get('previous_verified') or {}).get('detail_hash')) and j['detail_hash']!=(prev.get('detail_hash') or (prev.get('previous_verified') or {}).get('detail_hash')): event='detail_changed_review'
         elif j.get('detail_status')=='matched_detail_review' and prev.get('detail_status')!='matched_detail_review': event='detail_recovered'
         elif j.get('listed') and not prev.get('last_seen'): event='first_list_discovery'
@@ -418,10 +425,19 @@ def run(args):
     report['history_recheck_count']=sum(j.get('discovery')=='history_recheck' and j.get('detail_checked_at') is not None for j in current)
     report['detail_attempt_count']=len(checked)
     report['detail_matched_count']=sum(j.get('detail_status')=='matched_detail_review' for j in checked)
-    report['excluded_outside_korea']=[{'id':j['id'],'title':j['title'],'url':j['url'],'workplace':j.get('workplace')} for j in report['candidates'] if j.get('geography')=='outside_korea']
-    report['candidates']=[j for j in report['candidates'] if j.get('geography')!='outside_korea']
+    report['excluded_outside_korea']=[{'id':j['id'],'title':j['title'],'url':j['url'],'workplace':j.get('workplace') or (j.get('previous_verified') or {}).get('workplace')} for j in report['candidates'] if previous_geography(j)=='outside_korea']
+    report['candidates']=[j for j in report['candidates'] if previous_geography(j)!='outside_korea']
+    report['collection_status']='partial' if report['list_sources_with_items'] else 'no_lists_collected'
+    report['source_link_coverage']=round(report['list_sources_with_items']/len(sources),4) if sources else None
+    report['detail_match_rate']=round(report['detail_matched_count']/report['detail_attempt_count'],4) if report['detail_attempt_count'] else None
     report['watchlist']=[{'id':j['id'],'title':j['title'],'url':j['url'],'source':j['source'],'first_seen':j.get('first_seen'),'last_seen':j.get('last_seen'),'last_detail_attempt_at':j.get('last_detail_attempt_at') or j.get('detail_checked_at'),'status':'not_observed_this_run'} for j in state['jobs'].values() if j.get('related') and j['id'] not in by_id]
     atomic_json(outdir/'latest.json',report)
+    # Small, structured reporting index; full records and evidence remain in latest/state.
+    fields=('id','source','source_name','group','title','url','listed','discovery','first_seen','last_seen','detail_status','employment','deadline','deadline_time','posted_date','workplace','geography','experience','technologies','application','last_detail_attempt_at','detail_checked_at','previous_verified')
+    index={k:report[k] for k in ('generated_at','started_at','mode','collection_status','source_count','list_sources_with_items','source_link_coverage','detail_attempt_count','detail_matched_count','detail_match_rate','overall_recall','stored_job_count','stored_related_count','supplemental_web_count','history_recheck_count','unconfigured','baseline','changes','watchlist','web_review_only','excluded_outside_korea')}
+    index['audits']=[{k:a.get(k) for k in ('source','name','group','identified','related','status','unique_pages','repeated_pages','minimum_pages_with_items_met')}|{'errors':list(dict.fromkeys(x.get('error') for x in a.get('attempts',[]) if x.get('error')))} for a in audits]
+    index['candidates']=[{k:j[k] for k in fields if k in j and j[k] is not None} for j in report['candidates']]
+    atomic_json(outdir/'report_index.json',index)
     # Per-run immutable audit history; keep only public metadata and explicit uncertainty.
     history_path=outdir/'history'/now().strftime('%Y-%m-%d')/(now().strftime('%H%M%S%f')+'_'+args.mode+'.json')
     atomic_json(history_path,report)

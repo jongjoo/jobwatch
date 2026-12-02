@@ -38,6 +38,18 @@ jobs:
           code=0
           python collector.py --mode "$mode" || code=$?
           echo "exit_code=$code" >> "$GITHUB_OUTPUT"
+          # Reject stale data from an older run, even if files already exist.
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          paths=['state.json','latest.json','report_index.json','recent_events.json']
+          assert all((Path('data') / p).is_file() for p in paths), 'Required output missing'
+          result=json.load(open('data/report_index.json'))
+          assert result.get('run_id') == os.environ['GITHUB_RUN_ID'], 'Stale report'
+          assert result.get('code_sha') == os.environ['GITHUB_SHA'], 'Wrong collector revision'
+          assert result.get('collection_status') in ('partial','no_lists_collected')
+          assert json.load(open('data/latest.json')).get('run_id') == result['run_id']
+          PY
           if [ -f data/latest.md ]; then cat data/latest.md >> "$GITHUB_STEP_SUMMARY"; fi
           if [ -f data/report_index.json ]; then
             python -c 'import json; d=json.load(open("data/report_index.json")); print("::warning::Collection status: %s, sources with links: %s/%s; overall recall not measured" % (d["collection_status"],d["list_sources_with_items"],d["source_count"]))'
@@ -47,7 +59,10 @@ jobs:
         run: |
           git config user.name 'jobwatch-bot'
           git config user.email 'jobwatch-bot@users.noreply.github.com'
-          git add data/state.json data/latest.json data/latest.md data/report_index.json data/history
+          git add data/state.json data/latest.json data/latest.md data/report_index.json data/recent_events.json data/history
+          for p in data/report_morning.json data/report_evening.json; do
+            if [ -f "$p" ]; then git add "$p"; fi
+          done
           if ! git diff --cached --quiet; then
             git commit -m 'Update public recruitment snapshot'
             git pull --rebase origin main

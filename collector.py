@@ -39,6 +39,10 @@ def job_key(source,url):
     if source=='kakao':
         m=re.fullmatch(r'/jobs/([A-Za-z0-9_-]+)',p.path.rstrip('/'))
         if m:return 'kakao:'+m[1]
+    if source=='hanwha' and q.get('rtSeq'):return 'hanwha:'+q['rtSeq']
+    if source=='hyundaicapital':
+        m=re.fullmatch(r'/jobs/(RC\d+)',p.path.rstrip('/'))
+        if m:return 'hyundaicapital:'+m[1]
     if source=='coupang':
         m=re.search(r'/jobs/(\d+)',p.path)
         if m:return 'coupang:'+m[1]
@@ -151,6 +155,7 @@ def public_card_candidate(text,source):
     text=clean(text)
     if not 8<=len(text)<=800 or BOILER.fullmatch(text):return False
     if re.search(r'^(?:로그인|회원가입|지원하기|지원서 작성|입사지원|save|apply|login|sign in)(?:\s|$)',text,re.I):return False
+    if re.search(r'지원하기|입사지원|지원서\s*작성|회원가입|로그인|신청하기',text):return False
     if source['id']=='naver':
         return bool(re.search(r'모집\s*(?:부서|분야|경력|기간)',text) and re.search(r'근로\s*조건|모집\s*기간',text))
     if source['id']=='samsung':
@@ -194,9 +199,9 @@ class Fetcher:
         deliberately partial, and no DOM or network payload is persisted."""
         if source['id'] not in ('samsung','naver'):return [],0
         if not allowed(page.url,source) or re.search(source['detail_pattern'],page.url,re.I):return [],0
-        selector='a, [role="link"], button, [role="button"], [onclick]'
+        selector='a, [role="link"], [onclick]:not(button):not(input)'
         try:
-            cards=page.locator(selector).evaluate_all("""els=>els.filter(e=>e.getClientRects().length>0).map(e=>({text:(e.innerText||'').trim(),tag:e.tagName})).filter(x=>x.text.length>=8&&x.text.length<=800)""")
+            cards=page.locator(selector).evaluate_all("""els=>els.filter(e=>e.getClientRects().length>0&&!e.closest('form')&&!e.querySelector('button, input, [role="button"]')).map(e=>({text:(e.innerText||'').trim(),tag:e.tagName})).filter(x=>x.text.length>=8&&x.text.length<=800)""")
         except Exception:return [],0
         texts=list(dict.fromkeys(x['text'] for x in cards if public_card_candidate(x['text'],source)))
         # Prefer relevant cards; the limit is a discovery budget, never a total count.
@@ -601,6 +606,7 @@ if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--config',default=str(ROOT/'sources.json'));p.add_argument('--output',default=str(ROOT/'data'));p.add_argument('--mode',choices=['morning','evening','manual'],default='manual');p.add_argument('--workers',type=int,default=4);p.add_argument('--detail-cap',type=int,default=6);p.add_argument('--no-browser',action='store_true');sys.exit(run(p.parse_args()))
 ))
                 if candidate.count()!=1 or not candidate.first.is_visible():continue
+                if candidate.first.evaluate("e=>!!e.closest('form')||!!e.querySelector('button,input,[role=button]')"):continue
                 before=page.url
                 if not allowed(before,source):break
                 if block_reason(None,page.locator('body').inner_text(timeout=2500)):break

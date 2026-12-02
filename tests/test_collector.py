@@ -144,3 +144,41 @@ def test_foreign_country_not_korean_candidate():
 def test_h4_heading_detail_scope():
     h='<div><h4>백엔드 개발자 시니어</h4><p>정규직 경력 7년 이상</p><h5>주요 업무</h5>Java Spring Kafka Kubernetes 기반 시스템 개발 및 운영. 기술 설계와 개발 협업.<h5>지원 자격</h5>경력 7년 이상 분산 시스템 운영 경험.</div>'
     assert detail_metadata(res(h),job(),S['kakaopaysec'])['detail_status']=='matched_detail_review'
+
+
+def test_normal_browser_response_origin_is_not_publishable_token_url():
+    from collector import same_source_origin, allowed
+    s=S['naver']
+    u='https://recruit.navercorp.com/rcrt/loadJobList.do?_csrf=example'
+    assert same_source_origin(u,s) and not allowed(u,s)
+    assert not same_source_origin('https://unrelated.example/rcrt/loadJobList.do',s)
+
+def test_explicit_non_anchor_job_link():
+    from collector import diagnostic_counts
+    s=S['lg'];u=s['urls'][0]
+    h='<button data-href="/apply/detail?id=1002457">서버 개발자</button>'
+    assert len(extract_links(h,u,s))==1
+    assert diagnostic_counts(h,u,s)['non_anchor_matches']==1
+
+def test_recruiter_new_career_path_and_kb_group():
+    s=S['shinhanbank'];h='<a href="/career/jobs/127249">경력 IT 개발자</a>'
+    assert len(extract_links(h,s['urls'][0],s))==1
+    s=S['kbfg'];h='<a href="/apply/926">IT본부 시스템 개발 및 운영</a>'
+    assert len(extract_links(h,s['urls'][0],s))==1
+
+def test_hash_ignores_daily_count_but_not_deadline():
+    from collector import stable_detail_hash
+    assert stable_detail_hash('D-4 조회수 133 업무 개발 마감 2026.12.07')==stable_detail_hash('D-3 조회수 214 업무 개발 마감 2026.12.07')
+    assert stable_detail_hash('업무 개발 마감 2026.12.07')!=stable_detail_hash('업무 개발 마감 2026.12.08')
+
+def test_hash_version_migration_is_not_changed_event():
+    j=job()|{'detail_status':'matched_detail_review','detail_hash':'old'}
+    old,_=merge_state({},[j],'t1')
+    _,events=merge_state(old,[j|{'detail_hash':'new','detail_hash_version':2}],'t2')
+    assert not events
+
+def test_first_list_discovery_not_lost_by_detail_recovery():
+    j=job()|{'listed':False,'detail_status':'unverified'}
+    old,_=merge_state({},[j],'t1')
+    _,events=merge_state(old,[job()|{'detail_status':'matched_detail_review','detail_hash':'abc'}],'t2')
+    assert {e['event'] for e in events}=={'detail_recovered','first_list_discovery'}

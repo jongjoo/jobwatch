@@ -199,3 +199,36 @@ def test_toss_vendor_section_labels():
     j={'id':job_key('toss',u),'url':u,'title':'Server Developer (Platform) 토스인슈어런스'}
     h='<div><h1>Server Developer (Platform)</h1><p>정규직</p>합류하면 함께할 업무예요 보험 시스템 설계 및 개발, Java Spring Kafka 분산 시스템 운영. 이런 분과 함께하고 싶어요 Kotlin 및 시스템 설계 경험, 장애 분석과 품질 개선 경험을 갖춘 분.</div>'
     assert detail_metadata({'html':h,'url':u,'error':None,'status':200},j,s)['detail_status']=='matched_detail_review'
+
+
+def test_public_card_fallback_requires_listing_context():
+    from collector import public_card_candidate,card_discovery_title,observed_navigation_job
+    n=S['naver']
+    title='[NAVER] 백엔드 개발자 (경력)'
+    ctx=title+' 모집 부서 Tech 모집 분야 Backend 모집 기간 2026.12.01 ~ 2026.12.15 근로 조건 정규'
+    assert public_card_candidate(title,ctx,n)
+    assert not public_card_candidate('로그인 후 지원하기',ctx,n)
+    assert not public_card_candidate('백엔드 개발자', '메뉴',n)
+    assert card_discovery_title(ctx,n)==title
+    j=observed_navigation_job(title,'https://recruit.navercorp.com/rcrt/view.do?annoId=300001&lang=ko',n['urls'][0],n)
+    assert j['id']=='naver:300001' and j['discovery']=='public_card_navigation'
+    assert observed_navigation_job(title,'https://recruit.navercorp.com/rcrt/list.do',n['urls'][0],n) is None
+    assert observed_navigation_job(title,'https://recruit.navercorp.com/rcrt/view.do?annoId=300001&token=secret',n['urls'][0],n) is None
+
+def test_samsung_card_fallback():
+    from collector import public_card_candidate
+    s=S['samsung']
+    title='삼성생명 플랫폼 개발 경력사원 채용'
+    assert public_card_candidate(title,title+' 2026.11.25 ~ 2026.12.07',s)
+    assert not public_card_candidate('입사지원',title+' 2026.11.25 ~ 2026.12.07',s)
+
+def test_vendor_detail_ids():
+    s=S['hyundaicapital']
+    h='<a href="/jobs/RC20260828033757">시스템 개발</a>'
+    j=extract_links(h,s['urls'][0],s)
+    assert j[0]['id']=='hyundaicapital:RC20260828033757'
+    assert job_key('hanwha','https://www.hanwhain.com/apply/recruit/detail?rtSeq=20002')==job_key('hanwha','https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20002')
+
+def test_unknown_current_geo_retains_prior_exclusion():
+    from collector import previous_geography
+    assert previous_geography({'geography':'unknown','previous_verified':{'geography':'outside_korea'}})=='outside_korea'

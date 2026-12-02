@@ -18,6 +18,7 @@
       "group": "LG",
       "name": "LG Careers",
       "urls": [
+        "https://careers.lg.com/apply?c=BIZ",
         "https://careers.lg.com/jobnotice",
         "https://careers.lg.com/jobnotice/",
         "https://careers.lg.com/channel/detail/cns",
@@ -224,6 +225,7 @@
       "group": "금융/대기업",
       "name": "한화인 통합 채용",
       "urls": [
+        "https://www.hanwha.co.kr/careers.do",
         "https://www.hanwhain.com/"
       ],
       "detail_pattern": "/(?:portal/)?apply/recruit/detail\\?[^#]*rtSeq=\\d+",

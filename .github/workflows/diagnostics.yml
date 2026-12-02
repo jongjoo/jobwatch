@@ -1,0 +1,38 @@
+name: Site adapter diagnostics
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'diagnostics/**'
+      - '.github/workflows/diagnostics.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: jobwatch-diagnostics
+  cancel-in-progress: true
+jobs:
+  diagnostic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m playwright install --with-deps chromium
+      - run: python -m pytest -q tests diagnostics
+      - run: python diagnostics/probe.py --live --workers 4 --output diagnostic-output
+      - name: Publish diagnostics summary
+        if: always()
+        run: |
+          if [ -f diagnostic-output/summary.md ]; then cat diagnostic-output/summary.md >> "$GITHUB_STEP_SUMMARY"; fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: site-diagnostics
+          path: diagnostic-output/
+          if-no-files-found: warn
+          retention-days: 14

@@ -1,0 +1,1245 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-02T17:25:53+09:00",
+  "run_id": "46840235619",
+  "code_sha": "d10ec09a8f983614a45829321036a08d5d8ecda2",
+  "origin": "observed production run; not independent ground truth",
+  "source_count": 24,
+  "sources": [
+    {
+      "id": "samsung",
+      "links": 0,
+      "related": 0,
+      "list_status": "not_collected",
+      "attempts": [
+        {
+          "url": "https://www.samsungcareers.com/hr/?ty=B",
+          "items": 0,
+          "error": "no_identifiable_job_links",
+          "attempts": [
+            "http:insufficient_content",
+            "js:insufficient_content"
+          ],
+          "diagnostics": {
+            "link_elements": 97,
+            "detail_url_matches": 0,
+            "non_anchor_matches": 0,
+            "headings": 36,
+            "embedded_json": 0
+          },
+          "card_navigation_found": 0
+        },
+        {
+          "url": "https://www.samsungcareers.com/hr/",
+          "items": 0,
+          "error": "no_identifiable_job_links",
+          "attempts": [
+            "http:insufficient_content",
+            "js:insufficient_content"
+          ],
+          "diagnostics": {
+            "link_elements": 97,
+            "detail_url_matches": 0,
+            "non_anchor_matches": 0,
+            "headings": 36,
+            "embedded_json": 0
+          },
+          "card_navigation_found": 0
+        },
+        {
+          "url": "https://www.samsungcareers.com/subsid/detail/E11",
+          "items": 0,
+          "error": "no_identifiable_job_links",
+          "attempts": [
+            "http:insufficient_content",
+            "js:insufficient_content"
+          ],
+          "diagnostics": {
+            "link_elements": 99,
+            "detail_url_matches": 0,
+            "non_anchor_matches": 0,
+            "headings": 56,
+            "embedded_json": 0
+          },
+          "card_navigation_found": 0
+        },
+        {
+          "url": "https://www.samsungcareers.com/subsid/detail/C90?taskCode=G11007",
+          "items": 0,
+          "error": "no_identifiable_job_links",
+          "attempts": [
+            "http:insufficient_content",
+            "js:insufficient_content"
+          ],
+          "diagnostics": {
+            "link_elements": 107,
+            "detail_url_matches": 0,
+            "non_anchor_matches": 0,
+            "headings": 63,
+            "embedded_json": 0
+          },
+          "card_navigation_found": 0
+        }
+      ],
+      "detail_sample": [
+        {
+          "id": "samsung:no:23523",
+          "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
+          "url": "https://www.samsungcareers.com/hr/?no=23523",
+          "observed_status": "matched_detail_review"
+        },
+        {
+          "id": "samsung:no:23547",
+          "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
+          "url": "https://www.samsungcareers.com/hr/?no=23547",
+          "observed_status": "matched_detail_review"
+        }
+      ],
+      "detail_counts": {
+        "matched_detail_review": 2
+      }
+    },
+    {
+      "id": "lg",
+      "links": 12,
+      "related": 7,
+      "list_status": "partial_list",
+      "attempts": [
+        {
+          "url": "https://careers.lg.com/apply?c=BIZ",
+          "items": 0,
+          "error": "no_identifiable_job_links",
+          "attempts": [
+            "http:insufficient_content",
+            "js:insufficient_content"
+          ],
+          "diagnostics": {
+            "link_elements": 3,
+            "detail_url_matches": 0,
+            "non_anchor_matches": 0,
+            "headings": 0,
+            "embedded_json": 0
+          },
+          "card_navigation_found": 0
+        },
+        {
+          "url": "https://careers.lg.com/jobnotice",
+          "items": 0,
+          "error": "no_identifiable_job_links",
+          "attempts": [
+            "http:insufficient_content",
+            "js:insufficient_content"
+          ],
+          "diagnostics": {
+            "link_elements": 79,
+            "detail_url_matches": 0,
+            "non_anchor_matches": 0,
+            "headings": 0,
+            "embedded_json": 0
+          },
+          "card_navigation_found": 0
+        },
+        {
+          "url": "https://careers.lg.com/jobnotice/",
+          "items": 0,
+          "error": "no_identifiable_job_links",
+          "attempts": [
+            "http:insufficient_content",
+            "js:insufficient_content"
+          ],
+          "diagnostics": {
+            "link_elements": 79,
+            "detail_url_matches": 0,
+            "non_anchor_matches": 0,
+            "headings": 0,
+            "embedded_json": 0
+          },
+          "card_navigation_found": 0
+        },
+        {
+          "url": "https://careers.lg.com/channel/detail/cns",
+          "items": 5,
+          "error": null,
+          "attempts": [
+            "http:insufficient_content",
+            "js:accepted"
+          ],
+          "diagnostics": {
+            "link_elements": 22,
+            "detail_url_matches": 5,
+            "non_anchor_matches": 0,
+            "headings": 0,
+            "embedded_json": 0
+          },
+          "card_navigation_found": 0
+        },
+        {
+          "url": "https://careers.lg.com/channel/detail/lgu",
+          "items": 6,
+          "error": null,
+          "attempts": [
+            "http:insufficient_content",
+            "js:accepted"
+          ],
+          "diagnostics": {
+            "link_elements": 22,
+            "detail_url_matches": 6,
+            "non_anchor_matches": 0,
+            "headings": 0,
+            "embedded_json": 0
+          },
+          "card_navigation_found": 0
+        },
+        {
+          "url": "https://careers.lg.com/channel/detail/lge",
+          "items": 1,
+          "error": null,
+          "attempts": [
+            "http:insufficient_content",
+            "js:accepted"
+          ],
+          "diagnostics": {
+            "link_elements": 16,
+            "detail_url_matches": 1,
+            "non_anchor_matches": 0,
+            "headings": 0,
+            "embedded_json": 0
+          },
+          "card_navigation_found": 0
+        }
+      ],
+      "detail_sample": [
+        {
+          "id": "lg:1002035",
+          "title": "[CTO] ixi O mVoIP 내재화 개발 PM 경력 채용",
+          "url": "https://careers.lg.com/apply/detail?id=1002035",
+          "observed_status": "identity_unproven"
+        },
+        {
+          "id": "lg:1002063",
+          "title": "[LG CNS] 클라우드 데이터센터 구축/운영 분야 모집(경력)",
+          "url": "https://careers.lg.com/apply/detail?id=1002063",
+          "observed_status": "identity_unproven"
+        }
+      ],
+      "detail_counts": {
+        "identity_unproven": 6
+      }
+    },
+    {
+      "id": "kofia",
+      "links": 0,
+      "related": 0,
+      "list_status": "not_collected",
+      "attempts": [
+        {
+          "url": "https://kofia.or.kr/brd/m_96/list.do",
+          "items": 0,
+          "error": "Page.goto: Timeout 20000ms exceeded.",
+          "attempts": [
+            "http:ConnectTimeout",
+            "js:Page.goto: Timeout 20000ms exceeded."
+          ],
+          "diagnostics": {},
+          "card_navigation_found": 0
+        },
+        {
+          "url": "https://www.kofia.or.kr/brd/m_96/list.do",
+          "items": 0,
+          "error": "Page.goto: Timeout 20000ms exceeded.",
+          "attempts": [
+            "http:ConnectTimeout",
+            "js:Page.goto: Timeout 20000ms exceeded."
+          ],
+          "diagnostics": {},
+          "card_navigation_found": 0
+        },
+        {
+          "url": "https://m.kofia.or.kr/brd/m_33/list.do",
+          "items": 0,
+          "error": "Page.goto: Timeout 20000ms exceeded.",
+          "attempts": [
+            "http:ConnectTimeout",
+            "js:Page.goto: Timeout 20000ms exceeded."
+          ],
+          "diagnostics": {},
+          "card_navigation_found": 0
+        }
+      ],
+      "detail_sample": [
+        {
+          "id": "kofia:43191",
+          "title": "[우리투자증권] IT본부 인프라운영부 경력직 채용",
+          "url": "https://www.kofia.or.kr/brd/m_96/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43191&srchFr=&srchTo=&srchTp=&srchWord=",
+          "observed_status": "unverified"
+        },
+        {
+          "id": "kofia:43181",
+          "title": "[우리투자증권] IT본부 정보시스템부 경력직 채용",
+          "url": "https://m.kofia.or.kr/brd/m_33/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43181&srchFr=&srchTo=&srchTp=&srchWord=",
+          "observed_status": "unverified"
+        }
+      ],
+      "detail_counts": {
+        "unverified": 2
+      }
+    },
+    {
+      "id": "woorifis",
+      "links": 15,
+      "related": 12,
+      "list_status": "partial_list",
+      "attempts": [
+        {
+          "url": "https://careers.woorifis.com/jobpositions",
+          "items": 15,
+          "error": null,
+          "attempts": [
+            "http:accepted"
+          ],
+          "diagnostics": {
+            "link_elements": 21,
+            "detail_url_matches": 15,
+            "non_anchor_matches": 0,
+            "headings": 16,
+            "embedded_json": 1
+          },
+          "card_navigation_found": 0
+        }
+      ],
+      "detail_sample": [
+        {
+          "id": "woorifis:https://careers.woorifis.com/job_posting/95TSWFxh",
+          "title": "시스템 개발 및 운영(책임급) 경력 채용",
+          "url": "https://careers.woorifis.com/job_posting/95TSWFxh",
+          "observed_status": "matched_detail_review"
+        },
+        {
+          "id": "woorifis:https://careers.woorifis.com/job_posting/8EJjdCKB",
+          "title": "솔루션 개발 PL 경력 채용",
+          "url": "https://careers.woorifis.com/job_posting/8EJjdCKB",
+          "observed_status": "matched_detail_review"
+        }
+      ],
+      "detail_counts": {
+        "matched_detail_review": 6
+      }
+    },
+    {
+      "id": "shinhanbank",
+      "links": 11,
+      "related": 2,
+      "list_status": "partial_list",
+      "attempts": [
+        {
+          "url": "https://shinhan.recruiter.co.kr/career/jobs",
+          "items": 8,
+          "error": null,
+          "attempts": [
+            "http:insufficient_content",
+            "js:accepted"
+          ],
+          "diagnostics": {
+            "link_elements": 23,
+            "detail_url_matches": 8,
+            "non_anchor_matches": 0,
+            "headings": 3,
+            "embedded_json": 1
+          },
+          "card_navigation_found": 0
+        },
+        {
+          "url": "https://shinhan.recruiter.co.kr/",
+          "items": 11,
+          "error": null,
+          "attempts": [
+            "http:insufficient_content",
+            "js:accepted"
+          ],
+          "diagnostics": {
+            "link_elements": 26,
+            "detail_url_matches": 11,
+            "non_anchor_matches": 0,
+            "headings": 3,
+            "embedded_json": 1
+          },
+          "card_navigation_found": 0
+        }
+      ],
+      "detail_sample": [
+        {
+          "id": "shinhanbank:https://shinhan.recruiter.co.kr/career/jobs/129990",
+          "title": "접수마감 [신한은행] 퇴직연금솔루션부 퇴직연금 마케팅 및 보험계리사 채용 2026.10.02 ~ 2026.10.14 14:00 상시 일반채용 경력 (새 창)",
+          "url": "https://shinhan.recruiter.co.kr/career/jobs/129990",
+          "observed_status": "matched_detail_review"
+        },
+        {
+          "id": "shinhanbank:https://shinhan.recruiter.co.kr/career/jobs/135618",
+          "title": "접수중 [신한은행] 2026년 운전원 경력직 채용 공고 D-6 2026.12.01 ~ 2026.12.08 23:00 상시 일반채용 경력 (새 창)",
+          "url": "https://shinhan.recruiter.co.kr/career/jobs/135618",
+          "observed_status": "identity_unproven"
+        }
+      ],
+      "detail_counts": {
+        "matched_detail_review": 1,
+        "identity_unproven": 1
+      }
+    },
+    {
+      "id": "shinhands",
+      "links": 4,
+      "related": 1,
+      "list_status": "partial_list",
+      "attempts": [
+        {
+          "url": "https://shinhands.recruiter.co.kr/career/jobs",
+          "items": 0,
+          "error": "http_500",
+          "attempts": [
+            "http:http_500",
+            "js:http_500"
+          ],
+          "diagnostics": {},
+          "card_navigation_found": 0
+        },
+        {
+          "url": "https://shinhands.recruiter.co.kr/",
+          "items": 4,
+          "error": null,
+          "attempts": [
+            "http:insufficient_content",
+            "js:accepted"
+          ],
+          "diagnostics": {
+            "link_elements": 43,
+            "detail_url_matches": 4,
+            "non_anchor_matches": 0,
+            "headings": 11,
+            "embedded_json": 0
+          },
+          "card_navigation_found": 0
+        }
+      ],
+      "detail_sample": [
+        {
+          "id": "shinhands:https://shinhands.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=271677&systemKindCode=MRS2",
+          "title": "프레임웍 시스템 운영 경력직 채용 (~채용 시 마감)",
+          "url": "https://shinhands.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=271677",
+          "observed_status": "identity_unproven"
+        }
+      ],
+      "detail_counts": {
+        "identity_unproven": 1
+      }
+    },
+    {
+      "id": "kbbank",
+      "links": 0,
+      "related": 0,
+      "list_status": "not_collected",
+      "attempts": [
+        {
+          "url": "https://kbstar.careerlink.kr/",
+          "items": 0,
+          "error": "no_identifiable_job_links",
+          "attempts": [
+            "http:insufficient_content",
+            "js:insufficient_content"
+          ],
+          "diagnostics": {
+            "link_elements": 8,
+            "detail_url_matches": 0,
+            "non_anchor_matches": 0,
+            "headings": 3,
+            "embedded_json": 1
+          },
+          "card_navigation_found": 0
+        }
+      ],
+      "detail_sample": [],
+      "detail_counts": {}
+    },
+    {
+      "id": "hanati",
+      "links": 3,
+      "related": 1,
+      "list_status": "partial_list",
+      "attempts": [
+        {
+          "url": "https://hanati.recruiter.co.kr/career/jobs",
+          "items": 0,
+          "error": "http_500",
+          "attempts": [
+            "http:http_500",
+            "js:http_500"
+          ],
+          "diagnostics": {},
+          "card_navigation_found": 0
+        },
+        {
+          "url": "https://hanati.recruiter.co.kr/",
+          "items": 3,
+          "error": null,
+          "attempts": [
+            "http:insufficient_content",
+            "js:accepted"
+          ],
+          "diagnostics": {
+            "link_elements": 26,
+            "detail_url_matches": 3,
+            "non_anchor_matches": 0,
+            "headings": 7,
+            "embedded_json": 0
+          },
+          "card_navigation_found": 0
+        }
+      ],
+      "detail_sample": [
+        {
+          "id": "hanati:https://hanati.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=269478&systemKindCode=MRS2",
+          "title": "[하나금융융합기술원] 2027년 상반기 AI 박사 신입사원 모집 2026.11.09",
+          "url": "https://hanati.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=269478",
+          "observed_status": "identity_unproven"
+        }
+      ],
+      "detail_counts": {
+        "identity_unproven": 1
+      }
+    },
+    {
+      "id": "hyundaicapital",
+      "links": 0,
+      "related": 0,
+      "list_status": "not_collected",
+      "attempts": [
+        {
+          "url": "https://career.hyundaicapital.com/",
+          "items": 0,
+          "error": "no_identifiable_job_links",
+          "attempts": [
+            "http:insufficient_content",
+            "js:insufficient_content"
+          ],
+          "diagnostics": {
+            "link_elements": 2,
+            "detail_url_matches": 0,
+            "non_anchor_matches": 0,
+            "headings": 2,
+            "embedded_json": 1
+          },
+          "card_navigation_found": 0
+        }
+      ],
+      "detail_sample": [],
+      "detail_counts": {}
+    },
+    {
+      "id": "kakaopaysec",
+      "links": 20,
+      "related": 6,
+      "list_status": "partial_list",
+      "attempts": [
+        {
+          "url": "https://career.kakaopaysec.com/job_posting",
+          "items": 20,
+          "error": null,
+          "attempts": [
+            "http:accepted"
+          ],
+          "diagnostics": {
+            "link_elements": 29,
+            "detail_url_matches": 20,
+            "non_anchor_matches": 0,
+            "headings": 26,
+            "embedded_json": 1
+          },
+          "card_navigation_found": 0
+        }
+      ],
+      "detail_sample": [
+        {
+          "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/rRc98jGW",
+          "title": "매매 백엔드 개발자(시니어)",
+          "url": "https://career.kakaopaysec.com/job_posting/rRc98jGW",
+          "observed_status": "matched_detail_review"
+        },
+        {
+          "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/iBa82s53",
+          "title": "원장 백엔드 개발자(시니어)",
+          "url": "https://career.kakaopaysec.com/job_posting/iBa82s53",
+          "observed_status": "matched_detail_review"
+        }
+      ],
+      "detail_counts": {
+        "matched_detail_review": 6
+      }
+    },
+    {
+      "id": "toss",
+      "links": 291,
+      "related": 112,
+      "list_status": "partial_list",
+      "attempts": [
+        {
+          "url": "https://toss.im/career/jobs",
+          "items": 271,
+          "error": null,
+          "attempts": [
+            "http:insufficient_content",
+            "js:accepted"
+          ],
+          "diagnostics": {
+            "link_elements": 344,
+            "detail_url_matches": 271,
+            "non_anchor_matches": 0,
+            "headings": 0,
+            "embedded_json": 1
+          },
+          "card_navigation_found": 0
+        },
+        {
+          "url": "https://toss.im/career/community/toss",
+          "items": 10,
+          "error": null,
+          "attempts": [
+            "http:insufficient_content",
+            "js:accepted"
+          ],
+          "diagnostics": {
+            "link_elements": 85,
+            "detail_url_matches": 10,
+            "non_anchor_matches": 0,
+            "headings": 3,
+            "embedded_json": 1
+          },
+          "card_navigation_found": 0
+        },
+        {
+          "url": "https://toss.im/career/community/tossbank",
+          "items": 10,
+          "error": null,
+          "attempts": [
+            "http:insufficient_content",
+            "js:accepted"
+          ],
+          "diagnostics": {
+            "link_elements": 88,
+            "detail_url_matches": 10,
+            "non_anchor_matches": 0,
+            "headings": 3,
+            "embedded_json": 1
+          },
+          "card_navigation_found": 0
+        }
+      ],
+      "detail_sample": [
+        {
+          "id": "toss:6085421003",
+          "title": "Server Developer (Commerce) Kotlin ・ Java ・ Spring ・ Backend 토스",
+          "url": "https://toss.im/career/job-detail?job_id=6085421003",
+          "observed_status": "matched_detail_review"
+        },
+        {
+          "id": "toss:7519850003",
+          "title": "Tech Lead (Server) Backend ・ Tech ・ Leadership ・ Server 토스",
+          "url": "https://toss.im/career/job-detail?job_id=7519850003",
+          "observed_status": "matched_detail_review"
+        }
+      ],
+      "detail_counts": {
+        "matched_detail_review": 4,
+        "detail_scope_unproven": 1,
+        "identity_unproven": 1
+      }
+    },
+    {
+      "id": "naver",
+      "links": 9,
+      "related": 9,
+      "list_status": "partial_list",
+      "attempts": [
+        {
+          "url": "https://recruit.navercorp.com/rcrt/list.do?subJobCdArr=1010004",
+          "items": 1,
+          "error": null,
+          "attempts": [
+            "http:insufficient_content",
+            "js:accepted"
+          ],
+          "diagnostics": {
+            "link_elements": 52,
+            "detail_url_matches": 0,
+            "non_anchor_matches": 0,
+            "headings": 7,
+            "embedded_json": 0
+          },
+          "card_navigation_found": 1
+        },
+        {
+          "url": "https://recruit.navercorp.com/rcrt/list.do?srchClassCd=1000000",
+          "items": 7,
+          "error": null,
+          "attempts": [
+            "http:insufficient_content",
+            "js:accepted"
+          ],
+          "diagnostics": {
+            "link_elements": 101,
+            "detail_url_matches": 0,
+            "non_anchor_matches": 0,
+            "headings": 14,
+            "embedded_json": 0
+          },
+          "card_navigation_found": 7
+        },
+        {
+          "url": "https://recruit.navercorp.com/rcrt/list.do?lang=ko",
+          "items": 3,
+          "error": null,
+          "attempts": [
+            "http:insufficient_content",
+            "js:accepted"
+          ],
+          "diagnostics": {
+            "link_elements": 115,
+            "detail_url_matches": 0,
+            "non_anchor_matches": 0,
+            "headings": 16,
+            "embedded_json": 0
+          },
+          "card_navigation_found": 3
+        }
+      ],
+      "detail_sample": [
+        {
+          "id": "naver:30005773",
+          "title": "[NAVER Cloud] LINE WORKS AI Infrastructure Operations Engineer (경력)",
+          "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005773&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=",
+          "observed_status": "matched_detail_review"
+        },
+        {
+          "id": "naver:30005755",
+          "title": "[네이버웹툰] AI Engineer (웹툰/웹소설 자동 번역) (경력)",
+          "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005755&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=",
+          "observed_status": "matched_detail_review"
+        }
+      ],
+      "detail_counts": {
+        "matched_detail_review": 4,
+        "detail_scope_unproven": 1
+      }
+    },
+    {
+      "id": "kakao",
+      "links": 24,
+      "related": 17,
+      "list_status": "partial_list",
+      "attempts": [
+        {
+          "url": "https://careers.kakao.com/jobs?company=SUBSIDIARY&page=1",
+          "items": 15,
+          "error": null,
+          "attempts": [
+            "http:insufficient_content",
+            "js:accepted"
+          ],
+          "diagnostics": {
+            "link_elements": 37,
+            "detail_url_matches": 15,
+            "non_anchor_matches": 0,
+            "headings": 18,
+            "embedded_json": 0
+          },
+          "card_navigation_found": 0
+        },
+        {
+          "url": "https://careers.kakao.com/jobs",
+          "items": 9,
+          "error": null,
+          "attempts": [
+            "http:insufficient_content",
+            "js:accepted"
+          ],
+          "diagnostics": {
+            "link_elements": 31,
+            "detail_url_matches": 9,
+            "non_anchor_matches": 0,
+            "headings": 12,
+            "embedded_json": 0
+          },
+          "card_navigation_found": 0
+        }
+      ],
+      "detail_sample": [
+        {
+          "id": "kakao:S-4757",
+          "title": "[공동체] 카카오모빌리티 백엔드 개발자(공간정보 시스템 개발)",
+          "url": "https://careers.kakao.com/jobs/S-4757?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1",
+          "observed_status": "identity_unproven"
+        },
+        {
+          "id": "kakao:S-4752",
+          "title": "[공동체] 카카오모빌리티 백엔드 개발자(내비 서비스)",
+          "url": "https://careers.kakao.com/jobs/S-4752",
+          "observed_status": "identity_unproven"
+        }
+      ],
+      "detail_counts": {
+        "identity_unproven": 6
+      }
+    },
+    {
+      "id": "coupang",
+      "links": 20,
+      "related": 2,
+      "list_status": "partial_list",
+      "attempts": [
+        {
+          "url": "https://www.coupang.jobs/kr/jobs/?location=Seoul%2C+South+Korea&location=South+Korea",
+          "items": 20,
+          "error": null,
+          "attempts": [
+            "http:accepted"
+          ],
+          "diagnostics": {
+            "link_elements": 77,
+            "detail_url_matches": 20,
+            "non_anchor_matches": 0,
+            "headings": 26,
+            "embedded_json": 0
+          },
+          "card_navigation_found": 0
+        },
+        {
+          "url": "https://www.coupang.jobs/kr/jobs/?page=2&location=Seoul,%20South%20Korea&location=South%20Korea#results",
+          "items": 20,
+          "error": "repeated_page_no_progress",
+          "attempts": [
+            "http:partial_content",
+            "js:http_403"
+          ],
+          "diagnostics": {
+            "link_elements": 77,
+            "detail_url_matches": 20,
+            "non_anchor_matches": 0,
+            "headings": 26,
+            "embedded_json": 0
+          },
+          "card_navigation_found": 0
+        }
+      ],
+      "detail_sample": [
+        {
+          "id": "coupang:8124210",
+          "title": "Senior Staff, Security Engineer",
+          "url": "https://www.coupang.jobs/kr/jobs/8124210/senior-staff-security-engineer/?gh_jid=8124210",
+          "observed_status": "matched_detail_review"
+        },
+        {
+          "id": "coupang:8436068",
+          "title": "Staff IT Operations Engineer (대구3 물류센터)",
+          "url": "https://www.coupang.jobs/kr/jobs/8436068/staff-it-operations-engineer-대구3-물류센터/?gh_jid=8436068",
+          "observed_status": "matched_detail_review"
+        }
+      ],
+      "detail_counts": {
+        "matched_detail_review": 2
+      }
+    },
+    {
+      "id": "autoever",
+      "links": 0,
+      "related": 0,
+      "list_status": "not_collected",
+      "attempts": [
+        {
+          "url": "https://career.hyundai-autoever.com/",
+          "items": 0,
+          "error": "no_identifiable_job_links",
+          "attempts": [
+            "http:insufficient_content",
+            "js:insufficient_content"
+          ],
+          "diagnostics": {
+            "link_elements": 38,
+            "detail_url_matches": 0,
+            "non_anchor_matches": 0,
+            "headings": 16,
+            "embedded_json": 1
+          },
+          "card_navigation_found": 0
+        }
+      ],
+      "detail_sample": [],
+      "detail_counts": {}
+    },
+    {
+      "id": "mobility",
+      "links": 0,
+      "related": 0,
+      "list_status": "not_collected",
+      "attempts": [
+        {
+          "url": "https://kakaomobility.career.greetinghr.com/",
+          "items": 0,
+          "error": "no_identifiable_job_links",
+          "attempts": [
+            "http:insufficient_content",
+            "js:insufficient_content"
+          ],
+          "diagnostics": {
+            "link_elements": 18,
+            "detail_url_matches": 0,
+            "non_anchor_matches": 0,
+            "headings": 33,
+            "embedded_json": 1
+          },
+          "card_navigation_found": 0
+        }
+      ],
+      "detail_sample": [
+        {
+          "id": "mobility:https://kakaomobility.career.greetinghr.com/ko/o/236791",
+          "title": "백엔드 개발자(공간정보 시스템 개발)",
+          "url": "https://kakaomobility.career.greetinghr.com/ko/o/236791",
+          "observed_status": "identity_unproven"
+        },
+        {
+          "id": "mobility:https://kakaomobility.career.greetinghr.com/ko/o/236686",
+          "title": "백엔드 개발자(내비 서비스)",
+          "url": "https://kakaomobility.career.greetinghr.com/ko/o/236686",
+          "observed_status": "identity_unproven"
+        }
+      ],
+      "detail_counts": {
+        "identity_unproven": 2
+      }
+    },
+    {
+      "id": "oliveyoung",
+      "links": 0,
+      "related": 0,
+      "list_status": "not_collected",
+      "attempts": [
+        {
+          "url": "https://career.oliveyoung.com/",
+          "items": 0,
+          "error": "no_identifiable_job_links",
+          "attempts": [
+            "http:insufficient_content",
+            "js:insufficient_content"
+          ],
+          "diagnostics": {
+            "link_elements": 15,
+            "detail_url_matches": 0,
+            "non_anchor_matches": 0,
+            "headings": 1,
+            "embedded_json": 1
+          },
+          "card_navigation_found": 0
+        }
+      ],
+      "detail_sample": [],
+      "detail_counts": {}
+    },
+    {
+      "id": "cj",
+      "links": 1,
+      "related": 1,
+      "list_status": "partial_list",
+      "attempts": [
+        {
+          "url": "https://recruit.cj.net/recruit/ko/main/main/main.fo",
+          "items": 1,
+          "error": null,
+          "attempts": [
+            "http:accepted"
+          ],
+          "diagnostics": {
+            "link_elements": 108,
+            "detail_url_matches": 1,
+            "non_anchor_matches": 0,
+            "headings": 15,
+            "embedded_json": 0
+          },
+          "card_navigation_found": 0
+        }
+      ],
+      "detail_sample": [
+        {
+          "id": "cj:https://recruit.cj.net/recruit/ko/recruit/recruit/detail.fo?zz_jo_num=8634",
+          "title": "상시 CJ올리브영 경력 올리브영 경력채용 2026.04.13 ~ 채용시까지",
+          "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/detail.fo?zz_jo_num=8634",
+          "observed_status": "identity_unproven"
+        }
+      ],
+      "detail_counts": {
+        "identity_unproven": 1
+      }
+    },
+    {
+      "id": "kbfg",
+      "links": 0,
+      "related": 0,
+      "list_status": "not_collected",
+      "attempts": [
+        {
+          "url": "https://careers.kbfg.com/APPLY/apply",
+          "items": 0,
+          "error": "Page.goto: Timeout 20000ms exceeded.",
+          "attempts": [
+            "http:ConnectTimeout",
+            "js:Page.goto: Timeout 20000ms exceeded."
+          ],
+          "diagnostics": {},
+          "card_navigation_found": 0
+        },
+        {
+          "url": "https://careers.kbfg.com/",
+          "items": 0,
+          "error": "Page.goto: Timeout 20000ms exceeded.",
+          "attempts": [
+            "http:ConnectTimeout",
+            "js:Page.goto: Timeout 20000ms exceeded."
+          ],
+          "diagnostics": {},
+          "card_navigation_found": 0
+        }
+      ],
+      "detail_sample": [],
+      "detail_counts": {}
+    },
+    {
+      "id": "kbds",
+      "links": 9,
+      "related": 7,
+      "list_status": "partial_list",
+      "attempts": [
+        {
+          "url": "https://kbds.career.greetinghr.com/en/openposition",
+          "items": 9,
+          "error": null,
+          "attempts": [
+            "http:accepted"
+          ],
+          "diagnostics": {
+            "link_elements": 20,
+            "detail_url_matches": 9,
+            "non_anchor_matches": 0,
+            "headings": 1,
+            "embedded_json": 1
+          },
+          "card_navigation_found": 0
+        },
+        {
+          "url": "https://kbds.career.greetinghr.com/",
+          "items": 0,
+          "error": "no_identifiable_job_links",
+          "attempts": [
+            "http:insufficient_content",
+            "js:insufficient_content"
+          ],
+          "diagnostics": {
+            "link_elements": 14,
+            "detail_url_matches": 0,
+            "non_anchor_matches": 0,
+            "headings": 12,
+            "embedded_json": 1
+          },
+          "card_navigation_found": 0
+        }
+      ],
+      "detail_sample": [],
+      "detail_counts": {}
+    },
+    {
+      "id": "hanwha",
+      "links": 6,
+      "related": 6,
+      "list_status": "partial_list",
+      "attempts": [
+        {
+          "url": "https://www.hanwha.co.kr/careers.do",
+          "items": 6,
+          "error": null,
+          "attempts": [
+            "http:accepted"
+          ],
+          "diagnostics": {
+            "link_elements": 0,
+            "detail_url_matches": 0,
+            "non_anchor_matches": 0,
+            "headings": 0,
+            "embedded_json": 2
+          },
+          "card_navigation_found": 0
+        },
+        {
+          "url": "https://www.hanwhain.com/",
+          "items": 0,
+          "error": "no_identifiable_job_links",
+          "attempts": [
+            "http:insufficient_content",
+            "js:insufficient_content"
+          ],
+          "diagnostics": {
+            "link_elements": 29,
+            "detail_url_matches": 0,
+            "non_anchor_matches": 0,
+            "headings": 4,
+            "embedded_json": 0
+          },
+          "card_navigation_found": 0
+        }
+      ],
+      "detail_sample": [
+        {
+          "id": "hanwha:20229",
+          "title": "경력직 채용_IT보안팀 (보안 엔지니어)",
+          "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20229",
+          "observed_status": "matched_detail_review"
+        },
+        {
+          "id": "hanwha:20230",
+          "title": "[한화생명] AX지원팀 'AI 엔지니어(모델링)' 경력채용 (대리급)",
+          "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20230",
+          "observed_status": "matched_detail_review"
+        }
+      ],
+      "detail_counts": {
+        "matched_detail_review": 4,
+        "identity_unproven": 2
+      }
+    },
+    {
+      "id": "shinhansec",
+      "links": 0,
+      "related": 0,
+      "list_status": "not_collected",
+      "attempts": [
+        {
+          "url": "https://recruit.shinhansec.com/recruit/list.do",
+          "items": 0,
+          "error": "no_identifiable_job_links",
+          "attempts": [
+            "http:insufficient_content",
+            "js:insufficient_content"
+          ],
+          "diagnostics": {
+            "link_elements": 25,
+            "detail_url_matches": 0,
+            "non_anchor_matches": 0,
+            "headings": 1,
+            "embedded_json": 0
+          },
+          "card_navigation_found": 0
+        },
+        {
+          "url": "https://recruit.shinhaninvest.com/recruit/list.do",
+          "items": 0,
+          "error": "no_identifiable_job_links",
+          "attempts": [
+            "http:insufficient_content",
+            "js:insufficient_content"
+          ],
+          "diagnostics": {
+            "link_elements": 25,
+            "detail_url_matches": 0,
+            "non_anchor_matches": 0,
+            "headings": 1,
+            "embedded_json": 0
+          },
+          "card_navigation_found": 0
+        }
+      ],
+      "detail_sample": [],
+      "detail_counts": {}
+    },
+    {
+      "id": "bnksec",
+      "links": 1,
+      "related": 1,
+      "list_status": "partial_list",
+      "attempts": [
+        {
+          "url": "https://careers.bnkfn.co.kr/",
+          "items": 1,
+          "error": null,
+          "attempts": [
+            "http:accepted"
+          ],
+          "diagnostics": {
+            "link_elements": 11,
+            "detail_url_matches": 1,
+            "non_anchor_matches": 0,
+            "headings": 2,
+            "embedded_json": 1
+          },
+          "card_navigation_found": 0
+        },
+        {
+          "url": "https://careers.bnkfn.co.kr/ko/openposition",
+          "items": 0,
+          "error": "http_404",
+          "attempts": [
+            "http:http_404"
+          ],
+          "diagnostics": {},
+          "card_navigation_found": 0
+        }
+      ],
+      "detail_sample": [
+        {
+          "id": "bnksec:https://careers.bnkfn.co.kr/ko/o/245906",
+          "title": "IT솔루션부 경력직 채용 관리 IT/디지털 IT운영 경력 2년 이상 BNK투자증권 2026. 12. 06, 14:59까지 D -4",
+          "url": "https://careers.bnkfn.co.kr/ko/o/245906",
+          "observed_status": "identity_unproven"
+        }
+      ],
+      "detail_counts": {
+        "identity_unproven": 1
+      }
+    },
+    {
+      "id": "kakaostyle",
+      "links": 17,
+      "related": 5,
+      "list_status": "partial_list",
+      "attempts": [
+        {
+          "url": "https://career.kakaostyle.com/jobs",
+          "items": 17,
+          "error": null,
+          "attempts": [
+            "http:accepted"
+          ],
+          "diagnostics": {
+            "link_elements": 28,
+            "detail_url_matches": 17,
+            "non_anchor_matches": 0,
+            "headings": 23,
+            "embedded_json": 1
+          },
+          "card_navigation_found": 0
+        }
+      ],
+      "detail_sample": [
+        {
+          "id": "kakaostyle:https://career.kakaostyle.com/job_posting/1nvcIqTA",
+          "title": "백엔드 개발자 (글로벌뷰티)",
+          "url": "https://career.kakaostyle.com/job_posting/1nvcIqTA",
+          "observed_status": "detail_scope_unproven"
+        },
+        {
+          "id": "kakaostyle:https://career.kakaostyle.com/job_posting/W2RjpUDV",
+          "title": "백엔드 개발자 (물류 시스템)",
+          "url": "https://career.kakaostyle.com/job_posting/W2RjpUDV",
+          "observed_status": "detail_scope_unproven"
+        }
+      ],
+      "detail_counts": {
+        "detail_scope_unproven": 4
+      }
+    }
+  ]
+}

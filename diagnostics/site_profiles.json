@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "policy": "Discovery, identity, scope, employment, geography and application are independent; partial and historical observations never prove live application.",
+  "profiles": [
+    {
+      "id": "samsung",
+      "name": "삼성 Careers",
+      "family": "samsung_modal",
+      "priority": "P0",
+      "plan": "공식 카드·기간, 관계사 페이지, 제목과 ID 일치. 공통 템플릿을 상세로 인정 금지.",
+      "additional_urls": [
+        "https://www.samsungcareers.com/subsid/detail/E21",
+        "https://www.samsungcareers.com/subsid/detail/C60",
+        "https://www.samsungcareers.com/subsid/detail/E31",
+        "https://www.samsungcareers.com/subsid/detail/E40"
+      ]
+    },
+    {
+      "id": "lg",
+      "name": "LG Careers",
+      "family": "lg_channel",
+      "priority": "P0",
+      "plan": "관계사 채널 목록과 통합 목록을 구분. 일반 홈/공통 템플릿을 개별 상세로 인정 금지.",
+      "additional_urls": [
+        "https://careers.lg.com/"
+      ]
+    },
+    {
+      "id": "kofia",
+      "name": "금융투자협회",
+      "family": "association_table",
+      "priority": "P0",
+      "plan": "PC·모바일 seq, 게시일과 실제 페이지 순서. 연결 실패와 오래된 색인을 구별.",
+      "additional_urls": []
+    },
+    {
+      "id": "woorifis",
+      "name": "우리에프아이에스",
+      "family": "ninehire",
+      "priority": "P1",
+      "plan": "HTTP 링크 및 직무별 고용형태/자격 구역. 공통 전형 안내 제외.",
+      "additional_urls": []
+    },
+    {
+      "id": "shinhanbank",
+      "name": "신한은행",
+      "family": "recruiter",
+      "priority": "P1",
+      "plan": "구형 jobnoticeSn 및 신규 career/jobs 경로, 상태/마감 표시.",
+      "additional_urls": []
+    },
+    {
+      "id": "shinhands",
+      "name": "신한DS",
+      "family": "recruiter",
+      "priority": "P1",
+      "plan": "루트에서 목록 확인; career/jobs HTTP 500은 별도 경로 오류.",
+      "additional_urls": []
+    },
+    {
+      "id": "kbbank",
+      "name": "KB국민은행",
+      "family": "bank_unknown",
+      "priority": "P0",
+      "plan": "루트 셸만 확인. 실제 공개 목록 URL/정상 0건 표시 확인부터.",
+      "additional_urls": []
+    },
+    {
+      "id": "hanati",
+      "name": "하나금융TI",
+      "family": "recruiter",
+      "priority": "P1",
+      "plan": "루트 목록 우선; 신입 및 구형 경로 별도.",
+      "additional_urls": []
+    },
+    {
+      "id": "hyundaicapital",
+      "name": "현대캐피탈",
+      "family": "ninehire",
+      "priority": "P0",
+      "plan": "공식 메인 메뉴에서 확인한 /apply 목록 시험. RC ID와 job_posting ID 혼동 금지.",
+      "additional_urls": [
+        "https://career.hyundaicapital.com/apply"
+      ]
+    },
+    {
+      "id": "kakaopaysec",
+      "name": "카카오페이증권",
+      "family": "ninehire",
+      "priority": "P1",
+      "plan": "HTTP 목록과 고유 ID, 원장·매매·프로덕트 직무 분리.",
+      "additional_urls": []
+    },
+    {
+      "id": "toss",
+      "name": "토스 계열",
+      "family": "toss_subposition",
+      "priority": "P0",
+      "plan": "부모/세부 포지션과 회사 선택값 분리. 부모를 개별 지원으로 계산 금지.",
+      "additional_urls": []
+    },
+    {
+      "id": "naver",
+      "name": "NAVER 계열",
+      "family": "naver_card",
+      "priority": "P1",
+      "plan": "공개 카드 탐색, annoId 및 경력 필터; 탐색 상한/페이지 이동 확인.",
+      "additional_urls": []
+    },
+    {
+      "id": "kakao",
+      "name": "카카오",
+      "family": "kakao_group",
+      "priority": "P0",
+      "plan": "P-/S- ID 및 관계사 상세 연결; 같은 회사·직무인지 별도 검증.",
+      "additional_urls": []
+    },
+    {
+      "id": "coupang",
+      "name": "쿠팡·쿠팡페이",
+      "family": "coupang_list",
+      "priority": "P1",
+      "plan": "국내 근무 필터, 페이지 ID 집합 비교, 403 재시도 중지.",
+      "additional_urls": []
+    },
+    {
+      "id": "autoever",
+      "name": "현대오토에버",
+      "family": "greeting_or_unknown",
+      "priority": "P0",
+      "plan": "홈페이지 셸. 실제 공개 모집목록 링크/공고 ID 확인부터.",
+      "additional_urls": []
+    },
+    {
+      "id": "mobility",
+      "name": "카카오모빌리티",
+      "family": "greeting",
+      "priority": "P0",
+      "plan": "관계사 자체 공고와 공동체 링크를 비교. 목록이 빈 셸인지 확인.",
+      "additional_urls": []
+    },
+    {
+      "id": "oliveyoung",
+      "name": "CJ올리브영",
+      "family": "greeting",
+      "priority": "P0",
+      "plan": "자체 채용과 CJ 통합 공고를 분리. 홈페이지 셸 문제.",
+      "additional_urls": []
+    },
+    {
+      "id": "cj",
+      "name": "CJ그룹",
+      "family": "cj_group",
+      "priority": "P1",
+      "plan": "zz_jo_num 및 공개 목록 링크, 상시 통합채용에서 세부 직무 식별.",
+      "additional_urls": []
+    },
+    {
+      "id": "kbfg",
+      "name": "KB금융그룹 통합 채용",
+      "family": "kb_group",
+      "priority": "P0",
+      "plan": "HTTP 연결 및 공개 그룹 목록 접근; 색인만으로 0건 단정 금지.",
+      "additional_urls": []
+    },
+    {
+      "id": "kbds",
+      "name": "KB데이타시스템",
+      "family": "greeting",
+      "priority": "P1",
+      "plan": "언어 리디렉션 동일 ID, 기간제 표시 구분.",
+      "additional_urls": []
+    },
+    {
+      "id": "hanwha",
+      "name": "한화인 통합 채용",
+      "family": "hanwha_group",
+      "priority": "P1",
+      "plan": "그룹 공개 임베디드 JSON rtSeq 및 한화인 직접 상세 비교.",
+      "additional_urls": []
+    },
+    {
+      "id": "shinhansec",
+      "name": "신한투자증권",
+      "family": "shinhansec_card",
+      "priority": "P0",
+      "plan": "공개 목록에서 같은 링크를 가진 카드의 실제 상세 이동 여부 확인. 계약/혼합 분리.",
+      "additional_urls": []
+    },
+    {
+      "id": "bnksec",
+      "name": "BNK투자증권",
+      "family": "greeting",
+      "priority": "P1",
+      "plan": "루트 목록 사용, /ko/openposition 404 별도 처리. 날짜·직무 접미어 제거.",
+      "additional_urls": []
+    },
+    {
+      "id": "kakaostyle",
+      "name": "카카오스타일",
+      "family": "ninehire",
+      "priority": "P0",
+      "plan": "목록 정상, 상세 본문 영역 검증 실패. 직무/자격 구역 구조 확인.",
+      "additional_urls": []
+    }
+  ]
+}

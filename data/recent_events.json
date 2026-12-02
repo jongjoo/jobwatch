@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:23:43+09:00",
+  "generated_at": "2026-12-02T16:18:07+09:00",
   "window_days": 7,
   "events": [
     {
@@ -2899,6 +2899,125 @@
       "title": "[우리투자증권] IT본부 인프라운영부 경력직 채용",
       "url": "https://www.kofia.or.kr/brd/m_96/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43191&srchFr=&srchTo=&srchTp=&srchWord=",
       "observed_at": "2026-12-02T14:18:06+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "woorifis:https://careers.woorifis.com/job_posting/WXI3Fr76",
+      "title": "x86서버 운영/관리 경력 채용",
+      "url": "https://careers.woorifis.com/job_posting/WXI3Fr76",
+      "observed_at": "2026-12-02T16:12:39+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "woorifis:https://careers.woorifis.com/job_posting/DsJt5G2F",
+      "title": "VDI 운영/관리 경력 채용",
+      "url": "https://careers.woorifis.com/job_posting/DsJt5G2F",
+      "observed_at": "2026-12-02T16:12:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/Kd54jJt1",
+      "title": "해외주식 결제권리 담당자(계약직)",
+      "url": "https://career.kakaopaysec.com/job_posting/Kd54jJt1",
+      "observed_at": "2026-12-02T16:12:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "toss:5641740003",
+      "title": "IT Assistant (단기계약직) 전산 ・ 운영체제 ・ 자산관리 페이먼츠",
+      "url": "https://toss.im/career/job-detail?job_id=5641740003",
+      "observed_at": "2026-12-02T16:12:39+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "toss:7519850003",
+      "title": "Tech Lead (Server) Backend ・ Tech ・ Leadership ・ Server 토스",
+      "url": "https://toss.im/career/job-detail?job_id=7519850003",
+      "observed_at": "2026-12-02T16:12:39+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "naver:30005710",
+      "title": "[네이버웹툰] Jr. IT Ops Engineer (경력)",
+      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005710&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=",
+      "observed_at": "2026-12-02T16:12:39+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "naver:30005755",
+      "title": "[네이버웹툰] AI Engineer (웹툰/웹소설 자동 번역) (경력)",
+      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005755&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=",
+      "observed_at": "2026-12-02T16:12:39+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "naver:30005751",
+      "title": "[네이버웹툰] IT Ops Engineer (경력)",
+      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005751&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=",
+      "observed_at": "2026-12-02T16:12:39+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "naver:30005773",
+      "title": "[NAVER Cloud] LINE WORKS AI Infrastructure Operations Engineer (경력)",
+      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005773&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=",
+      "observed_at": "2026-12-02T16:12:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8380017",
+      "title": "Health and Wellbeing Specialist /Nurse",
+      "url": "https://www.coupang.jobs/kr/jobs/8380017/health-and-wellbeing-specialist-nurse/?gh_jid=8380017",
+      "observed_at": "2026-12-02T16:12:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8391898",
+      "title": "Senior Customer Risk Specialist",
+      "url": "https://www.coupang.jobs/kr/jobs/8391898/senior-customer-risk-specialist/?gh_jid=8391898",
+      "observed_at": "2026-12-02T16:12:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8063867",
+      "title": "[Rocket Now] B2B Sales and Business Development Manager",
+      "url": "https://www.coupang.jobs/kr/jobs/8063867/rocket-now-b2b-sales-and-business-development-manager/?gh_jid=8063867",
+      "observed_at": "2026-12-02T16:12:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8370439",
+      "title": "Manager, SME Merchant Success & Growth",
+      "url": "https://www.coupang.jobs/kr/jobs/8370439/manager-sme-merchant-success-growth/?gh_jid=8370439",
+      "observed_at": "2026-12-02T16:12:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8048231",
+      "title": "[Rocket Now] B2B Enterprise Account Manager",
+      "url": "https://www.coupang.jobs/kr/jobs/8048231/rocket-now-b2b-enterprise-account-manager/?gh_jid=8048231",
+      "observed_at": "2026-12-02T16:12:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "hanwha:20229",
+      "title": "경력직 채용_IT보안팀 (보안 엔지니어)",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20229",
+      "observed_at": "2026-12-02T16:12:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "hanwha:20230",
+      "title": "[한화생명] AX지원팀 'AI 엔지니어(모델링)' 경력채용 (대리급)",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20230",
+      "observed_at": "2026-12-02T16:12:39+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23523",
+      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
+      "url": "https://www.samsungcareers.com/hr/?no=23523",
+      "observed_at": "2026-12-02T16:12:39+09:00"
     }
   ]
 }

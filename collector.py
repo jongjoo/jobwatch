@@ -1,7 +1,7 @@
 """Conservative public job collector. Source-specific patterns are hypotheses until live-validated.
 No login, CAPTCHA evasion, private API, paid API, or application submission.
 """
-import argparse, hashlib, json, re, sys, time
+import argparse, hashlib, json, os, re, sys, time
 from datetime import datetime, timedelta
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit, urlunsplit, parse_qsl, urlencode
@@ -84,6 +84,16 @@ def visible_text(soup):
     for x in soup.select('script,style,noscript,template,[hidden],[aria-hidden="true"]'): x.decompose()
     return clean(soup.get_text(' ',strip=True))
 
+def card_title(a,source):
+    # A title nested inside a link is stronger evidence than the entire card.
+    h=a.select_one('h1,h2,h3,h4,h5,[data-job-title]')
+    title=clean(h.get_text(' ',strip=True)) if h else clean(a.get_text(' ',strip=True) or a.get('aria-label','') or a.get('title',''))
+    if source['id']=='kakao':
+        title=re.split(r'\s*영입마감일\s*|\s*회사정보\s*|\s*직원유형\s*',title,maxsplit=1)[0]
+    if source['id'] in ('shinhanbank','shinhands','hanati'):
+        title=re.sub(r'^(?:진행|마감|접수중)\s+20\d{2}[./-]\d{1,2}[./-]\d{1,2}\s*~\s*20\d{2}[./-]\d{1,2}[./-]\d{1,2}\s*','',title)
+    return clean(title)
+
 def extract_links(html,base,source):
     soup=parse_html(html); pattern=re.compile(source['detail_pattern'],re.I); out={}
     for a in soup.select('a[href], [data-href], [data-url], [data-link]'):
@@ -91,7 +101,7 @@ def extract_links(html,base,source):
         if not isinstance(raw,str):continue
         url=urljoin(base,raw)
         if not allowed(url,source) or not pattern.search(url): continue
-        title=clean(a.get_text(' ',strip=True) or a.get('aria-label','') or a.get('title',''))
+        title=card_title(a,source)
         if not title or BOILER.fullmatch(title): continue
         # For row/card context only; never use entire list as a detail page.
         parent=a.find_parent(['tr','li','article']) or a
@@ -236,7 +246,7 @@ def collect_source(source,browser=True):
                 # Keep independent configured entry points, discard repeated pagination chain.
                 queue=[v for v in queue if v in source['urls']]
             queue += [v for v in nxt if v not in visited and v not in queue]
-            audit.append({'url':url,'final_url':result['url'],'attempts':attempts,'items':len(found),'new_unique':added,'repeated_page':repeated,'public_json_links':result.get('public_json_links',0),'public_json_responses':result.get('public_json_responses',0),'diagnostics':diagnostic_counts(result['html'],result['url'],source) if not result['error'] and allowed(result['url'],source) else {},'list_fingerprint':fp,'error':result['error'] or ('repeated_page_no_progress' if repeated else 'no_identifiable_job_links' if not found else None)})
+            audit.append({'url':url,'final_url':result['url'] if allowed(result['url'],source) else None,'attempts':attempts,'items':len(found),'new_unique':added,'repeated_page':repeated,'public_json_links':result.get('public_json_links',0),'public_json_responses':result.get('public_json_responses',0),'diagnostics':diagnostic_counts(result['html'],result['url'],source) if not result['error'] and allowed(result['url'],source) else {},'list_fingerprint':fp,'error':result['error'] or ('repeated_page_no_progress' if repeated else 'no_identifiable_job_links' if not found else None)})
             time.sleep(.5)
         # No count/absence guarantee: link-based page traversal can miss JS-only pagination or titles.
         return list(records.values()), {'source':source['id'],'name':source['name'],'group':source['group'],'pages_attempted':pages,'identified':len(records),'related':sum(j['related'] for j in records.values()),'status':'partial_list' if records else 'not_collected','pagination_exhaustive':False,'queue_remaining':len(queue),'attempts':audit,'minimum_pages_target':source.get('min_pages'),'minimum_pages_with_items_met':len({a['list_fingerprint'] for a in audit if a['items']>0})>=source.get('min_pages',1),'unique_pages':len(fingerprints),'repeated_pages':sum(a['repeated_page'] for a in audit)}
@@ -268,8 +278,15 @@ def detail_metadata(result,job,source):
         except (ValueError,TypeError): pass
     # Normalize title matching; if the candidate came from a list, require it in a real heading or JobPosting title.
     norm=lambda s: re.sub(r'[^0-9a-z가-힣]','',s.lower())
-    target=norm(job['title']); headings=[clean(h.get_text(' ',strip=True)) for h in soup.select('h1,h2,h3,h4')]
-    matches=lambda s: bool(target and len(target)>=5 and (target in norm(s) or (len(norm(s))>=10 and norm(s) in target)))
+    title=job['title']
+    if source['id']=='kakao':title=re.split(r'\s*영입마감일\s*|\s*회사정보\s*|\s*직원유형\s*',title,maxsplit=1)[0]
+    if source['id'] in ('shinhanbank','shinhands','hanati'):
+        title=re.sub(r'^(?:진행|마감|접수중)\s+20\d{2}[./-]\d{1,2}[./-]\d{1,2}\s*~\s*20\d{2}[./-]\d{1,2}[./-]\d{1,2}\s*','',title)
+    target=norm(title)
+    headings=[clean(h.get_text(' ',strip=True)) for h in soup.select('h1,h2,h3,h4')]
+    def matches(s):
+        n=norm(s)
+        return bool(n and target and len(target)>=5 and (target==n or (len(target)>=10 and target in n) or (len(n)>=10 and n in target)))
     schema=next((x for x in schemas if matches(str(x.get('title',''))) and (not x.get('url') or job_key(source['id'],urljoin(result['url'],str(x['url'])))==job['id'])),None)
     if not (schema or any(matches(h) for h in headings)): return out|{'detail_status':'identity_unproven'}
     # Visible DOM text can still include hidden/common menu text; do not assert live apply button here.
@@ -284,7 +301,7 @@ def detail_metadata(result,job,source):
             for parent in list(h.parents)[:6]:
                 if parent.name in ('body','html','[document]'):break
                 candidate=clean(parent.get_text(' ',strip=True))
-                if 80<=len(candidate)<=28000 and re.search(r'업무\s*(?:내용|소개)|주요\s*업무|직무\s*소개|responsibilit',candidate,re.I) and re.search(r'지원\s*자격|자격\s*요건|필수\s*조건|qualifications?|requirements?',candidate,re.I):
+                if 80<=len(candidate)<=28000 and re.search(r'업무\s*(?:내용|소개)|주요\s*업무|직무\s*소개|합류하면\s*함께\s*할\s*업무|responsibilit',candidate,re.I) and re.search(r'지원\s*자격|자격\s*요건|필수\s*조건|이런\s*분과\s*함께하고\s*싶어요|qualifications?|requirements?',candidate,re.I):
                     body=candidate;break
             if body:break
     if len(body)<80: return out|{'detail_status':'detail_scope_unproven'}
@@ -329,6 +346,12 @@ def detail_metadata(result,job,source):
     out.update(workplace_country=country,geography=geo)
     out.update(detail_status='matched_detail_review',employment=employment,deadline=deadline,deadline_time=deadline_time,posted_date=posted,start_date=start,workplace=location or None,technologies=tech,experience=exp[0] if exp else None,detail_hash=stable_detail_hash(body),detail_hash_version=2)
     if deadline and deadline<now().date().isoformat(): out['application']='deadline_passed_extension_unverified'
+    elif deadline and deadline==now().date().isoformat() and deadline_time:
+        try:
+            m=re.match(r'^(\d{1,2}):(\d{2})',deadline_time)
+            if m and now().hour*60+now().minute>=int(m[1])*60+int(m[2]):
+                out['application']='deadline_passed_extension_unverified'
+        except (ValueError,TypeError):pass
     # Every machine extracted job stays review_needed; scope cannot prove active application control.
     return out
 
@@ -341,7 +364,7 @@ def verify_jobs(source,jobs,browser,cap):
             accept=lambda r: detail_metadata(r,j,source)['detail_status']=='matched_detail_review'
             result,attempts=f.fetch(j['url'],accept,source)
             meta=detail_metadata(result,j,source)
-            out.append(j|meta|{'detail_attempts':attempts,'detail_checked_at':iso(),'final_url':result['url']});time.sleep(.4)
+            out.append(j|meta|{'detail_attempts':attempts,'detail_checked_at':iso(),'final_url':result['url'] if allowed(result['url'],source) else None});time.sleep(.4)
         return out
     finally: f.close()
 
@@ -457,6 +480,8 @@ def run(args):
     state,changes=merge_state(old,current,stamp);atomic_json(statefile,state)
     report={'generated_at':iso(),'started_at':stamp,'mode':args.mode,'source_count':len(sources),'list_sources_with_items':sum(a.get('identified',0)>0 for a in audits),'list_coverage_proven':False,'overall_recall':None,'unconfigured':cfg.get('unconfigured',[]),'audits':audits,'changes':changes,'candidates':[state['jobs'][j['id']] for j in current if j['related']],'baseline':not bool(old.get('jobs')),'verification_policy':'All candidates require human/AI official detail and current application review; no automated confirmed-active assertions.'}
     # Full cumulative state is separate from this run; stale records are never proof of active hiring.
+    report['run_id']=os.environ.get('GITHUB_RUN_ID')
+    report['code_sha']=os.environ.get('GITHUB_SHA')
     report['supplemental_web_count']=len(supplemental)
     report['web_review_only']=unmatched
     report['stored_job_count']=len(state['jobs'])
@@ -475,8 +500,8 @@ def run(args):
     atomic_json(outdir/'latest.json',report)
     # Small, structured reporting index; full records and evidence remain in latest/state.
     fields=('id','source','source_name','group','title','url','listed','discovery','first_seen','last_seen','detail_status','employment','deadline','deadline_time','posted_date','workplace','geography','experience','technologies','application','last_detail_attempt_at','detail_checked_at','previous_verified')
-    index={k:report[k] for k in ('generated_at','started_at','mode','collection_status','source_count','list_sources_with_items','source_link_coverage','detail_attempt_count','detail_matched_count','detail_match_rate','overall_recall','stored_job_count','stored_related_count','supplemental_web_count','history_recheck_count','unconfigured','baseline','changes','watchlist','web_review_only','excluded_outside_korea')}
-    index['audits']=[{k:a.get(k) for k in ('source','name','group','identified','related','status','unique_pages','repeated_pages','minimum_pages_with_items_met')}|{'errors':list(dict.fromkeys(x.get('error') for x in a.get('attempts',[]) if x.get('error')))} for a in audits]
+    index={k:report[k] for k in ('generated_at','started_at','mode','run_id','code_sha','collection_status','source_count','list_sources_with_items','source_link_coverage','detail_attempt_count','detail_matched_count','detail_match_rate','overall_recall','stored_job_count','stored_related_count','supplemental_web_count','history_recheck_count','unconfigured','baseline','changes','watchlist','web_review_only','excluded_outside_korea')}
+    index['audits']=[{k:a.get(k) for k in ('source','name','group','identified','related','status','unique_pages','repeated_pages','minimum_pages_with_items_met')}|{'errors':list(dict.fromkeys(([a['error']] if a.get('error') else [])+[x.get('error') for x in a.get('attempts',[]) if x.get('error')]))} for a in audits]
     index['candidates']=[{k:j[k] for k in fields if k in j and j[k] is not None} for j in report['candidates']]
     # Keep scheduled windows separate from manual runs. Persist recent event history
     # so repeated executions between reports do not erase earlier discoveries.
@@ -487,6 +512,14 @@ def run(args):
     if events_path.exists():
         try: prior_events=json.loads(events_path.read_text()).get('events',[])
         except (ValueError,TypeError,AttributeError):pass
+    else:
+        # Bootstrap the new index from retained snapshots, not from current-list guesses.
+        for path in sorted((outdir/'history').glob('*/*.json'))[-30:]:
+            try:
+                old_report=json.loads(path.read_text())
+                for event in old_report.get('changes',[]):
+                    prior_events.append(event|{'observed_at':event.get('observed_at') or old_report.get('started_at')})
+            except (ValueError,TypeError,AttributeError,OSError):pass
     cutoff=(now()-timedelta(days=7)).isoformat(timespec='seconds')
     events={}
     for e in prior_events+changes:

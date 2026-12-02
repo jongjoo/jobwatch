@@ -39,12 +39,15 @@ jobs:
           python collector.py --mode "$mode" || code=$?
           echo "exit_code=$code" >> "$GITHUB_OUTPUT"
           if [ -f data/latest.md ]; then cat data/latest.md >> "$GITHUB_STEP_SUMMARY"; fi
+          if [ -f data/report_index.json ]; then
+            python -c 'import json; d=json.load(open("data/report_index.json")); print("::warning::Collection status: %s, sources with links: %s/%s; overall recall not measured" % (d["collection_status"],d["list_sources_with_items"],d["source_count"]))'
+          fi
       - name: Save evidence and history
         if: ${{ always() && steps.collect.outcome == 'success' }}
         run: |
           git config user.name 'jobwatch-bot'
           git config user.email 'jobwatch-bot@users.noreply.github.com'
-          git add data/state.json data/latest.json data/latest.md data/history
+          git add data/state.json data/latest.json data/latest.md data/report_index.json data/history
           if ! git diff --cached --quiet; then
             git commit -m 'Update public recruitment snapshot'
             git pull --rebase origin main

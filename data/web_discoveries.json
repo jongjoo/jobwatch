@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T13:37:13+09:00",
+  "updated_at": "2026-12-02T14:16:48+09:00",
   "jobs": {
     "https://www.samsungcareers.com/hr/?no=23547": {
       "company": "삼성생명",
@@ -133,6 +133,34 @@
       "first_seen": "2026-12-02T13:04:30+09:00",
       "last_checked_at": "2026-12-02T13:37:13+09:00",
       "posted_date": null
+    },
+    "https://m.kofia.or.kr/brd/m_33/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43181&srchFr=&srchTo=&srchTp=&srchWord=": {
+      "company": "우리투자증권",
+      "title": "[우리투자증권] IT본부 정보시스템부 경력직 채용",
+      "url": "https://m.kofia.or.kr/brd/m_33/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43181&srchFr=&srchTo=&srchTp=&srchWord=",
+      "posted_date": "2026-11-17",
+      "deadline": null,
+      "employment": "unknown",
+      "verification_status": "official_index_detail_application_unverified",
+      "first_seen": "2026-12-02T14:16:48+09:00",
+      "last_checked_at": "2026-12-02T14:16:48+09:00",
+      "evidence_urls": [
+        "https://m.kofia.or.kr/brd/m_33/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43181&srchFr=&srchTo=&srchTp=&srchWord="
+      ]
+    },
+    "https://www.kofia.or.kr/brd/m_96/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43191&srchFr=&srchTo=&srchTp=&srchWord=": {
+      "company": "우리투자증권",
+      "title": "[우리투자증권] IT본부 인프라운영부 경력직 채용",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43191&srchFr=&srchTo=&srchTp=&srchWord=",
+      "posted_date": "2026-11-18",
+      "deadline": "2026-12-31",
+      "employment": "unknown",
+      "verification_status": "official_index_detail_application_unverified",
+      "first_seen": "2026-12-02T14:16:48+09:00",
+      "last_checked_at": "2026-12-02T14:16:48+09:00",
+      "evidence_urls": [
+        "https://www.kofia.or.kr/brd/m_96/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43191&srchFr=&srchTo=&srchTp=&srchWord="
+      ]
     }
   }
 }

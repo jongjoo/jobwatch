@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "observed_date": "2026-12-02",
-  "scope": "Official indexed list and exact indexed detail URLs; non-exhaustive, current application unverified",
+  "scope": "Non-exhaustive official indexed or historical detail samples; closed samples are negative controls, not current listing recall denominators.",
   "sources": [
     {
       "id": "kakaostyle",
@@ -34,6 +34,49 @@
           "years": 6,
           "experience_bound": "maximum",
           "employment": "permanent_text"
+        }
+      ]
+    },
+    {
+      "id": "shinhansec",
+      "list_url": "https://recruit.shinhansec.com/recruit/list.do",
+      "cases": [
+        {
+          "url": "https://recruit.shinhansec.com/recruit/view.do?annoId=4052114",
+          "title": "ICT본부(ICT개발부) 경력직 공개채용 (뱅킹제휴)",
+          "employment": "nonpermanent_or_mixed",
+          "years": 3,
+          "experience_bound": "minimum",
+          "deadline": "2026-03-01",
+          "kind": "historical_closed_official_detail"
+        },
+        {
+          "url": "https://recruit.shinhansec.com/recruit/view.do?annoId=4050724",
+          "title": "ICT본부(ICT개발부) 경력직 공개채용",
+          "kind": "historical_indexed_detail"
+        }
+      ]
+    },
+    {
+      "id": "kbfg",
+      "list_url": "https://careers.kbfg.com/APPLY/apply",
+      "cases": [
+        {
+          "url": "https://careers.kbfg.com/apply/926",
+          "title": "IT본부 경력직 채용",
+          "kind": "historical_indexed_detail"
+        },
+        {
+          "url": "https://careers.kbfg.com/apply/931",
+          "title": "디지털영업본부 핀테크Biz팀 경력직(연봉계약직) 채용",
+          "employment": "nonpermanent_or_mixed",
+          "kind": "historical_indexed_detail"
+        },
+        {
+          "url": "https://careers.kbfg.com/apply/685",
+          "title": "「서버업무개발」 전문직무직원 채용",
+          "employment": "nonpermanent_or_mixed",
+          "kind": "historical_indexed_detail"
         }
       ]
     }

@@ -436,7 +436,7 @@ def stable_detail_hash(body):
     body=re.sub(r'(?:조회수|조회 수|스크랩 수)\s*[:：]?\s*[\d,]+','',body)
     return digest(clean(body))
 
-def detail_metadata(result,job,source):
+def generic_detail_metadata(result,job,source):
     html=result['html']; soup=parse_html(html); text=visible_text(parse_html(html)); out={'detail_status':'unverified','employment':'unknown','deadline':None,'deadline_time':None,'posted_date':None,'start_date':None,'workplace':None,'technologies':[], 'experience':None,'application':'unverified','review_needed':True,'detail_hash':None}
     if result['error'] or not allowed(result['url'],source): return out
     if job_key(source['id'],result['url'])!=job['id']: return out|{'detail_status':'identity_mismatch'}
@@ -533,6 +533,23 @@ def detail_metadata(result,job,source):
         except (ValueError,TypeError):pass
     # Every machine extracted job stays review_needed; scope cannot prove active application control.
     return out
+
+def detail_metadata(result,job,source):
+    """Only promote site-specific metadata after a real-site comparison.
+    For this source, a failed strict check never falls back to a weaker success."""
+    old=generic_detail_metadata(result,job,source)
+    if source['id']!='kakaostyle':return old
+    from adapters.kakaostyle import parse_detail
+    m=parse_detail(result,job,source)
+    if m['status']!='matched_detail_review':
+        return old|{'detail_status':m['status'],'employment':'unknown','experience':None,'deadline':None,'deadline_time':None,'start_date':None,'posted_date':None,'workplace':None,'workplace_country':None,'geography':'unknown','technologies':[],'application':'unverified','detail_hash':None,'detail_adapter':'kakaostyle_v1'}
+    experience=None
+    if m.get('experience_years') is not None:
+        experience='경력 '+str(m['experience_years'])+'년 '+('이상' if m['experience_bound']=='minimum' else '이하')
+    return old|{'detail_status':'matched_detail_review','employment':m['employment'],'experience':experience,
+                'experience_years':m.get('experience_years'),'experience_bound':m.get('experience_bound'),
+                'deadline':None,'deadline_time':None,'start_date':None,'posted_date':None,'workplace':None,'workplace_country':None,'geography':'unknown','technologies':m['technologies'],
+                'application':'unverified','review_needed':True,'detail_hash':m['section_hash'],'detail_hash_version':3,'detail_adapter':'kakaostyle_v1'}
 
 def verify_jobs(source,jobs,browser,cap):
     f=Fetcher(browser); out=[]
@@ -709,7 +726,7 @@ def run(args):
     report['watchlist']=[{'id':j['id'],'title':j['title'],'url':j['url'],'source':j['source'],'first_seen':j.get('first_seen'),'last_seen':j.get('last_seen'),'last_detail_attempt_at':j.get('last_detail_attempt_at') or j.get('detail_checked_at'),'status':'not_observed_this_run'} for j in state['jobs'].values() if j.get('related') and j['id'] not in by_id]
     atomic_json(outdir/'latest.json',report)
     # Small, structured reporting index; full records and evidence remain in latest/state.
-    fields=('id','source','source_name','group','title','url','verification_priority','listed','discovery','first_seen','last_seen','detail_status','employment','deadline','deadline_time','posted_date','workplace','geography','experience','technologies','application','last_detail_attempt_at','detail_checked_at','previous_verified')
+    fields=('id','source','source_name','group','title','url','verification_priority','listed','discovery','first_seen','last_seen','detail_status','employment','deadline','deadline_time','posted_date','workplace','geography','experience','technologies','application','experience_years','experience_bound','detail_adapter','last_detail_attempt_at','detail_checked_at','previous_verified')
     index={k:report[k] for k in ('generated_at','started_at','mode','run_id','code_sha','collection_status','source_count','list_sources_with_items','source_link_coverage','detail_attempt_count','detail_matched_count','detail_match_rate','overall_recall','stored_job_count','stored_related_count','supplemental_web_count','history_recheck_count','unconfigured','baseline','changes','watchlist','web_review_only','excluded_outside_korea')}
     index['audits']=[{k:a.get(k) for k in ('source','name','group','identified','related','status','unique_pages','repeated_pages','minimum_pages_with_items_met')}|{'errors':list(dict.fromkeys(([a['error']] if a.get('error') else [])+[x.get('error') for x in a.get('attempts',[]) if x.get('error')]))} for a in audits]
     index['candidates']=[{k:j[k] for k in fields if k in j and j[k] is not None} for j in report['candidates']]

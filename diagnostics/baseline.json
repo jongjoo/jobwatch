@@ -1049,7 +1049,20 @@
           "card_navigation_found": 0
         }
       ],
-      "detail_sample": [],
+      "detail_sample": [
+        {
+          "id": "kbds:https://kbds.career.greetinghr.com/en/o/240526",
+          "title": "데이터베이스 운영(DBA) 인프라/보안 Experienced 2-8 years Fixed-term contract 서울 영등포구",
+          "url": "https://kbds.career.greetinghr.com/en/o/240526",
+          "observed_status": "not_attempted"
+        },
+        {
+          "id": "kbds:https://kbds.career.greetinghr.com/en/o/235378",
+          "title": "데이터베이스 관리자 (DBA) 인프라/보안 Experienced 8-16 years Fixed-term contract KB데이타시스템",
+          "url": "https://kbds.career.greetinghr.com/en/o/235378",
+          "observed_status": "not_attempted"
+        }
+      ],
       "detail_counts": {}
     },
     {

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T13:06:00+09:00",
-  "started_at": "2026-12-02T13:04:30+09:00",
+  "generated_at": "2026-12-02T13:16:45+09:00",
+  "started_at": "2026-12-02T13:15:13+09:00",
   "mode": "manual",
   "source_count": 18,
   "list_sources_with_items": 6,
@@ -652,406 +652,22 @@
   ],
   "changes": [
     {
-      "event": "first_discovered",
-      "id": "woorifis:https://careers.woorifis.com/job_posting/fYFXkSJp",
-      "title": "(인재풀) 통합관제 부문 상시 모집 인재Pool 정규직 · 계약직 우리금융상암센터",
-      "url": "https://careers.woorifis.com/job_posting/fYFXkSJp"
-    },
-    {
-      "event": "first_discovered",
-      "id": "woorifis:https://careers.woorifis.com/job_posting/73Fu9eGz",
-      "title": "(인재풀) 개발 부문 상시 모집 인재Pool 정규직 · 계약직 우리금융상암센터",
-      "url": "https://careers.woorifis.com/job_posting/73Fu9eGz"
-    },
-    {
-      "event": "first_discovered",
-      "id": "woorifis:https://careers.woorifis.com/job_posting/HAqmWcxA",
-      "title": "(인재풀) 보안 부문 상시 모집 인재Pool 정규직 · 계약직 우리금융상암센터",
-      "url": "https://careers.woorifis.com/job_posting/HAqmWcxA"
-    },
-    {
-      "event": "first_discovered",
-      "id": "woorifis:https://careers.woorifis.com/job_posting/uqDNelUp",
-      "title": "(인재풀) 인프라 부문 상시 모집 인재Pool 정규직 · 계약직 우리금융상암센터",
-      "url": "https://careers.woorifis.com/job_posting/uqDNelUp"
-    },
-    {
-      "event": "first_discovered",
-      "id": "woorifis:https://careers.woorifis.com/job_posting/CmYNU1Eh",
-      "title": "(인재풀) 프로젝트 PM 부문 상시 모집 인재Pool 정규직 · 계약직 우리금융상암센터",
-      "url": "https://careers.woorifis.com/job_posting/CmYNU1Eh"
-    },
-    {
-      "event": "first_discovered",
-      "id": "woorifis:https://careers.woorifis.com/job_posting/iGBMTHrR",
-      "title": "인사 담당자 경력 채용 경영지원부 경영관리/지원 인사 경력 6년 이상 정규직 우리금융상암센터",
-      "url": "https://careers.woorifis.com/job_posting/iGBMTHrR"
-    },
-    {
-      "event": "first_discovered",
-      "id": "woorifis:https://careers.woorifis.com/job_posting/TTYD7rpV",
-      "title": "네트워크 운영/관리 경력 채용 채용 시 마감 인프라운영부 인프라 네트워크 운영/관리 경력 5 ~ 15년 정규직 우리금융상암센터",
-      "url": "https://careers.woorifis.com/job_posting/TTYD7rpV"
-    },
-    {
-      "event": "first_discovered",
-      "id": "woorifis:https://careers.woorifis.com/job_posting/MC7Udsm4",
-      "title": "PCMS/원장 정정 운영 경력 채용 채용 시 마감 인프라운영부 인프라 PCMS/원장정정 경력 9 ~ 15년 정규직 우리금융상암센터",
-      "url": "https://careers.woorifis.com/job_posting/MC7Udsm4"
-    },
-    {
-      "event": "first_discovered",
-      "id": "woorifis:https://careers.woorifis.com/job_posting/8EJjdCKB",
-      "title": "솔루션 개발 PL 경력 채용 채용 시 마감 IT공통부 개발 솔루션 개발 경력 8 ~ 15년 정규직 우리금융상암센터",
-      "url": "https://careers.woorifis.com/job_posting/8EJjdCKB"
-    },
-    {
-      "event": "first_discovered",
-      "id": "woorifis:https://careers.woorifis.com/job_posting/95TSWFxh",
-      "title": "시스템 개발 및 운영(책임급) 경력 채용 채용 시 마감 IT공통부 개발 시스템 개발 및 운영 경력 9 ~ 15년 정규직 우리금융상암센터 · 광화문 우리카드 본사",
-      "url": "https://careers.woorifis.com/job_posting/95TSWFxh"
-    },
-    {
-      "event": "first_discovered",
-      "id": "woorifis:https://careers.woorifis.com/job_posting/ErdHqpeH",
-      "title": "시스템 개발 및 운영 경력(대리급/계약직) 채용 채용 시 마감 IT공통부 개발 시스템 개발 및 운영 경력 2 ~ 8년 계약직 우리금융상암센터 · 광화문 우리카드 본사",
-      "url": "https://careers.woorifis.com/job_posting/ErdHqpeH"
-    },
-    {
-      "event": "first_discovered",
-      "id": "woorifis:https://careers.woorifis.com/job_posting/Vw1Zh7nE",
-      "title": "RPA 개발/운영 경력(계약직) 채용 채용 시 마감 IT공통부 개발 RPA 개발/운영 경력 2 ~ 8년 계약직 우리금융상암센터 · 광화문 우리카드 본사",
-      "url": "https://careers.woorifis.com/job_posting/Vw1Zh7nE"
-    },
-    {
-      "event": "first_discovered",
-      "id": "woorifis:https://careers.woorifis.com/job_posting/WXI3Fr76",
-      "title": "x86서버 운영/관리 경력 채용 채용 시 마감 인프라운영부 인프라 x86 경력 2 ~ 15년 정규직 우리금융상암센터",
-      "url": "https://careers.woorifis.com/job_posting/WXI3Fr76"
-    },
-    {
-      "event": "first_discovered",
-      "id": "woorifis:https://careers.woorifis.com/job_posting/DsJt5G2F",
-      "title": "VDI 운영/관리 경력 채용 채용 시 마감 인프라운영부 인프라 VDI 경력 5 ~ 15년 정규직 우리금융상암센터",
-      "url": "https://careers.woorifis.com/job_posting/DsJt5G2F"
-    },
-    {
-      "event": "first_discovered",
-      "id": "woorifis:https://careers.woorifis.com/job_posting/9PoX7kBx",
-      "title": "시스템 운영 경력 채용 채용 시 마감 인프라적용부 인프라 시스템 운영 경력 5년 이상 정규직 우리금융상암센터",
-      "url": "https://careers.woorifis.com/job_posting/9PoX7kBx"
-    },
-    {
-      "event": "first_discovered",
-      "id": "shinhands:https://shinhands.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=271677&systemKindCode=MRS2",
-      "title": "진행 2026/11/06 ~ 2026/12/31 프레임웍 시스템 운영 경력직 채용 (~채용 시 마감)",
-      "url": "https://shinhands.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=271677"
-    },
-    {
-      "event": "first_discovered",
-      "id": "shinhands:https://shinhands.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=271285&systemKindCode=MRS2",
-      "title": "진행 2026/11/03 ~ 2026/12/31 보안운영 경력직 수시채용 (~채용 시 마감)",
-      "url": "https://shinhands.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=271285"
-    },
-    {
-      "event": "first_discovered",
-      "id": "shinhands:https://shinhands.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=270508&systemKindCode=MRS2",
-      "title": "진행 2026/10/27 ~ 2026/12/31 정보보안LAB(레드팀) 경력직 수시채용 (~채용 시 마감)",
-      "url": "https://shinhands.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=270508"
-    },
-    {
-      "event": "first_discovered",
-      "id": "shinhands:https://shinhands.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=231699&systemKindCode=MRS2",
-      "title": "진행 2026/10/27 ~ 2026/12/31 통합보안관제(야간) 경력직 수시채용 (~채용 시 마감)",
-      "url": "https://shinhands.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=231699"
-    },
-    {
-      "event": "first_discovered",
-      "id": "hanati:https://hanati.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=34933&systemKindCode=MRS2",
-      "title": "[인재풀 등록]하나금융융합기술원",
-      "url": "https://hanati.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=34933"
-    },
-    {
-      "event": "first_discovered",
-      "id": "hanati:https://hanati.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=273746&systemKindCode=MRS2",
-      "title": "[하나금융TI] 2027년 상반기 신입공채 (금융 보안 전문가 모집) 2026.12.13",
-      "url": "https://hanati.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=273746"
-    },
-    {
-      "event": "first_discovered",
-      "id": "hanati:https://hanati.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=269478&systemKindCode=MRS2",
-      "title": "[하나금융융합기술원] 2027년 상반기 AI 박사 신입사원 모집 2026.11.09",
-      "url": "https://hanati.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=269478"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/MSUKXNvP",
-      "title": "주식그로스팀 팀장 채용 시 마감 프로덕트 매니저 경력 10년 이상 정규직 카카오페이증권(판교 오피스)",
-      "url": "https://career.kakaopaysec.com/job_posting/MSUKXNvP"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/DhsRe9Ll",
-      "title": "회계 담당자(시니어) 채용 시 마감 재무 경력 8년 이상 정규직 카카오페이증권(여의도 파이낸스 오피스)",
-      "url": "https://career.kakaopaysec.com/job_posting/DhsRe9Ll"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/rrskdOF6",
-      "title": "플랫폼 프로덕트 매니저(시니어) 채용 시 마감 프로덕트 매니지먼트 경력 10년 이상 정규직 카카오페이증권(판교 오피스)",
-      "url": "https://career.kakaopaysec.com/job_posting/rrskdOF6"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/iytpdOlF",
-      "title": "프로덕트 백엔드 개발자(시니어) 채용 시 마감 백엔드 개발 경력 7년 이상 정규직 카카오페이증권(판교 오피스)",
-      "url": "https://career.kakaopaysec.com/job_posting/iytpdOlF"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/iBa82s53",
-      "title": "원장 백엔드 개발자(시니어) 채용 시 마감 백엔드 개발 경력 7년 이상 정규직 카카오페이증권(판교 오피스)",
-      "url": "https://career.kakaopaysec.com/job_posting/iBa82s53"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/SVVQeONa",
-      "title": "플랫폼 프론트엔드 개발자(시니어) 채용 시 마감 프론트엔드 개발 경력 7년 이상 정규직 카카오페이증권(판교 오피스)",
-      "url": "https://career.kakaopaysec.com/job_posting/SVVQeONa"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/p8sLPrHG",
-      "title": "클라우드 보안 담당자(시니어) 채용 시 마감 정보 보안 경력 7년 이상 정규직 카카오페이증권(판교 오피스)",
-      "url": "https://career.kakaopaysec.com/job_posting/p8sLPrHG"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/aCNrbxmm",
-      "title": "VulnOps 담당자(시니어) 채용 시 마감 정보 보안 경력 5년 이상 정규직 카카오페이증권(판교 오피스)",
-      "url": "https://career.kakaopaysec.com/job_posting/aCNrbxmm"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/uVi6jWuF",
-      "title": "정보보안 관리체계(정책) 담당자(시니어) 채용 시 마감 정보 보안 경력 8년 이상 정규직 카카오페이증권(판교 오피스)",
-      "url": "https://career.kakaopaysec.com/job_posting/uVi6jWuF"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/kIARPRkR",
-      "title": "구매팀 팀장 채용 시 마감 구매 경력 10년 이상 정규직 카카오페이증권(여의도 파이낸스 오피스)",
-      "url": "https://career.kakaopaysec.com/job_posting/kIARPRkR"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/oBPJGGMR",
-      "title": "디지털지점 고객지원 담당자(계약직) 채용 시 마감 고객 지원 경력 1년 이상 계약직 카카오페이증권(여의도 파이낸스 오피스)",
-      "url": "https://career.kakaopaysec.com/job_posting/oBPJGGMR"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/49jTnas1",
-      "title": "[보훈채용] 고객센터 업무지원 담당자(계약직) 채용 시 마감 고객 지원 계약직 카카오페이증권(여의도 파이낸스 오피스)",
-      "url": "https://career.kakaopaysec.com/job_posting/49jTnas1"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/TeasUut7",
-      "title": "UX 리서치 담당자(시니어) 채용 시 마감 리서치 경력 5년 이상 정규직 카카오페이증권(판교 오피스)",
-      "url": "https://career.kakaopaysec.com/job_posting/TeasUut7"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/5OZvitxz",
-      "title": "인사 담당자(시니어) 채용 시 마감 인사 경력 7년 이상 정규직 카카오페이증권(여의도 IFC 오피스)",
-      "url": "https://career.kakaopaysec.com/job_posting/5OZvitxz"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/PvQU7NFb",
-      "title": "권리 업무기획 담당자(시니어) 채용 시 마감 업무 기획 경력 5년 이상 정규직 카카오페이증권(여의도 파이낸스 오피스)",
-      "url": "https://career.kakaopaysec.com/job_posting/PvQU7NFb"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/ColdCNSd",
-      "title": "경영관리팀 팀장 채용 시 마감 경영 기획 경력 10년 이상 정규직 카카오페이증권(여의도 파이낸스 오피스)",
-      "url": "https://career.kakaopaysec.com/job_posting/ColdCNSd"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/YIdoVZFL",
-      "title": "점검/인증 담당자 채용 시 마감 정보 보안 경력 4년 이상 정규직 카카오페이증권(판교 오피스)",
-      "url": "https://career.kakaopaysec.com/job_posting/YIdoVZFL"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/KoYhHDFp",
-      "title": "보안 리스크·취약점 관리 담당자(시니어) 채용 시 마감 정보 보안 경력 7년 이상 정규직 카카오페이증권(판교 오피스)",
-      "url": "https://career.kakaopaysec.com/job_posting/KoYhHDFp"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/2cjYjDZ4",
-      "title": "이상거래탐지(FDS) 담당자(시니어) 채용 시 마감 준법 감시 경력 6년 이상 정규직 카카오페이증권(판교 오피스)",
-      "url": "https://career.kakaopaysec.com/job_posting/2cjYjDZ4"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/YmpTU5Rt",
-      "title": "연금 업무기획 담당자(시니어) 채용 시 마감 업무 기획 경력 10년 이상 정규직 카카오페이증권(여의도 파이낸스 오피스)",
-      "url": "https://career.kakaopaysec.com/job_posting/YmpTU5Rt"
-    },
-    {
-      "event": "first_discovered",
+      "event": "detail_recovered",
       "id": "coupang:8436068",
       "title": "Staff IT Operations Engineer (대구3 물류센터)",
       "url": "https://www.coupang.jobs/kr/jobs/8436068/staff-it-operations-engineer-대구3-물류센터/?gh_jid=8436068"
     },
     {
-      "event": "first_discovered",
-      "id": "coupang:8418434",
-      "title": "Product Manager (Instant Commerce Delivery Product)",
-      "url": "https://www.coupang.jobs/kr/jobs/8418434/product-manager-instant-commerce-delivery-product/?gh_jid=8418434"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8416349",
-      "title": "Data Governance Operations Analyst",
-      "url": "https://www.coupang.jobs/kr/jobs/8416349/data-governance-operations-analyst/?gh_jid=8416349"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8416336",
-      "title": "Senior Enterprise Data Governance Platform Engineer",
-      "url": "https://www.coupang.jobs/kr/jobs/8416336/senior-enterprise-data-governance-platform-engineer/?gh_jid=8416336"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8416347",
-      "title": "Senior Enterprise Data Governance Operations Engineer",
-      "url": "https://www.coupang.jobs/kr/jobs/8416347/senior-enterprise-data-governance-operations-engineer/?gh_jid=8416347"
-    },
-    {
-      "event": "first_discovered",
+      "event": "detail_recovered",
       "id": "coupang:8356962",
       "title": "Staff Machine Learning Engineer, Offsite Ads",
       "url": "https://www.coupang.jobs/kr/jobs/8356962/staff-machine-learning-engineer-offsite-ads/?gh_jid=8356962"
     },
     {
-      "event": "first_discovered",
-      "id": "coupang:8335707",
-      "title": "Corporate Counsel – Corporate Securities, M&A and Governance",
-      "url": "https://www.coupang.jobs/kr/jobs/8335707/corporate-counsel-corporate-securities-ma-and-governance/?gh_jid=8335707"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8360398",
-      "title": "Staff IT Operation Engineer",
-      "url": "https://www.coupang.jobs/kr/jobs/8360398/staff-it-operation-engineer/?gh_jid=8360398"
-    },
-    {
-      "event": "first_discovered",
+      "event": "detail_recovered",
       "id": "coupang:8319602",
       "title": "Staff Security Engineer (AI GRC)",
       "url": "https://www.coupang.jobs/kr/jobs/8319602/staff-security-engineer-ai-grc/?gh_jid=8319602"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8275829",
-      "title": "Sr. Staff Backend Engineer",
-      "url": "https://www.coupang.jobs/kr/jobs/8275829/sr-staff-backend-engineer/?gh_jid=8275829"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8274425",
-      "title": "Principal HR Business Partner",
-      "url": "https://www.coupang.jobs/kr/jobs/8274425/principal-hr-business-partner/?gh_jid=8274425"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8118774",
-      "title": "Principal, Financial Planning and Analysis",
-      "url": "https://www.coupang.jobs/kr/jobs/8118774/principal-financial-planning-and-analysis/?gh_jid=8118774"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8124210",
-      "title": "Senior Staff, Security Engineer",
-      "url": "https://www.coupang.jobs/kr/jobs/8124210/senior-staff-security-engineer/?gh_jid=8124210"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8432215",
-      "title": "[쿠팡] Senior Strategic Partnerships Specialist",
-      "url": "https://www.coupang.jobs/kr/jobs/8432215/쿠팡-senior-strategic-partnerships-specialist/?gh_jid=8432215"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8432475",
-      "title": "Principal, Program Manager (Security PMO)",
-      "url": "https://www.coupang.jobs/kr/jobs/8432475/principal-program-manager-security-pmo/?gh_jid=8432475"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8090443",
-      "title": "Senior Staff ll, Machine Learning Engineer - Relevance",
-      "url": "https://www.coupang.jobs/kr/jobs/8090443/senior-staff-ll-machine-learning-engineer-relevance/?gh_jid=8090443"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8304757",
-      "title": "Security GRC Specialist",
-      "url": "https://www.coupang.jobs/kr/jobs/8304757/security-grc-specialist/?gh_jid=8304757"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8333513",
-      "title": "Principal, Product Compliance Policy (Food & Specialized Categories)",
-      "url": "https://www.coupang.jobs/kr/jobs/8333513/principal-product-compliance-policy-food-specialized-categories/?gh_jid=8333513"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8428628",
-      "title": "[CES] 2차 클레임 대응 담당 (Incident Management)",
-      "url": "https://www.coupang.jobs/kr/jobs/8428628/ces-2차-클레임-대응-담당-incident-management/?gh_jid=8428628"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8333112",
-      "title": "[쿠팡] HRM Specialist (포용경영팀/1년 계약직)",
-      "url": "https://www.coupang.jobs/kr/jobs/8333112/쿠팡-hrm-specialist-포용경영팀1년-계약직/?gh_jid=8333112"
-    },
-    {
-      "event": "first_discovered",
-      "id": "cj:https://recruit.cj.net/recruit/ko/recruit/recruit/detail.fo?zz_jo_num=8634",
-      "title": "상시 CJ올리브영 경력 올리브영 경력채용 2026.04.13 ~ 채용시까지",
-      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/detail.fo?zz_jo_num=8634"
-    },
-    {
-      "event": "seed_first_checked",
-      "id": "samsung:no:23547",
-      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
-      "url": "https://www.samsungcareers.com/hr/?no=23547"
-    },
-    {
-      "event": "seed_first_checked",
-      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/rRc98jGW",
-      "title": "매매 백엔드 개발자(시니어)",
-      "url": "https://career.kakaopaysec.com/job_posting/rRc98jGW"
-    },
-    {
-      "event": "seed_first_checked",
-      "id": "toss:4076131003",
-      "title": "서버 개발자 (Platform/Product)",
-      "url": "https://toss.im/career/job-detail?job_id=4076131003"
-    },
-    {
-      "event": "seed_first_checked",
-      "id": "toss:4521687003",
-      "title": "서버 개발자 (Platform)",
-      "url": "https://toss.im/career/job-detail?job_id=4521687003"
     }
   ],
   "candidates": [
@@ -1068,26 +684,12 @@
       "list_url": "https://careers.woorifis.com/jobpositions",
       "discovery": "list",
       "list_date_hint": null,
-      "detail_status": "identity_unproven",
-      "employment": "unknown",
-      "deadline": null,
-      "deadline_time": null,
-      "posted_date": null,
-      "start_date": null,
-      "workplace": null,
-      "technologies": [],
-      "experience": null,
-      "application": "unverified",
-      "review_needed": true,
-      "detail_hash": null,
-      "detail_attempts": [
-        "http:insufficient_content",
-        "js:insufficient_content"
-      ],
-      "detail_checked_at": "2026-12-02T13:05:30+09:00",
-      "final_url": "https://careers.woorifis.com/job_posting/73Fu9eGz",
+      "detail_status": "not_attempted",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:04:30+09:00"
+      "last_seen": "2026-12-02T13:15:13+09:00",
+      "last_detail_attempt_at": "2026-12-02T13:05:30+09:00",
+      "last_observed_at": "2026-12-02T13:15:13+09:00",
+      "last_record_update_at": "2026-12-02T13:15:13+09:00"
     },
     {
       "id": "woorifis:https://careers.woorifis.com/job_posting/uqDNelUp",
@@ -1102,6 +704,26 @@
       "list_url": "https://careers.woorifis.com/jobpositions",
       "discovery": "list",
       "list_date_hint": null,
+      "detail_status": "not_attempted",
+      "first_seen": "2026-12-02T13:04:30+09:00",
+      "last_seen": "2026-12-02T13:15:13+09:00",
+      "last_detail_attempt_at": "2026-12-02T13:05:34+09:00",
+      "last_observed_at": "2026-12-02T13:15:13+09:00",
+      "last_record_update_at": "2026-12-02T13:15:13+09:00"
+    },
+    {
+      "id": "woorifis:https://careers.woorifis.com/job_posting/iGBMTHrR",
+      "source": "woorifis",
+      "group": "금융",
+      "source_name": "우리에프아이에스",
+      "title": "인사 담당자 경력 채용 경영지원부 경영관리/지원 인사 경력 6년 이상 정규직 우리금융상암센터",
+      "url": "https://careers.woorifis.com/job_posting/iGBMTHrR",
+      "list_context_hash": "e0143ed4a11862f643b7",
+      "related": true,
+      "listed": true,
+      "list_url": "https://careers.woorifis.com/jobpositions",
+      "discovery": "list",
+      "list_date_hint": null,
       "detail_status": "identity_unproven",
       "employment": "unknown",
       "deadline": null,
@@ -1118,27 +740,13 @@
         "http:insufficient_content",
         "js:insufficient_content"
       ],
-      "detail_checked_at": "2026-12-02T13:05:34+09:00",
-      "final_url": "https://careers.woorifis.com/job_posting/uqDNelUp",
+      "detail_checked_at": "2026-12-02T13:16:36+09:00",
+      "final_url": "https://careers.woorifis.com/job_posting/iGBMTHrR",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:04:30+09:00"
-    },
-    {
-      "id": "woorifis:https://careers.woorifis.com/job_posting/iGBMTHrR",
-      "source": "woorifis",
-      "group": "금융",
-      "source_name": "우리에프아이에스",
-      "title": "인사 담당자 경력 채용 경영지원부 경영관리/지원 인사 경력 6년 이상 정규직 우리금융상암센터",
-      "url": "https://careers.woorifis.com/job_posting/iGBMTHrR",
-      "list_context_hash": "e0143ed4a11862f643b7",
-      "related": true,
-      "listed": true,
-      "list_url": "https://careers.woorifis.com/jobpositions",
-      "discovery": "list",
-      "list_date_hint": null,
-      "detail_status": "not_attempted",
-      "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:04:30+09:00"
+      "last_seen": "2026-12-02T13:15:13+09:00",
+      "last_detail_attempt_at": "2026-12-02T13:16:36+09:00",
+      "last_observed_at": "2026-12-02T13:15:13+09:00",
+      "last_record_update_at": "2026-12-02T13:15:13+09:00"
     },
     {
       "id": "woorifis:https://careers.woorifis.com/job_posting/TTYD7rpV",
@@ -1153,9 +761,29 @@
       "list_url": "https://careers.woorifis.com/jobpositions",
       "discovery": "list",
       "list_date_hint": null,
-      "detail_status": "not_attempted",
+      "detail_status": "detail_scope_unproven",
+      "employment": "unknown",
+      "deadline": null,
+      "deadline_time": null,
+      "posted_date": null,
+      "start_date": null,
+      "workplace": null,
+      "technologies": [],
+      "experience": null,
+      "application": "unverified",
+      "review_needed": true,
+      "detail_hash": null,
+      "detail_attempts": [
+        "http:insufficient_content",
+        "js:insufficient_content"
+      ],
+      "detail_checked_at": "2026-12-02T13:16:14+09:00",
+      "final_url": "https://careers.woorifis.com/job_posting/TTYD7rpV",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:04:30+09:00"
+      "last_seen": "2026-12-02T13:15:13+09:00",
+      "last_detail_attempt_at": "2026-12-02T13:16:14+09:00",
+      "last_observed_at": "2026-12-02T13:15:13+09:00",
+      "last_record_update_at": "2026-12-02T13:15:13+09:00"
     },
     {
       "id": "woorifis:https://careers.woorifis.com/job_posting/MC7Udsm4",
@@ -1170,26 +798,12 @@
       "list_url": "https://careers.woorifis.com/jobpositions",
       "discovery": "list",
       "list_date_hint": null,
-      "detail_status": "detail_scope_unproven",
-      "employment": "unknown",
-      "deadline": null,
-      "deadline_time": null,
-      "posted_date": null,
-      "start_date": null,
-      "workplace": null,
-      "technologies": [],
-      "experience": null,
-      "application": "unverified",
-      "review_needed": true,
-      "detail_hash": null,
-      "detail_attempts": [
-        "http:insufficient_content",
-        "js:insufficient_content"
-      ],
-      "detail_checked_at": "2026-12-02T13:05:38+09:00",
-      "final_url": "https://careers.woorifis.com/job_posting/MC7Udsm4",
+      "detail_status": "not_attempted",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:04:30+09:00"
+      "last_seen": "2026-12-02T13:15:13+09:00",
+      "last_detail_attempt_at": "2026-12-02T13:05:38+09:00",
+      "last_observed_at": "2026-12-02T13:15:13+09:00",
+      "last_record_update_at": "2026-12-02T13:15:13+09:00"
     },
     {
       "id": "woorifis:https://careers.woorifis.com/job_posting/8EJjdCKB",
@@ -1204,9 +818,29 @@
       "list_url": "https://careers.woorifis.com/jobpositions",
       "discovery": "list",
       "list_date_hint": null,
-      "detail_status": "not_attempted",
+      "detail_status": "detail_scope_unproven",
+      "employment": "unknown",
+      "deadline": null,
+      "deadline_time": null,
+      "posted_date": null,
+      "start_date": null,
+      "workplace": null,
+      "technologies": [],
+      "experience": null,
+      "application": "unverified",
+      "review_needed": true,
+      "detail_hash": null,
+      "detail_attempts": [
+        "http:insufficient_content",
+        "js:insufficient_content"
+      ],
+      "detail_checked_at": "2026-12-02T13:16:18+09:00",
+      "final_url": "https://careers.woorifis.com/job_posting/8EJjdCKB",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:04:30+09:00"
+      "last_seen": "2026-12-02T13:15:13+09:00",
+      "last_detail_attempt_at": "2026-12-02T13:16:18+09:00",
+      "last_observed_at": "2026-12-02T13:15:13+09:00",
+      "last_record_update_at": "2026-12-02T13:15:13+09:00"
     },
     {
       "id": "woorifis:https://careers.woorifis.com/job_posting/95TSWFxh",
@@ -1221,9 +855,29 @@
       "list_url": "https://careers.woorifis.com/jobpositions",
       "discovery": "list",
       "list_date_hint": null,
-      "detail_status": "not_attempted",
+      "detail_status": "detail_scope_unproven",
+      "employment": "unknown",
+      "deadline": null,
+      "deadline_time": null,
+      "posted_date": null,
+      "start_date": null,
+      "workplace": null,
+      "technologies": [],
+      "experience": null,
+      "application": "unverified",
+      "review_needed": true,
+      "detail_hash": null,
+      "detail_attempts": [
+        "http:insufficient_content",
+        "js:insufficient_content"
+      ],
+      "detail_checked_at": "2026-12-02T13:16:27+09:00",
+      "final_url": "https://careers.woorifis.com/job_posting/95TSWFxh",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:04:30+09:00"
+      "last_seen": "2026-12-02T13:15:13+09:00",
+      "last_detail_attempt_at": "2026-12-02T13:16:27+09:00",
+      "last_observed_at": "2026-12-02T13:15:13+09:00",
+      "last_record_update_at": "2026-12-02T13:15:13+09:00"
     },
     {
       "id": "woorifis:https://careers.woorifis.com/job_posting/ErdHqpeH",
@@ -1238,9 +892,29 @@
       "list_url": "https://careers.woorifis.com/jobpositions",
       "discovery": "list",
       "list_date_hint": null,
-      "detail_status": "not_attempted",
+      "detail_status": "detail_scope_unproven",
+      "employment": "unknown",
+      "deadline": null,
+      "deadline_time": null,
+      "posted_date": null,
+      "start_date": null,
+      "workplace": null,
+      "technologies": [],
+      "experience": null,
+      "application": "unverified",
+      "review_needed": true,
+      "detail_hash": null,
+      "detail_attempts": [
+        "http:insufficient_content",
+        "js:insufficient_content"
+      ],
+      "detail_checked_at": "2026-12-02T13:16:23+09:00",
+      "final_url": "https://careers.woorifis.com/job_posting/ErdHqpeH",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:04:30+09:00"
+      "last_seen": "2026-12-02T13:15:13+09:00",
+      "last_detail_attempt_at": "2026-12-02T13:16:23+09:00",
+      "last_observed_at": "2026-12-02T13:15:13+09:00",
+      "last_record_update_at": "2026-12-02T13:15:13+09:00"
     },
     {
       "id": "woorifis:https://careers.woorifis.com/job_posting/Vw1Zh7nE",
@@ -1255,26 +929,12 @@
       "list_url": "https://careers.woorifis.com/jobpositions",
       "discovery": "list",
       "list_date_hint": null,
-      "detail_status": "detail_scope_unproven",
-      "employment": "unknown",
-      "deadline": null,
-      "deadline_time": null,
-      "posted_date": null,
-      "start_date": null,
-      "workplace": null,
-      "technologies": [],
-      "experience": null,
-      "application": "unverified",
-      "review_needed": true,
-      "detail_hash": null,
-      "detail_attempts": [
-        "http:insufficient_content",
-        "js:insufficient_content"
-      ],
-      "detail_checked_at": "2026-12-02T13:05:43+09:00",
-      "final_url": "https://careers.woorifis.com/job_posting/Vw1Zh7nE",
+      "detail_status": "not_attempted",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:04:30+09:00"
+      "last_seen": "2026-12-02T13:15:13+09:00",
+      "last_detail_attempt_at": "2026-12-02T13:05:43+09:00",
+      "last_observed_at": "2026-12-02T13:15:13+09:00",
+      "last_record_update_at": "2026-12-02T13:15:13+09:00"
     },
     {
       "id": "woorifis:https://careers.woorifis.com/job_posting/WXI3Fr76",
@@ -1289,26 +949,12 @@
       "list_url": "https://careers.woorifis.com/jobpositions",
       "discovery": "list",
       "list_date_hint": null,
-      "detail_status": "detail_scope_unproven",
-      "employment": "unknown",
-      "deadline": null,
-      "deadline_time": null,
-      "posted_date": null,
-      "start_date": null,
-      "workplace": null,
-      "technologies": [],
-      "experience": null,
-      "application": "unverified",
-      "review_needed": true,
-      "detail_hash": null,
-      "detail_attempts": [
-        "http:insufficient_content",
-        "js:insufficient_content"
-      ],
-      "detail_checked_at": "2026-12-02T13:05:51+09:00",
-      "final_url": "https://careers.woorifis.com/job_posting/WXI3Fr76",
+      "detail_status": "not_attempted",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:04:30+09:00"
+      "last_seen": "2026-12-02T13:15:13+09:00",
+      "last_detail_attempt_at": "2026-12-02T13:05:51+09:00",
+      "last_observed_at": "2026-12-02T13:15:13+09:00",
+      "last_record_update_at": "2026-12-02T13:15:13+09:00"
     },
     {
       "id": "woorifis:https://careers.woorifis.com/job_posting/DsJt5G2F",
@@ -1323,7 +969,27 @@
       "list_url": "https://careers.woorifis.com/jobpositions",
       "discovery": "list",
       "list_date_hint": null,
-      "detail_status": "detail_scope_unproven",
+      "detail_status": "not_attempted",
+      "first_seen": "2026-12-02T13:04:30+09:00",
+      "last_seen": "2026-12-02T13:15:13+09:00",
+      "last_detail_attempt_at": "2026-12-02T13:05:47+09:00",
+      "last_observed_at": "2026-12-02T13:15:13+09:00",
+      "last_record_update_at": "2026-12-02T13:15:13+09:00"
+    },
+    {
+      "id": "woorifis:https://careers.woorifis.com/job_posting/9PoX7kBx",
+      "source": "woorifis",
+      "group": "금융",
+      "source_name": "우리에프아이에스",
+      "title": "시스템 운영 경력 채용 채용 시 마감 인프라적용부 인프라 시스템 운영 경력 5년 이상 정규직 우리금융상암센터",
+      "url": "https://careers.woorifis.com/job_posting/9PoX7kBx",
+      "list_context_hash": "66c85ea530f2a8bc58e8",
+      "related": true,
+      "listed": true,
+      "list_url": "https://careers.woorifis.com/jobpositions",
+      "discovery": "list",
+      "list_date_hint": null,
+      "detail_status": "identity_unproven",
       "employment": "unknown",
       "deadline": null,
       "deadline_time": null,
@@ -1339,27 +1005,13 @@
         "http:insufficient_content",
         "js:insufficient_content"
       ],
-      "detail_checked_at": "2026-12-02T13:05:47+09:00",
-      "final_url": "https://careers.woorifis.com/job_posting/DsJt5G2F",
+      "detail_checked_at": "2026-12-02T13:16:31+09:00",
+      "final_url": "https://careers.woorifis.com/job_posting/9PoX7kBx",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:04:30+09:00"
-    },
-    {
-      "id": "woorifis:https://careers.woorifis.com/job_posting/9PoX7kBx",
-      "source": "woorifis",
-      "group": "금융",
-      "source_name": "우리에프아이에스",
-      "title": "시스템 운영 경력 채용 채용 시 마감 인프라적용부 인프라 시스템 운영 경력 5년 이상 정규직 우리금융상암센터",
-      "url": "https://careers.woorifis.com/job_posting/9PoX7kBx",
-      "list_context_hash": "66c85ea530f2a8bc58e8",
-      "related": true,
-      "listed": true,
-      "list_url": "https://careers.woorifis.com/jobpositions",
-      "discovery": "list",
-      "list_date_hint": null,
-      "detail_status": "not_attempted",
-      "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:04:30+09:00"
+      "last_seen": "2026-12-02T13:15:13+09:00",
+      "last_detail_attempt_at": "2026-12-02T13:16:31+09:00",
+      "last_observed_at": "2026-12-02T13:15:13+09:00",
+      "last_record_update_at": "2026-12-02T13:15:13+09:00"
     },
     {
       "id": "shinhands:https://shinhands.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=271677&systemKindCode=MRS2",
@@ -1390,10 +1042,13 @@
         "http:insufficient_content",
         "js:insufficient_content"
       ],
-      "detail_checked_at": "2026-12-02T13:05:31+09:00",
+      "detail_checked_at": "2026-12-02T13:16:15+09:00",
       "final_url": "https://shinhands.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=271677",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:04:30+09:00"
+      "last_seen": "2026-12-02T13:15:13+09:00",
+      "last_detail_attempt_at": "2026-12-02T13:16:15+09:00",
+      "last_observed_at": "2026-12-02T13:15:13+09:00",
+      "last_record_update_at": "2026-12-02T13:15:13+09:00"
     },
     {
       "id": "hanati:https://hanati.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=269478&systemKindCode=MRS2",
@@ -1424,10 +1079,13 @@
         "http:insufficient_content",
         "js:insufficient_content"
       ],
-      "detail_checked_at": "2026-12-02T13:05:31+09:00",
+      "detail_checked_at": "2026-12-02T13:16:15+09:00",
       "final_url": "https://hanati.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=269478",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:04:30+09:00"
+      "last_seen": "2026-12-02T13:15:13+09:00",
+      "last_detail_attempt_at": "2026-12-02T13:16:15+09:00",
+      "last_observed_at": "2026-12-02T13:15:13+09:00",
+      "last_record_update_at": "2026-12-02T13:15:13+09:00"
     },
     {
       "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/rrskdOF6",
@@ -1458,10 +1116,13 @@
         "http:insufficient_content",
         "js:insufficient_content"
       ],
-      "detail_checked_at": "2026-12-02T13:05:55+09:00",
+      "detail_checked_at": "2026-12-02T13:16:44+09:00",
       "final_url": "https://career.kakaopaysec.com/job_posting/rrskdOF6",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:04:30+09:00"
+      "last_seen": "2026-12-02T13:15:13+09:00",
+      "last_detail_attempt_at": "2026-12-02T13:16:44+09:00",
+      "last_observed_at": "2026-12-02T13:15:13+09:00",
+      "last_record_update_at": "2026-12-02T13:15:13+09:00"
     },
     {
       "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/iytpdOlF",
@@ -1492,10 +1153,13 @@
         "http:insufficient_content",
         "js:insufficient_content"
       ],
-      "detail_checked_at": "2026-12-02T13:05:50+09:00",
+      "detail_checked_at": "2026-12-02T13:16:40+09:00",
       "final_url": "https://career.kakaopaysec.com/job_posting/iytpdOlF",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:04:30+09:00"
+      "last_seen": "2026-12-02T13:15:13+09:00",
+      "last_detail_attempt_at": "2026-12-02T13:16:40+09:00",
+      "last_observed_at": "2026-12-02T13:15:13+09:00",
+      "last_record_update_at": "2026-12-02T13:15:13+09:00"
     },
     {
       "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/iBa82s53",
@@ -1526,10 +1190,13 @@
         "http:insufficient_content",
         "js:insufficient_content"
       ],
-      "detail_checked_at": "2026-12-02T13:05:41+09:00",
+      "detail_checked_at": "2026-12-02T13:16:30+09:00",
       "final_url": "https://career.kakaopaysec.com/job_posting/iBa82s53",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:04:30+09:00"
+      "last_seen": "2026-12-02T13:15:13+09:00",
+      "last_detail_attempt_at": "2026-12-02T13:16:30+09:00",
+      "last_observed_at": "2026-12-02T13:15:13+09:00",
+      "last_record_update_at": "2026-12-02T13:15:13+09:00"
     },
     {
       "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/SVVQeONa",
@@ -1544,26 +1211,12 @@
       "list_url": "https://career.kakaopaysec.com/job_posting",
       "discovery": "list",
       "list_date_hint": null,
-      "detail_status": "detail_scope_unproven",
-      "employment": "unknown",
-      "deadline": null,
-      "deadline_time": null,
-      "posted_date": null,
-      "start_date": null,
-      "workplace": null,
-      "technologies": [],
-      "experience": null,
-      "application": "unverified",
-      "review_needed": true,
-      "detail_hash": null,
-      "detail_attempts": [
-        "http:insufficient_content",
-        "js:insufficient_content"
-      ],
-      "detail_checked_at": "2026-12-02T13:06:00+09:00",
-      "final_url": "https://career.kakaopaysec.com/job_posting/SVVQeONa",
+      "detail_status": "not_attempted",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:04:30+09:00"
+      "last_seen": "2026-12-02T13:15:13+09:00",
+      "last_detail_attempt_at": "2026-12-02T13:06:00+09:00",
+      "last_observed_at": "2026-12-02T13:15:13+09:00",
+      "last_record_update_at": "2026-12-02T13:15:13+09:00"
     },
     {
       "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/p8sLPrHG",
@@ -1594,10 +1247,13 @@
         "http:insufficient_content",
         "js:insufficient_content"
       ],
-      "detail_checked_at": "2026-12-02T13:05:45+09:00",
+      "detail_checked_at": "2026-12-02T13:16:35+09:00",
       "final_url": "https://career.kakaopaysec.com/job_posting/p8sLPrHG",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:04:30+09:00"
+      "last_seen": "2026-12-02T13:15:13+09:00",
+      "last_detail_attempt_at": "2026-12-02T13:16:35+09:00",
+      "last_observed_at": "2026-12-02T13:15:13+09:00",
+      "last_record_update_at": "2026-12-02T13:15:13+09:00"
     },
     {
       "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/oBPJGGMR",
@@ -1628,10 +1284,13 @@
         "http:insufficient_content",
         "js:insufficient_content"
       ],
-      "detail_checked_at": "2026-12-02T13:05:36+09:00",
+      "detail_checked_at": "2026-12-02T13:16:25+09:00",
       "final_url": "https://career.kakaopaysec.com/job_posting/oBPJGGMR",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:04:30+09:00"
+      "last_seen": "2026-12-02T13:15:13+09:00",
+      "last_detail_attempt_at": "2026-12-02T13:16:25+09:00",
+      "last_observed_at": "2026-12-02T13:15:13+09:00",
+      "last_record_update_at": "2026-12-02T13:15:13+09:00"
     },
     {
       "id": "coupang:8436068",
@@ -1646,9 +1305,28 @@
       "list_url": "https://www.coupang.jobs/kr/jobs/?page=34#results",
       "discovery": "list",
       "list_date_hint": null,
-      "detail_status": "not_attempted",
+      "detail_status": "matched_detail_review",
+      "employment": "unknown",
+      "deadline": null,
+      "deadline_time": null,
+      "posted_date": "2026-12-02",
+      "start_date": null,
+      "workplace": "South Korea South Korea",
+      "technologies": [],
+      "experience": null,
+      "application": "unverified",
+      "review_needed": true,
+      "detail_hash": "ccf67510c2b5a54b9bb4",
+      "detail_attempts": [
+        "http:accepted"
+      ],
+      "detail_checked_at": "2026-12-02T13:16:16+09:00",
+      "final_url": "https://www.coupang.jobs/kr/jobs/8436068/staff-it-operations-engineer-%EB%8C%80%EA%B5%AC3-%EB%AC%BC%EB%A5%98%EC%84%BC%ED%84%B0/?gh_jid=8436068",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:04:30+09:00"
+      "last_seen": "2026-12-02T13:15:13+09:00",
+      "last_detail_attempt_at": "2026-12-02T13:16:16+09:00",
+      "last_observed_at": "2026-12-02T13:15:13+09:00",
+      "last_record_update_at": "2026-12-02T13:15:13+09:00"
     },
     {
       "id": "coupang:8416336",
@@ -1680,10 +1358,13 @@
       "detail_attempts": [
         "http:accepted"
       ],
-      "detail_checked_at": "2026-12-02T13:05:32+09:00",
+      "detail_checked_at": "2026-12-02T13:16:19+09:00",
       "final_url": "https://www.coupang.jobs/kr/jobs/8416336/senior-enterprise-data-governance-platform-engineer/?gh_jid=8416336",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:04:30+09:00"
+      "last_seen": "2026-12-02T13:15:13+09:00",
+      "last_detail_attempt_at": "2026-12-02T13:16:19+09:00",
+      "last_observed_at": "2026-12-02T13:15:13+09:00",
+      "last_record_update_at": "2026-12-02T13:15:13+09:00"
     },
     {
       "id": "coupang:8416347",
@@ -1715,10 +1396,13 @@
       "detail_attempts": [
         "http:accepted"
       ],
-      "detail_checked_at": "2026-12-02T13:05:31+09:00",
+      "detail_checked_at": "2026-12-02T13:16:18+09:00",
       "final_url": "https://www.coupang.jobs/kr/jobs/8416347/senior-enterprise-data-governance-operations-engineer/?gh_jid=8416347",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:04:30+09:00"
+      "last_seen": "2026-12-02T13:15:13+09:00",
+      "last_detail_attempt_at": "2026-12-02T13:16:18+09:00",
+      "last_observed_at": "2026-12-02T13:15:13+09:00",
+      "last_record_update_at": "2026-12-02T13:15:13+09:00"
     },
     {
       "id": "coupang:8356962",
@@ -1733,9 +1417,30 @@
       "list_url": "https://www.coupang.jobs/kr/jobs/?page=34#results",
       "discovery": "list",
       "list_date_hint": null,
-      "detail_status": "not_attempted",
+      "detail_status": "matched_detail_review",
+      "employment": "unknown",
+      "deadline": null,
+      "deadline_time": null,
+      "posted_date": "2026-12-02",
+      "start_date": null,
+      "workplace": "Mountain View Mountain View, USA",
+      "technologies": [
+        "Java"
+      ],
+      "experience": null,
+      "application": "unverified",
+      "review_needed": true,
+      "detail_hash": "d32b62f20074b6c2ca58",
+      "detail_attempts": [
+        "http:accepted"
+      ],
+      "detail_checked_at": "2026-12-02T13:16:17+09:00",
+      "final_url": "https://www.coupang.jobs/kr/jobs/8356962/staff-machine-learning-engineer-offsite-ads/?gh_jid=8356962",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:04:30+09:00"
+      "last_seen": "2026-12-02T13:15:13+09:00",
+      "last_detail_attempt_at": "2026-12-02T13:16:17+09:00",
+      "last_observed_at": "2026-12-02T13:15:13+09:00",
+      "last_record_update_at": "2026-12-02T13:15:13+09:00"
     },
     {
       "id": "coupang:8360398",
@@ -1750,25 +1455,22 @@
       "list_url": "https://www.coupang.jobs/kr/jobs/?page=34#results",
       "discovery": "list",
       "list_date_hint": null,
-      "detail_status": "matched_detail_review",
-      "employment": "unknown",
-      "deadline": null,
-      "deadline_time": null,
-      "posted_date": "2026-12-02",
-      "start_date": null,
-      "workplace": "Washington DC Washington DC, USA",
-      "technologies": [],
-      "experience": null,
-      "application": "unverified",
-      "review_needed": true,
-      "detail_hash": "2239318f2cab5098338d",
-      "detail_attempts": [
-        "http:accepted"
-      ],
-      "detail_checked_at": "2026-12-02T13:05:35+09:00",
-      "final_url": "https://www.coupang.jobs/kr/jobs/8360398/staff-it-operation-engineer/?gh_jid=8360398",
+      "detail_status": "not_attempted",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:04:30+09:00"
+      "last_seen": "2026-12-02T13:15:13+09:00",
+      "last_detail_attempt_at": "2026-12-02T13:05:35+09:00",
+      "last_observed_at": "2026-12-02T13:15:13+09:00",
+      "last_record_update_at": "2026-12-02T13:15:13+09:00",
+      "previous_verified": {
+        "detail_checked_at": "2026-12-02T13:05:35+09:00",
+        "employment": "unknown",
+        "deadline": null,
+        "deadline_time": null,
+        "technologies": [],
+        "workplace": "Washington DC Washington DC, USA",
+        "experience": null,
+        "detail_hash": "2239318f2cab5098338d"
+      }
     },
     {
       "id": "coupang:8319602",
@@ -1783,9 +1485,30 @@
       "list_url": "https://www.coupang.jobs/kr/jobs/?page=34#results",
       "discovery": "list",
       "list_date_hint": null,
-      "detail_status": "not_attempted",
+      "detail_status": "matched_detail_review",
+      "employment": "unknown",
+      "deadline": null,
+      "deadline_time": null,
+      "posted_date": "2026-12-02",
+      "start_date": null,
+      "workplace": "Mountain View Mountain View, USA",
+      "technologies": [
+        "AWS"
+      ],
+      "experience": null,
+      "application": "unverified",
+      "review_needed": true,
+      "detail_hash": "2d04dc52b31fd153bdb1",
+      "detail_attempts": [
+        "http:accepted"
+      ],
+      "detail_checked_at": "2026-12-02T13:16:18+09:00",
+      "final_url": "https://www.coupang.jobs/kr/jobs/8319602/staff-security-engineer-ai-grc/?gh_jid=8319602",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:04:30+09:00"
+      "last_seen": "2026-12-02T13:15:13+09:00",
+      "last_detail_attempt_at": "2026-12-02T13:16:18+09:00",
+      "last_observed_at": "2026-12-02T13:15:13+09:00",
+      "last_record_update_at": "2026-12-02T13:15:13+09:00"
     },
     {
       "id": "coupang:8275829",
@@ -1800,30 +1523,27 @@
       "list_url": "https://www.coupang.jobs/kr/jobs/?page=34#results",
       "discovery": "list",
       "list_date_hint": null,
-      "detail_status": "matched_detail_review",
-      "employment": "unknown",
-      "deadline": null,
-      "deadline_time": null,
-      "posted_date": "2026-12-02",
-      "start_date": null,
-      "workplace": "Seattle Seattle, USA",
-      "technologies": [
-        "Java",
-        "Spring",
-        "Kafka",
-        "AWS"
-      ],
-      "experience": null,
-      "application": "unverified",
-      "review_needed": true,
-      "detail_hash": "bd8a12d6f4b4a4b952f8",
-      "detail_attempts": [
-        "http:accepted"
-      ],
-      "detail_checked_at": "2026-12-02T13:05:34+09:00",
-      "final_url": "https://www.coupang.jobs/kr/jobs/8275829/sr-staff-backend-engineer/?gh_jid=8275829",
+      "detail_status": "not_attempted",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:04:30+09:00"
+      "last_seen": "2026-12-02T13:15:13+09:00",
+      "last_detail_attempt_at": "2026-12-02T13:05:34+09:00",
+      "last_observed_at": "2026-12-02T13:15:13+09:00",
+      "last_record_update_at": "2026-12-02T13:15:13+09:00",
+      "previous_verified": {
+        "detail_checked_at": "2026-12-02T13:05:34+09:00",
+        "employment": "unknown",
+        "deadline": null,
+        "deadline_time": null,
+        "technologies": [
+          "Java",
+          "Spring",
+          "Kafka",
+          "AWS"
+        ],
+        "workplace": "Seattle Seattle, USA",
+        "experience": null,
+        "detail_hash": "bd8a12d6f4b4a4b952f8"
+      }
     },
     {
       "id": "coupang:8124210",
@@ -1838,27 +1558,24 @@
       "list_url": "https://www.coupang.jobs/kr/jobs/?page=34#results",
       "discovery": "list",
       "list_date_hint": null,
-      "detail_status": "matched_detail_review",
-      "employment": "unknown",
-      "deadline": null,
-      "deadline_time": null,
-      "posted_date": "2026-12-02",
-      "start_date": null,
-      "workplace": "Seoul Seoul, South Korea",
-      "technologies": [
-        "Java"
-      ],
-      "experience": null,
-      "application": "unverified",
-      "review_needed": true,
-      "detail_hash": "26249b04ad57da2eb3fe",
-      "detail_attempts": [
-        "http:accepted"
-      ],
-      "detail_checked_at": "2026-12-02T13:05:34+09:00",
-      "final_url": "https://www.coupang.jobs/kr/jobs/8124210/senior-staff-security-engineer/?gh_jid=8124210",
+      "detail_status": "not_attempted",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:04:30+09:00"
+      "last_seen": "2026-12-02T13:15:13+09:00",
+      "last_detail_attempt_at": "2026-12-02T13:05:34+09:00",
+      "last_observed_at": "2026-12-02T13:15:13+09:00",
+      "last_record_update_at": "2026-12-02T13:15:13+09:00",
+      "previous_verified": {
+        "detail_checked_at": "2026-12-02T13:05:34+09:00",
+        "employment": "unknown",
+        "deadline": null,
+        "deadline_time": null,
+        "technologies": [
+          "Java"
+        ],
+        "workplace": "Seoul Seoul, South Korea",
+        "experience": null,
+        "detail_hash": "26249b04ad57da2eb3fe"
+      }
     },
     {
       "id": "coupang:8090443",
@@ -1888,10 +1605,13 @@
       "detail_attempts": [
         "http:accepted"
       ],
-      "detail_checked_at": "2026-12-02T13:05:33+09:00",
+      "detail_checked_at": "2026-12-02T13:16:20+09:00",
       "final_url": "https://www.coupang.jobs/kr/jobs/8090443/senior-staff-ll-machine-learning-engineer-relevance/?gh_jid=8090443",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:04:30+09:00"
+      "last_seen": "2026-12-02T13:15:13+09:00",
+      "last_detail_attempt_at": "2026-12-02T13:16:20+09:00",
+      "last_observed_at": "2026-12-02T13:15:13+09:00",
+      "last_record_update_at": "2026-12-02T13:15:13+09:00"
     },
     {
       "id": "cj:https://recruit.cj.net/recruit/ko/recruit/recruit/detail.fo?zz_jo_num=8634",
@@ -1922,10 +1642,13 @@
         "http:insufficient_content",
         "js:insufficient_content"
       ],
-      "detail_checked_at": "2026-12-02T13:05:42+09:00",
+      "detail_checked_at": "2026-12-02T13:16:29+09:00",
       "final_url": "https://recruit.cj.net/recruit/ko/recruit/recruit/detail.fo?zz_jo_num=8634",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:04:30+09:00"
+      "last_seen": "2026-12-02T13:15:13+09:00",
+      "last_detail_attempt_at": "2026-12-02T13:16:29+09:00",
+      "last_observed_at": "2026-12-02T13:15:13+09:00",
+      "last_record_update_at": "2026-12-02T13:15:13+09:00"
     },
     {
       "id": "samsung:no:23547",
@@ -1956,10 +1679,13 @@
         "http:insufficient_content",
         "js:accepted"
       ],
-      "detail_checked_at": "2026-12-02T13:05:30+09:00",
+      "detail_checked_at": "2026-12-02T13:16:15+09:00",
       "final_url": "https://www.samsungcareers.com/hr/?no=23547",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": null
+      "last_seen": null,
+      "last_detail_attempt_at": "2026-12-02T13:16:15+09:00",
+      "last_observed_at": "2026-12-02T13:15:13+09:00",
+      "last_record_update_at": "2026-12-02T13:15:13+09:00"
     },
     {
       "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/rRc98jGW",
@@ -1971,9 +1697,29 @@
       "related": true,
       "listed": false,
       "discovery": "seed",
-      "detail_status": "not_attempted",
+      "detail_status": "detail_scope_unproven",
+      "employment": "unknown",
+      "deadline": null,
+      "deadline_time": null,
+      "posted_date": null,
+      "start_date": null,
+      "workplace": null,
+      "technologies": [],
+      "experience": null,
+      "application": "unverified",
+      "review_needed": true,
+      "detail_hash": null,
+      "detail_attempts": [
+        "http:insufficient_content",
+        "js:insufficient_content"
+      ],
+      "detail_checked_at": "2026-12-02T13:16:20+09:00",
+      "final_url": "https://career.kakaopaysec.com/job_posting/rRc98jGW",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": null
+      "last_seen": null,
+      "last_detail_attempt_at": "2026-12-02T13:16:20+09:00",
+      "last_observed_at": "2026-12-02T13:15:13+09:00",
+      "last_record_update_at": "2026-12-02T13:15:13+09:00"
     },
     {
       "id": "toss:4076131003",
@@ -2001,10 +1747,13 @@
         "http:insufficient_content",
         "js:insufficient_content"
       ],
-      "detail_checked_at": "2026-12-02T13:05:42+09:00",
+      "detail_checked_at": "2026-12-02T13:16:28+09:00",
       "final_url": "https://toss.im/career/job-detail?job_id=4076131003",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": null
+      "last_seen": null,
+      "last_detail_attempt_at": "2026-12-02T13:16:28+09:00",
+      "last_observed_at": "2026-12-02T13:15:13+09:00",
+      "last_record_update_at": "2026-12-02T13:15:13+09:00"
     },
     {
       "id": "toss:4521687003",
@@ -2032,12 +1781,23 @@
         "http:insufficient_content",
         "js:insufficient_content"
       ],
-      "detail_checked_at": "2026-12-02T13:05:37+09:00",
+      "detail_checked_at": "2026-12-02T13:16:22+09:00",
       "final_url": "https://toss.im/career/job-detail?job_id=4521687003",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": null
+      "last_seen": null,
+      "last_detail_attempt_at": "2026-12-02T13:16:22+09:00",
+      "last_observed_at": "2026-12-02T13:15:13+09:00",
+      "last_record_update_at": "2026-12-02T13:15:13+09:00"
     }
   ],
-  "baseline": true,
-  "verification_policy": "All candidates require human/AI official detail and current application review; no automated confirmed-active assertions."
+  "baseline": false,
+  "verification_policy": "All candidates require human/AI official detail and current application review; no automated confirmed-active assertions.",
+  "supplemental_web_count": 0,
+  "web_review_only": [],
+  "stored_job_count": 67,
+  "stored_related_count": 34,
+  "history_recheck_count": 0,
+  "detail_attempt_count": 24,
+  "detail_matched_count": 7,
+  "watchlist": []
 }

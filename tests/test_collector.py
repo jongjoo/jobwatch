@@ -75,3 +75,32 @@ def test_previous_evidence_retained_through_multiple_failures():
     j=job()|{'detail_status':'matched_detail_review','detail_hash':'abc','employment':'permanent_text'}
     s,e=merge_state({},[j],'t1');s,e=merge_state(s,[job()|{'detail_status':'unverified'}],'t2');s,e=merge_state(s,[job()|{'detail_status':'unverified'}],'t3')
     assert s['jobs'][j['id']]['previous_verified']['employment']=='permanent_text'
+
+def test_recheck_missing_existing_candidate():
+    from collector import carry_watchlist
+    from datetime import date
+    oldjob=job()|{'source':'kakaopaysec','source_name':'카카오페이증권','group':'금융','deadline':'2026-12-07','first_seen':'t1'}
+    out=carry_watchlist({'jobs':{oldjob['id']:oldjob}}, {}, S, date(2026,12,2))
+    assert out[oldjob['id']]['listed'] is False and out[oldjob['id']]['discovery']=='history_recheck'
+    assert 'deadline' not in out[oldjob['id']]
+
+def test_old_expired_job_not_rechecked_but_retained():
+    from collector import carry_watchlist
+    from datetime import date
+    oldjob=job()|{'source':'kakaopaysec','deadline':'2026-11-20','first_seen':'t1'}
+    old={'jobs':{oldjob['id']:oldjob}}
+    assert carry_watchlist(old,{},S,date(2026,12,2))=={}
+    state,events=merge_state(old,[],'t2')
+    assert oldjob['id'] in state['jobs'] and not events
+
+def test_fair_old_and_new_recheck_order():
+    from collector import prioritize_jobs
+    a=job()|{'id':'a'};b=job()|{'id':'b'};c=job()|{'id':'c'};d=job()|{'id':'d'}
+    old={'jobs':{'b':{'last_detail_attempt_at':'2026-12-02'},'c':{'last_detail_attempt_at':'2026-12-01'}}}
+    assert [x['id'] for x in prioritize_jobs([a,b,c,d],old)]==['a','c','d','b']
+
+def test_not_attempted_does_not_erase_rotation_timestamp():
+    j=job()|{'detail_status':'matched_detail_review','detail_checked_at':'t1','detail_hash':'abc'}
+    s,e=merge_state({},[j],'t1')
+    s,e=merge_state(s,[job()|{'detail_status':'not_attempted'}],'t2')
+    assert s['jobs'][j['id']]['last_detail_attempt_at']=='t1'

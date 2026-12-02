@@ -292,3 +292,29 @@ def test_finance_company_direct_list_paths():
     assert len(extract_links(h,s['urls'][0],s))==1
     s=S['bnksec']
     assert len(extract_links('<a href="/ko/o/243813">IT 개발 경력</a>',s['urls'][0],s))==1
+
+
+def test_samsung_duplicate_observations_and_index_correlation():
+    from collector import listing_observation,reconcile_list_observations
+    s=S['samsung'];title='삼성생명 경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)'
+    period=' 2026. 11. 25 ~ 2026. 12. 07'
+    a=listing_observation(title+' 경력',title+period,s['urls'][0],s)
+    b=listing_observation(title+' 경력'+period,title+period,s['urls'][2],s)
+    e={'company':'삼성생명','title':'경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)','deadline':'2026-12-07','url':'https://www.samsungcareers.com/hr/?no=23547'}
+    items,ledger=reconcile_list_observations([a,b],[e],{},'t1')
+    assert len(items)==1 and len(items[0]['list_urls'])==2
+    assert items[0]['index_correlated_url']==e['url'] and items[0]['detail_url'] is None and items[0]['application']=='unverified'
+    items2,ledger2=reconcile_list_observations([b],[e],ledger,'t2')
+    assert items2[0]['first_seen']=='t1' and items2[0]['last_seen']=='t2'
+    assert len(reconcile_list_observations([],[],ledger2,'t3')[1])==1
+
+def test_samsung_correlation_rejects_wrong_company_or_deadline():
+    from collector import listing_observation,reconcile_list_observations
+    s=S['samsung'];title='삼성생명 경력사원 채용(플랫폼)'
+    o=listing_observation(title,title+' 2026.11.25 ~ 2026.12.07',s['urls'][0],s)
+    e={'company':'삼성화재','title':'경력사원 채용(플랫폼)','deadline':'2026-12-07','url':'https://www.samsungcareers.com/hr/?no=23547'}
+    items,_=reconcile_list_observations([o],[e],{},'t1')
+    assert 'index_correlated_url' not in items[0]
+    e['company']='삼성생명';e['deadline']='2026-12-08'
+    items,_=reconcile_list_observations([o],[e],{},'t1')
+    assert 'index_correlated_url' not in items[0]

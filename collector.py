@@ -162,6 +162,48 @@ def public_card_candidate(text,context,source):
         return bool(re.search(r'경력|채용',context) and (DATE_RANGE.search(context) or re.search(r'모집\s*기간|채용\s*기간|D\s*-\s*\d+',context)))
     return False
 
+def samsung_title_key(title):
+    title=clean(title)
+    # Presentation metadata can include spaced dates and trailing career badges.
+    title=re.split(r'\s*20\d{2}[./년 -]\s*\d{1,2}[./월 -]\s*\d{1,2}',title,maxsplit=1)[0]
+    title=re.sub(r'\s+(?:경력|신입|인턴)\s*$','',title)
+    return re.sub(r'[^a-z0-9가-힣]','',title.lower())
+
+def reconcile_list_observations(items,supplemental,previous,stamp):
+    """Match only exact company+title+deadline from independent public evidence."""
+    stored=dict(previous or {}); current={}
+    for item in items:
+        o=dict(item)
+        if o.get('source')=='samsung':
+            k=samsung_title_key(o['title'])
+            o['observation_id']='samsung:list:'+digest(k+'|'+o['start_date']+'|'+o['deadline'])
+            o['title']=re.sub(r'\s+경력\s*$','',re.split(r'\s*20\d{2}[./년 -]\s*\d{1,2}[./월 -]\s*\d{1,2}',o['title'],maxsplit=1)[0])
+        key=o['observation_id']; existing=current.get(key)
+        if existing:
+            existing['list_urls']=sorted(set(existing['list_urls']+[o['list_url']]))
+            if o['status']=='visible_dialog_title_matched_review':existing['status']=o['status']
+            continue
+        o['list_urls']=[o['list_url']]
+        o['first_seen']=stored.get(key,{}).get('first_seen',stamp)
+        o['last_seen']=stamp
+        if o.get('source')=='samsung':
+            candidates={}
+            for e in supplemental:
+                u=e.get('url','')
+                if not isinstance(u,str) or urlsplit(u).hostname!='www.samsungcareers.com' or not public_url(u) or not re.fullmatch(r'\d+',dict(parse_qsl(urlsplit(u).query)).get('no','')):continue
+                if e.get('deadline')!=o['deadline'] or not e.get('company'):continue
+                title=clean(e.get('title',''))
+                combined=title if samsung_title_key(title).startswith(samsung_title_key(e['company'])) else e['company']+' '+title
+                if samsung_title_key(combined)==samsung_title_key(o['title']):
+                    candidates[job_key('samsung',u)]=u
+            if len(candidates)==1:
+                o['index_correlated_url']=next(iter(candidates.values()))
+                o['index_correlation']='company_title_deadline_exact'
+            # detail_url and application stay unverified regardless of correlation.
+        current[key]=o
+    stored.update(current)
+    return list(current.values()),stored
+
 def listing_observation(title,context,base,source,modal_text=None):
     """Keep list-only evidence separate from actual detail URLs and confirmed jobs."""
     if not public_card_candidate(title,context,source):return None
@@ -174,7 +216,7 @@ def listing_observation(title,context,base,source,modal_text=None):
     # An exact observed title in a visible, newly opened dialog plus job sections.
     # Do not treat a common page shell or apply/closed button as confirmation.
     norm=lambda s:re.sub(r'[^a-z0-9가-힣]','',s.lower())
-    title_norm=norm(title)
+    title_norm=samsung_title_key(title) if source['id']=='samsung' else norm(title)
     matched=bool(len(title_norm)>=10 and title_norm in norm(modal) and re.search(r'모집직무|주요\s*업무|지원\s*자격|자격\s*요건',modal))
     return {'observation_id':source['id']+':list:'+digest(title_norm+'|'+start+'|'+deadline),
             'source':source['id'],'title':title[:240],'list_url':base,'start_date':start,'deadline':deadline,
@@ -415,7 +457,7 @@ def detail_metadata(result,job,source):
     scope=next((h.find_parent('article') or h.find_parent('main') for h in soup.select('h1,h2,h3,h4') if matches(h.get_text(' ',strip=True)) and (h.find_parent('article') or h.find_parent('main'))),None)
     body=clean(scope.get_text(' ',strip=True)) if scope else ''
     if schema: body=clean(BeautifulSoup(str(schema.get('description','')),'html.parser').get_text(' ',strip=True)) or body
-    if not body:
+    if not body or len(body)<80:
         # Some hiring vendors lack semantic main/article. Accept a bounded heading
         # ancestor only if it contains job-specific responsibility and qualification sections.
         for h in soup.select('h1,h2,h3,h4'):
@@ -423,7 +465,7 @@ def detail_metadata(result,job,source):
             for parent in list(h.parents)[:6]:
                 if parent.name in ('body','html','[document]'):break
                 candidate=clean(parent.get_text(' ',strip=True))
-                if 80<=len(candidate)<=28000 and re.search(r'업무\s*(?:내용|소개)|주요\s*업무|직무\s*소개|합류하면\s*함께\s*할\s*업무|responsibilit',candidate,re.I) and re.search(r'지원\s*자격|자격\s*요건|필수\s*조건|이런\s*분과\s*함께하고\s*싶어요|qualifications?|requirements?',candidate,re.I):
+                if 80<=len(candidate)<=28000 and re.search(r'업무\s*(?:내용|소개)|주요\s*업무|직무\s*소개|합류하면\s*함께\s*할\s*업무|담당\s*업무|수행\s*업무|responsibilit',candidate,re.I) and re.search(r'지원\s*자격|자격\s*요건|필수\s*조건|이런\s*분과\s*함께하고\s*싶어요|필요\s*역량|필수\s*역량|자격\s*사항|qualifications?|requirements?',candidate,re.I):
                     body=candidate;break
             if body:break
     if len(body)<80: return out|{'detail_status':'detail_scope_unproven'}
@@ -612,13 +654,19 @@ def run(args):
     current=list(by_id.values()); checked_ids={j['id'] for j in checked}
     for j in current:
         if j['id'] not in checked_ids:j['detail_status']='not_attempted'
-    state,changes=merge_state(old,current,stamp);atomic_json(statefile,state)
+    state,changes=merge_state(old,current,stamp)
+    observations=[o for a in audits for attempt in a.get('attempts',[]) for o in attempt.get('list_observations',[])]
+    reconciled,ledger=reconcile_list_observations(observations,supplemental,old.get('list_observation_ledger',{}),stamp)
+    state['list_observation_ledger']=ledger
+    atomic_json(statefile,state)
     report={'generated_at':iso(),'started_at':stamp,'mode':args.mode,'source_count':len(sources),'list_sources_with_items':sum(a.get('identified',0)>0 for a in audits),'list_coverage_proven':False,'overall_recall':None,'unconfigured':cfg.get('unconfigured',[]),'audits':audits,'changes':changes,'candidates':[state['jobs'][j['id']] for j in current if j['related']],'baseline':not bool(old.get('jobs')),'verification_policy':'All candidates require human/AI official detail and current application review; no automated confirmed-active assertions.'}
     # Full cumulative state is separate from this run; stale records are never proof of active hiring.
     report['run_id']=os.environ.get('GITHUB_RUN_ID')
     report['code_sha']=os.environ.get('GITHUB_SHA')
     report['supplemental_web_count']=len(supplemental)
-    report['list_only_observations']=list({o['observation_id']:o for a in audits for attempt in a.get('attempts',[]) for o in attempt.get('list_observations',[])}.values())
+    report['list_only_observations']=reconciled
+    report['list_observation_ledger_count']=len(ledger)
+    report['list_index_correlated_count']=sum(bool(o.get('index_correlated_url')) for o in reconciled)
     report['list_only_source_count']=len({o['source'] for o in report['list_only_observations']})
     report['verification_deprioritized_count']=sum(j['related'] and candidate_priority(j)==3 for j in current)
     report['web_review_only']=unmatched
@@ -628,16 +676,21 @@ def run(args):
     report['existing_detail_recheck_count']=sum(j['id'] in old.get('jobs',{}) for j in checked)
     report['new_detail_check_count']=sum(j['id'] not in old.get('jobs',{}) for j in checked)
     report['detail_attempt_count']=len(checked)
+    report['priority_detail_eligible']=sum(candidate_priority(j)==0 for jobs in by_source.values() for j in jobs)
+    report['priority_detail_attempt_count']=sum(candidate_priority(j)==0 for j in checked)
+    report['priority_detail_matched_count']=sum(candidate_priority(j)==0 and j.get('detail_status')=='matched_detail_review' for j in checked)
+    report['detail_failure_counts']={k:sum(j.get('detail_status')==k for j in checked) for k in sorted({j.get('detail_status','unknown') for j in checked})}
     report['detail_matched_count']=sum(j.get('detail_status')=='matched_detail_review' for j in checked)
     report['excluded_outside_korea']=[{'id':j['id'],'title':j['title'],'url':j['url'],'workplace':j.get('workplace') or (j.get('previous_verified') or {}).get('workplace')} for j in report['candidates'] if previous_geography(j)=='outside_korea']
-    report['candidates']=[j for j in report['candidates'] if previous_geography(j)!='outside_korea']
+    report['candidates']=[j|{'verification_priority':candidate_priority(j)} for j in report['candidates'] if previous_geography(j)!='outside_korea']
+    report['candidates'].sort(key=lambda j:(j['verification_priority'],j.get('detail_status')!='matched_detail_review',j.get('source',''),j.get('title','')))
     report['collection_status']='partial' if report['list_sources_with_items'] else 'no_lists_collected'
     report['source_link_coverage']=round(report['list_sources_with_items']/len(sources),4) if sources else None
     report['detail_match_rate']=round(report['detail_matched_count']/report['detail_attempt_count'],4) if report['detail_attempt_count'] else None
     report['watchlist']=[{'id':j['id'],'title':j['title'],'url':j['url'],'source':j['source'],'first_seen':j.get('first_seen'),'last_seen':j.get('last_seen'),'last_detail_attempt_at':j.get('last_detail_attempt_at') or j.get('detail_checked_at'),'status':'not_observed_this_run'} for j in state['jobs'].values() if j.get('related') and j['id'] not in by_id]
     atomic_json(outdir/'latest.json',report)
     # Small, structured reporting index; full records and evidence remain in latest/state.
-    fields=('id','source','source_name','group','title','url','listed','discovery','first_seen','last_seen','detail_status','employment','deadline','deadline_time','posted_date','workplace','geography','experience','technologies','application','last_detail_attempt_at','detail_checked_at','previous_verified')
+    fields=('id','source','source_name','group','title','url','verification_priority','listed','discovery','first_seen','last_seen','detail_status','employment','deadline','deadline_time','posted_date','workplace','geography','experience','technologies','application','last_detail_attempt_at','detail_checked_at','previous_verified')
     index={k:report[k] for k in ('generated_at','started_at','mode','run_id','code_sha','collection_status','source_count','list_sources_with_items','source_link_coverage','detail_attempt_count','detail_matched_count','detail_match_rate','overall_recall','stored_job_count','stored_related_count','supplemental_web_count','history_recheck_count','unconfigured','baseline','changes','watchlist','web_review_only','excluded_outside_korea')}
     index['audits']=[{k:a.get(k) for k in ('source','name','group','identified','related','status','unique_pages','repeated_pages','minimum_pages_with_items_met')}|{'errors':list(dict.fromkeys(([a['error']] if a.get('error') else [])+[x.get('error') for x in a.get('attempts',[]) if x.get('error')]))} for a in audits]
     index['candidates']=[{k:j[k] for k in fields if k in j and j[k] is not None} for j in report['candidates']]
@@ -645,6 +698,8 @@ def run(args):
     # so repeated executions between reports do not erase earlier discoveries.
     index['list_only_observations']=report['list_only_observations']
     index['list_only_source_count']=report['list_only_source_count']
+    for key in ('list_observation_ledger_count','list_index_correlated_count','priority_detail_eligible','priority_detail_attempt_count','priority_detail_matched_count','detail_failure_counts'):
+        index[key]=report[key]
     index['verification_deprioritized_count']=report['verification_deprioritized_count']
     index['existing_detail_recheck_count']=report['existing_detail_recheck_count']
     index['new_detail_check_count']=report['new_detail_check_count']

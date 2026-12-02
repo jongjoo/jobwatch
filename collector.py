@@ -279,6 +279,28 @@ def run(args):
     by_id={j['id']:j for j in alljobs};sm={s['id']:s for s in sources}
     for seed in cfg.get('seed_details',[]):
         s=sm[seed['source']];key=job_key(s['id'],seed['url']);by_id.setdefault(key,{'id':key,'source':s['id'],'group':s['group'],'source_name':s['name'],'title':seed['title'],'url':seed['url'],'related':True,'listed':False,'discovery':'seed'})
+    # Supplemental official links found by the reporting/search pass. Do not trust
+    # metadata as live proof; only fetch URLs covered by an existing public source.
+    supplemental=[]
+    supplement_file=outdir/'web_discoveries.json'
+    if supplement_file.exists():
+        try:
+            supplement=json.loads(supplement_file.read_text())
+            supplemental=[x for x in supplement.get('jobs',{}).values() if isinstance(x,dict) and isinstance(x.get('url'),str) and isinstance(x.get('title'),str)]
+        except (ValueError,TypeError,AttributeError) as e:
+            print('Supplemental index unreadable:',type(e).__name__)
+    unmatched=[]
+    for entry in supplemental:
+        u=entry['url']
+        s=next((s for s in sources if allowed(u,s) and re.search(s['detail_pattern'],u,re.I)),None)
+        if not s:
+            unmatched.append({'title':entry['title'],'url':u,'company':entry.get('company'),'last_checked_at':entry.get('last_checked_at'),'status':'web_review_only'})
+            continue
+        deadline=entry.get('deadline')
+        if isinstance(deadline,str) and re.fullmatch(r'20\d{2}-\d{2}-\d{2}',deadline) and deadline<(now().date()-timedelta(days=7)).isoformat():
+            continue
+        key=job_key(s['id'],u)
+        by_id.setdefault(key,{'id':key,'source':s['id'],'group':s['group'],'source_name':s['name'],'title':entry['title'],'url':u,'related':True,'listed':False,'discovery':'web_discovery'})
     carry_watchlist(old,by_id,sm,now().date())
     alljobs=list(by_id.values());by_source={s['id']:[] for s in sources}
     for j in alljobs:
@@ -297,6 +319,8 @@ def run(args):
     state,changes=merge_state(old,current,stamp);atomic_json(statefile,state)
     report={'generated_at':iso(),'started_at':stamp,'mode':args.mode,'source_count':len(sources),'list_sources_with_items':sum(a.get('identified',0)>0 for a in audits),'list_coverage_proven':False,'overall_recall':None,'unconfigured':cfg.get('unconfigured',[]),'audits':audits,'changes':changes,'candidates':[state['jobs'][j['id']] for j in current if j['related']],'baseline':not bool(old.get('jobs')),'verification_policy':'All candidates require human/AI official detail and current application review; no automated confirmed-active assertions.'}
     # Full cumulative state is separate from this run; stale records are never proof of active hiring.
+    report['supplemental_web_count']=len(supplemental)
+    report['web_review_only']=unmatched
     report['stored_job_count']=len(state['jobs'])
     report['stored_related_count']=sum(bool(j.get('related')) for j in state['jobs'].values())
     report['history_recheck_count']=sum(j.get('discovery')=='history_recheck' and j.get('detail_checked_at') is not None for j in current)

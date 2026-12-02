@@ -92,6 +92,8 @@ def card_title(a,source):
     # A title nested inside a link is stronger evidence than the entire card.
     h=a.select_one('h1,h2,h3,h4,h5,[data-job-title]')
     title=clean(h.get_text(' ',strip=True)) if h else clean(a.get_text(' ',strip=True) or a.get('aria-label','') or a.get('title',''))
+    if source['id']=='lg':
+        title=re.sub(r'\s+(?:D\s*-\s*\d+|상시)\s+(?:경력|신입|신입/경력)\s*$','',title,flags=re.I)
     if source['id']=='kakao':
         title=re.split(r'\s*영입마감일\s*|\s*회사정보\s*|\s*직원유형\s*',title,maxsplit=1)[0]
     if source['id'] in ('shinhanbank','shinhands','hanati'):
@@ -160,6 +162,25 @@ def public_card_candidate(text,context,source):
         return bool(re.search(r'경력|채용',context) and (DATE_RANGE.search(context) or re.search(r'모집\s*기간|채용\s*기간|D\s*-\s*\d+',context)))
     return False
 
+def listing_observation(title,context,base,source,modal_text=None):
+    """Keep list-only evidence separate from actual detail URLs and confirmed jobs."""
+    if not public_card_candidate(title,context,source):return None
+    title=card_discovery_title(title,source)
+    period=DATE_RANGE.search(clean(context))
+    if not title or not period or not allowed(base,source):return None
+    start=date_iso(period[1]);deadline=date_iso(period[2])
+    if not start or not deadline or deadline<start:return None
+    modal=clean(modal_text)
+    # An exact observed title in a visible, newly opened dialog plus job sections.
+    # Do not treat a common page shell or apply/closed button as confirmation.
+    norm=lambda s:re.sub(r'[^a-z0-9가-힣]','',s.lower())
+    title_norm=norm(title)
+    matched=bool(len(title_norm)>=10 and title_norm in norm(modal) and re.search(r'모집직무|주요\s*업무|지원\s*자격|자격\s*요건',modal))
+    return {'observation_id':source['id']+':list:'+digest(title_norm+'|'+start+'|'+deadline),
+            'source':source['id'],'title':title[:240],'list_url':base,'start_date':start,'deadline':deadline,
+            'status':'visible_dialog_title_matched_review' if matched else 'list_only',
+            'detail_url':None,'application':'unverified','observed_at':iso()}
+
 def card_discovery_title(text,source):
     text=clean(text)
     if source['id']=='naver':return clean(re.split(r'\s*모집\s*(?:부서|분야|경력|기간)',text,maxsplit=1)[0])
@@ -199,7 +220,14 @@ class Fetcher:
         try:
             cards=page.locator(selector).evaluate_all("""els=>els.filter(e=>e.getClientRects().length>0&&!e.closest('form')&&!e.querySelector('button,input,[role="button"]')).map(e=>({text:(e.innerText||'').trim(),context:(e.closest('li,article,tr')||e.parentElement||e).innerText||''})).filter(x=>x.text.length>=8&&x.text.length<=800)""")
         except Exception:return [],0,0
-        texts=list(dict.fromkeys(clean(x['text']) for x in cards if public_card_candidate(x['text'],x['context'],source)))
+        eligible_cards={clean(x['text']):clean(x['context']) for x in cards if public_card_candidate(x['text'],x['context'],source)}
+        texts=list(eligible_cards)
+        self.last_card_observations=[]
+        observations={}
+        if source['id']=='samsung':
+            for title,context in eligible_cards.items():
+                item=listing_observation(title,context,base,source)
+                if item:observations[item['observation_id']]=item
         out={};attempted=0;end=time.monotonic()+40
         for text in texts[:8]:
             if time.monotonic()>end:break
@@ -214,11 +242,22 @@ class Fetcher:
                 if href and not href.startswith(('#','javascript:')) and not allowed(urljoin(page.url,href),source):continue
                 if re.search(r'login|sign.?in|register|apply|지원하기|입사지원',href,re.I):continue
                 before=page.url;before_pages=list(page.context.pages)
+                dialog_selector='[role="dialog"]:visible, [aria-modal="true"]:visible'
+                old_dialogs=set()
+                if source['id']=='samsung':
+                    old_dialogs={clean(x) for x in page.locator(dialog_selector).all_inner_texts()}
                 attempted+=1
                 locator.first.click(timeout=2500,no_wait_after=True)
                 try:page.wait_for_url(lambda u: bool(allowed(str(u),source) and re.search(source['detail_pattern'],str(u),re.I)),timeout=3000)
                 except Exception:pass
                 destinations=[page.url]
+                if source['id']=='samsung' and page.url==before:
+                    try:
+                        dialogs=[clean(x) for x in page.locator(dialog_selector).all_inner_texts() if clean(x) not in old_dialogs]
+                        if len(dialogs)==1:
+                            observation=listing_observation(text,eligible_cards[text],base,source,dialogs[0])
+                            if observation:observations[observation['observation_id']]=observation
+                    except Exception:pass
                 for popup in [p for p in page.context.pages if p not in before_pages]:
                     try:
                         popup.wait_for_load_state('domcontentloaded',timeout=3500)
@@ -230,7 +269,12 @@ class Fetcher:
                     if dest==before:continue
                     job=observed_navigation_job(title,dest,base,source)
                     if job:out[job['id']]=job
+                # A same-document modal can obstruct the next card. Reload the public list
+                # rather than trying to close or interact with unknown controls.
+                if source['id']=='samsung' and page.url==before:
+                    page.goto(base,wait_until='domcontentloaded',timeout=9000)
             except Exception:continue
+        self.last_card_observations=list(observations.values())
         return list(out.values()),attempted,len(texts)
 
     def render(self,url,accept=None,source=None):
@@ -272,7 +316,9 @@ class Fetcher:
                 if error or (accept and accept(result)):return result
                 if time.monotonic()>=end:
                     if source and source['id'] in ('samsung','naver') and not re.search(source['detail_pattern'],url,re.I) and allowed(page.url,source):
+                        self.last_card_observations=[]
                         extra,attempted,eligible=self.click_public_cards(page,source,result['url'])
+                        result['list_observations']=self.last_card_observations
                         result['json_links']+=extra
                         result['card_navigation_eligible']=eligible
                         result['card_navigation_attempted']=attempted
@@ -321,7 +367,7 @@ def collect_source(source,browser=True):
                 # Keep independent configured entry points, discard repeated pagination chain.
                 queue=[v for v in queue if v in source['urls']]
             queue += [v for v in nxt if v not in visited and v not in queue]
-            audit.append({'url':url,'final_url':result['url'] if allowed(result['url'],source) else None,'attempts':attempts,'items':len(found),'new_unique':added,'repeated_page':repeated,'public_json_links':result.get('public_json_links',0),'public_json_responses':result.get('public_json_responses',0),'card_navigation_eligible':result.get('card_navigation_eligible',0),'card_navigation_attempted':result.get('card_navigation_attempted',0),'card_navigation_found':result.get('card_navigation_found',0),'diagnostics':diagnostic_counts(result['html'],result['url'],source) if not result['error'] and allowed(result['url'],source) else {},'list_fingerprint':fp,'error':result['error'] or ('repeated_page_no_progress' if repeated else 'no_identifiable_job_links' if not found else None)})
+            audit.append({'url':url,'final_url':result['url'] if allowed(result['url'],source) else None,'attempts':attempts,'items':len(found),'new_unique':added,'repeated_page':repeated,'public_json_links':result.get('public_json_links',0),'public_json_responses':result.get('public_json_responses',0),'card_navigation_eligible':result.get('card_navigation_eligible',0),'card_navigation_attempted':result.get('card_navigation_attempted',0),'card_navigation_found':result.get('card_navigation_found',0),'list_observations':result.get('list_observations',[]),'diagnostics':diagnostic_counts(result['html'],result['url'],source) if not result['error'] and allowed(result['url'],source) else {},'list_fingerprint':fp,'error':result['error'] or ('repeated_page_no_progress' if repeated else 'no_identifiable_job_links' if not found else None)})
             time.sleep(.5)
         # No count/absence guarantee: link-based page traversal can miss JS-only pagination or titles.
         return list(records.values()), {'source':source['id'],'name':source['name'],'group':source['group'],'pages_attempted':pages,'identified':len(records),'related':sum(j['related'] for j in records.values()),'status':'partial_list' if records else 'not_collected','pagination_exhaustive':False,'queue_remaining':len(queue),'attempts':audit,'minimum_pages_target':source.get('min_pages'),'minimum_pages_with_items_met':len({a['list_fingerprint'] for a in audit if a['items']>0})>=source.get('min_pages',1),'unique_pages':len(fingerprints),'repeated_pages':sum(a['repeated_page'] for a in audit)}
@@ -354,6 +400,7 @@ def detail_metadata(result,job,source):
     # Normalize title matching; if the candidate came from a list, require it in a real heading or JobPosting title.
     norm=lambda s: re.sub(r'[^0-9a-z가-힣]','',s.lower())
     title=job['title']
+    if source['id']=='lg':title=re.sub(r'\s+(?:D\s*-\s*\d+|상시)\s+(?:경력|신입|신입/경력)\s*$','',title,flags=re.I)
     if source['id']=='kakao':title=re.split(r'\s*영입마감일\s*|\s*회사정보\s*|\s*직원유형\s*',title,maxsplit=1)[0]
     if source['id'] in ('shinhanbank','shinhands','hanati'):
         title=re.sub(r'^(?:진행|마감|접수중)\s+20\d{2}[./-]\d{1,2}[./-]\d{1,2}\s*~\s*20\d{2}[./-]\d{1,2}[./-]\d{1,2}\s*','',title)
@@ -463,15 +510,27 @@ def carry_watchlist(old, by_id, sources, today):
         by_id[key]=j|{'listed':False,'discovery':'history_recheck'}
     return by_id
 
+def candidate_priority(job):
+    """Rank verification budget, not a decision to hire or exclude a person."""
+    title=clean(job.get('title',''))
+    if re.search(r'인턴십|채용연계형\s*인턴|인재\s*pool|인재풀|\bintern(?:ship)?\b|계약직|\(계약\)|파트타이머|고객상담|customer hero',title,re.I):
+        return 3
+    if re.search(r'백\s*엔드|back[- ]?end|server developer|server engineer|서버\s*(?:개발|엔지니어)|아키텍처|software architect|플랫폼\s*개발|시스템\s*개발|전산\s*개발|디지털플랫폼|IT\s*개발|교통\s*경로',title,re.I):return 0
+    if re.search(r'\b(?:SRE|DevOps|DBA)\b|클라우드|인프라|플랫폼|software|engineer|개발|시스템|전산|IT|경력사원\s*채용',title,re.I):return 1
+    return 2
+
 def prioritize_jobs(jobs, old):
     """Alternate new and historical jobs; rotate old jobs by last attempted time."""
     known=old.get('jobs',{})
-    fresh=sorted((j for j in jobs if j['id'] not in known),key=lambda j:(not j['listed'],j['title']))
-    existing=sorted((j for j in jobs if j['id'] in known),key=lambda j:(known[j['id']].get('last_detail_attempt_at') or known[j['id']].get('detail_checked_at') or '',not j['listed'],j['title']))
+    fresh=sorted((j for j in jobs if j['id'] not in known),key=lambda j:(candidate_priority(j),not j['listed'],j['title']))
+    existing=sorted((j for j in jobs if j['id'] in known),key=lambda j:(candidate_priority(j),known[j['id']].get('last_detail_attempt_at') or known[j['id']].get('detail_checked_at') or '',not j['listed'],j['title']))
     result=[]
-    for i in range(max(len(fresh),len(existing))):
-        if i<len(fresh):result.append(fresh[i])
-        if i<len(existing):result.append(existing[i])
+    for tier in range(4):
+        a=[j for j in fresh if candidate_priority(j)==tier]
+        b=[j for j in existing if candidate_priority(j)==tier]
+        for i in range(max(len(a),len(b))):
+            if i<len(a):result.append(a[i])
+            if i<len(b):result.append(b[i])
     return result
 
 def merge_state(old,current,stamp):
@@ -541,7 +600,7 @@ def run(args):
     carry_watchlist(old,by_id,sm,now().date())
     alljobs=list(by_id.values());by_source={s['id']:[] for s in sources}
     for j in alljobs:
-        if j['related']:by_source[j['source']].append(j)
+        if j['related'] and candidate_priority(j)<3 and previous_geography(old.get('jobs',{}).get(j['id'],{}))!='outside_korea':by_source[j['source']].append(j)
     for sid,jobs in by_source.items():by_source[sid]=prioritize_jobs(jobs,old)
     def check(s):
         try:return verify_jobs(s,by_source[s['id']],not args.no_browser,args.detail_cap)
@@ -559,6 +618,9 @@ def run(args):
     report['run_id']=os.environ.get('GITHUB_RUN_ID')
     report['code_sha']=os.environ.get('GITHUB_SHA')
     report['supplemental_web_count']=len(supplemental)
+    report['list_only_observations']=list({o['observation_id']:o for a in audits for attempt in a.get('attempts',[]) for o in attempt.get('list_observations',[])}.values())
+    report['list_only_source_count']=len({o['source'] for o in report['list_only_observations']})
+    report['verification_deprioritized_count']=sum(j['related'] and candidate_priority(j)==3 for j in current)
     report['web_review_only']=unmatched
     report['stored_job_count']=len(state['jobs'])
     report['stored_related_count']=sum(bool(j.get('related')) for j in state['jobs'].values())
@@ -581,6 +643,9 @@ def run(args):
     index['candidates']=[{k:j[k] for k in fields if k in j and j[k] is not None} for j in report['candidates']]
     # Keep scheduled windows separate from manual runs. Persist recent event history
     # so repeated executions between reports do not erase earlier discoveries.
+    index['list_only_observations']=report['list_only_observations']
+    index['list_only_source_count']=report['list_only_source_count']
+    index['verification_deprioritized_count']=report['verification_deprioritized_count']
     index['existing_detail_recheck_count']=report['existing_detail_recheck_count']
     index['new_detail_check_count']=report['new_detail_check_count']
     events_path=outdir/'recent_events.json'
@@ -613,6 +678,7 @@ def run(args):
     index={c['id']:c for c in report['candidates']}
     for e in changes:
         if e['id'] in index:lines.append(f"- {e['event']} | [{e['title']}]({e['url']})")
+    lines+=['','## 개별 주소 미확보 공식 목록 관찰']+[f"- {o['title']} | {o['start_date']}~{o['deadline']} | {o['status']} | 목록: {o['list_url']}" for o in report['list_only_observations']]
     lines+=['','## 전체 관련 후보 (현재 실행에서 관찰)']
     for j in report['candidates']:lines.append(f"- [{j['title']}]({j['url']}) | {j['source_name']} | {j.get('detail_status')} | {j.get('employment','unknown')} | 마감 {j.get('deadline') or '미확인'}")
     lines+=['','## 정보원 실패/확인 상태']+[f"- {a['name']}: {a['status']} / {a.get('identified',0)}건" for a in audits]+['','## 별도 공식 소스 미구성']+['- '+x for x in report['unconfigured']]

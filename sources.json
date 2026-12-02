@@ -33,6 +33,7 @@
       "group": "금융",
       "name": "금융투자협회",
       "urls": [
+        "https://kofia.or.kr/brd/m_96/list.do",
         "https://www.kofia.or.kr/brd/m_96/list.do",
         "https://m.kofia.or.kr/brd/m_33/list.do"
       ],
@@ -231,6 +232,28 @@
       ],
       "detail_pattern": "/(?:portal/)?apply/recruit/detail\\?[^#]*rtSeq=\\d+",
       "max_pages": 6
+    },
+    {
+      "id": "shinhansec",
+      "group": "금융",
+      "name": "신한투자증권",
+      "urls": [
+        "https://recruit.shinhansec.com/recruit/list.do",
+        "https://recruit.shinhaninvest.com/recruit/list.do"
+      ],
+      "detail_pattern": "/recruit/view\\.do\\?[^#]*\\bannoId=\\d+(?:[&#]|$)",
+      "max_pages": 6
+    },
+    {
+      "id": "bnksec",
+      "group": "금융",
+      "name": "BNK투자증권",
+      "urls": [
+        "https://careers.bnkfn.co.kr/",
+        "https://careers.bnkfn.co.kr/ko/openposition"
+      ],
+      "detail_pattern": "/ko/o/\\d+(?:[/?#]|$)",
+      "max_pages": 5
     }
   ],
   "seed_details": [
@@ -272,7 +295,7 @@
   ],
   "unconfigured": [
     "KB금융그룹 통합 목록과 별개인 KB 계열사 독립 채용 경로",
-    "신한카드·신한라이프·신한투자증권",
+    "신한카드·신한라이프",
     "우리은행·우리카드·우리투자증권",
     "하나은행·하나카드·하나증권·하나손해보험",
     "현대카드·현대커머셜·현대차증권·현대해상",

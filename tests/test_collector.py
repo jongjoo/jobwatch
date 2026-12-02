@@ -260,3 +260,35 @@ def test_public_card_browser_navigation():
             assert not any('/apply' in u for u in paths)
         finally:
             browser.close()
+
+
+def test_samsung_list_evidence_not_fake_detail_link():
+    from collector import listing_observation
+    s=S['samsung']; title='삼성생명 플랫폼 개발 경력사원 채용'
+    context=title+' 경력 2026.11.25 ~ 2026.12.07'
+    o=listing_observation(title,context,s['urls'][0],title+' 모집직무 디지털플랫폼 개발')
+    assert o['detail_url'] is None and o['application']=='unverified'
+    assert o['status']=='visible_dialog_title_matched_review'
+    assert o['deadline']=='2026-12-07'
+    assert listing_observation(title,context,s['urls'][0],'다른회사 채용 모집직무')['status']=='list_only'
+    assert listing_observation(title,title,s['urls'][0]) is None
+
+def test_priority_preserves_broad_recruitment_but_defers_interns():
+    from collector import candidate_priority,prioritize_jobs
+    a=job()|{'id':'a','title':'[2027 채용연계형 인턴십] 백엔드 개발'}
+    b=job()|{'id':'b','title':'삼성생명 경력사원 채용(플랫폼, 자산운용)'}
+    d=job()|{'id':'d','title':'백엔드 개발자'}
+    assert candidate_priority(a)==3 and candidate_priority(b)<3
+    assert [j['id'] for j in prioritize_jobs([a,b,d],{})]==['d','b','a']
+
+def test_lg_list_title_strips_presentation_metadata():
+    s=S['lg']
+    h='<a href="/apply/detail?id=1002063">[LG CNS] 클라우드 데이터센터 구축/운영 분야 모집(경력) 상시 경력</a>'
+    assert extract_links(h,s['urls'][0],s)[0]['title']=='[LG CNS] 클라우드 데이터센터 구축/운영 분야 모집(경력)'
+
+def test_finance_company_direct_list_paths():
+    s=S['shinhansec']
+    h='<a href="/recruit/view.do?annoId=4175950">시스템 개발 경력직</a>'
+    assert len(extract_links(h,s['urls'][0],s))==1
+    s=S['bnksec']
+    assert len(extract_links('<a href="/ko/o/243813">IT 개발 경력</a>',s['urls'][0],s))==1

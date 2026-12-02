@@ -212,19 +212,49 @@ def verify_jobs(source,jobs,browser,cap):
         return out
     finally: f.close()
 
+def carry_watchlist(old, by_id, sources, today):
+    """Recheck older related jobs even when missing from an incomplete listing."""
+    cutoff=(today-timedelta(days=7)).isoformat()
+    for key,prev in old.get('jobs',{}).items():
+        if key in by_id or not prev.get('related') or prev.get('source') not in sources:
+            continue
+        source=sources[prev['source']]
+        if not allowed(prev.get('url',''),source):
+            continue
+        deadline=prev.get('deadline') or (prev.get('previous_verified') or {}).get('deadline')
+        if deadline and deadline<cutoff:
+            continue
+        j={k:prev[k] for k in ('id','source','group','source_name','title','url','related') if k in prev}
+        by_id[key]=j|{'listed':False,'discovery':'history_recheck'}
+    return by_id
+
+def prioritize_jobs(jobs, old):
+    """Alternate new and historical jobs; rotate old jobs by last attempted time."""
+    known=old.get('jobs',{})
+    fresh=sorted((j for j in jobs if j['id'] not in known),key=lambda j:(not j['listed'],j['title']))
+    existing=sorted((j for j in jobs if j['id'] in known),key=lambda j:(known[j['id']].get('last_detail_attempt_at') or known[j['id']].get('detail_checked_at') or '',not j['listed'],j['title']))
+    result=[]
+    for i in range(max(len(fresh),len(existing))):
+        if i<len(fresh):result.append(fresh[i])
+        if i<len(existing):result.append(existing[i])
+    return result
+
 def merge_state(old,current,stamp):
     records=dict(old.get('jobs',{})); changes=[]
     for j in current:
         key=j['id']; prev=records.get(key); n=dict(j)
         n['first_seen']=prev['first_seen'] if prev else stamp
         n['last_seen']=stamp if j.get('listed') else (prev or {}).get('last_seen')
+        n['last_detail_attempt_at']=j.get('detail_checked_at') or (prev or {}).get('last_detail_attempt_at') or (prev or {}).get('detail_checked_at')
+        n['last_observed_at']=stamp if j.get('listed') or j.get('detail_checked_at') else (prev or {}).get('last_observed_at') or (prev or {}).get('last_seen')
+        n['last_record_update_at']=stamp
         if prev and j.get('detail_status')!='matched_detail_review' and prev.get('detail_status')=='matched_detail_review':
             # Retain historical evidence separately, never mistake it for current proof.
             n['previous_verified']={k:prev.get(k) for k in ('detail_checked_at','employment','deadline','deadline_time','technologies','workplace','experience','detail_hash')}
         elif prev and prev.get('previous_verified') and j.get('detail_status')!='matched_detail_review':
             n['previous_verified']=prev['previous_verified']
         if prev is None: event='first_discovered' if j.get('listed') else 'seed_first_checked'
-        elif j.get('detail_hash') and prev.get('detail_hash') and j['detail_hash']!=prev['detail_hash']: event='detail_changed_review'
+        elif j.get('detail_hash') and (prev.get('detail_hash') or (prev.get('previous_verified') or {}).get('detail_hash')) and j['detail_hash']!=(prev.get('detail_hash') or (prev.get('previous_verified') or {}).get('detail_hash')): event='detail_changed_review'
         elif j.get('detail_status')=='matched_detail_review' and prev.get('detail_status')!='matched_detail_review': event='detail_recovered'
         elif j.get('listed') and not prev.get('last_seen'): event='first_list_discovery'
         else: event=None
@@ -249,10 +279,11 @@ def run(args):
     by_id={j['id']:j for j in alljobs};sm={s['id']:s for s in sources}
     for seed in cfg.get('seed_details',[]):
         s=sm[seed['source']];key=job_key(s['id'],seed['url']);by_id.setdefault(key,{'id':key,'source':s['id'],'group':s['group'],'source_name':s['name'],'title':seed['title'],'url':seed['url'],'related':True,'listed':False,'discovery':'seed'})
+    carry_watchlist(old,by_id,sm,now().date())
     alljobs=list(by_id.values());by_source={s['id']:[] for s in sources}
     for j in alljobs:
         if j['related']:by_source[j['source']].append(j)
-    for j in by_source.values():j.sort(key=lambda x:(x['id'] in old.get('jobs',{}),not x['listed'],x['title']))
+    for sid,jobs in by_source.items():by_source[sid]=prioritize_jobs(jobs,old)
     def check(s):
         try:return verify_jobs(s,by_source[s['id']],not args.no_browser,args.detail_cap)
         except Exception:return []
@@ -265,8 +296,18 @@ def run(args):
         if j['id'] not in checked_ids:j['detail_status']='not_attempted'
     state,changes=merge_state(old,current,stamp);atomic_json(statefile,state)
     report={'generated_at':iso(),'started_at':stamp,'mode':args.mode,'source_count':len(sources),'list_sources_with_items':sum(a.get('identified',0)>0 for a in audits),'list_coverage_proven':False,'overall_recall':None,'unconfigured':cfg.get('unconfigured',[]),'audits':audits,'changes':changes,'candidates':[state['jobs'][j['id']] for j in current if j['related']],'baseline':not bool(old.get('jobs')),'verification_policy':'All candidates require human/AI official detail and current application review; no automated confirmed-active assertions.'}
+    # Full cumulative state is separate from this run; stale records are never proof of active hiring.
+    report['stored_job_count']=len(state['jobs'])
+    report['stored_related_count']=sum(bool(j.get('related')) for j in state['jobs'].values())
+    report['history_recheck_count']=sum(j.get('discovery')=='history_recheck' and j.get('detail_checked_at') is not None for j in current)
+    report['detail_attempt_count']=len(checked)
+    report['detail_matched_count']=sum(j.get('detail_status')=='matched_detail_review' for j in checked)
+    report['watchlist']=[{'id':j['id'],'title':j['title'],'url':j['url'],'source':j['source'],'first_seen':j.get('first_seen'),'last_seen':j.get('last_seen'),'last_detail_attempt_at':j.get('last_detail_attempt_at') or j.get('detail_checked_at'),'status':'not_observed_this_run'} for j in state['jobs'].values() if j.get('related') and j['id'] not in by_id]
     atomic_json(outdir/'latest.json',report)
-    lines=[f"# 채용 수집 스냅샷 — {report['generated_at']}",f"- 소스: {report['list_sources_with_items']}/{len(sources)}에서 개별 링크 발견 (목록 전수 확인율 아님)",f"- 기준선 첫 실행: {report['baseline']}",'- 전체 공고 발견율: 측정 불가 / 모든 후보는 공식 재검증 필요','', '## 신규 발견 및 변경 후보']
+    # Per-run immutable audit history; keep only public metadata and explicit uncertainty.
+    history_path=outdir/'history'/now().strftime('%Y-%m-%d')/(now().strftime('%H%M%S%f')+'_'+args.mode+'.json')
+    atomic_json(history_path,report)
+    lines=[f"# 채용 수집 스냅샷 — {report['generated_at']}",f"- 소스: {report['list_sources_with_items']}/{len(sources)}에서 개별 링크 발견 (목록 전수 확인율 아님)",f"- 기준선 첫 실행: {report['baseline']}",f"- 누적 {report['stored_job_count']}건 / 기술 관련 {report['stored_related_count']}건 / 기존 목록 미노출 재확인 {report['history_recheck_count']}건",'- 전체 공고 발견율: 측정 불가 / 모든 후보는 공식 재검증 필요','', '## 신규 발견 및 변경 후보']
     index={c['id']:c for c in report['candidates']}
     for e in changes:
         if e['id'] in index:lines.append(f"- {e['event']} | [{e['title']}]({e['url']})")

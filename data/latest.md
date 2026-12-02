@@ -1,53 +1,62 @@
-# 채용 수집 스냅샷 — 2026-12-02T14:04:00+09:00
-- 소스: 12/21에서 개별 링크 발견 (목록 전수 확인율 아님)
+# 채용 수집 스냅샷 — 2026-12-02T14:23:43+09:00
+- 소스: 14/23에서 개별 링크 발견 (목록 전수 확인율 아님)
 - 기준선 첫 실행: False
-- 누적 417건 / 기술 관련 184건 / 기존 목록 미노출 재확인 0건
+- 누적 426건 / 기술 관련 193건 / 기존 목록 미노출 재확인 0건
 - 전체 공고 발견율: 측정 불가 / 모든 후보는 공식 재검증 필요
 
 ## 신규 발견 및 변경 후보
-- detail_recovered | [PCMS/원장 정정 운영 경력 채용](https://careers.woorifis.com/job_posting/MC7Udsm4)
-- detail_recovered | [RPA 개발/운영 경력(계약직) 채용](https://careers.woorifis.com/job_posting/Vw1Zh7nE)
-- detail_recovered | [x86서버 운영/관리 경력 채용](https://careers.woorifis.com/job_posting/WXI3Fr76)
-- detail_recovered | [VDI 운영/관리 경력 채용](https://careers.woorifis.com/job_posting/DsJt5G2F)
-- detail_recovered | [프로덕트 백엔드 개발자(시니어)](https://career.kakaopaysec.com/job_posting/iytpdOlF)
-- detail_recovered | [Card Operations Specialist 체크카드 ・ 운영 ・ 정산 ・ 사후관리 뱅크](https://toss.im/career/job-detail?job_id=7478795003)
-- detail_recovered | [Commerce Seller Compliance Manager Operation ・ 셀러정책 ・ 품질관리 ・ 데이터분석 토스](https://toss.im/career/job-detail?job_id=8206880003)
-- detail_recovered | [Commission Manager 수수료 ・ 정산 ・ 환수 ・ 검증 인슈어런스](https://toss.im/career/job-detail?job_id=5340733003)
-- detail_recovered | [Credit Rating Modeler 신용모형 ・ 기업금융 ・ 리스크 뱅크](https://toss.im/career/job-detail?job_id=7690345003)
-- first_discovered | [[2027 상반기 채용연계형 인턴십] 네이버웹툰 백엔드 서버 개발 (Backend Software Development)](https://recruit.navercorp.com/rcrt/view.do?annoId=30005648&sw=&subJobCdArr=1010004&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=)
-- first_discovered | [[네이버웹툰] Jr. IT Ops Engineer (경력)](https://recruit.navercorp.com/rcrt/view.do?annoId=30005710&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=)
-- first_discovered | [[2027 상반기 채용연계형 인턴십] 네이버웹툰 AI Researcher](https://recruit.navercorp.com/rcrt/view.do?annoId=30005757&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=)
-- first_discovered | [[2027 상반기 채용연계형 인턴십] 네이버웹툰 Search Intelligence Engineer](https://recruit.navercorp.com/rcrt/view.do?annoId=30005756&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=)
-- first_discovered | [[네이버웹툰] AI Engineer (웹툰/웹소설 자동 번역) (경력)](https://recruit.navercorp.com/rcrt/view.do?annoId=30005755&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=)
-- first_discovered | [[네이버웹툰] IT Ops Engineer (경력)](https://recruit.navercorp.com/rcrt/view.do?annoId=30005751&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=)
-- first_discovered | [[NAVER Cloud] LINE WORKS AI Infrastructure Operations Engineer (경력)](https://recruit.navercorp.com/rcrt/view.do?annoId=30005773&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=)
-- first_discovered | [[NAVER] N배송 주문/배송 플랫폼 기획 (리더급)](https://recruit.navercorp.com/rcrt/view.do?annoId=30005745&sw=&subJobCdArr=&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=)
-- first_discovered | [[NAVER] AI 콘텐츠 제작 및 기획 (계약)](https://recruit.navercorp.com/rcrt/view.do?annoId=30005770&sw=&subJobCdArr=&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=)
-- first_discovered | [[NAVER Cloud] 클라우드 비즈니스 영업/파트너 지원 (계약)](https://recruit.navercorp.com/rcrt/view.do?annoId=30005713&sw=&subJobCdArr=&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=)
-- detail_recovered | [Staff IT Operations Engineer (대구3 물류센터)](https://www.coupang.jobs/kr/jobs/8436068/staff-it-operations-engineer-대구3-물류센터/?gh_jid=8436068)
-- web_first_checked | [[공동체] 카카오모빌리티 백엔드 개발자(내비 서비스)](https://careers.kakao.com/jobs/S-4752)
-- web_first_checked | [[비즈테크아이] 데이터엔지니어링 PL 모집 (경력)](https://careers.lg.com/apply/detail?id=1002372)
+- detail_recovered | [인사 담당자 경력 채용](https://careers.woorifis.com/job_posting/iGBMTHrR)
+- detail_recovered | [네트워크 운영/관리 경력 채용](https://careers.woorifis.com/job_posting/TTYD7rpV)
+- detail_recovered | [솔루션 개발 PL 경력 채용](https://careers.woorifis.com/job_posting/8EJjdCKB)
+- detail_recovered | [시스템 개발 및 운영(책임급) 경력 채용](https://careers.woorifis.com/job_posting/95TSWFxh)
+- detail_recovered | [시스템 운영 경력 채용](https://careers.woorifis.com/job_posting/9PoX7kBx)
+- detail_recovered | [클라우드 보안 담당자(시니어)](https://career.kakaopaysec.com/job_posting/p8sLPrHG)
+- detail_recovered | [ML Backend Engineer ML ・ Backend ・ Python ・ 모델서빙 뱅크](https://toss.im/career/job-detail?job_id=6600650003)
+- detail_recovered | [Network Software Engineer golang ・ 백엔드 ・ 제로트러스트 ・ 네트워크 토스](https://toss.im/career/job-detail?job_id=6620395003)
+- detail_recovered | [Server Developer (Ads) Kotlin ・ Java ・ Spring ・ Backend 토스](https://toss.im/career/job-detail?job_id=6095529003)
+- detail_recovered | [Server Developer (Commerce) Kotlin ・ Java ・ Spring ・ Backend 토스](https://toss.im/career/job-detail?job_id=6085421003)
+- detail_recovered | [Senior Staff, Security Engineer](https://www.coupang.jobs/kr/jobs/8124210/senior-staff-security-engineer/?gh_jid=8124210)
+- first_discovered | [[한화투자증권] CX성장팀_퍼포먼스 마케팅 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20236)
+- first_discovered | [[한화투자증권] CX성장팀_마케팅 전략/기획 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20235)
+- first_discovered | [[한화투자증권] 브랜드성장팀_브랜드 통합 마케팅 전략/기획 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20233)
+- first_discovered | [[한화투자증권] 브랜드성장팀_브랜드 전략/기획 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20232)
+- first_discovered | [[한화투자증권] 상품운용팀 재산신탁 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20254)
+- first_discovered | [[한화생명] 데이터전략팀 'Data Scientist' 경력채용 (대리~과장)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20213)
+- first_discovered | [IT솔루션부 경력직 채용 관리 IT/디지털 IT운영 경력 2년 이상 BNK투자증권 2026. 12. 06, 14:59까지 D -4](https://careers.bnkfn.co.kr/ko/o/245906)
+- detail_changed_review | [경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)](https://www.samsungcareers.com/hr/?no=23547)
+- web_first_checked | [[우리투자증권] IT본부 정보시스템부 경력직 채용](https://m.kofia.or.kr/brd/m_33/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43181&srchFr=&srchTo=&srchTp=&srchWord=)
+- web_first_checked | [[우리투자증권] IT본부 인프라운영부 경력직 채용](https://www.kofia.or.kr/brd/m_96/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43191&srchFr=&srchTo=&srchTp=&srchWord=)
+
+## 개별 주소 미확보 공식 목록 관찰
+- 삼성문화재단 경력사원 채용(소장품관리 및 전시행정) 경력 | 2026-12-01~2026-12-07 | list_only | 목록: https://www.samsungcareers.com/hr/
+- 삼성생명 경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO) 경력 | 2026-11-25~2026-12-07 | list_only | 목록: https://www.samsungcareers.com/hr/
+- 삼성중공업 경력사원 채용(보건관리, 외국인 안전관리) 경력 | 2026-11-24~2026-12-07 | list_only | 목록: https://www.samsungcareers.com/hr/
+- 삼성문화재단 경력사원 채용(개인정보보호, AI·IT보안) 경력 | 2026-11-24~2026-12-07 | list_only | 목록: https://www.samsungcareers.com/hr/
+- 삼성물산 패션부문 경력사원 채용(브랜드마케팅, 퍼포먼스마케팅, 패션디자이너, Buying MD, 홀서비스) 경력 | 2026-11-23~2026-12-03 | list_only | 목록: https://www.samsungcareers.com/hr/
+- 삼성디스플레이 경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전) 경력 | 2026-11-16~2026-12-07 | list_only | 목록: https://www.samsungcareers.com/hr/
+- 삼성생명 경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO) 경력 2026. 11. 25 ~ 2026. 12. 07 | 2026-11-25~2026-12-07 | list_only | 목록: https://www.samsungcareers.com/subsid/detail/E11
+- 삼성디스플레이 경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전) 경력 2026. 11. 16 ~ 2026. 12. 07 | 2026-11-16~2026-12-07 | list_only | 목록: https://www.samsungcareers.com/subsid/detail/C90?taskCode=G11007
 
 ## 전체 관련 후보 (현재 실행에서 관찰)
-- [[LG CNS] 클라우드 데이터센터 구축/운영 분야 모집(경력) 상시 경력](https://careers.lg.com/apply/detail?id=1002063) | LG Careers | identity_unproven | unknown | 마감 미확인
-- [[정보보안센터] 개인정보정책팀 Manager 경력채용 D-18 경력](https://careers.lg.com/apply/detail?id=1001511) | LG Careers | not_attempted | unknown | 마감 미확인
-- [[CHO] 사내노무사 경력채용 D-4 경력](https://careers.lg.com/apply/detail?id=1002216) | LG Careers | identity_unproven | unknown | 마감 미확인
-- [[정보보안센터] 퍼블릭 클라우드 보안 경력채용 D-4 경력](https://careers.lg.com/apply/detail?id=1001513) | LG Careers | identity_unproven | unknown | 마감 미확인
-- [[CTO] Speech AI 경력 채용 D-4 경력](https://careers.lg.com/apply/detail?id=1002062) | LG Careers | identity_unproven | unknown | 마감 미확인
-- [[CTO] ixi O mVoIP 내재화 개발 PM 경력 채용 D-4 경력](https://careers.lg.com/apply/detail?id=1002035) | LG Careers | identity_unproven | unknown | 마감 미확인
-- [[VS본부] 차량용 차세대 통신(Smart Antenna·5G/6G) 분야 경력 채용 D-8 경력](https://careers.lg.com/apply/detail?id=1002441) | LG Careers | not_attempted | unknown | 마감 미확인
-- [(인재풀) 개발 부문](https://careers.woorifis.com/job_posting/73Fu9eGz) | 우리에프아이에스 | detail_scope_unproven | unknown | 마감 미확인
-- [(인재풀) 인프라 부문](https://careers.woorifis.com/job_posting/uqDNelUp) | 우리에프아이에스 | detail_scope_unproven | unknown | 마감 미확인
-- [인사 담당자 경력 채용](https://careers.woorifis.com/job_posting/iGBMTHrR) | 우리에프아이에스 | not_attempted | unknown | 마감 미확인
-- [네트워크 운영/관리 경력 채용](https://careers.woorifis.com/job_posting/TTYD7rpV) | 우리에프아이에스 | not_attempted | unknown | 마감 미확인
+- [[LG CNS] 클라우드 데이터센터 구축/운영 분야 모집(경력)](https://careers.lg.com/apply/detail?id=1002063) | LG Careers | identity_unproven | unknown | 마감 미확인
+- [[정보보안센터] 개인정보정책팀 Manager 경력채용](https://careers.lg.com/apply/detail?id=1001511) | LG Careers | identity_unproven | unknown | 마감 미확인
+- [[CHO] 사내노무사 경력채용](https://careers.lg.com/apply/detail?id=1002216) | LG Careers | not_attempted | unknown | 마감 미확인
+- [[정보보안센터] 퍼블릭 클라우드 보안 경력채용](https://careers.lg.com/apply/detail?id=1001513) | LG Careers | identity_unproven | unknown | 마감 미확인
+- [[CTO] Speech AI 경력 채용](https://careers.lg.com/apply/detail?id=1002062) | LG Careers | not_attempted | unknown | 마감 미확인
+- [[CTO] ixi O mVoIP 내재화 개발 PM 경력 채용](https://careers.lg.com/apply/detail?id=1002035) | LG Careers | identity_unproven | unknown | 마감 미확인
+- [[VS본부] 차량용 차세대 통신(Smart Antenna·5G/6G) 분야 경력 채용](https://careers.lg.com/apply/detail?id=1002441) | LG Careers | identity_unproven | unknown | 마감 미확인
+- [(인재풀) 개발 부문](https://careers.woorifis.com/job_posting/73Fu9eGz) | 우리에프아이에스 | not_attempted | unknown | 마감 미확인
+- [(인재풀) 인프라 부문](https://careers.woorifis.com/job_posting/uqDNelUp) | 우리에프아이에스 | not_attempted | unknown | 마감 미확인
+- [인사 담당자 경력 채용](https://careers.woorifis.com/job_posting/iGBMTHrR) | 우리에프아이에스 | matched_detail_review | permanent_text | 마감 미확인
+- [네트워크 운영/관리 경력 채용](https://careers.woorifis.com/job_posting/TTYD7rpV) | 우리에프아이에스 | matched_detail_review | permanent_text | 마감 미확인
 - [PCMS/원장 정정 운영 경력 채용](https://careers.woorifis.com/job_posting/MC7Udsm4) | 우리에프아이에스 | matched_detail_review | permanent_text | 마감 미확인
-- [솔루션 개발 PL 경력 채용](https://careers.woorifis.com/job_posting/8EJjdCKB) | 우리에프아이에스 | not_attempted | unknown | 마감 미확인
-- [시스템 개발 및 운영(책임급) 경력 채용](https://careers.woorifis.com/job_posting/95TSWFxh) | 우리에프아이에스 | not_attempted | unknown | 마감 미확인
+- [솔루션 개발 PL 경력 채용](https://careers.woorifis.com/job_posting/8EJjdCKB) | 우리에프아이에스 | matched_detail_review | permanent_text | 마감 미확인
+- [시스템 개발 및 운영(책임급) 경력 채용](https://careers.woorifis.com/job_posting/95TSWFxh) | 우리에프아이에스 | matched_detail_review | permanent_text | 마감 미확인
 - [시스템 개발 및 운영 경력(대리급/계약직) 채용](https://careers.woorifis.com/job_posting/ErdHqpeH) | 우리에프아이에스 | not_attempted | unknown | 마감 미확인
-- [RPA 개발/운영 경력(계약직) 채용](https://careers.woorifis.com/job_posting/Vw1Zh7nE) | 우리에프아이에스 | matched_detail_review | nonpermanent_or_mixed | 마감 미확인
-- [x86서버 운영/관리 경력 채용](https://careers.woorifis.com/job_posting/WXI3Fr76) | 우리에프아이에스 | matched_detail_review | permanent_text | 마감 미확인
-- [VDI 운영/관리 경력 채용](https://careers.woorifis.com/job_posting/DsJt5G2F) | 우리에프아이에스 | matched_detail_review | permanent_text | 마감 미확인
-- [시스템 운영 경력 채용](https://careers.woorifis.com/job_posting/9PoX7kBx) | 우리에프아이에스 | not_attempted | unknown | 마감 미확인
+- [RPA 개발/운영 경력(계약직) 채용](https://careers.woorifis.com/job_posting/Vw1Zh7nE) | 우리에프아이에스 | not_attempted | unknown | 마감 미확인
+- [x86서버 운영/관리 경력 채용](https://careers.woorifis.com/job_posting/WXI3Fr76) | 우리에프아이에스 | not_attempted | unknown | 마감 미확인
+- [VDI 운영/관리 경력 채용](https://careers.woorifis.com/job_posting/DsJt5G2F) | 우리에프아이에스 | not_attempted | unknown | 마감 미확인
+- [시스템 운영 경력 채용](https://careers.woorifis.com/job_posting/9PoX7kBx) | 우리에프아이에스 | matched_detail_review | permanent_text | 마감 미확인
 - [접수중 [신한은행] 2026년 운전원 경력직 채용 공고 D-6 2026.12.01 ~ 2026.12.08 23:00 상시 일반채용 경력 (새 창)](https://shinhan.recruiter.co.kr/career/jobs/135618) | 신한은행 | matched_detail_review | unknown | 마감 미확인
 - [접수마감 [신한은행] 퇴직연금솔루션부 퇴직연금 마케팅 및 보험계리사 채용 2026.10.02 ~ 2026.10.14 14:00 상시 일반채용 경력 (새 창)](https://shinhan.recruiter.co.kr/career/jobs/129990) | 신한은행 | matched_detail_review | unknown | 마감 미확인
 - [프레임웍 시스템 운영 경력직 채용 (~채용 시 마감)](https://shinhands.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=271677) | 신한DS | identity_unproven | unknown | 마감 미확인
@@ -56,8 +65,8 @@
 - [프로덕트 백엔드 개발자(시니어)](https://career.kakaopaysec.com/job_posting/iytpdOlF) | 카카오페이증권 | matched_detail_review | permanent_text | 마감 미확인
 - [원장 백엔드 개발자(시니어)](https://career.kakaopaysec.com/job_posting/iBa82s53) | 카카오페이증권 | matched_detail_review | permanent_text | 마감 미확인
 - [플랫폼 프론트엔드 개발자(시니어)](https://career.kakaopaysec.com/job_posting/SVVQeONa) | 카카오페이증권 | matched_detail_review | permanent_text | 마감 미확인
-- [클라우드 보안 담당자(시니어)](https://career.kakaopaysec.com/job_posting/p8sLPrHG) | 카카오페이증권 | not_attempted | unknown | 마감 미확인
-- [디지털지점 고객지원 담당자(계약직)](https://career.kakaopaysec.com/job_posting/oBPJGGMR) | 카카오페이증권 | matched_detail_review | nonpermanent_or_mixed | 마감 미확인
+- [클라우드 보안 담당자(시니어)](https://career.kakaopaysec.com/job_posting/p8sLPrHG) | 카카오페이증권 | matched_detail_review | nonpermanent_or_mixed | 마감 미확인
+- [디지털지점 고객지원 담당자(계약직)](https://career.kakaopaysec.com/job_posting/oBPJGGMR) | 카카오페이증권 | not_attempted | unknown | 마감 미확인
 - [토스뱅크 인프라 전직군 집중 채용 (~12/14) 인프라 ・ IDC ・ Systems Engineer ・ Network Engineer 뱅크](https://toss.im/career/job-detail?job_id=8209047003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [Accounting Admin 회계 ・ 정산 ・ 운영 토스](https://toss.im/career/job-detail?job_id=6558891003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [AI Engineer LLM ・ RAG ・ Agent 토스 증권](https://toss.im/career/job-detail?job_id=7990802003) | 토스 계열 | not_attempted | unknown | 마감 미확인
@@ -68,11 +77,11 @@
 - [Android Developer 개발 ・ Android ・ Kotlin 토스](https://toss.im/career/job-detail?job_id=6576715003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [Call Infra Engineer (IPCC, AICC 구축 운영) 인프라 ・ 콜시스템 ・ IPCC ・ AICC 토스](https://toss.im/career/job-detail?job_id=7798373003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [Call Infra Manager 인프라 ・ 콜시스템 ・ IP-PBX ・ VDI 씨엑스](https://toss.im/career/job-detail?job_id=8044385003) | 토스 계열 | not_attempted | unknown | 마감 미확인
-- [Card Operations Specialist 체크카드 ・ 운영 ・ 정산 ・ 사후관리 뱅크](https://toss.im/career/job-detail?job_id=7478795003) | 토스 계열 | matched_detail_review | nonpermanent_or_mixed | 마감 미확인
-- [Commerce Seller Compliance Manager Operation ・ 셀러정책 ・ 품질관리 ・ 데이터분석 토스](https://toss.im/career/job-detail?job_id=8206880003) | 토스 계열 | matched_detail_review | permanent_text | 마감 미확인
-- [Commission Manager 수수료 ・ 정산 ・ 환수 ・ 검증 인슈어런스](https://toss.im/career/job-detail?job_id=5340733003) | 토스 계열 | matched_detail_review | permanent_text | 마감 미확인
-- [Credit Rating Modeler 신용모형 ・ 기업금융 ・ 리스크 뱅크](https://toss.im/career/job-detail?job_id=7690345003) | 토스 계열 | matched_detail_review | permanent_text | 마감 미확인
-- [Customer Hero 플랫폼/쇼핑 (정착지원금 50만원) 신입 ・ 토스앱 ・ 토스쇼핑 ・ 6개월 근속 시 50만원 분할지급 씨엑스](https://toss.im/career/job-detail?job_id=7621552003) | 토스 계열 | detail_scope_unproven | unknown | 마감 미확인
+- [Card Operations Specialist 체크카드 ・ 운영 ・ 정산 ・ 사후관리 뱅크](https://toss.im/career/job-detail?job_id=7478795003) | 토스 계열 | not_attempted | unknown | 마감 미확인
+- [Commerce Seller Compliance Manager Operation ・ 셀러정책 ・ 품질관리 ・ 데이터분석 토스](https://toss.im/career/job-detail?job_id=8206880003) | 토스 계열 | not_attempted | unknown | 마감 미확인
+- [Commission Manager 수수료 ・ 정산 ・ 환수 ・ 검증 인슈어런스](https://toss.im/career/job-detail?job_id=5340733003) | 토스 계열 | not_attempted | unknown | 마감 미확인
+- [Credit Rating Modeler 신용모형 ・ 기업금융 ・ 리스크 뱅크](https://toss.im/career/job-detail?job_id=7690345003) | 토스 계열 | not_attempted | unknown | 마감 미확인
+- [Customer Hero 플랫폼/쇼핑 (정착지원금 50만원) 신입 ・ 토스앱 ・ 토스쇼핑 ・ 6개월 근속 시 50만원 분할지급 씨엑스](https://toss.im/career/job-detail?job_id=7621552003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [CX Planning Manager 경영전략 ・ 고객서비스 ・ 데이터분석 ・ VOC ・ 시스템개선 ・ 운영전략 씨엑스](https://toss.im/career/job-detail?job_id=7528516003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [Data Analyst Data ・ 데이터분석 ・ SQL ・ Python 토스 외 3개 계열사](https://toss.im/career/job-detail?job_id=7998884003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [Data Analytics Engineer Data ・ SQL ・ DW DM 토스 뱅크 증권](https://toss.im/career/job-detail?job_id=5960616003) | 토스 계열 | not_attempted | unknown | 마감 미확인
@@ -81,7 +90,7 @@
 - [Data Product Manager (AI) Data ・ AI ・ Mart ・ Product 뱅크](https://toss.im/career/job-detail?job_id=6675539003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [Data Scientist 데이터분석 ・ 데이터사이언스 ・ 모델분석 토스](https://toss.im/career/job-detail?job_id=7728018003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [DataOps Manager 데이터추출 ・ 데이터시각화 ・ SQL 토스](https://toss.im/career/job-detail?job_id=7995370003) | 토스 계열 | not_attempted | unknown | 마감 미확인
-- [DBA Data ・ MySQL ・ Oracle 토스 외 4개 계열사](https://toss.im/career/job-detail?job_id=4071131003) | 토스 계열 | identity_unproven | unknown | 마감 미확인
+- [DBA Data ・ MySQL ・ Oracle 토스 외 4개 계열사](https://toss.im/career/job-detail?job_id=4071131003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [Developer Relations Manager DevRel ・ 기술조직문화 ・ 개발자경험 ・ 기술브랜딩 토스](https://toss.im/career/job-detail?job_id=7858223003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [Device Hardware Quality Engineer HW 신뢰성 검증 ・ 양산 품질 관리 ・ EMS/ODM 파트너 관리 플레이스](https://toss.im/career/job-detail?job_id=6078684003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [Device Software Quality Engineer (Android) 엔지니어 ・ 하드웨어 플레이스](https://toss.im/career/job-detail?job_id=6544397003) | 토스 계열 | not_attempted | unknown | 마감 미확인
@@ -116,15 +125,15 @@
 - [IT Supporter (보훈제한경쟁) 자산관리 ・ 전산 ・ 운영체제 ・ IT운영 인슈어런스](https://toss.im/career/job-detail?job_id=7629197003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [Kafka Engineer Data Engineering ・ 데이터 ・ Kafka ・ 로그 뱅크](https://toss.im/career/job-detail?job_id=8210340003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [Markets & Investment Team Leader 시장운용 ・ 채권·FX ・ 파생상품 ・ 은행 트레이딩 뱅크](https://toss.im/career/job-detail?job_id=8213831003) | 토스 계열 | not_attempted | unknown | 마감 미확인
-- [ML Backend Engineer ML ・ Backend ・ Python ・ 모델서빙 뱅크](https://toss.im/career/job-detail?job_id=6600650003) | 토스 계열 | not_attempted | unknown | 마감 미확인
+- [ML Backend Engineer ML ・ Backend ・ Python ・ 모델서빙 뱅크](https://toss.im/career/job-detail?job_id=6600650003) | 토스 계열 | matched_detail_review | permanent_text | 마감 미확인
 - [ML Engineer Machine Learning ・ MLE ・ CSS 토스 뱅크 증권](https://toss.im/career/job-detail?job_id=7825079003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [ML Engineer (Ads) Ads ・ Retrieval ・ Machine Learning ・ 광고 토스](https://toss.im/career/job-detail?job_id=7998953003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [ML Engineer (Commerce) Machine Learning ・ MLE ・ 모델 서빙 토스](https://toss.im/career/job-detail?job_id=7992223003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [ML Engineer [전문연구요원] 병역특례 ・ Machine Learning ・ 모델설계 ・ 서빙 토스](https://toss.im/career/job-detail?job_id=4770769003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [Network Engineer 인프라 ・ 네트워크 ・ 스위치 ・ 방화벽 토스 뱅크](https://toss.im/career/job-detail?job_id=4071172003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [Network Security Engineer 인프라 ・ 네트워크 ・ 방화벽 ・ 보안 증권](https://toss.im/career/job-detail?job_id=5398782003) | 토스 계열 | not_attempted | unknown | 마감 미확인
-- [Network Software Engineer golang ・ 백엔드 ・ 제로트러스트 ・ 네트워크 토스](https://toss.im/career/job-detail?job_id=6620395003) | 토스 계열 | not_attempted | unknown | 마감 미확인
-- [Node.js Developer 개발 ・ Typescript ・ Nest.js ・ Node.js 토스 플레이스](https://toss.im/career/job-detail?job_id=7734083003) | 토스 계열 | not_attempted | unknown | 마감 미확인
+- [Network Software Engineer golang ・ 백엔드 ・ 제로트러스트 ・ 네트워크 토스](https://toss.im/career/job-detail?job_id=6620395003) | 토스 계열 | matched_detail_review | permanent_text | 마감 미확인
+- [Node.js Developer 개발 ・ Typescript ・ Nest.js ・ Node.js 토스](https://toss.im/career/job-detail?job_id=7734083003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [Office Manager (부산) IT ・ 전산 ・ 총무 ・ 오피스관리 인슈어런스](https://toss.im/career/job-detail?job_id=7737352003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [People Systems Manager (Workday) 인사 ・ 인사기획 ・ HR시스템 토스](https://toss.im/career/job-detail?job_id=4710951003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [Platform Engineer [전문연구요원] 병역특례 ・ 개발 ・ Frontend ・ TypeScript 토스](https://toss.im/career/job-detail?job_id=7989660003) | 토스 계열 | not_attempted | unknown | 마감 미확인
@@ -144,10 +153,10 @@
 - [Security Engineer [산업기능요원/전문연구요원] 병역특례 ・ 보안 ・ 엔드포인트 ・ 솔루션 토스](https://toss.im/career/job-detail?job_id=6586572003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [Security Engineering Team Leader 보안 ・ 팀리더 ・ 보안플랫폼 ・ 보안자동화 증권](https://toss.im/career/job-detail?job_id=8039740003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [Security Operations Engineer SIEM ・ 보안관제 ・ 침해사고 대응 ・ ELK Stack 페이먼츠](https://toss.im/career/job-detail?job_id=8047083003) | 토스 계열 | not_attempted | unknown | 마감 미확인
-- [Server Developer Kotlin ・ Java ・ Spring ・ Backend 토스 외 6개 계열사](https://toss.im/career/job-detail?job_id=4071141003) | 토스 계열 | not_attempted | unknown | 마감 미확인
-- [Server Developer (Ads) Kotlin ・ Java ・ Spring ・ Backend 토스](https://toss.im/career/job-detail?job_id=6095529003) | 토스 계열 | not_attempted | unknown | 마감 미확인
-- [Server Developer (Commerce) Kotlin ・ Java ・ Spring ・ Backend 토스](https://toss.im/career/job-detail?job_id=6085421003) | 토스 계열 | not_attempted | unknown | 마감 미확인
-- [Server Developer [산업기능요원/전문연구요원] 병역특례 ・ 개발 ・ Kotlin ・ Spring 토스](https://toss.im/career/job-detail?job_id=4773428003) | 토스 계열 | not_attempted | unknown | 마감 미확인
+- [Server Developer Kotlin ・ Java ・ Spring ・ Backend 토스 외 6개 계열사](https://toss.im/career/job-detail?job_id=4071141003) | 토스 계열 | detail_scope_unproven | unknown | 마감 미확인
+- [Server Developer (Ads) Kotlin ・ Java ・ Spring ・ Backend 토스](https://toss.im/career/job-detail?job_id=6095529003) | 토스 계열 | matched_detail_review | permanent_text | 마감 미확인
+- [Server Developer (Commerce) Kotlin ・ Java ・ Spring ・ Backend 토스](https://toss.im/career/job-detail?job_id=6085421003) | 토스 계열 | matched_detail_review | permanent_text | 마감 미확인
+- [Server Developer [산업기능요원/전문연구요원] 병역특례 ・ 개발 ・ Kotlin ・ Spring 토스](https://toss.im/career/job-detail?job_id=4773428003) | 토스 계열 | identity_unproven | unknown | 마감 미확인
 - [Site Reliability Engineer MSA ・ Kubernetes ・ Kotlin ・ Java 토스 외 3개 계열사](https://toss.im/career/job-detail?job_id=4700949003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [Solution Account Manager 솔루션 영업 ・ 테크 세일즈 ・ Account Management ・ POS 플레이스](https://toss.im/career/job-detail?job_id=7984222003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [Strategy Manager (Ads) Business ・ Analyst ・ 전략 ・ 인사이트 ・ 데이터 토스](https://toss.im/career/job-detail?job_id=8204580003) | 토스 계열 | not_attempted | unknown | 마감 미확인
@@ -162,50 +171,59 @@
 - [음성 검수 어시스턴트 데이터라벨링 ・ 음성라벨링 ・ 오퍼레이션 ・ 사무보조 토스](https://toss.im/career/job-detail?job_id=8215133003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [이체/출납 도메인 운영 Manager 증권 ・ 서비스/상품기획&운영 ・ 이체출납 ・ 원장 ・ 업무개발 증권](https://toss.im/career/job-detail?job_id=7884532003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [토스쇼핑 데이터 라벨러 (팀원) 부산 ・ 쇼핑 ・ 데이터 ・ 머신러닝 ・ 라벨링 ・ 사무보조 씨엑스](https://toss.im/career/job-detail?job_id=7481097003) | 토스 계열 | not_attempted | unknown | 마감 미확인
-- [[2027 상반기 채용연계형 인턴십] 네이버웹툰 백엔드 서버 개발 (Backend Software Development)](https://recruit.navercorp.com/rcrt/view.do?annoId=30005648&sw=&subJobCdArr=1010004&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=) | NAVER 계열 | detail_scope_unproven | unknown | 마감 미확인
-- [[네이버웹툰] Jr. IT Ops Engineer (경력)](https://recruit.navercorp.com/rcrt/view.do?annoId=30005710&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=) | NAVER 계열 | not_attempted | unknown | 마감 미확인
-- [[2027 상반기 채용연계형 인턴십] 네이버웹툰 AI Researcher](https://recruit.navercorp.com/rcrt/view.do?annoId=30005757&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=) | NAVER 계열 | detail_scope_unproven | unknown | 마감 미확인
-- [[2027 상반기 채용연계형 인턴십] 네이버웹툰 Search Intelligence Engineer](https://recruit.navercorp.com/rcrt/view.do?annoId=30005756&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=) | NAVER 계열 | detail_scope_unproven | unknown | 마감 미확인
-- [[네이버웹툰] AI Engineer (웹툰/웹소설 자동 번역) (경력)](https://recruit.navercorp.com/rcrt/view.do?annoId=30005755&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=) | NAVER 계열 | not_attempted | unknown | 마감 미확인
-- [[네이버웹툰] IT Ops Engineer (경력)](https://recruit.navercorp.com/rcrt/view.do?annoId=30005751&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=) | NAVER 계열 | not_attempted | unknown | 마감 미확인
+- [[2027 상반기 채용연계형 인턴십] 네이버웹툰 백엔드 서버 개발 (Backend Software Development)](https://recruit.navercorp.com/rcrt/view.do?annoId=30005648&sw=&subJobCdArr=1010004&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=) | NAVER 계열 | not_attempted | unknown | 마감 미확인
+- [[네이버웹툰] Jr. IT Ops Engineer (경력)](https://recruit.navercorp.com/rcrt/view.do?annoId=30005710&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=) | NAVER 계열 | detail_scope_unproven | unknown | 마감 미확인
+- [[2027 상반기 채용연계형 인턴십] 네이버웹툰 AI Researcher](https://recruit.navercorp.com/rcrt/view.do?annoId=30005757&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=) | NAVER 계열 | not_attempted | unknown | 마감 미확인
+- [[2027 상반기 채용연계형 인턴십] 네이버웹툰 Search Intelligence Engineer](https://recruit.navercorp.com/rcrt/view.do?annoId=30005756&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=) | NAVER 계열 | not_attempted | unknown | 마감 미확인
+- [[네이버웹툰] AI Engineer (웹툰/웹소설 자동 번역) (경력)](https://recruit.navercorp.com/rcrt/view.do?annoId=30005755&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=) | NAVER 계열 | detail_scope_unproven | unknown | 마감 미확인
+- [[네이버웹툰] IT Ops Engineer (경력)](https://recruit.navercorp.com/rcrt/view.do?annoId=30005751&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=) | NAVER 계열 | detail_scope_unproven | unknown | 마감 미확인
 - [[NAVER Cloud] LINE WORKS AI Infrastructure Operations Engineer (경력)](https://recruit.navercorp.com/rcrt/view.do?annoId=30005773&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=) | NAVER 계열 | detail_scope_unproven | unknown | 마감 미확인
-- [[NAVER] N배송 주문/배송 플랫폼 기획 (리더급)](https://recruit.navercorp.com/rcrt/view.do?annoId=30005745&sw=&subJobCdArr=&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=) | NAVER 계열 | not_attempted | unknown | 마감 미확인
-- [[NAVER] AI 콘텐츠 제작 및 기획 (계약)](https://recruit.navercorp.com/rcrt/view.do?annoId=30005770&sw=&subJobCdArr=&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=) | NAVER 계열 | detail_scope_unproven | unknown | 마감 미확인
-- [[NAVER Cloud] 클라우드 비즈니스 영업/파트너 지원 (계약)](https://recruit.navercorp.com/rcrt/view.do?annoId=30005713&sw=&subJobCdArr=&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=) | NAVER 계열 | detail_scope_unproven | unknown | 마감 미확인
-- [[공동체] 카카오스타일 백엔드 개발자 (글로벌뷰티)](https://careers.kakao.com/jobs/S-4786?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
-- [[공동체] 카카오스타일 백엔드 개발자 (지그재그 서비스)](https://careers.kakao.com/jobs/S-4785?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
-- [[공동체] 카카오스타일 백엔드 개발자 (물류 시스템)](https://careers.kakao.com/jobs/S-4784?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
-- [[공동체] 카카오페이 DevOps 엔지니어 - 클러스터 구축/운영 및 CICD 파이프라인 개발/운영](https://careers.kakao.com/jobs/S-4781?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1) | 카카오 | identity_unproven | unknown | 마감 미확인
-- [[공동체] 카카오페이 IT 예산 관리 담당자](https://careers.kakao.com/jobs/S-4778?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1) | 카카오 | identity_unproven | unknown | 마감 미확인
+- [[NAVER] N배송 주문/배송 플랫폼 기획 (리더급)](https://recruit.navercorp.com/rcrt/view.do?annoId=30005745&sw=&subJobCdArr=&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=) | NAVER 계열 | detail_scope_unproven | unknown | 마감 미확인
+- [[NAVER] AI 콘텐츠 제작 및 기획 (계약)](https://recruit.navercorp.com/rcrt/view.do?annoId=30005770&sw=&subJobCdArr=&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=) | NAVER 계열 | not_attempted | unknown | 마감 미확인
+- [[NAVER Cloud] 클라우드 비즈니스 영업/파트너 지원 (계약)](https://recruit.navercorp.com/rcrt/view.do?annoId=30005713&sw=&subJobCdArr=&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=) | NAVER 계열 | not_attempted | unknown | 마감 미확인
+- [[공동체] 카카오스타일 백엔드 개발자 (글로벌뷰티)](https://careers.kakao.com/jobs/S-4786?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1) | 카카오 | identity_unproven | unknown | 마감 미확인
+- [[공동체] 카카오스타일 백엔드 개발자 (지그재그 서비스)](https://careers.kakao.com/jobs/S-4785?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1) | 카카오 | identity_unproven | unknown | 마감 미확인
+- [[공동체] 카카오스타일 백엔드 개발자 (물류 시스템)](https://careers.kakao.com/jobs/S-4784?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1) | 카카오 | identity_unproven | unknown | 마감 미확인
+- [[공동체] 카카오페이 DevOps 엔지니어 - 클러스터 구축/운영 및 CICD 파이프라인 개발/운영](https://careers.kakao.com/jobs/S-4781?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
+- [[공동체] 카카오페이 IT 예산 관리 담당자](https://careers.kakao.com/jobs/S-4778?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
 - [[공동체] 카카오모빌리티 자율주행 시스템 엔지니어 (R&D)](https://careers.kakao.com/jobs/S-4737?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
-- [[공동체] 카카오페이 IT 자체감사 담당자](https://careers.kakao.com/jobs/S-4761?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1) | 카카오 | identity_unproven | unknown | 마감 미확인
-- [[공동체] 카카오모빌리티 백엔드 개발자(공간정보 시스템 개발)](https://careers.kakao.com/jobs/S-4757?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
-- [[공동체] 카카오페이 프로덕트 엔지니어 - 사내 생산성 플랫폼](https://careers.kakao.com/jobs/S-4754?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1) | 카카오 | identity_unproven | unknown | 마감 미확인
+- [[공동체] 카카오페이 IT 자체감사 담당자](https://careers.kakao.com/jobs/S-4761?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
+- [[공동체] 카카오모빌리티 백엔드 개발자(공간정보 시스템 개발)](https://careers.kakao.com/jobs/S-4757?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1) | 카카오 | identity_unproven | unknown | 마감 미확인
+- [[공동체] 카카오페이 프로덕트 엔지니어 - 사내 생산성 플랫폼](https://careers.kakao.com/jobs/S-4754?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
 - [Multimodal LLM Research Engineer (경력)](https://careers.kakao.com/jobs/P-14402?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
-- [AI Research Engineer (Search & Agent) (경력)](https://careers.kakao.com/jobs/P-14519?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
+- [AI Research Engineer (Search & Agent) (경력)](https://careers.kakao.com/jobs/P-14519?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) | 카카오 | identity_unproven | unknown | 마감 미확인
 - [Data Analytics Engineer (경력)](https://careers.kakao.com/jobs/P-14276?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
 - [Foundation Model Research Engineer_인턴](https://careers.kakao.com/jobs/P-14593?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
 - [Multimodal LLM Application Research Engineer_인턴](https://careers.kakao.com/jobs/P-14595?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
-- [생성형 모델 Research Engineer (Post-training) (신입/경력)](https://careers.kakao.com/jobs/P-14581?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) | 카카오 | identity_unproven | unknown | 마감 미확인
+- [생성형 모델 Research Engineer (Post-training) (신입/경력)](https://careers.kakao.com/jobs/P-14581?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
 - [LLM Research Engineer (Post-training) (신입/경력)](https://careers.kakao.com/jobs/P-14558?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
 - [LLM Research Engineer (Pre-training) (신입/경력)](https://careers.kakao.com/jobs/P-14559?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
 - [Staff IT Operations Engineer (대구3 물류센터)](https://www.coupang.jobs/kr/jobs/8436068/staff-it-operations-engineer-대구3-물류센터/?gh_jid=8436068) | 쿠팡·쿠팡페이 | matched_detail_review | unknown | 마감 미확인
-- [Senior Staff, Security Engineer](https://www.coupang.jobs/kr/jobs/8124210/senior-staff-security-engineer/?gh_jid=8124210) | 쿠팡·쿠팡페이 | not_attempted | unknown | 마감 미확인
+- [Senior Staff, Security Engineer](https://www.coupang.jobs/kr/jobs/8124210/senior-staff-security-engineer/?gh_jid=8124210) | 쿠팡·쿠팡페이 | matched_detail_review | unknown | 마감 미확인
 - [상시 CJ올리브영 경력 올리브영 경력채용 2026.04.13 ~ 채용시까지](https://recruit.cj.net/recruit/ko/recruit/recruit/detail.fo?zz_jo_num=8634) | CJ그룹 | identity_unproven | unknown | 마감 미확인
 - [N/W 보안솔루션 운영 인프라/보안 Experienced 4-15 years Fixed-term contract KB데이타시스템](https://kbds.career.greetinghr.com/en/o/246019) | KB데이타시스템 | identity_mismatch | unknown | 마감 미확인
 - [데이터베이스 운영(DBA) 인프라/보안 Experienced 2-8 years Fixed-term contract 서울 영등포구](https://kbds.career.greetinghr.com/en/o/240526) | KB데이타시스템 | identity_mismatch | unknown | 마감 미확인
-- [인프라 운영 관리자 (Admin) 인프라/보안 Experienced 2-8 years Fixed-term contract KB데이타시스템](https://kbds.career.greetinghr.com/en/o/235380) | KB데이타시스템 | not_attempted | unknown | 마감 미확인
+- [인프라 운영 관리자 (Admin) 인프라/보안 Experienced 2-8 years Fixed-term contract KB데이타시스템](https://kbds.career.greetinghr.com/en/o/235380) | KB데이타시스템 | identity_mismatch | unknown | 마감 미확인
 - [데이터베이스 관리자 (DBA) 인프라/보안 Experienced 8-16 years Fixed-term contract KB데이타시스템](https://kbds.career.greetinghr.com/en/o/235378) | KB데이타시스템 | identity_mismatch | unknown | 마감 미확인
 - [통합보안관제 운영 인프라/보안 Experienced 3-7 years Fixed-term contract KB데이타시스템](https://kbds.career.greetinghr.com/en/o/226814) | KB데이타시스템 | identity_mismatch | unknown | 마감 미확인
 - [Private 클라우드 운영 및 관리 (Infra운영, k8s 등) 인프라/보안 Experienced 5 years or more Fixed-term contract KB데이타시스템](https://kbds.career.greetinghr.com/en/o/192076) | KB데이타시스템 | identity_mismatch | unknown | 마감 미확인
-- [[KB데이타시스템] 인재풀 등록 Experience irrelevant Fixed-term contract KB데이타시스템](https://kbds.career.greetinghr.com/en/o/150877) | KB데이타시스템 | identity_mismatch | unknown | 마감 미확인
-- [경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)](https://www.samsungcareers.com/hr/?no=23547) | 삼성 Careers | matched_detail_review | unknown | 마감 미확인
+- [[KB데이타시스템] 인재풀 등록 Experience irrelevant Fixed-term contract KB데이타시스템](https://kbds.career.greetinghr.com/en/o/150877) | KB데이타시스템 | not_attempted | unknown | 마감 미확인
+- [[한화투자증권] CX성장팀_퍼포먼스 마케팅 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20236) | 한화인 통합 채용 | matched_detail_review | nonpermanent_or_mixed | 마감 2026-12-03
+- [[한화투자증권] CX성장팀_마케팅 전략/기획 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20235) | 한화인 통합 채용 | matched_detail_review | nonpermanent_or_mixed | 마감 2026-12-03
+- [[한화투자증권] 브랜드성장팀_브랜드 통합 마케팅 전략/기획 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20233) | 한화인 통합 채용 | matched_detail_review | nonpermanent_or_mixed | 마감 2026-12-03
+- [[한화투자증권] 브랜드성장팀_브랜드 전략/기획 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20232) | 한화인 통합 채용 | matched_detail_review | nonpermanent_or_mixed | 마감 2026-12-03
+- [[한화투자증권] 상품운용팀 재산신탁 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20254) | 한화인 통합 채용 | matched_detail_review | nonpermanent_or_mixed | 마감 2026-12-02
+- [[한화생명] 데이터전략팀 'Data Scientist' 경력채용 (대리~과장)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20213) | 한화인 통합 채용 | matched_detail_review | nonpermanent_or_mixed | 마감 2026-12-02
+- [IT솔루션부 경력직 채용 관리 IT/디지털 IT운영 경력 2년 이상 BNK투자증권 2026. 12. 06, 14:59까지 D -4](https://careers.bnkfn.co.kr/ko/o/245906) | BNK투자증권 | identity_unproven | unknown | 마감 미확인
+- [경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)](https://www.samsungcareers.com/hr/?no=23547) | 삼성 Careers | matched_detail_review | unknown | 마감 2026-12-07
 - [매매 백엔드 개발자(시니어)](https://career.kakaopaysec.com/job_posting/rRc98jGW) | 카카오페이증권 | matched_detail_review | permanent_text | 마감 미확인
 - [서버 개발자 (Platform/Product)](https://toss.im/career/job-detail?job_id=4076131003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [서버 개발자 (Platform)](https://toss.im/career/job-detail?job_id=4521687003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)](https://www.samsungcareers.com/hr/?no=23523) | 삼성 Careers | matched_detail_review | unknown | 마감 2026-12-07
 - [[공동체] 카카오모빌리티 백엔드 개발자(내비 서비스)](https://careers.kakao.com/jobs/S-4752) | 카카오 | identity_unproven | unknown | 마감 미확인
 - [[비즈테크아이] 데이터엔지니어링 PL 모집 (경력)](https://careers.lg.com/apply/detail?id=1002372) | LG Careers | identity_unproven | unknown | 마감 미확인
+- [[우리투자증권] IT본부 정보시스템부 경력직 채용](https://m.kofia.or.kr/brd/m_33/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43181&srchFr=&srchTo=&srchTp=&srchWord=) | 금융투자협회 | unverified | unknown | 마감 미확인
+- [[우리투자증권] IT본부 인프라운영부 경력직 채용](https://www.kofia.or.kr/brd/m_96/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43191&srchFr=&srchTo=&srchTp=&srchWord=) | 금융투자협회 | unverified | unknown | 마감 미확인
 
 ## 정보원 실패/확인 상태
 - 삼성 Careers: not_collected / 0건
@@ -228,11 +246,13 @@
 - CJ그룹: partial_list / 1건
 - KB금융그룹 통합 채용: not_collected / 0건
 - KB데이타시스템: partial_list / 9건
-- 한화인 통합 채용: not_collected / 0건
+- 한화인 통합 채용: partial_list / 6건
+- 신한투자증권: not_collected / 0건
+- BNK투자증권: partial_list / 1건
 
 ## 별도 공식 소스 미구성
 - KB금융그룹 통합 목록과 별개인 KB 계열사 독립 채용 경로
-- 신한카드·신한라이프·신한투자증권
+- 신한카드·신한라이프
 - 우리은행·우리카드·우리투자증권
 - 하나은행·하나카드·하나증권·하나손해보험
 - 현대카드·현대커머셜·현대차증권·현대해상

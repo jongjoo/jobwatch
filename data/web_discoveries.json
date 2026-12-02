@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T14:16:48+09:00",
+  "updated_at": "2026-12-02T17:17:00+09:00",
   "jobs": {
     "https://www.samsungcareers.com/hr/?no=23547": {
       "company": "삼성생명",
@@ -122,16 +122,16 @@
     },
     "https://toss.im/career/job-detail?job_id=4076131003": {
       "company": "토스인슈어런스",
-      "title": "Server Developer (Platform)",
+      "title": "Server Developer (Platform/Product)",
       "url": "https://toss.im/career/job-detail?job_id=4076131003",
       "deadline": null,
       "employment": "정규직",
-      "verification_status": "official_detail_application_unverified",
+      "verification_status": "official_index_detail_application_unverified",
       "evidence_urls": [
         "https://toss.im/career/job-detail?job_id=4076131003"
       ],
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_checked_at": "2026-12-02T13:37:13+09:00",
+      "last_checked_at": "2026-12-02T17:17:00+09:00",
       "posted_date": null
     },
     "https://m.kofia.or.kr/brd/m_33/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43181&srchFr=&srchTo=&srchTp=&srchWord=": {
@@ -161,6 +161,96 @@
       "evidence_urls": [
         "https://www.kofia.or.kr/brd/m_96/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43191&srchFr=&srchTo=&srchTp=&srchWord="
       ]
+    },
+    "https://kakaomobility.career.greetinghr.com/ko/o/236686": {
+      "company": "카카오모빌리티",
+      "title": "백엔드 개발자(내비 서비스)",
+      "url": "https://kakaomobility.career.greetinghr.com/ko/o/236686",
+      "evidence_urls": [
+        "https://careers.kakao.com/jobs/S-4752",
+        "https://kakaomobility.career.greetinghr.com/ko/o/236686"
+      ],
+      "first_seen": "2026-12-02T17:17:00+09:00",
+      "last_checked_at": "2026-12-02T17:17:00+09:00",
+      "posted_date": null,
+      "deadline": null,
+      "employment": "정규직",
+      "verification_status": "official_index_detail_application_unverified"
+    },
+    "https://kakaomobility.career.greetinghr.com/ko/o/236791": {
+      "company": "카카오모빌리티",
+      "title": "백엔드 개발자(공간정보 시스템 개발)",
+      "url": "https://kakaomobility.career.greetinghr.com/ko/o/236791",
+      "evidence_urls": [
+        "https://careers.kakao.com/jobs/S-4757?company=SUBSIDIARY&employeeType=&page=1&part=TECHNOLOGY&skillSet=",
+        "https://kakaomobility.career.greetinghr.com/ko/o/236791"
+      ],
+      "first_seen": "2026-12-02T17:17:00+09:00",
+      "last_checked_at": "2026-12-02T17:17:00+09:00",
+      "posted_date": null,
+      "deadline": null,
+      "employment": "정규직",
+      "verification_status": "official_index_detail_application_unverified"
+    },
+    "https://career.kakaostyle.com/job_posting/1nvcIqTA": {
+      "company": "카카오스타일",
+      "title": "백엔드 개발자 (글로벌뷰티)",
+      "url": "https://career.kakaostyle.com/job_posting/1nvcIqTA",
+      "evidence_urls": [
+        "https://careers.kakao.com/jobs/S-4786",
+        "https://career.kakaostyle.com/job_posting/1nvcIqTA"
+      ],
+      "first_seen": "2026-12-02T17:17:00+09:00",
+      "last_checked_at": "2026-12-02T17:17:00+09:00",
+      "posted_date": null,
+      "deadline": null,
+      "employment": "정규직",
+      "verification_status": "official_index_detail_application_unverified"
+    },
+    "https://career.kakaostyle.com/job_posting/PRRnrNZa": {
+      "company": "카카오스타일",
+      "title": "백엔드 개발자 (지그재그 서비스)",
+      "url": "https://career.kakaostyle.com/job_posting/PRRnrNZa",
+      "evidence_urls": [
+        "https://careers.kakao.com/jobs/S-4785",
+        "https://career.kakaostyle.com/job_posting/PRRnrNZa"
+      ],
+      "first_seen": "2026-12-02T17:17:00+09:00",
+      "last_checked_at": "2026-12-02T17:17:00+09:00",
+      "posted_date": null,
+      "deadline": null,
+      "employment": "정규직",
+      "verification_status": "official_index_detail_application_unverified"
+    },
+    "https://career.kakaostyle.com/job_posting/W2RjpUDV": {
+      "company": "카카오스타일",
+      "title": "백엔드 개발자 (물류 시스템)",
+      "url": "https://career.kakaostyle.com/job_posting/W2RjpUDV",
+      "evidence_urls": [
+        "https://career.kakaostyle.com/jobs",
+        "https://career.kakaostyle.com/job_posting/W2RjpUDV"
+      ],
+      "first_seen": "2026-12-02T17:17:00+09:00",
+      "last_checked_at": "2026-12-02T17:17:00+09:00",
+      "posted_date": null,
+      "deadline": null,
+      "employment": "정규직",
+      "verification_status": "official_index_detail_application_unverified"
+    },
+    "https://toss.im/career/job-detail?job_id=4521687003": {
+      "company": "토스뱅크",
+      "title": "Server Developer (Platform)",
+      "url": "https://toss.im/career/job-detail?job_id=4521687003",
+      "evidence_urls": [
+        "https://toss.im/career/job-detail?job_id=4521687003",
+        "https://toss.im/career/job-detail?company=%ED%86%A0%EC%8A%A4%EB%B1%85%ED%81%AC&job_id=4071141003&sub_position_id=4521687003"
+      ],
+      "first_seen": "2026-12-02T17:17:00+09:00",
+      "last_checked_at": "2026-12-02T17:17:00+09:00",
+      "posted_date": null,
+      "deadline": null,
+      "employment": "정규직",
+      "verification_status": "official_index_detail_application_unverified"
     }
   }
 }

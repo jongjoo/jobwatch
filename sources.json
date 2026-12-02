@@ -254,6 +254,16 @@
       ],
       "detail_pattern": "/ko/o/\\d+(?:[/?#]|$)",
       "max_pages": 5
+    },
+    {
+      "id": "kakaostyle",
+      "group": "플랫폼",
+      "name": "카카오스타일",
+      "urls": [
+        "https://career.kakaostyle.com/jobs"
+      ],
+      "detail_pattern": "/job_posting/[A-Za-z0-9_-]+(?:[/?#]|$)",
+      "max_pages": 5
     }
   ],
   "seed_details": [

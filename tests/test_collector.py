@@ -318,3 +318,29 @@ def test_samsung_correlation_rejects_wrong_company_or_deadline():
     e['company']='삼성생명';e['deadline']='2026-12-08'
     items,_=reconcile_list_observations([o],[e],{},'t1')
     assert 'index_correlated_url' not in items[0]
+
+
+def test_kbds_language_redirect_preserves_historical_identity():
+    en='https://kbds.career.greetinghr.com/en/o/246019'
+    ko='https://kbds.career.greetinghr.com/ko/o/246019'
+    assert job_key('kbds',en)==job_key('kbds',ko)=='kbds:'+en
+    assert job_key('kbds',ko)!=job_key('kbds','https://kbds.career.greetinghr.com/ko/o/246020')
+
+def test_toss_subposition_identity_is_not_parent():
+    parent='https://toss.im/career/job-detail?job_id=4071141003'
+    child='https://toss.im/career/job-detail?job_id=4521687003'
+    assert job_key('toss',parent+'&company=토스뱅크&sub_position_id=4521687003')==job_key('toss',child)
+    assert job_key('toss',parent)!=job_key('toss',child)
+    assert job_key('toss',parent+'&company=토스뱅크&detailedPosition=Platform')!=job_key('toss',parent+'&company=토스플레이스&detailedPosition=Platform')
+    assert job_key('toss',parent+'&company=토스뱅크&detailedPosition=Product')!=job_key('toss',parent+'&company=토스뱅크&detailedPosition=Platform')
+
+def test_toss_bilingual_title_matching_still_requires_correct_id():
+    s=S['toss'];u='https://toss.im/career/job-detail?job_id=4076131003'
+    j={'id':job_key('toss',u),'url':u,'title':'서버 개발자 (Platform/Product)'}
+    h='<article><h1>Server Developer (Platform/Product)</h1><p>정규직</p>주요 업무 Java Spring Kafka Kubernetes 기반 보험 시스템 설계와 운영. 지원 자격 경력 7년 이상 분산 시스템 운영 경험.</article>'
+    assert detail_metadata({'html':h,'url':u,'error':None,'status':200},j,s)['detail_status']=='matched_detail_review'
+    assert detail_metadata({'html':h,'url':u.replace('4076131003','4521687003'),'error':None,'status':200},j,s)['detail_status']=='identity_mismatch'
+
+def test_fixed_term_english_listing_deprioritized():
+    from collector import candidate_priority
+    assert candidate_priority({'title':'Private 클라우드 운영 및 관리 Experienced 5 years or more Fixed-term contract KB데이타시스템'})==3

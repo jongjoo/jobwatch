@@ -34,7 +34,16 @@ def job_key(source,url):
     if source=='kofia' and 'seq' in q: return 'kofia:'+q['seq']
     if source=='samsung' and 'no' in q: return 'samsung:no:'+q['no']
     if source=='lg' and 'id' in q: return 'lg:'+q['id']
-    if source=='toss' and 'job_id' in q: return 'toss:'+q['job_id']
+    if source=='toss' and 'job_id' in q:
+        # Official combined recruiting page has independently selectable subsidiary/role.
+        if re.fullmatch(r'\d+',q.get('sub_position_id','')):
+            return 'toss:'+q['sub_position_id']
+        selectors=[(k,q[k]) for k in ('company','detailedPosition') if q.get(k)]
+        return 'toss:'+q['job_id']+(':'+urlencode(selectors) if selectors else '')
+    if source=='kbds' and p.hostname=='kbds.career.greetinghr.com':
+        m=re.fullmatch(r'/(?:ko|en)/o/(\d+)',p.path.rstrip('/'))
+        # Keep the existing English-list record key; verified Korean redirect is same posting.
+        if m:return 'kbds:https://kbds.career.greetinghr.com/en/o/'+m[1]
     if source=='naver' and q.get('annoId'): return 'naver:'+q['annoId']
     if source=='kakao':
         m=re.fullmatch(r'/jobs/([A-Za-z0-9_-]+)',p.path.rstrip('/'))
@@ -440,8 +449,14 @@ def detail_metadata(result,job,source):
             schemas += [x for x in vals if isinstance(x,dict) and ('JobPosting' in ([x.get('@type')] if isinstance(x.get('@type'),str) else x.get('@type',[])))]
         except (ValueError,TypeError): pass
     # Normalize title matching; if the candidate came from a list, require it in a real heading or JobPosting title.
-    norm=lambda s: re.sub(r'[^0-9a-z가-힣]','',s.lower())
+    def norm(s):
+        if source['id']=='toss':s=re.sub(r'서버\s*개발자','Server Developer',s,flags=re.I)
+        return re.sub(r'[^0-9a-z가-힣]','',s.lower())
     title=job['title']
+    if source['id']=='toss':
+        # Official postings themselves use both Korean and English job names.
+        # Only normalize exact server-developer equivalents, never other specialties.
+        title=re.sub(r'서버\s*개발자','Server Developer',title,flags=re.I)
     if source['id']=='lg':title=re.sub(r'\s+(?:D\s*-\s*\d+|상시)\s+(?:경력|신입|신입/경력)\s*$','',title,flags=re.I)
     if source['id']=='kakao':title=re.split(r'\s*영입마감일\s*|\s*회사정보\s*|\s*직원유형\s*',title,maxsplit=1)[0]
     if source['id'] in ('shinhanbank','shinhands','hanati'):
@@ -555,7 +570,7 @@ def carry_watchlist(old, by_id, sources, today):
 def candidate_priority(job):
     """Rank verification budget, not a decision to hire or exclude a person."""
     title=clean(job.get('title',''))
-    if re.search(r'인턴십|채용연계형\s*인턴|인재\s*pool|인재풀|\bintern(?:ship)?\b|계약직|\(계약\)|파트타이머|고객상담|customer hero',title,re.I):
+    if re.search(r'인턴십|채용연계형\s*인턴|인재\s*pool|인재풀|\bintern(?:ship)?\b|계약직|\(계약\)|fixed[- ]term contract|파트타이머|고객상담|customer hero',title,re.I):
         return 3
     if re.search(r'백\s*엔드|back[- ]?end|server developer|server engineer|서버\s*(?:개발|엔지니어)|아키텍처|software architect|플랫폼\s*개발|시스템\s*개발|전산\s*개발|디지털플랫폼|IT\s*개발|교통\s*경로',title,re.I):return 0
     if re.search(r'\b(?:SRE|DevOps|DBA)\b|클라우드|인프라|플랫폼|software|engineer|개발|시스템|전산|IT|경력사원\s*채용',title,re.I):return 1
@@ -645,10 +660,13 @@ def run(args):
         if j['related'] and candidate_priority(j)<3 and previous_geography(old.get('jobs',{}).get(j['id'],{}))!='outside_korea':by_source[j['source']].append(j)
     for sid,jobs in by_source.items():by_source[sid]=prioritize_jobs(jobs,old)
     def check(s):
-        try:return verify_jobs(s,by_source[s['id']],not args.no_browser,args.detail_cap)
-        except Exception:return []
+        try:return verify_jobs(s,by_source[s['id']],not args.no_browser,args.detail_cap),None
+        except Exception as e:return [],{'source':s['id'],'error_type':type(e).__name__}
+    checked=[];detail_worker_errors=[]
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
-        checked=[j for batch in pool.map(check,sources) for j in batch]
+        for batch,error in pool.map(check,sources):
+            checked.extend(batch)
+            if error:detail_worker_errors.append(error)
     for j in checked: by_id[j['id']]=j
     # Record a capped/unattempted detail distinctly.
     current=list(by_id.values()); checked_ids={j['id'] for j in checked}
@@ -675,6 +693,7 @@ def run(args):
     report['history_recheck_count']=sum(j.get('discovery')=='history_recheck' and j.get('detail_checked_at') is not None for j in current)
     report['existing_detail_recheck_count']=sum(j['id'] in old.get('jobs',{}) for j in checked)
     report['new_detail_check_count']=sum(j['id'] not in old.get('jobs',{}) for j in checked)
+    report['detail_worker_errors']=detail_worker_errors
     report['detail_attempt_count']=len(checked)
     report['priority_detail_eligible']=sum(candidate_priority(j)==0 for jobs in by_source.values() for j in jobs)
     report['priority_detail_attempt_count']=sum(candidate_priority(j)==0 for j in checked)
@@ -698,6 +717,7 @@ def run(args):
     # so repeated executions between reports do not erase earlier discoveries.
     index['list_only_observations']=report['list_only_observations']
     index['list_only_source_count']=report['list_only_source_count']
+    index['detail_worker_errors']=report['detail_worker_errors']
     for key in ('list_observation_ledger_count','list_index_correlated_count','priority_detail_eligible','priority_detail_attempt_count','priority_detail_matched_count','detail_failure_counts'):
         index[key]=report[key]
     index['verification_deprioritized_count']=report['verification_deprioritized_count']

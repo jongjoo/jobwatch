@@ -35,6 +35,10 @@ def job_key(source,url):
     if source=='samsung' and 'no' in q: return 'samsung:no:'+q['no']
     if source=='lg' and 'id' in q: return 'lg:'+q['id']
     if source=='toss' and 'job_id' in q: return 'toss:'+q['job_id']
+    if source=='naver' and q.get('annoId'): return 'naver:'+q['annoId']
+    if source=='kakao':
+        m=re.fullmatch(r'/jobs/([A-Za-z0-9_-]+)',p.path.rstrip('/'))
+        if m:return 'kakao:'+m[1]
     if source=='coupang':
         m=re.search(r'/jobs/(\d+)',p.path)
         if m:return 'coupang:'+m[1]
@@ -70,6 +74,43 @@ def extract_links(html,base,source):
         out[key]={'id':key,'source':source['id'],'group':source['group'],'source_name':source['name'],'title':title[:240],'url':url.split('#')[0], 'list_context_hash':digest(context), 'related':bool(TECH.search(title+' '+context)), 'listed':True, 'list_url':base,'discovery':'list','list_date_hint':date_iso(context) if source.get('association') else None}
     return list(out.values())
 
+def json_job_links(payload,base,source):
+    """Only explicit public detail URLs paired with a job title in the same record.
+    No private endpoints, guessed IDs, credentials or response bodies are saved."""
+    out={}; stack=[payload]; examined=0
+    pattern=re.compile(source['detail_pattern'],re.I)
+    while stack and examined<20000:
+        x=stack.pop();examined+=1
+        if isinstance(x,list):
+            stack.extend(x[:3000]);continue
+        if not isinstance(x,dict):continue
+        title=next((x[k] for k in ('annoSubject','jobTitle','jobName','postingTitle','recruitTitle','title','subject','name') if isinstance(x.get(k),str) and clean(x[k])),None)
+        raw=next((x[k] for k in ('jobDetailLink','detailUrl','detailURL','postingUrl','jobUrl','url','href','link','detailLink') if isinstance(x.get(k),str) and clean(x[k])),None)
+        if title and raw:
+            u=urljoin(base,raw);p=urlsplit(u)
+            sensitive=any(re.search(r'token|secret|password|csrf|session|signature|credential|auth|api.?key',k,re.I) for k,v in parse_qsl(p.query))
+            if not sensitive and allowed(u,source) and pattern.search(u) and not BOILER.fullmatch(clean(title)):
+                key=job_key(source['id'],u)
+                out[key]={'id':key,'source':source['id'],'group':source['group'],'source_name':source['name'],'title':clean(title)[:240],'url':u.split('#')[0],'related':bool(TECH.search(clean(title))),'listed':True,'list_url':base,'discovery':'public_json_link','list_date_hint':None}
+        stack.extend(v for v in x.values() if isinstance(v,(dict,list)))
+    return list(out.values())
+
+def extract_result(result,source):
+    out={j['id']:j for j in extract_links(result['html'],result['url'],source)}
+    for j in result.get('json_links',[]):
+        out.setdefault(j['id'],j)
+    # Public embedded JSON may contain explicit link/title pairs as well.
+    for script in parse_html(result['html']).select('script[type="application/json"],script[type="application/ld+json"]'):
+        try:
+            raw=script.string or script.get_text()
+            if len(raw)>2000000:continue
+            for j in json_job_links(json.loads(raw),result['url'],source):out.setdefault(j['id'],j)
+        except (TypeError,ValueError):pass
+    return list(out.values())
+
+def page_fingerprint(jobs):
+    return digest('|'.join(sorted(j['id'] for j in jobs))) if jobs else None
+
 def next_links(html,base,source):
     soup=parse_html(html); links=[]
     for a in soup.select('a[href]'):
@@ -89,55 +130,81 @@ class Fetcher:
             r=requests.get(url,timeout=(6,12),headers={'User-Agent':'JobWatch/0.1 (public recruitment monitoring)'})
             return {'url':r.url,'html':r.text,'status':r.status_code,'method':'http','error':block_reason(r.status_code,BeautifulSoup(r.text,'html.parser').get_text(' ',strip=True))}
         except RequestException as e: return {'url':url,'html':'','status':None,'method':'http','error':type(e).__name__}
-    def render(self,url):
+    def render(self,url,accept=None,source=None):
         if not self.browser: return {'url':url,'html':'','status':None,'method':'js','error':'browser_disabled'}
         page=None
         try:
             if not self.chromium:
                 from playwright.sync_api import sync_playwright
                 self.pw=sync_playwright().start();self.chromium=self.pw.chromium.launch(headless=True)
-            page=self.chromium.new_page(); response=page.goto(url,wait_until='domcontentloaded',timeout=20000)
-            # Wait for genuine visible links/fields, not networkidle alone. SPA content can update after DOMContentLoaded.
-            try: page.wait_for_function("() => document.body && (document.querySelectorAll('a[href]').length > 8 || document.body.innerText.length > 500)",timeout=6000)
-            except Exception: pass
-            # A short bounded settling period for async hydration, no challenge handling.
-            page.wait_for_timeout(1800)
-            text=page.locator('body').inner_text(timeout=3000)
-            status=response.status if response else None; error=block_reason(status,text)
-            return {'url':page.url,'html':page.content(),'status':status,'method':'js','error':error,'visible':text}
+            page=self.chromium.new_page(); responses=[]; found={}
+            def observe(r):
+                # Listen only to anonymous same-source JSON delivered to the ordinary public page.
+                if source and len(responses)<35 and allowed(r.url,source) and r.status==200 and 'application/json' in r.headers.get('content-type','').lower():
+                    responses.append(r)
+            page.on('response',observe)
+            response=page.goto(url,wait_until='domcontentloaded',timeout=20000)
+            status=response.status if response else None
+            end=time.monotonic()+12
+            processed=0
+            while True:
+                text=page.locator('body').inner_text(timeout=3000)
+                error=block_reason(status,text)
+                if not error and source and allowed(page.url,source):
+                    while processed<len(responses):
+                        r=responses[processed];processed+=1
+                        try:
+                            if int(r.headers.get('content-length','0') or 0)>2000000:continue
+                            body=r.body()
+                            if len(body)>2000000:continue
+                            for j in json_job_links(json.loads(body),page.url,source):found[j['id']]=j
+                        except Exception:pass
+                result={'url':page.url,'html':page.content(),'status':status,'method':'js','error':error,'visible':text,'json_links':list(found.values()),'public_json_links':len(found)}
+                if error or time.monotonic()>=end or (accept and accept(result)):return result
+                page.wait_for_timeout(500)
         except Exception as e: return {'url':url,'html':'','status':None,'method':'js','error':str(e).split('\n')[0][:160]}
         finally:
             if page: page.close()
-    def fetch(self,url,accept):
+    def fetch(self,url,accept,source=None):
         h=self.http(url)
-        if h['error'] and (h['error'] in ('http_401','http_403','http_429','challenge_or_block')): return h, [h['method']+':'+h['error']]
+        if h['error'] and (h['error'] in ('http_401','http_403','http_404','http_410','http_429','challenge_or_block')): return h, [h['method']+':'+h['error']]
         if not h['error'] and accept(h): return h,['http:accepted']
         if not self.browser: return h,['http:'+str(h['error'] or 'insufficient_content'),'js:disabled']
-        j=self.render(url)
+        j=self.render(url,accept,source)
         return j,['http:'+str(h['error'] or 'insufficient_content'),'js:'+str(j['error'] or ('accepted' if accept(j) else 'insufficient_content'))]
 
 def collect_source(source,browser=True):
     f=Fetcher(browser); records={}; audit=[]; pages=0; pagination_unverified=True
     try:
-        queue=list(source['urls']); visited=set(); limit=source.get('max_pages',4)+len(queue)-1; deadline=time.monotonic()+90
+        queue=list(source['urls']); visited=set(); fingerprints=set(); limit=source.get('max_pages',4)+len(queue)-1; deadline=time.monotonic()+120
         while queue and pages<limit and time.monotonic()<deadline:
             url=queue.pop(0)
             if url in visited: continue
             visited.add(url); pages+=1
-            accept=lambda x: allowed(x['url'],source) and bool(extract_links(x['html'],x['url'],source))
-            result,attempts=f.fetch(url,accept)
-            found=extract_links(result['html'],result['url'],source) if not result['error'] and allowed(result['url'],source) else []
-            for j in found: records[j['id']]=j
-            nxt=next_links(result['html'],result['url'],source) if found else []
+            def accept(x):
+                if not allowed(x['url'],source):return False
+                return bool((fp:=page_fingerprint(extract_result(x,source))) and fp not in fingerprints)
+            result,attempts=f.fetch(url,accept,source)
+            found=extract_result(result,source) if not result['error'] and allowed(result['url'],source) else []
+            fp=page_fingerprint(found)
+            repeated=bool(fp and fp in fingerprints)
+            if fp:fingerprints.add(fp)
+            added=sum(j['id'] not in records for j in found)
+            for j in found: records.setdefault(j['id'],j)
+            # Do not follow pagination from a page that only repeats the last set.
+            nxt=next_links(result['html'],result['url'],source) if found and not repeated else []
             if source.get('association') and found:
                 # The official board's page query parameter is documented by visible pagination links.
                 # Continue only if it was observed or the next page link is already present.
                 nxt=sorted(nxt,key=lambda u:int(dict(parse_qsl(urlsplit(u).query)).get('page','999')) if dict(parse_qsl(urlsplit(u).query)).get('page','999').isdigit() else 999)
+            if repeated and not added:
+                # Keep independent configured entry points, discard repeated pagination chain.
+                queue=[v for v in queue if v in source['urls']]
             queue += [v for v in nxt if v not in visited and v not in queue]
-            audit.append({'url':url,'final_url':result['url'],'attempts':attempts,'items':len(found),'list_fingerprint':digest('|'.join(sorted(j['id'] for j in found))) if found else None,'error':result['error'] or ('no_identifiable_job_links' if not found else None)})
+            audit.append({'url':url,'final_url':result['url'],'attempts':attempts,'items':len(found),'new_unique':added,'repeated_page':repeated,'public_json_links':result.get('public_json_links',0),'list_fingerprint':fp,'error':result['error'] or ('repeated_page_no_progress' if repeated else 'no_identifiable_job_links' if not found else None)})
             time.sleep(.5)
         # No count/absence guarantee: link-based page traversal can miss JS-only pagination or titles.
-        return list(records.values()), {'source':source['id'],'name':source['name'],'group':source['group'],'pages_attempted':pages,'identified':len(records),'related':sum(j['related'] for j in records.values()),'status':'partial_list' if records else 'not_collected','pagination_exhaustive':False,'queue_remaining':len(queue),'attempts':audit,'minimum_pages_target':source.get('min_pages'),'minimum_pages_with_items_met':len({a['list_fingerprint'] for a in audit if a['items']>0})>=source.get('min_pages',1)}
+        return list(records.values()), {'source':source['id'],'name':source['name'],'group':source['group'],'pages_attempted':pages,'identified':len(records),'related':sum(j['related'] for j in records.values()),'status':'partial_list' if records else 'not_collected','pagination_exhaustive':False,'queue_remaining':len(queue),'attempts':audit,'minimum_pages_target':source.get('min_pages'),'minimum_pages_with_items_met':len({a['list_fingerprint'] for a in audit if a['items']>0})>=source.get('min_pages',1),'unique_pages':len(fingerprints),'repeated_pages':sum(a['repeated_page'] for a in audit)}
     finally: f.close()
 
 def date_iso(s):
@@ -160,19 +227,32 @@ def detail_metadata(result,job,source):
         except (ValueError,TypeError): pass
     # Normalize title matching; if the candidate came from a list, require it in a real heading or JobPosting title.
     norm=lambda s: re.sub(r'[^0-9a-z가-힣]','',s.lower())
-    target=norm(job['title']); headings=[clean(h.get_text(' ',strip=True)) for h in soup.select('main h1,main h2,article h1,article h2,h1,h2')]
+    target=norm(job['title']); headings=[clean(h.get_text(' ',strip=True)) for h in soup.select('h1,h2,h3,h4')]
     matches=lambda s: bool(target and len(target)>=5 and (target in norm(s) or (len(norm(s))>=10 and norm(s) in target)))
     schema=next((x for x in schemas if matches(str(x.get('title',''))) and (not x.get('url') or job_key(source['id'],urljoin(result['url'],str(x['url'])))==job['id'])),None)
     if not (schema or any(matches(h) for h in headings)): return out|{'detail_status':'identity_unproven'}
     # Visible DOM text can still include hidden/common menu text; do not assert live apply button here.
-    scope=next((h.find_parent('article') or h.find_parent('main') for h in soup.select('h1,h2') if matches(h.get_text(' ',strip=True)) and (h.find_parent('article') or h.find_parent('main'))),None)
+    scope=next((h.find_parent('article') or h.find_parent('main') for h in soup.select('h1,h2,h3,h4') if matches(h.get_text(' ',strip=True)) and (h.find_parent('article') or h.find_parent('main'))),None)
     body=clean(scope.get_text(' ',strip=True)) if scope else ''
     if schema: body=clean(BeautifulSoup(str(schema.get('description','')),'html.parser').get_text(' ',strip=True)) or body
+    if not body:
+        # Some hiring vendors lack semantic main/article. Accept a bounded heading
+        # ancestor only if it contains job-specific responsibility and qualification sections.
+        for h in soup.select('h1,h2,h3,h4'):
+            if not matches(h.get_text(' ',strip=True)):continue
+            for parent in list(h.parents)[:6]:
+                if parent.name in ('body','html','[document]'):break
+                candidate=clean(parent.get_text(' ',strip=True))
+                if 80<=len(candidate)<=28000 and re.search(r'업무\s*(?:내용|소개)|주요\s*업무|직무\s*소개|responsibilit',candidate,re.I) and re.search(r'지원\s*자격|자격\s*요건|필수\s*조건|qualifications?|requirements?',candidate,re.I):
+                    body=candidate;break
+            if body:break
     if len(body)<80: return out|{'detail_status':'detail_scope_unproven'}
     employment='unknown'
     e=str(schema.get('employmentType','')) if schema else ''
-    if re.search(r'계약직|기간제|정규직\s*전환|시용.{0,30}평가|\b(?:CONTRACTOR|TEMPORARY|INTERN)\b',e+' '+body,re.I): employment='nonpermanent_or_mixed'
-    elif re.search(r'정규직|(?:고용형태|직원유형|근로조건)\s*[:：]?\s*정규',body): employment='permanent_text'
+    # Generic interview-process boilerplate is not the job's employment type.
+    employment_body=re.split(r'전형\s*(?:절차|단계|안내)|채용\s*(?:프로세스|절차)|유의\s*[/·]?\s*참고\s*사항|application process',body,maxsplit=1,flags=re.I)[0]
+    if re.search(r'계약직|기간제|정규직\s*전환|시용.{0,30}평가|\b(?:CONTRACTOR|TEMPORARY|INTERN)\b',e+' '+employment_body,re.I): employment='nonpermanent_or_mixed'
+    elif re.search(r'정규직|(?:고용형태|직원유형|근로조건)\s*[:：]?\s*정규',employment_body): employment='permanent_text'
     elif 'FULL_TIME' in e: employment='full_time_only_not_permanent_proof'
     start=deadline=posted=deadline_time=None
     if schema:
@@ -189,11 +269,23 @@ def detail_metadata(result,job,source):
         tm=re.search(r'(\d{1,2}:\d{2})',m[2]);deadline_time=deadline_time or (tm[1] if tm else None)
     tech=[t for t in ['Java','Kotlin','Spring','Kafka','AWS','EKS','Kubernetes','MSA','DDD','Redis','SQL','Terraform','Prometheus','Grafana'] if re.search(r'(?<!\w)'+re.escape(t)+r'(?!\w)',body,re.I)]
     exp=re.search(r'(?:경력|유관경력|관련경력)\s*(?:약\s*)?\d+\s*(?:~\s*\d+\s*)?년\s*(?:이상|이하|내외)?',body)
-    location=None
+    location=None; country=None
     if schema:
         loc=schema.get('jobLocation');loc=loc[0] if isinstance(loc,list) and loc else loc
         if isinstance(loc,dict):
-            addr=loc.get('address',{});location=clean(' '.join(str(addr.get(k,'')) for k in ('addressRegion','addressLocality','streetAddress'))) if isinstance(addr,dict) else clean(str(addr))
+            addr=loc.get('address',{});location=clean(' '.join(str(addr.get(k,'')) for k in ('addressCountry','addressRegion','addressLocality','streetAddress'))) if isinstance(addr,dict) else clean(str(addr))
+            if isinstance(addr,dict):
+                country=addr.get('addressCountry')
+                if isinstance(country,dict):country=country.get('name') or country.get('@id')
+    if not location:
+        mloc=re.search(r'(?:근무지|근무지역|근무장소)\s*[:：]?\s*([^|]{2,90}?)(?=\s+(?:고용형태|모집기간|지원자격|자격요건|경력|주요업무|업무내용|전형절차|채용 시)|$)',employment_body)
+        if mloc:location=clean(mloc[1])
+    geo='unknown'
+    if isinstance(country,str) and country.strip():
+        geo='korea' if country.strip().upper() in {'KR','KOR','KOREA','SOUTH KOREA','REPUBLIC OF KOREA','대한민국','한국'} else 'outside_korea'
+    elif location and re.search(r'대한민국|서울|경기|판교|성남|여의도|광화문|상암|South Korea|Seoul|Pangyo',location,re.I):geo='korea'
+    elif location and re.search(r'\b(?:USA|Seattle|Singapore|Taiwan|Tokyo|Shanghai|Beijing|India|China|United States|Japan)\b',location,re.I):geo='outside_korea'
+    out.update(workplace_country=country,geography=geo)
     out.update(detail_status='matched_detail_review',employment=employment,deadline=deadline,deadline_time=deadline_time,posted_date=posted,start_date=start,workplace=location or None,technologies=tech,experience=exp[0] if exp else None,detail_hash=digest(body))
     if deadline and deadline<now().date().isoformat(): out['application']='deadline_passed_extension_unverified'
     # Every machine extracted job stays review_needed; scope cannot prove active application control.
@@ -206,7 +298,7 @@ def verify_jobs(source,jobs,browser,cap):
         for j in jobs[:cap]:
             if time.monotonic()>deadline:break
             accept=lambda r: detail_metadata(r,j,source)['detail_status']=='matched_detail_review'
-            result,attempts=f.fetch(j['url'],accept)
+            result,attempts=f.fetch(j['url'],accept,source)
             meta=detail_metadata(result,j,source)
             out.append(j|meta|{'detail_attempts':attempts,'detail_checked_at':iso(),'final_url':result['url']});time.sleep(.4)
         return out
@@ -216,7 +308,7 @@ def carry_watchlist(old, by_id, sources, today):
     """Recheck older related jobs even when missing from an incomplete listing."""
     cutoff=(today-timedelta(days=7)).isoformat()
     for key,prev in old.get('jobs',{}).items():
-        if key in by_id or not prev.get('related') or prev.get('source') not in sources:
+        if key in by_id or not prev.get('related') or prev.get('source') not in sources or prev.get('geography')=='outside_korea':
             continue
         source=sources[prev['source']]
         if not allowed(prev.get('url',''),source):
@@ -326,6 +418,8 @@ def run(args):
     report['history_recheck_count']=sum(j.get('discovery')=='history_recheck' and j.get('detail_checked_at') is not None for j in current)
     report['detail_attempt_count']=len(checked)
     report['detail_matched_count']=sum(j.get('detail_status')=='matched_detail_review' for j in checked)
+    report['excluded_outside_korea']=[{'id':j['id'],'title':j['title'],'url':j['url'],'workplace':j.get('workplace')} for j in report['candidates'] if j.get('geography')=='outside_korea']
+    report['candidates']=[j for j in report['candidates'] if j.get('geography')!='outside_korea']
     report['watchlist']=[{'id':j['id'],'title':j['title'],'url':j['url'],'source':j['source'],'first_seen':j.get('first_seen'),'last_seen':j.get('last_seen'),'last_detail_attempt_at':j.get('last_detail_attempt_at') or j.get('detail_checked_at'),'status':'not_observed_this_run'} for j in state['jobs'].values() if j.get('related') and j['id'] not in by_id]
     atomic_json(outdir/'latest.json',report)
     # Per-run immutable audit history; keep only public metadata and explicit uncertainty.

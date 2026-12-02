@@ -1,0 +1,32 @@
+{
+  "sources": [
+    {"id":"samsung", "group":"삼성", "name":"삼성 Careers", "urls":["https://www.samsungcareers.com/hr/?ty=B", "https://www.samsungcareers.com/hr/", "https://www.samsungcareers.com/subsid/detail/E11"], "detail_pattern":"[?&](?:no|seq)=\\d+", "max_pages":5},
+    {"id":"lg", "group":"LG", "name":"LG Careers", "urls":["https://careers.lg.com/jobnotice", "https://careers.lg.com/jobnotice/"], "detail_pattern":"/apply/detail\\?id=\\d+", "max_pages":12},
+    {"id":"kofia", "group":"금융", "name":"금융투자협회", "urls":["https://www.kofia.or.kr/brd/m_96/list.do", "https://m.kofia.or.kr/brd/m_33/list.do"], "detail_pattern":"/brd/m_(?:96|33)/view\\.do.*[?&]seq=\\d+", "max_pages":8, "min_pages":3, "association":true},
+    {"id":"woorifis", "group":"금융", "name":"우리에프아이에스", "urls":["https://careers.woorifis.com/jobpositions"], "detail_pattern":"/job_posting/[A-Za-z0-9_-]+", "max_pages":4},
+    {"id":"shinhanbank", "group":"금융", "name":"신한은행", "urls":["https://shinhan.recruiter.co.kr/"], "detail_pattern":"(?:jobnotice|jobNotice|recruitNotice|jobnoticeView).*(?:[?&](?:jobnoticeSn|jobNoticeSn|recruitNoticeSn|seq|id)=\\d+|/\\d+)", "max_pages":4},
+    {"id":"shinhands", "group":"금융", "name":"신한DS", "urls":["https://shinhands.recruiter.co.kr/"], "detail_pattern":"(?:jobnotice|jobNotice|recruitNotice|jobnoticeView).*(?:[?&](?:jobnoticeSn|jobNoticeSn|recruitNoticeSn|seq|id)=\\d+|/\\d+)", "max_pages":4},
+    {"id":"kbbank", "group":"금융", "name":"KB국민은행", "urls":["https://kbstar.careerlink.kr/", "https://jobs.kbstar.com/job/"], "detail_pattern":"(?:job|recruit|notice).*(?:[?&](?:seq|no|id|idx)=\\d+|/\\d+)", "max_pages":4},
+    {"id":"hanati", "group":"금융", "name":"하나금융TI", "urls":["https://hanati.recruiter.co.kr/"], "detail_pattern":"(?:jobnotice|jobNotice|recruitNotice|jobnoticeView).*(?:[?&](?:jobnoticeSn|jobNoticeSn|recruitNoticeSn|seq|id)=\\d+|/\\d+)", "max_pages":4},
+    {"id":"hyundaicapital", "group":"금융", "name":"현대캐피탈", "urls":["https://career.hyundaicapital.com/"], "detail_pattern":"/job_posting/[A-Za-z0-9_-]+", "max_pages":5},
+    {"id":"kakaopaysec", "group":"금융/플랫폼", "name":"카카오페이증권", "urls":["https://career.kakaopaysec.com/job_posting"], "detail_pattern":"/job_posting/[A-Za-z0-9_-]+", "max_pages":6},
+    {"id":"toss", "group":"금융/플랫폼", "name":"토스 계열", "urls":["https://toss.im/career/jobs", "https://toss.im/career/community/toss", "https://toss.im/career/community/tossbank"], "detail_pattern":"/career/job-detail\\?[^#]*job_id=\\d+", "max_pages":6},
+    {"id":"naver", "group":"플랫폼", "name":"NAVER 계열", "urls":["https://recruit.navercorp.com/rcrt/list.do"], "detail_pattern":"/rcrt/(?:view|detail)\\.do\\?[^#]+", "max_pages":10},
+    {"id":"kakao", "group":"플랫폼", "name":"카카오", "urls":["https://careers.kakao.com/jobs"], "detail_pattern":"/jobs/(?:[A-Za-z0-9_-]+/)?\\d+", "max_pages":8},
+    {"id":"coupang", "group":"플랫폼", "name":"쿠팡·쿠팡페이", "urls":["https://www.coupang.jobs/kr/jobs/"], "detail_pattern":"/(?:kr|en)/jobs/\\d+", "max_pages":12},
+    {"id":"autoever", "group":"대기업", "name":"현대오토에버", "urls":["https://career.hyundai-autoever.com/"], "detail_pattern":"/(?:ko/)?(?:o|job_posting)/[A-Za-z0-9_-]+", "max_pages":6},
+    {"id":"mobility", "group":"플랫폼", "name":"카카오모빌리티", "urls":["https://kakaomobility.career.greetinghr.com/"], "detail_pattern":"/ko/o/\\d+", "max_pages":6},
+    {"id":"oliveyoung", "group":"대기업", "name":"CJ올리브영", "urls":["https://career.oliveyoung.com/"], "detail_pattern":"/ko/o/\\d+", "max_pages":6},
+    {"id":"cj", "group":"대기업", "name":"CJ그룹", "urls":["https://recruit.cj.net/recruit/ko/main/main/main.fo"], "detail_pattern":"[?&](?:zz_jo_num|jo_num|jobId|recruitId)=\\d+", "max_pages":5}
+  ],
+  "seed_details":[
+    {"source":"samsung","url":"https://www.samsungcareers.com/hr/?no=23547","title":"경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)"},
+    {"source":"woorifis","url":"https://careers.woorifis.com/job_posting/95TSWFxh","title":"시스템 개발 및 운영(책임급)"},
+    {"source":"woorifis","url":"https://careers.woorifis.com/job_posting/8EJjdCKB","title":"솔루션 개발 PL"},
+    {"source":"kakaopaysec","url":"https://career.kakaopaysec.com/job_posting/iytpdOlF","title":"프로덕트 백엔드 개발자(시니어)"},
+    {"source":"kakaopaysec","url":"https://career.kakaopaysec.com/job_posting/rRc98jGW","title":"매매 백엔드 개발자(시니어)"},
+    {"source":"toss","url":"https://toss.im/career/job-detail?job_id=4076131003","title":"서버 개발자 (Platform/Product)"},
+    {"source":"toss","url":"https://toss.im/career/job-detail?job_id=4521687003","title":"서버 개발자 (Platform)"}
+  ],
+  "unconfigured":["KB데이타시스템", "KB국민카드·KB증권·KB손해보험·KB라이프", "신한카드·신한라이프·신한투자증권", "우리은행·우리카드·우리투자증권", "하나은행·하나카드·하나증권·하나손해보험", "현대카드·현대커머셜·현대차증권·현대해상", "NH·IBK·미래에셋·한국투자·교보·한화 및 금융IT 자회사 별도 공식 목록", "삼성·LG 통합 목록 외 계열사별 독립 채용 페이지", "NAVER·카카오 주요 계열사 별도 채용 페이지"]
+}

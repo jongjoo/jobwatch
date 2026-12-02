@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T20:35:02+09:00",
+  "generated_at": "2026-12-02T20:48:48+09:00",
   "window_days": 7,
   "events": [
     {
@@ -3676,6 +3676,83 @@
       "title": "Server Developer (Ads) Kotlin ・ Java ・ Spring ・ Backend 토스",
       "url": "https://toss.im/career/job-detail?job_id=6095529003",
       "observed_at": "2026-12-02T20:29:34+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "woorifis:https://careers.woorifis.com/job_posting/MC7Udsm4",
+      "title": "PCMS/원장 정정 운영 경력 채용",
+      "url": "https://careers.woorifis.com/job_posting/MC7Udsm4",
+      "observed_at": "2026-12-02T20:43:48+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "woorifis:https://careers.woorifis.com/job_posting/DsJt5G2F",
+      "title": "VDI 운영/관리 경력 채용",
+      "url": "https://careers.woorifis.com/job_posting/DsJt5G2F",
+      "observed_at": "2026-12-02T20:43:48+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "toss:5595380003",
+      "title": "Communications Manager 커뮤니케이션 ・ PR ・ 언론홍보 토스 뱅크",
+      "url": "https://toss.im/career/job-detail?job_id=5595380003",
+      "observed_at": "2026-12-02T20:43:48+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "toss:4903045003",
+      "title": "Compensation Manager (Payroll) 인사 ・ HR ・ HRM ・ 복리후생 ・ Payroll ・ Compensation 토스",
+      "url": "https://toss.im/career/job-detail?job_id=4903045003",
+      "observed_at": "2026-12-02T20:43:48+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "toss:4964282003",
+      "title": "Merchant Onboarding Assistant (단기계약직) Business ・ 페이먼츠 ・ 사무보조 ・ 경영지원 ・ 어시스턴트 페이먼츠",
+      "url": "https://toss.im/career/job-detail?job_id=4964282003",
+      "observed_at": "2026-12-02T20:43:48+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "toss:7519850003",
+      "title": "Tech Lead (Server) Backend ・ Tech ・ Leadership ・ Server 토스",
+      "url": "https://toss.im/career/job-detail?job_id=7519850003",
+      "observed_at": "2026-12-02T20:43:48+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "toss:8220684003",
+      "title": "대외협력 담당자 (Public Affairs Manager) 대외협력 ・ GR ・ 규제개선 뱅크",
+      "url": "https://toss.im/career/job-detail?job_id=8220684003",
+      "observed_at": "2026-12-02T20:43:48+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8432398",
+      "title": "[CPLB] 패션 PB 상품기획 BM",
+      "url": "https://www.coupang.jobs/kr/jobs/8432398/cplb-패션-pb-상품기획-bm/?gh_jid=8432398",
+      "observed_at": "2026-12-02T20:43:48+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "hanwha:20235",
+      "title": "[한화투자증권] CX성장팀_마케팅 전략/기획 경력 채용",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20235",
+      "observed_at": "2026-12-02T20:43:48+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "toss:4076131003",
+      "title": "서버 개발자 (Platform/Product)",
+      "url": "https://toss.im/career/job-detail?job_id=4076131003",
+      "observed_at": "2026-12-02T20:43:48+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "toss:4521687003",
+      "title": "서버 개발자 (Platform)",
+      "url": "https://toss.im/career/job-detail?job_id=4521687003",
+      "observed_at": "2026-12-02T20:43:48+09:00"
     }
   ]
 }

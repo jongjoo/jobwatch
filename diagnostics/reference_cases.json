@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "observed_date": "2026-12-02",
+  "scope": "Official indexed list and exact indexed detail URLs; non-exhaustive, current application unverified",
+  "sources": [
+    {
+      "id": "kakaostyle",
+      "list_url": "https://career.kakaostyle.com/jobs",
+      "cases": [
+        {
+          "url": "https://career.kakaostyle.com/job_posting/1nvcIqTA",
+          "title": "백엔드 개발자 (글로벌뷰티)",
+          "years": 7,
+          "experience_bound": "minimum",
+          "employment": "permanent_text"
+        },
+        {
+          "url": "https://career.kakaostyle.com/job_posting/W2RjpUDV",
+          "title": "백엔드 개발자 (물류 시스템)",
+          "years": 5,
+          "experience_bound": "minimum",
+          "employment": "permanent_text"
+        },
+        {
+          "url": "https://career.kakaostyle.com/job_posting/4CYXPV46",
+          "title": "백엔드 개발자 (전시 시스템)",
+          "years": 7,
+          "experience_bound": "minimum",
+          "employment": "permanent_text"
+        },
+        {
+          "url": "https://career.kakaostyle.com/job_posting/PRRnrNZa",
+          "title": "백엔드 개발자 (지그재그 서비스)",
+          "years": 6,
+          "experience_bound": "maximum",
+          "employment": "permanent_text"
+        }
+      ]
+    }
+  ]
+}

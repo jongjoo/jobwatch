@@ -12,6 +12,8 @@ sys.path.insert(0,str(ROOT))
 from collector import (Fetcher,allowed,collect_source,detail_metadata,job_key,iso,
                        extract_result,diagnostic_counts,public_url)
 
+from diagnostics.shadow import style_shadow,reference_metrics
+
 def read(path):
     return json.loads(path.read_text(encoding='utf-8'))
 
@@ -35,7 +37,7 @@ def detail_probe(f,job,s):
     """Run the unchanged production parser on a known historical sample, inspect
     evidence categories separately; never label a page open or closed."""
     started=time.monotonic()
-    def accept(r):return detail_metadata(r,job,s)['detail_status']=='matched_detail_review'
+    def accept(r):return detail_metadata(r,job,s)['detail_status']=='matched_detail_review' or (s['id']=='kakaostyle' and style_shadow(r,job,s)['status']=='matched_detail_review')
     result,attempts=f.fetch(job['url'],accept,s)
     m=detail_metadata(result,job,s)
     final=result.get('url','')
@@ -47,6 +49,7 @@ def detail_probe(f,job,s):
             'employment':m.get('employment'),'geography':m.get('geography'),
             'deadline':m.get('deadline'),'application':m.get('application'),
             'diagnostics':diagnostic_counts(result['html'],final,s) if safe and not result.get('error') else {},
+            'shadow':style_shadow(result,job,s) if s['id']=='kakaostyle' else None,
             'seconds':round(time.monotonic()-started,2)}
 
 def extra_probe(f,url,s):
@@ -60,12 +63,13 @@ def extra_probe(f,url,s):
             'error':r.get('error'),'diagnostics':diagnostic_counts(r['html'],r['url'],s) if safe and not r.get('error') else {},
             'seconds':round(time.monotonic()-start,2)}
 
-def probe(s,profile,b,live):
+def probe(s,profile,b,live,reference=None):
     result={'id':s['id'],'family':profile['family'],'priority':profile['priority'],
             'baseline_links':b['links'],'baseline_detail_counts':b['detail_counts'],
             'plan':profile['plan'],'live_status':'not_run'}
     if not live:return result
     started=time.monotonic()
+    jobs=[]
     try:
         jobs,audit=collect_source(s,True)
         result.update(live_status='partial_list' if jobs else 'no_individual_links',
@@ -76,6 +80,9 @@ def probe(s,profile,b,live):
                       unique_pages=audit.get('unique_pages'),repeated_pages=audit.get('repeated_pages'))
     except Exception as e:
         result.update(live_status='worker_failed',error_type=type(e).__name__)
+    if reference:
+        expected=[job_key(s['id'],j['url']) for j in reference['cases']]
+        result['indexed_sample']=reference_metrics(expected,[j['id'] for j in jobs])
     f=Fetcher(True)
     try:
         result['alternative_routes']=[]
@@ -86,6 +93,17 @@ def probe(s,profile,b,live):
         for j in b['detail_sample']:
             try:result['detail_tests'].append(detail_probe(f,j,s))
             except Exception as e:result['detail_tests'].append({'id':j['id'],'url':j['url'],'status':'worker_failed','error_type':type(e).__name__})
+        if reference:
+            result['reference_detail_tests']=[]
+            for case in reference['cases']:
+                j=case|{'id':job_key(s['id'],case['url']),'observed_status':'independent_index_sample'}
+                try:
+                    d=detail_probe(f,j,s)
+                    d['expected_employment']=case['employment']
+                    d['expected_years']=case['years']
+                    d['expected_bound']=case['experience_bound']
+                    result['reference_detail_tests'].append(d)
+                except Exception as e:result['reference_detail_tests'].append({'id':j['id'],'status':'worker_failed','error_type':type(e).__name__})
     finally:f.close()
     result['seconds']=round(time.monotonic()-started,2)
     return result
@@ -102,9 +120,10 @@ def main():
     sources=[s for s in cfg['sources'] if not args.source or s['id'] in args.source]
     if args.source and set(args.source)!={s['id'] for s in sources}:raise SystemExit('unknown source')
     pp={x['id']:x for x in profiles['profiles']};bb={x['id']:x for x in baseline['sources']}
+    refs={x['id']:x for x in read(ROOT/'diagnostics/reference_cases.json')['sources']}
     out=Path(args.output);out.mkdir(parents=True,exist_ok=True)
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
-        results=list(pool.map(lambda s:probe(s,pp[s['id']],bb[s['id']],args.live),sources))
+        results=list(pool.map(lambda s:probe(s,pp[s['id']],bb[s['id']],args.live,refs.get(s['id'])),sources))
     summary={'generated_at':iso(),'configured_sources':n,'selected_sources':len(sources),
              'live':args.live,'baseline_run':baseline['run_id'],
              'status_counts':dict(Counter(x['live_status'] for x in results)),
@@ -115,6 +134,16 @@ def main():
     for r in results:
         ds=Counter(x['status'] for x in r.get('detail_tests',[]))
         rows.append(f"| {r['id']} | {r['family']} | {r['baseline_links']} | {r.get('observed_links','—')} | {dict(ds)} | {r['live_status']} |")
+    rows+=['','## Alternative routes and structural evidence']
+    for r in results:
+        for alt in r.get('alternative_routes',[]):
+            rows.append(f"- {r['id']} {alt.get('url')}: links={alt.get('identified')}, observations={alt.get('observations')}, error={alt.get('error') or alt.get('error_type')}")
+        if r.get('indexed_sample'):
+            rows.append(f"- {r['id']} indexed sample: {r['indexed_sample']}")
+        for d in r.get('reference_detail_tests',[]):
+            rows.append(f"- Reference {d['id']} old={d['status']} shadow={d.get('shadow')}, expected={d.get('expected_employment')}/{d.get('expected_years')}/{d.get('expected_bound')}")
+        for d in r.get('detail_tests',[]):
+            if d.get('shadow'):rows.append(f"- Historical {d['id']} old={d['status']} shadow={d['shadow']}")
     (out/'summary.md').write_text('\n'.join(rows)+'\n',encoding='utf-8')
     print('\n'.join(rows))
 if __name__=='__main__':main()

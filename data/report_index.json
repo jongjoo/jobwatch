@@ -1,1944 +1,372 @@
 {
-  "generated_at": "2026-12-02T13:34:06+09:00",
-  "started_at": "2026-12-02T13:30:51+09:00",
+  "generated_at": "2026-12-02T13:42:07+09:00",
+  "started_at": "2026-12-02T13:37:14+09:00",
   "mode": "manual",
+  "run_id": "46811096929",
+  "code_sha": "68f4097323c932db1c3ba492271a13eb3f3c9d11",
   "collection_status": "partial",
-  "source_count": 18,
-  "list_sources_with_items": 8,
-  "source_link_coverage": 0.4444,
-  "detail_attempt_count": 35,
-  "detail_matched_count": 18,
-  "detail_match_rate": 0.5143,
+  "source_count": 21,
+  "list_sources_with_items": 11,
+  "source_link_coverage": 0.5238,
+  "detail_attempt_count": 49,
+  "detail_matched_count": 27,
+  "detail_match_rate": 0.551,
   "overall_recall": null,
-  "stored_job_count": 372,
-  "stored_related_count": 156,
+  "stored_job_count": 404,
+  "stored_related_count": 172,
   "supplemental_web_count": 6,
   "history_recheck_count": 0,
   "unconfigured": [
-    "KB데이타시스템",
-    "KB국민카드·KB증권·KB손해보험·KB라이프",
+    "KB금융그룹 통합 목록과 별개인 KB 계열사 독립 채용 경로",
     "신한카드·신한라이프·신한투자증권",
     "우리은행·우리카드·우리투자증권",
     "하나은행·하나카드·하나증권·하나손해보험",
     "현대카드·현대커머셜·현대차증권·현대해상",
-    "NH·IBK·미래에셋·한국투자·교보·한화 및 금융IT 자회사 별도 공식 목록",
+    "NH·IBK·미래에셋·한국투자·교보·한화 금융IT 자회사 별도 공식 목록",
     "삼성·LG 통합 목록 외 계열사별 독립 채용 페이지",
     "NAVER·카카오 주요 계열사 별도 채용 페이지"
   ],
   "baseline": false,
   "changes": [
     {
+      "event": "first_discovered",
+      "id": "lg:1002355",
+      "title": "[LG CNS] 보안 분야 전 영역 전문가 모집(경력) D-29 경력",
+      "url": "https://careers.lg.com/apply/detail?id=1002355",
+      "observed_at": "2026-12-02T13:37:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "lg:1002063",
+      "title": "[LG CNS] 클라우드 데이터센터 구축/운영 분야 모집(경력) 상시 경력",
+      "url": "https://careers.lg.com/apply/detail?id=1002063",
+      "observed_at": "2026-12-02T13:37:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "lg:1002046",
+      "title": "[LG CNS] SAP ERP 분야 모집(경력) D-29 경력",
+      "url": "https://careers.lg.com/apply/detail?id=1002046",
+      "observed_at": "2026-12-02T13:37:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "lg:1000834",
+      "title": "[인턴] LG CNS Global Internship(외국인) 상시 인재 등록 공고 상시 인턴",
+      "url": "https://careers.lg.com/apply/detail?id=1000834",
+      "observed_at": "2026-12-02T13:37:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "lg:1000409",
+      "title": "[LG CNS] Global 해외 석박사 AX 인재 상시 등록 공고 상시 신입/경력",
+      "url": "https://careers.lg.com/apply/detail?id=1000409",
+      "observed_at": "2026-12-02T13:37:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "lg:1001511",
+      "title": "[정보보안센터] 개인정보정책팀 Manager 경력채용 D-18 경력",
+      "url": "https://careers.lg.com/apply/detail?id=1001511",
+      "observed_at": "2026-12-02T13:37:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "lg:1002216",
+      "title": "[CHO] 사내노무사 경력채용 D-4 경력",
+      "url": "https://careers.lg.com/apply/detail?id=1002216",
+      "observed_at": "2026-12-02T13:37:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "lg:1001513",
+      "title": "[정보보안센터] 퍼블릭 클라우드 보안 경력채용 D-4 경력",
+      "url": "https://careers.lg.com/apply/detail?id=1001513",
+      "observed_at": "2026-12-02T13:37:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "lg:1002062",
+      "title": "[CTO] Speech AI 경력 채용 D-4 경력",
+      "url": "https://careers.lg.com/apply/detail?id=1002062",
+      "observed_at": "2026-12-02T13:37:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "lg:1002035",
+      "title": "[CTO] ixi O mVoIP 내재화 개발 PM 경력 채용 D-4 경력",
+      "url": "https://careers.lg.com/apply/detail?id=1002035",
+      "observed_at": "2026-12-02T13:37:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "lg:1002454",
+      "title": "[Consumer부문] 미디어채널제휴팀 계약직 채용 공고 D-1 신입/경력",
+      "url": "https://careers.lg.com/apply/detail?id=1002454",
+      "observed_at": "2026-12-02T13:37:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "lg:1002441",
+      "title": "[VS본부] 차량용 차세대 통신(Smart Antenna·5G/6G) 분야 경력 채용 D-8 경력",
+      "url": "https://careers.lg.com/apply/detail?id=1002441",
+      "observed_at": "2026-12-02T13:37:14+09:00"
+    },
+    {
       "event": "detail_recovered",
-      "id": "woorifis:https://careers.woorifis.com/job_posting/MC7Udsm4",
-      "title": "PCMS/원장 정정 운영 경력 채용 채용 시 마감 인프라운영부 인프라 PCMS/원장정정 경력 9 ~ 15년 정규직 우리금융상암센터",
-      "url": "https://careers.woorifis.com/job_posting/MC7Udsm4"
+      "id": "woorifis:https://careers.woorifis.com/job_posting/iGBMTHrR",
+      "title": "인사 담당자 경력 채용",
+      "url": "https://careers.woorifis.com/job_posting/iGBMTHrR",
+      "observed_at": "2026-12-02T13:37:14+09:00"
     },
     {
       "event": "detail_recovered",
-      "id": "woorifis:https://careers.woorifis.com/job_posting/Vw1Zh7nE",
-      "title": "RPA 개발/운영 경력(계약직) 채용 채용 시 마감 IT공통부 개발 RPA 개발/운영 경력 2 ~ 8년 계약직 우리금융상암센터 · 광화문 우리카드 본사",
-      "url": "https://careers.woorifis.com/job_posting/Vw1Zh7nE"
+      "id": "woorifis:https://careers.woorifis.com/job_posting/TTYD7rpV",
+      "title": "네트워크 운영/관리 경력 채용",
+      "url": "https://careers.woorifis.com/job_posting/TTYD7rpV",
+      "observed_at": "2026-12-02T13:37:14+09:00"
     },
     {
       "event": "detail_recovered",
-      "id": "woorifis:https://careers.woorifis.com/job_posting/WXI3Fr76",
-      "title": "x86서버 운영/관리 경력 채용 채용 시 마감 인프라운영부 인프라 x86 경력 2 ~ 15년 정규직 우리금융상암센터",
-      "url": "https://careers.woorifis.com/job_posting/WXI3Fr76"
+      "id": "woorifis:https://careers.woorifis.com/job_posting/8EJjdCKB",
+      "title": "솔루션 개발 PL 경력 채용",
+      "url": "https://careers.woorifis.com/job_posting/8EJjdCKB",
+      "observed_at": "2026-12-02T13:37:14+09:00"
     },
     {
       "event": "detail_recovered",
-      "id": "woorifis:https://careers.woorifis.com/job_posting/DsJt5G2F",
-      "title": "VDI 운영/관리 경력 채용 채용 시 마감 인프라운영부 인프라 VDI 경력 5 ~ 15년 정규직 우리금융상암센터",
-      "url": "https://careers.woorifis.com/job_posting/DsJt5G2F"
+      "id": "woorifis:https://careers.woorifis.com/job_posting/95TSWFxh",
+      "title": "시스템 개발 및 운영(책임급) 경력 채용",
+      "url": "https://careers.woorifis.com/job_posting/95TSWFxh",
+      "observed_at": "2026-12-02T13:37:14+09:00"
     },
     {
       "event": "detail_recovered",
-      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/iytpdOlF",
-      "title": "프로덕트 백엔드 개발자(시니어) 채용 시 마감 백엔드 개발 경력 7년 이상 정규직 카카오페이증권(판교 오피스)",
-      "url": "https://career.kakaopaysec.com/job_posting/iytpdOlF"
+      "id": "woorifis:https://careers.woorifis.com/job_posting/ErdHqpeH",
+      "title": "시스템 개발 및 운영 경력(대리급/계약직) 채용",
+      "url": "https://careers.woorifis.com/job_posting/ErdHqpeH",
+      "observed_at": "2026-12-02T13:37:14+09:00"
     },
     {
       "event": "detail_recovered",
-      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/iBa82s53",
-      "title": "원장 백엔드 개발자(시니어) 채용 시 마감 백엔드 개발 경력 7년 이상 정규직 카카오페이증권(판교 오피스)",
-      "url": "https://career.kakaopaysec.com/job_posting/iBa82s53"
+      "id": "woorifis:https://careers.woorifis.com/job_posting/9PoX7kBx",
+      "title": "시스템 운영 경력 채용",
+      "url": "https://careers.woorifis.com/job_posting/9PoX7kBx",
+      "observed_at": "2026-12-02T13:37:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "shinhanbank:https://shinhan.recruiter.co.kr/career/jobs/135618",
+      "title": "접수중 [신한은행] 2026년 운전원 경력직 채용 공고 D-6 2026.12.01 ~ 2026.12.08 23:00 상시 일반채용 경력 (새 창)",
+      "url": "https://shinhan.recruiter.co.kr/career/jobs/135618",
+      "observed_at": "2026-12-02T13:37:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "shinhanbank:https://shinhan.recruiter.co.kr/career/jobs/134927",
+      "title": "접수마감 [신한은행] (26-112) 영업점 창구업무 업무지원계약인력 채용 2026.11.19 ~ 2026.11.29 23:00 수시 일반채용 경력 (새 창)",
+      "url": "https://shinhan.recruiter.co.kr/career/jobs/134927",
+      "observed_at": "2026-12-02T13:37:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "shinhanbank:https://shinhan.recruiter.co.kr/career/jobs/133942",
+      "title": "접수마감 [신한은행] (26-11) 영업점 창구업무 업무지원계약인력 채용 2026.11.10 ~ 2026.11.18 22:00 수시 일반채용 경력 (새 창)",
+      "url": "https://shinhan.recruiter.co.kr/career/jobs/133942",
+      "observed_at": "2026-12-02T13:37:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "shinhanbank:https://shinhan.recruiter.co.kr/career/jobs/130625",
+      "title": "접수마감 [신한은행] (26-10) 영업점 창구업무 업무지원계약인력 채용 2026.10.08 ~ 2026.10.19 22:00 수시 일반채용 경력 (새 창)",
+      "url": "https://shinhan.recruiter.co.kr/career/jobs/130625",
+      "observed_at": "2026-12-02T13:37:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "shinhanbank:https://shinhan.recruiter.co.kr/career/jobs/129990",
+      "title": "접수마감 [신한은행] 퇴직연금솔루션부 퇴직연금 마케팅 및 보험계리사 채용 2026.10.02 ~ 2026.10.14 14:00 상시 일반채용 경력 (새 창)",
+      "url": "https://shinhan.recruiter.co.kr/career/jobs/129990",
+      "observed_at": "2026-12-02T13:37:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "shinhanbank:https://shinhan.recruiter.co.kr/career/jobs/127249",
+      "title": "접수마감 2026년 하반기 신한은행 일반직 신입행원 채용 2026.09.09 ~ 2026.09.17 14:00 공채 일반채용 신입 (새 창)",
+      "url": "https://shinhan.recruiter.co.kr/career/jobs/127249",
+      "observed_at": "2026-12-02T13:37:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "shinhanbank:https://shinhan.recruiter.co.kr/career/jobs/127726",
+      "title": "접수마감 2026년 신한은행 회계사 2차 합격자 특별채용 2026.09.09 ~ 2026.09.17 14:00 특별채용 일반채용 신입 (새 창)",
+      "url": "https://shinhan.recruiter.co.kr/career/jobs/127726",
+      "observed_at": "2026-12-02T13:37:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "shinhanbank:https://shinhan.recruiter.co.kr/career/jobs/127531",
+      "title": "접수마감 [신한은행] (26-09) 영업점 창구업무 업무지원계약인력 채용 2026.09.04 ~ 2026.09.14 22:00 수시 일반채용 경력 (새 창)",
+      "url": "https://shinhan.recruiter.co.kr/career/jobs/127531",
+      "observed_at": "2026-12-02T13:37:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "shinhanbank:https://shinhan.recruiter.co.kr/career/jobs/127028",
+      "title": "접수마감 [신한은행] 브랜드전략실 디자이너 채용 2026.09.03 ~ 2026.09.13 22:00 상시 일반채용 경력 (새 창)",
+      "url": "https://shinhan.recruiter.co.kr/career/jobs/127028",
+      "observed_at": "2026-12-02T13:37:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "shinhanbank:https://shinhan.recruiter.co.kr/career/jobs/124871",
+      "title": "접수마감 [신한은행] 사회공헌부 장애예술인(음악단) 채용 2026.08.14 ~ 2026.08.28 11:00 상시 일반채용 경력 무관 (새 창)",
+      "url": "https://shinhan.recruiter.co.kr/career/jobs/124871",
+      "observed_at": "2026-12-02T13:37:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "shinhanbank:https://shinhan.recruiter.co.kr/career/jobs/124333",
+      "title": "접수마감 [신한은행] (26-08) 영업점 창구업무 업무지원계약인력 채용 2026.08.06 ~ 2026.08.18 22:00 수시 일반채용 분야별 상이 (새 창)",
+      "url": "https://shinhan.recruiter.co.kr/career/jobs/124333",
+      "observed_at": "2026-12-02T13:37:14+09:00"
     },
     {
       "event": "detail_recovered",
-      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/SVVQeONa",
-      "title": "플랫폼 프론트엔드 개발자(시니어) 채용 시 마감 프론트엔드 개발 경력 7년 이상 정규직 카카오페이증권(판교 오피스)",
-      "url": "https://career.kakaopaysec.com/job_posting/SVVQeONa"
+      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/rrskdOF6",
+      "title": "플랫폼 프로덕트 매니저(시니어)",
+      "url": "https://career.kakaopaysec.com/job_posting/rrskdOF6",
+      "observed_at": "2026-12-02T13:37:14+09:00"
     },
     {
       "event": "detail_recovered",
-      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/p8sLPrHG",
-      "title": "클라우드 보안 담당자(시니어) 채용 시 마감 정보 보안 경력 7년 이상 정규직 카카오페이증권(판교 오피스)",
-      "url": "https://career.kakaopaysec.com/job_posting/p8sLPrHG"
-    },
-    {
-      "event": "detail_recovered",
-      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/oBPJGGMR",
-      "title": "디지털지점 고객지원 담당자(계약직) 채용 시 마감 고객 지원 경력 1년 이상 계약직 카카오페이증권(여의도 파이낸스 오피스)",
-      "url": "https://career.kakaopaysec.com/job_posting/oBPJGGMR"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8209047003",
-      "title": "토스뱅크 인프라 전직군 집중 채용 (~12/14) 인프라 ・ IDC ・ Systems Engineer ・ Network Engineer 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=8209047003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8002139003",
-      "title": "토스페이먼츠 Sales Development Specialist 대규모 채용 (~12/14) Sales ・ 페이먼츠 ・ 영업 ・ 방문 영업 ・ 전화 영업 ・ PG 영업 페이먼츠",
-      "url": "https://toss.im/career/job-detail?job_id=8002139003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:5715138003",
-      "title": "Account Manager 광고 ・ 비즈니스 ・ 세일즈 ・ 영업 토스",
-      "url": "https://toss.im/career/job-detail?job_id=5715138003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6558891003",
-      "title": "Accounting Admin 회계 ・ 정산 ・ 운영 토스",
-      "url": "https://toss.im/career/job-detail?job_id=6558891003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8169190003",
-      "title": "Accounting Manager 회계 ・ 재무회계 ・ 결산 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8169190003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7990802003",
-      "title": "AI Engineer LLM ・ RAG ・ Agent 토스 증권",
-      "url": "https://toss.im/career/job-detail?job_id=7990802003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8217490003",
-      "title": "AI Manager AI/ML ・ 거버넌스 ・ 제품전략 ・ 규제대응 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=8217490003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8219288003",
-      "title": "AI Platform Engineer AI ・ Agent ・ Agent Platform 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8219288003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8000575003",
-      "title": "AI Solution Engineer AI Solution ・ AI Solution Engineer ・ Forward Deployed Engineer 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8000575003"
-    },
-    {
-      "event": "first_discovered",
       "id": "toss:7702581003",
       "title": "AIOps Platform Engineer Infra ・ AIOps ・ 자동화 ・ 플랫폼 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=7702581003"
+      "url": "https://toss.im/career/job-detail?job_id=7702581003",
+      "observed_at": "2026-12-02T13:37:14+09:00"
     },
     {
-      "event": "first_discovered",
-      "id": "toss:6520290003",
-      "title": "AML Manager (Global) 자금세탁방지 ・ 내부통제 ・ KYC ・ STR ・ Global ・ AML 토스",
-      "url": "https://toss.im/career/job-detail?job_id=6520290003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:5511044003",
-      "title": "AML Manager (KYC 기획 및 운영) AML ・ KYC ・ 자금세탁방지 ・ 내부통제 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=5511044003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7550111003",
-      "title": "AML Monitoring Manager AML ・ 모니터링 ・ STR ・ 자금세탁방지 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=7550111003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8216830003",
-      "title": "AML Operations Specialist AML ・ 자금세탁방지 ・ 모니터링 ・ KYC 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8216830003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8208953003",
-      "title": "AML/CTF Operations Analyst (Toss AU) AML ・ Compliance ・ Anti-Money Laundering 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8208953003"
-    },
-    {
-      "event": "first_discovered",
+      "event": "detail_recovered",
       "id": "toss:6576715003",
       "title": "Android Developer 개발 ・ Android ・ Kotlin 토스",
-      "url": "https://toss.im/career/job-detail?job_id=6576715003"
+      "url": "https://toss.im/career/job-detail?job_id=6576715003",
+      "observed_at": "2026-12-02T13:37:14+09:00"
     },
     {
-      "event": "first_discovered",
-      "id": "toss:7691793003",
-      "title": "Anti-Fraud Manager 사기방지 ・ Anti-Fraud ・ 리스크 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=7691793003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7564232003",
-      "title": "Asset Assistant 자산관리 ・ 구매·운영 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=7564232003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7992339003",
-      "title": "B2C 뷰티회사 단순문의 상담 (정규직) 고정 근무 ・ 정규직 ・ 인바운드 ・ 뷰티회사 단순상담 씨엑스",
-      "url": "https://toss.im/career/job-detail?job_id=7992339003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7879491003",
-      "title": "B2C 패션몰 단순문의 상담원 (정규직, 신입) 고정 근무 ・ 정규직 ・ 인바운드 ・ 쇼핑몰 단순상담 씨엑스",
-      "url": "https://toss.im/career/job-detail?job_id=7879491003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7639910003",
-      "title": "Banking Product Owner (SOHO 여신) 프로덕트 ・ 상품기획 ・ 여신 ・ SOHO 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=7639910003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:4167756003",
-      "title": "Barista Support 경영지원 ・ 서비스 ・ 음료제조 토스",
-      "url": "https://toss.im/career/job-detail?job_id=4167756003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6269297003",
-      "title": "Brand Design Assistant 디자인 ・ 어시스턴트 ・ 광고 ・ 그래픽 플레이스",
-      "url": "https://toss.im/career/job-detail?job_id=6269297003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6508297003",
-      "title": "Brand Manager 마케팅 ・ 브랜드마케팅 ・ 브랜딩 ・ 캠페인 토스 플레이스",
-      "url": "https://toss.im/career/job-detail?job_id=6508297003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6279876003",
-      "title": "Business Analyst 세일즈 ・ 성과관리 ・ 성과측정 ・ 전략 토스",
-      "url": "https://toss.im/career/job-detail?job_id=6279876003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7637811003",
-      "title": "Business Operations Manager 비즈니스 ・ 영업관리 ・ 운영 ・ 프랜차이즈 플레이스",
-      "url": "https://toss.im/career/job-detail?job_id=7637811003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6004757003",
-      "title": "Business Operations Specialist 비즈니스 ・ 결제 ・ 운영 ・ 서비스 ・ 심사 페이먼츠",
-      "url": "https://toss.im/career/job-detail?job_id=6004757003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7818770003",
-      "title": "Business Public Affairs Manager Public Affairs ・ 대외협력 ・ 규제개선 토스",
-      "url": "https://toss.im/career/job-detail?job_id=7818770003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:4651099003",
-      "title": "CA Operations Manager 수신 ・ 통장 ・ 예금 ・ 수신운영 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=4651099003"
-    },
-    {
-      "event": "first_discovered",
+      "event": "detail_recovered",
       "id": "toss:7798373003",
       "title": "Call Infra Engineer (IPCC, AICC 구축 운영) 인프라 ・ 콜시스템 ・ IPCC ・ AICC 토스",
-      "url": "https://toss.im/career/job-detail?job_id=7798373003"
+      "url": "https://toss.im/career/job-detail?job_id=7798373003",
+      "observed_at": "2026-12-02T13:37:14+09:00"
     },
     {
-      "event": "first_discovered",
+      "event": "detail_recovered",
       "id": "toss:8044385003",
       "title": "Call Infra Manager 인프라 ・ 콜시스템 ・ IP-PBX ・ VDI 씨엑스",
-      "url": "https://toss.im/career/job-detail?job_id=8044385003"
+      "url": "https://toss.im/career/job-detail?job_id=8044385003",
+      "observed_at": "2026-12-02T13:37:14+09:00"
     },
     {
-      "event": "first_discovered",
-      "id": "toss:6574124003",
-      "title": "Call Sales Assistant 콜 영업 ・ 영업기회발굴 ・ 영업 ・ 영업관리 플레이스",
-      "url": "https://toss.im/career/job-detail?job_id=6574124003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7478795003",
-      "title": "Card Operations Specialist 체크카드 ・ 운영 ・ 정산 ・ 사후관리 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=7478795003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8032794003",
-      "title": "Category MD (가공식품) MD 집중채용 ・ MD ・ Merchandiser ・ Brand Manager 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8032794003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8207887003",
-      "title": "Category MD (공통) MD 집중채용 ・ MD ・ Merchandiser ・ Brand Manage 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8207887003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7806870003",
-      "title": "Category MD (뷰티) MD 집중채용 ・ MD ・ Merchandiser ・ Brand Manager 토스",
-      "url": "https://toss.im/career/job-detail?job_id=7806870003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:5546961003",
-      "title": "Category MD (생활용품) MD 집중채용 ・ MD ・ Merchandiser ・ Brand Manager 토스",
-      "url": "https://toss.im/career/job-detail?job_id=5546961003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7893777003",
-      "title": "Category MD (축산) MD 집중채용 ・ MD ・ Merchandiser ・ Brand Manager 토스",
-      "url": "https://toss.im/career/job-detail?job_id=7893777003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6659882003",
-      "title": "Category MD (패션) MD 집중채용 ・ MD ・ Merchandiser ・ Brand Manager 토스",
-      "url": "https://toss.im/career/job-detail?job_id=6659882003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8217497003",
-      "title": "Category MD (퍼스널케어) MD 집중채용 ・ MD ・ Merchandiser ・ Brand Manager 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8217497003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8220725003",
-      "title": "Category MD (홈·키친) MD 집중채용 ・ MD ・ Merchandiser ・ Brand Manager 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8220725003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7203827003",
-      "title": "CEO Staff CEO Staff ・ 업무지원 ・ 어시스턴트 토스",
-      "url": "https://toss.im/career/job-detail?job_id=7203827003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:5861650003",
-      "title": "Channel Account Manager VAN대리점 ・ 실적관리 ・ 대리점영업 플레이스",
-      "url": "https://toss.im/career/job-detail?job_id=5861650003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6255661003",
-      "title": "Collections Manager 사후관리 ・ 회수 ・ 법적절차 ・ 여신관리 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=6255661003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8011145003",
-      "title": "Commerce Demand & Capacity Planner 커머스 ・ 물류 ・ 물류기획 ・ SCM ・ 풀필먼트 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8011145003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8011144003",
-      "title": "Commerce Fulfillment Planning Team Leader 커머스 ・ 물류 ・ 물류기획 ・ SCM ・ 풀필먼트 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8011144003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8192145003",
-      "title": "Commerce Operations Excellence Team Leader 커머스 ・ 운영 기획 ・ CX 거버넌스 ・ SLA 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8192145003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8007757003",
-      "title": "Commerce Planning Manager 커머스 ・ 상품전략 ・ 상품기획 ・ 카테고리기획 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8007757003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8011150003",
-      "title": "Commerce Risk & Cost manager 커머스 ・ 물류 ・ 물류재무 ・ 원가관리 ・ 재무분석 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8011150003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8206880003",
-      "title": "Commerce Seller Compliance Manager Operation ・ 셀러정책 ・ 품질관리 ・ 데이터분석 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8206880003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8196517003",
-      "title": "Commerce Trust & Safety Manager 커머스 ・ 운영기획 ・ 셀러정책 ・ 심사 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8196517003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:5340733003",
-      "title": "Commission Manager 수수료 ・ 정산 ・ 환수 ・ 검증 인슈어런스",
-      "url": "https://toss.im/career/job-detail?job_id=5340733003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:5994085003",
-      "title": "Communications Assistant 홍보 ・ PR ・ 리서치 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=5994085003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7701589003",
-      "title": "Communications Manager PR ・ 언론홍보 ・ 이슈대응 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=7701589003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:5002034003",
-      "title": "Communications Manager (Global) 글로벌PR ・ 언론홍보 ・ 이슈대응/관리 토스",
-      "url": "https://toss.im/career/job-detail?job_id=5002034003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7747947003",
-      "title": "Communications Specialist PR ・ 언론홍보 ・ 커뮤니케이션 ・ communications 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=7747947003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7923676003",
-      "title": "Compensation Manager GHR ・ 보상운영 ・ 보상기획 ・ compensation 토스 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=7923676003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7675023003",
-      "title": "Compensation Manager (Operations) 보상운영 ・ 보상 ・ compensation 토스",
-      "url": "https://toss.im/career/job-detail?job_id=7675023003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:5502598003",
-      "title": "Compliance Manager 컴플라이언스 ・ 준법감시 ・ 내부통제 뱅크 인슈어런스",
-      "url": "https://toss.im/career/job-detail?job_id=5502598003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7830494003",
-      "title": "Consumer Protection Manager 소비자보호 ・ 정책기획 ・ 내부통제 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=7830494003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7788122003",
-      "title": "Content Producer PD ・ 기획 ・ 제작 ・ 콘텐츠 토스 플레이스",
-      "url": "https://toss.im/career/job-detail?job_id=7788122003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:5498911003",
-      "title": "Corp Legal Team Leader 법무 ・ 변호사 ・ 법무총괄 ・ M&A ・ 기업법무 토스",
-      "url": "https://toss.im/career/job-detail?job_id=5498911003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8001652003",
-      "title": "Corporate Development Director M&A ・ IB ・ VC ・ 전략컨설팅 ・ Professional Firm ・ PE 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8001652003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:4074251003",
-      "title": "Corporate Development Manager M&A ・ IB ・ VC ・ 전략컨설팅 ・ Professional Firm ・ PE 토스",
-      "url": "https://toss.im/career/job-detail?job_id=4074251003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7690345003",
-      "title": "Credit Rating Modeler 신용모형 ・ 기업금융 ・ 리스크 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=7690345003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7814972003",
-      "title": "CS Risk Manager riskmanager ・ risk manager ・ 2차 민원 ・ 민원 상담 ・ CS상담 ・ 상담 씨엑스",
-      "url": "https://toss.im/career/job-detail?job_id=7814972003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7852640003",
-      "title": "Culture Coordinator 인사 ・ 채용 ・ 오퍼레이션 ・ HR 토스",
-      "url": "https://toss.im/career/job-detail?job_id=7852640003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8217503003",
-      "title": "Customer Guider (토스페이먼츠 전화상담) 고객상담 ・ 고객서비스 ・ 온라인결제 ・ PG ・ 페이먼츠 씨엑스",
-      "url": "https://toss.im/career/job-detail?job_id=8217503003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8201279003",
-      "title": "Customer Hero (인재풀) 신입 ・ 고객센터 ・ 상담 ・ 인재풀 씨엑스",
-      "url": "https://toss.im/career/job-detail?job_id=8201279003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7621552003",
-      "title": "Customer Hero 플랫폼/쇼핑 (정착지원금 50만원) 신입 ・ 토스앱 ・ 토스쇼핑 ・ 6개월 근속 시 50만원 분할지급 씨엑스",
-      "url": "https://toss.im/career/job-detail?job_id=7621552003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6600401003",
-      "title": "Customer Hero 플레이스/페이먼츠/인컴 신입 ・ 토스플레이스 ・ 토스페이먼츠 ・ POS ・ 단말기 ・ PG 씨엑스",
-      "url": "https://toss.im/career/job-detail?job_id=6600401003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:4221550003",
-      "title": "Customer Protection Manager 소비자보호 ・ 민원대응 ・ 사전협의 ・ 투자광고 ・ FDS/금융사기대응 증권",
-      "url": "https://toss.im/career/job-detail?job_id=4221550003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:5851767003",
-      "title": "Customer Success Manager 고객센터 ・ CS ・ VOC 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=5851767003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7809186003",
-      "title": "Customer Success Specialist 고객센터 ・ VOC ・ CS 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=7809186003"
-    },
-    {
-      "event": "first_discovered",
+      "event": "detail_recovered",
       "id": "toss:7528516003",
       "title": "CX Planning Manager 경영전략 ・ 고객서비스 ・ 데이터분석 ・ VOC ・ 시스템개선 ・ 운영전략 씨엑스",
-      "url": "https://toss.im/career/job-detail?job_id=7528516003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7998884003",
-      "title": "Data Analyst Data ・ 데이터분석 ・ SQL ・ Python 토스 외 3개 계열사",
-      "url": "https://toss.im/career/job-detail?job_id=7998884003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:5960616003",
-      "title": "Data Analytics Engineer Data ・ SQL ・ DW DM 토스 뱅크 증권",
-      "url": "https://toss.im/career/job-detail?job_id=5960616003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:4695176003",
-      "title": "Data Engineer Data ・ 데이터플랫폼 ・ Airflow ・ Hadoop 토스 외 4개 계열사",
-      "url": "https://toss.im/career/job-detail?job_id=4695176003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7702489003",
-      "title": "Data Governance Manager Data ・ 데이터거버넌스 ・ 정책 ・ 카탈로그 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=7702489003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7566080003",
-      "title": "Data Manager (Mart) 프로덕트 ・ Data ・ Mart ・ API 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=7566080003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6675539003",
-      "title": "Data Product Manager (AI) Data ・ AI ・ Mart ・ Product 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=6675539003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7728018003",
-      "title": "Data Scientist 데이터분석 ・ 데이터사이언스 ・ 모델분석 토스",
-      "url": "https://toss.im/career/job-detail?job_id=7728018003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7995370003",
-      "title": "DataOps Manager 데이터추출 ・ 데이터시각화 ・ SQL 토스",
-      "url": "https://toss.im/career/job-detail?job_id=7995370003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:4071131003",
-      "title": "DBA Data ・ MySQL ・ Oracle 토스 외 4개 계열사",
-      "url": "https://toss.im/career/job-detail?job_id=4071131003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7816833003",
-      "title": "Design Staff (Product Designer) 디자인 ・ Product Design ・ UXUI 토스",
-      "url": "https://toss.im/career/job-detail?job_id=7816833003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7858223003",
-      "title": "Developer Relations Manager DevRel ・ 기술조직문화 ・ 개발자경험 ・ 기술브랜딩 토스",
-      "url": "https://toss.im/career/job-detail?job_id=7858223003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6078684003",
-      "title": "Device Hardware Quality Engineer HW 신뢰성 검증 ・ 양산 품질 관리 ・ EMS/ODM 파트너 관리 플레이스",
-      "url": "https://toss.im/career/job-detail?job_id=6078684003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6544397003",
-      "title": "Device Software Quality Engineer (Android) 엔지니어 ・ 하드웨어 플레이스",
-      "url": "https://toss.im/career/job-detail?job_id=6544397003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6508471003",
-      "title": "Device 관련 포지션 인재풀 등록 Hardware ・ Device ・ 단말기 플레이스",
-      "url": "https://toss.im/career/job-detail?job_id=6508471003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:4071151003",
-      "title": "DevOps Engineer Kubernetes ・ Istio ・ CI/CD ・ Cloud Native 토스 외 3개 계열사",
-      "url": "https://toss.im/career/job-detail?job_id=4071151003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:4773317003",
-      "title": "DevOps Engineer [산업기능요원/전문연구요원] 병특 ・ 개발 ・ CI/CD ・ Kubernetes 토스",
-      "url": "https://toss.im/career/job-detail?job_id=4773317003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7601721003",
-      "title": "Direct Sales Associate 신입채용 ・ 영업 ・ 필드 영업 ・ Direct Sales 플레이스",
-      "url": "https://toss.im/career/job-detail?job_id=7601721003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7814940003",
-      "title": "Direct Sales Manager 비즈니스 ・ 영업 ・ Direct Sales ・ 영업관리 플레이스",
-      "url": "https://toss.im/career/job-detail?job_id=7814940003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7996696003",
-      "title": "Direct Sales Operations Manager 비즈니스 ・ 영업전략 ・ 영업관리 ・ 가맹점 플레이스",
-      "url": "https://toss.im/career/job-detail?job_id=7996696003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7984223003",
-      "title": "Enterprise Account Manager VAN/결제 ・ B2B 영업 ・ 법인영업 ・ 프랜차이즈 플레이스",
-      "url": "https://toss.im/career/job-detail?job_id=7984223003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7971642003",
-      "title": "Enterprise Marketing Manager 엔터프라이즈 마케팅 ・ 비즈니스 ・ 전략 ・ B2B 플레이스",
-      "url": "https://toss.im/career/job-detail?job_id=7971642003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6107269003",
-      "title": "Executive Assistant 업무지원 ・ 어시스턴트 ・ 총무 인사이트",
-      "url": "https://toss.im/career/job-detail?job_id=6107269003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7609570003",
-      "title": "Executive Assistant EA ・ 업무지원 ・ 어시스턴트 토스",
-      "url": "https://toss.im/career/job-detail?job_id=7609570003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8009265003",
-      "title": "FDS Manager (토스앱 플랫폼 / 뱅크) FDS ・ 금융 ・ 고객관리 ・ 상담 ・ 모니터링 ・ 이상거래 씨엑스",
-      "url": "https://toss.im/career/job-detail?job_id=8009265003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6434513003",
-      "title": "Finance Data System Developer Data ・ ALM ・ 리스크 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=6434513003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8158335003",
-      "title": "Finance Manager 회계 ・ 자금 ・ 재무 페이먼츠",
-      "url": "https://toss.im/career/job-detail?job_id=8158335003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:4168355003",
-      "title": "Finance Manager (자금 결제) Finance ・ 결제 ・ 원화 ・ 외화 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=4168355003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8218973003",
-      "title": "Finance Settlement Specailist (10년 이상) Finance ・ 결제 ・ 원화·외화 ・ 자금 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=8218973003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7985134003",
-      "title": "Financial Data Analyst (Accounting) Accounting ・ Finance ・ Data ・ Analyst 토스",
-      "url": "https://toss.im/career/job-detail?job_id=7985134003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:5682361003",
-      "title": "Financial Systems Manager (SAP) 재무시스템 ・ 회계시스템 ・ 시스템운영 토스",
-      "url": "https://toss.im/career/job-detail?job_id=5682361003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7996773003",
-      "title": "Forward Deployed Engineer FDE ・ Forward Deployed Engineer ・ Forward Deployed 토스",
-      "url": "https://toss.im/career/job-detail?job_id=7996773003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:4071449003",
-      "title": "FP&A Manager (5년 이상) FP&A ・ 재무모델링 ・ 재무전략 ・ 재무분석 증권",
-      "url": "https://toss.im/career/job-detail?job_id=4071449003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8032705003",
-      "title": "Fraud Risk Manager 이상거래탐지시스템 ・ 리스크 ・ 결제 ・ 정산 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8032705003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:4071101003",
-      "title": "Frontend Developer React ・ Typescript ・ Next.js 토스 외 3개 계열사",
-      "url": "https://toss.im/career/job-detail?job_id=4071101003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6615122003",
-      "title": "Frontend Developer (보훈특별채용) 개발 ・ Frontend ・ TypeScript ・ JavaScript ・ 보훈 증권",
-      "url": "https://toss.im/career/job-detail?job_id=6615122003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7545902003",
-      "title": "Frontend Platform Engineer 개발 ・ Frontend ・ TypeScript ・ JavaScript 토스 증권",
-      "url": "https://toss.im/career/job-detail?job_id=7545902003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6603597003",
-      "title": "FX Manager (해외송금) 해외송금 ・ 외환 ・ AML ・ KYC 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=6603597003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7484077003",
-      "title": "FX Specialist (해외송금) 고객응대 ・ 업무지원 ・ 해외송금 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=7484077003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:5051743003",
-      "title": "General Affairs Assistant 총무 ・ General Affairs ・ 자산관리 토스 뱅크 플레이스",
-      "url": "https://toss.im/career/job-detail?job_id=5051743003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:5218086003",
-      "title": "General Affairs Manager 경영지원 ・ 총무 뱅크 외 3개 계열사",
-      "url": "https://toss.im/career/job-detail?job_id=5218086003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7912920003",
-      "title": "Global Beta Tester (Foreigner) 글로벌 ・ 해외금융 ・ 버그리포팅 ・ 유저리서치 토스",
-      "url": "https://toss.im/career/job-detail?job_id=7912920003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:4208133003",
-      "title": "Global UX Researcher 글로벌 ・ UX ・ 모바일 ・ 리서치 ・ 인터뷰 ・ 사용자 토스",
-      "url": "https://toss.im/career/job-detail?job_id=4208133003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:5589072003",
-      "title": "Graphic Design Assistant 디자이너 ・ 디자인 ・ 그래픽 ・ 편집디자인 플레이스",
-      "url": "https://toss.im/career/job-detail?job_id=5589072003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8217446003",
-      "title": "HR Coordinator (Talent Development) HR ・ 사내교육 ・ 교육운영 ・ 인재육성 증권",
-      "url": "https://toss.im/career/job-detail?job_id=8217446003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7630838003",
-      "title": "HR Operations Manager 인사 담당자 ・ HRM ・ People team ・ HR ・ HR manager ・ People 씨엑스",
-      "url": "https://toss.im/career/job-detail?job_id=7630838003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8204582003",
-      "title": "HR Planning Manager (~12/7) HR ・ HR Compliance ・ 인사운영 ・ 인사제도 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=8204582003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:5548248003",
-      "title": "HRBP HRBP ・ 인사 ・ HR ・ 인사기획 ・ 인사제도 ・ 인사운영 토스 뱅크 플레이스",
-      "url": "https://toss.im/career/job-detail?job_id=5548248003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7342236003",
-      "title": "IDC Assistant (단기계약직) 인프라 ・ IDC 토스",
-      "url": "https://toss.im/career/job-detail?job_id=7342236003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7719156003",
-      "title": "IDC Infrastructure Engineer (Network & System) 인프라 ・ 네트워크 ・ 시스템 ・ IDC 증권",
-      "url": "https://toss.im/career/job-detail?job_id=7719156003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:4270742003",
-      "title": "IDC Manager 인프라 ・ IDC 토스 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=4270742003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7804462003",
-      "title": "Information Security Manager 보안 ・ 정책 ・ 금융보안 ・ 컴플라이언스 토스 외 3개 계열사",
-      "url": "https://toss.im/career/job-detail?job_id=7804462003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8047065003",
-      "title": "Information Security Specialist Security ・ 정보보안 ・ 보안정책 ・ 신입 페이먼츠",
-      "url": "https://toss.im/career/job-detail?job_id=8047065003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8003265003",
-      "title": "Infra Strategy Manager 인프라 ・ 전략 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8003265003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7702579003",
-      "title": "Infrastructure Operations Engineer SE ・ 백업 ・ 인프라 ・ 데이터보호 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=7702579003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8016316003",
-      "title": "Internal Auditor 컴플라이언스 ・ 감사 ・ 내부통제 ・ 재무 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8016316003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8016322003",
-      "title": "Internal Auditor (IT) 컴플라이언스 ・ 감사 ・ 내부통제 ・ 재무 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8016322003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8042483003",
-      "title": "Internal Auditor (개인정보) 컴플라이언스 ・ 감사 ・ 내부통제 ・ 개인정보 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8042483003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8042482003",
-      "title": "Internal Auditor (보안) 컴플라이언스 ・ 감사 ・ 내부통제 ・ 보안 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8042482003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7009142003",
-      "title": "IR Manager (공시/주총) 경영지원 ・ 증권 ・ 공시 증권",
-      "url": "https://toss.im/career/job-detail?job_id=7009142003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:4980435003",
-      "title": "IT Admin (일반계약직) IT ・ 인프라 ・ 전산 ・ 기술지원 씨엑스",
-      "url": "https://toss.im/career/job-detail?job_id=4980435003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8215121003",
-      "title": "IT Assistant (단기계약직) IT ・ 헬프데스크 ・ 자산관리 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8215121003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:5723743003",
-      "title": "IT Assistant (단기계약직) IT ・ 헬프데스크 ・ 아르바이트 증권 페이먼츠",
-      "url": "https://toss.im/career/job-detail?job_id=5723743003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7497931003",
-      "title": "IT Audit Manager IT자체감사 ・ IT내부통제 토스 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=7497931003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8047098003",
-      "title": "IT Audit Team Leader IT자체감사 ・ IT내부통제 ・ IT컴플라이언스 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8047098003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6535733003",
-      "title": "IT Auditor IT감사 ・ IT자체감사 ・ IT내부통제 증권",
-      "url": "https://toss.im/career/job-detail?job_id=6535733003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8042416003",
-      "title": "IT Governance Manager IT거버넌스 ・ 협력사점검 ・ 업무위수탁 ・ 제3자리스크 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=8042416003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7867603003",
-      "title": "IT Manager IT ・ 인프라 ・ 컨택센터 ・ BPO 씨엑스",
-      "url": "https://toss.im/career/job-detail?job_id=7867603003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7736910003",
-      "title": "IT Operations Specialist (Call Infra)(2년 이하) IT General Admin ・ IT운영 ・ Helpdesk 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=7736910003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7996948003",
-      "title": "IT Planning Manager IT기획 ・ 장애관리 ・ 내부통제 ・ IT GRC 증권 인슈어런스",
-      "url": "https://toss.im/career/job-detail?job_id=7996948003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7700016003",
-      "title": "IT Planning Team Leader IT기획 ・ 내부통제 ・ 프로젝트 ・ 리더십 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=7700016003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8009033003",
-      "title": "IT Security Specialist IT ・ IT 지원 ・ 정보보안 ・ IT 자산관리 증권",
-      "url": "https://toss.im/career/job-detail?job_id=8009033003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8061646003",
-      "title": "IT SOX Manager 재무 ・ IT SOX ・ ITGC ・ 내부회계 증권",
-      "url": "https://toss.im/career/job-detail?job_id=8061646003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7922647003",
-      "title": "IT Strategy Manager IT기획 ・ IT전략 ・ 기술전략 토스",
-      "url": "https://toss.im/career/job-detail?job_id=7922647003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7629197003",
-      "title": "IT Supporter (보훈제한경쟁) 자산관리 ・ 전산 ・ 운영체제 ・ IT운영 인슈어런스",
-      "url": "https://toss.im/career/job-detail?job_id=7629197003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8210340003",
-      "title": "Kafka Engineer Data Engineering ・ 데이터 ・ Kafka ・ 로그 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=8210340003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:4258312003",
-      "title": "Leadership Talent Acquisition Manager 인사 ・ 임원채용 토스",
-      "url": "https://toss.im/career/job-detail?job_id=4258312003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6620334003",
-      "title": "Legal Counsel 법무 ・ 변호사 ・ 기업자문 토스",
-      "url": "https://toss.im/career/job-detail?job_id=6620334003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6050825003",
-      "title": "Legal Counsel 법무 ・ 변호사 ・ 기업자문 ・ Legal 뱅크 인컴",
-      "url": "https://toss.im/career/job-detail?job_id=6050825003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8213859003",
-      "title": "Legal Operations Specialist (Global) Legal ・ 오퍼레이션 ・ 리걸 ・ 법무 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8213859003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:5267674003",
-      "title": "Loan Operations Manager 여신심사 ・ 운영 ・ 전세대출 ・ 부동산담보대출 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=5267674003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6651340003",
-      "title": "Marketing Manager 비즈니스 ・ 마케팅 ・ Marketing ・ Growth 토스 증권 인컴",
-      "url": "https://toss.im/career/job-detail?job_id=6651340003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8010171003",
-      "title": "Marketing Specialist 마케팅 ・ 커머스 ・ 콘텐츠 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8010171003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8213831003",
-      "title": "Markets & Investment Team Leader 시장운용 ・ 채권·FX ・ 파생상품 ・ 은행 트레이딩 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=8213831003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:5179585003",
-      "title": "Merchant Onboarding Specialist 비즈니스 ・ 입점 ・ 계약 페이먼츠",
-      "url": "https://toss.im/career/job-detail?job_id=5179585003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6600650003",
-      "title": "ML Backend Engineer ML ・ Backend ・ Python ・ 모델서빙 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=6600650003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6025151003",
-      "title": "ML Data Assistant 오퍼레이션 ・ 어시스턴트 ・ 사무보조 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=6025151003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7825079003",
-      "title": "ML Engineer Machine Learning ・ MLE ・ CSS 토스 뱅크 증권",
-      "url": "https://toss.im/career/job-detail?job_id=7825079003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7998953003",
-      "title": "ML Engineer (Ads) Ads ・ Retrieval ・ Machine Learning ・ 광고 토스",
-      "url": "https://toss.im/career/job-detail?job_id=7998953003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7992223003",
-      "title": "ML Engineer (Commerce) Machine Learning ・ MLE ・ 모델 서빙 토스",
-      "url": "https://toss.im/career/job-detail?job_id=7992223003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:4770769003",
-      "title": "ML Engineer [전문연구요원] 병역특례 ・ Machine Learning ・ 모델설계 ・ 서빙 토스",
-      "url": "https://toss.im/career/job-detail?job_id=4770769003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:4071172003",
-      "title": "Network Engineer 인프라 ・ 네트워크 ・ 스위치 ・ 방화벽 토스 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=4071172003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:5398782003",
-      "title": "Network Security Engineer 인프라 ・ 네트워크 ・ 방화벽 ・ 보안 증권",
-      "url": "https://toss.im/career/job-detail?job_id=5398782003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6620395003",
-      "title": "Network Software Engineer golang ・ 백엔드 ・ 제로트러스트 ・ 네트워크 토스",
-      "url": "https://toss.im/career/job-detail?job_id=6620395003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7734083003",
-      "title": "Node.js Developer 개발 ・ Typescript ・ Nest.js ・ Node.js 토스 플레이스",
-      "url": "https://toss.im/career/job-detail?job_id=7734083003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7737352003",
-      "title": "Office Manager (부산) IT ・ 전산 ・ 총무 ・ 오피스관리 인슈어런스",
-      "url": "https://toss.im/career/job-detail?job_id=7737352003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6215740003",
-      "title": "Operations Enablement Specialist 비즈니스 ・ 영업지원 ・ 가맹점운영 ・ 고객대응 페이먼츠",
-      "url": "https://toss.im/career/job-detail?job_id=6215740003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7868486003",
-      "title": "Operations Manager (제품운영/인력운영) (인재풀) 운영 ・ 인력운영 ・ 제품운영 ・ Operation 씨엑스",
-      "url": "https://toss.im/career/job-detail?job_id=7868486003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6082255003",
-      "title": "Operations Supporter (광고 심사) 광고 ・ 심사 ・ QA ・ Quality Assurance ・ 운영 ・ 지원 씨엑스",
-      "url": "https://toss.im/career/job-detail?job_id=6082255003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6570754003",
-      "title": "Operations Supporter (인재풀) 사무보조 ・ 서류처리 ・ 운영성업무 씨엑스",
-      "url": "https://toss.im/career/job-detail?job_id=6570754003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:4516042003",
-      "title": "Overseas Operations Specialist 증권 ・ 해외주식운영 ・ 글로벌데스크 ・ 상담 증권",
-      "url": "https://toss.im/career/job-detail?job_id=4516042003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:4710951003",
-      "title": "People Systems Manager (Workday) 인사 ・ 인사기획 ・ HR시스템 토스",
-      "url": "https://toss.im/career/job-detail?job_id=4710951003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8220987003",
-      "title": "People Team Leader HR 리더 ・ 인사팀장 ・ 인사 담당자 ・ HRM ・ People team ・ HR 씨엑스",
-      "url": "https://toss.im/career/job-detail?job_id=8220987003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7989660003",
-      "title": "Platform Engineer [전문연구요원] 병역특례 ・ 개발 ・ Frontend ・ TypeScript 토스",
-      "url": "https://toss.im/career/job-detail?job_id=7989660003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6355421003",
-      "title": "Platform Product Owner 프로덕트 ・ 서비스기획 ・ 제품고도화 토스 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=6355421003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7746633003",
-      "title": "Platform Product Owner (Global) Product ・ Product Management ・ Strategy 토스",
-      "url": "https://toss.im/career/job-detail?job_id=7746633003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:5841414003",
-      "title": "Privacy Manager 보안 ・ 정책 ・ 보안 규제 ・ 개인정보보호 토스 외 4개 계열사",
-      "url": "https://toss.im/career/job-detail?job_id=5841414003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7569779003",
-      "title": "Privacy Operations Specialist 보안 ・ 개인정보보호 ・ 신용정보보호 ・ 컴플라이언스 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=7569779003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7992209003",
-      "title": "Privacy Protection Team Leader 보안 ・ 개인정보보호 ・ 신용정보보호 ・ 리더십 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=7992209003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:4326315003",
-      "title": "Product Designer 디자인 ・ Product Design ・ UXUI 토스 외 5개 계열사",
-      "url": "https://toss.im/career/job-detail?job_id=4326315003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7992206003",
-      "title": "Product Excellence Manager (Strategy & Execution) 프로덕트 ・ 프로젝트관리 ・ Process ・ Excellence 증권",
-      "url": "https://toss.im/career/job-detail?job_id=7992206003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7611090003",
-      "title": "Product Manager (LLM) 프로덕트 ・ LLM ・ AI ・ Data 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=7611090003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7972062003",
-      "title": "Product Operations Manager (Ads) 프로덕트 ・ 서비스운영 ・ 광고 ・ POM 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=7972062003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7533218003",
-      "title": "Product Operations Specialist (Community) 프로덕트 ・ 서비스/상품운영 ・ 커뮤니티 ・ Trust & Safety 증권",
-      "url": "https://toss.im/career/job-detail?job_id=7533218003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:4071413003",
-      "title": "Product Owner 프로덕트 ・ 서비스기획 ・ 사업전략 토스 인컴",
-      "url": "https://toss.im/career/job-detail?job_id=4071413003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6355822003",
-      "title": "Product Owner (Commerce) 프로덕트 ・ 서비스기획 ・ 사업전략 토스",
-      "url": "https://toss.im/career/job-detail?job_id=6355822003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7884093003",
-      "title": "Product Owner (Growth) 프로덕트 ・ 서비스/상품기획 ・ Growth 증권",
-      "url": "https://toss.im/career/job-detail?job_id=7884093003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8215325003",
-      "title": "Product Owner (Trading) 프로덕트 ・ 서비스/상품기획 ・ Trading ・ 주문 증권",
-      "url": "https://toss.im/career/job-detail?job_id=8215325003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7804051003",
-      "title": "Product Owner (User Journey) 프로덕트 ・ 서비스/상품기획 ・ User Journey ・ Customer Experience 증권",
-      "url": "https://toss.im/career/job-detail?job_id=7804051003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7994019003",
-      "title": "Product Owner (시세 Platform) 프로덕트 ・ 서비스/상품기획 ・ 시세 ・ Platform 증권",
-      "url": "https://toss.im/career/job-detail?job_id=7994019003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7883992003",
-      "title": "Product Owner (원장 Platform) 프로덕트 ・ 서비스/상품기획 ・ 원장 ・ Platform 증권",
-      "url": "https://toss.im/career/job-detail?job_id=7883992003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6537982003",
-      "title": "Project Staff 전략과제 ・ 실행 ・ 협업 토스",
-      "url": "https://toss.im/career/job-detail?job_id=6537982003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:5599909003",
-      "title": "PS Team Assistant (양도소득세 신고 자료 검수) 증권 ・ 서비스 ・ 오퍼레이션 ・ 어시스턴트 증권",
-      "url": "https://toss.im/career/job-detail?job_id=5599909003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7782764003",
-      "title": "Purchasing Manager 구매 ・ SW ・ HW ・ IT 증권",
-      "url": "https://toss.im/career/job-detail?job_id=7782764003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:4696989003",
-      "title": "Purchasing Manager (IT) 구매 ・ IT 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=4696989003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6303138003",
-      "title": "QA Manager Quality Assurance ・ 테스트 ・ SQA 토스 외 5개 계열사",
-      "url": "https://toss.im/career/job-detail?job_id=6303138003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:4083694003",
-      "title": "QA Specialist QA ・ 품질검증 ・ 테스트 토스 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=4083694003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8200161003",
-      "title": "QA Tester QA ・ 품질검증 ・ Bug tracking ・ Jira 증권",
-      "url": "https://toss.im/career/job-detail?job_id=8200161003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8216892003",
-      "title": "QA 어시스턴트 QA ・ 품질관리 ・ 테스트 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=8216892003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6277148003",
-      "title": "Recruiting Assistant HR ・ 채용 ・ 소싱 ・ 오퍼레이션 씨엑스",
-      "url": "https://toss.im/career/job-detail?job_id=6277148003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:5404619003",
-      "title": "Recruiting Business Partner 인사 ・ 채용 ・ 채용운영 ・ 채용기획 토스 외 3개 계열사",
-      "url": "https://toss.im/career/job-detail?job_id=5404619003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7985003003",
-      "title": "Recruiting Partner Team Leader HR ・ 리더십 ・ 채용전략 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=7985003003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:5270088003",
-      "title": "Research Assistant 경영전략 ・ IB/VC/PE ・ 리서치 ・ RA 토스",
-      "url": "https://toss.im/career/job-detail?job_id=5270088003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8216727003",
-      "title": "Research Assistant (Global & Corporate) 경영전략 ・ IB/VC/PE ・ 리서치 ・ RA 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8216727003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:4071155003",
-      "title": "Retail Operations Manager (지점 업무 및 백오피스 운영) 증권 ・ 상담 ・ 대고객 ・ 백오피스 증권",
-      "url": "https://toss.im/career/job-detail?job_id=4071155003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6350423003",
-      "title": "Risk Manager 경영지원 ・ 리스크 ・ 가맹점 ・ 심사 토스",
-      "url": "https://toss.im/career/job-detail?job_id=6350423003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6624660003",
-      "title": "Sales Enablement Manager Business ・ 세일즈 ・ 전략 ・ 세일즈교육 페이먼츠",
-      "url": "https://toss.im/career/job-detail?job_id=6624660003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:5811686003",
-      "title": "Sales Excellence Manager 비즈니스 ・ 세일즈 ・ 전략 ・ GTM ・ 기획 ・ 데이터 토스",
-      "url": "https://toss.im/career/job-detail?job_id=5811686003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6079748003",
-      "title": "Sales Manager Business ・ 글로벌결제영업 ・ 사업개발 ・ B2B영업 페이먼츠",
-      "url": "https://toss.im/career/job-detail?job_id=6079748003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8196378003",
-      "title": "Sales Operations Specialist (광고) 비즈니스 ・ 광고 ・ 세일즈 ・ 영업 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8196378003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8196377003",
-      "title": "Sales Specialist 세일즈 ・ 영업 ・ 광고 ・ 비즈니스 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8196377003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:5160641003",
-      "title": "Sales Training Manager 보험 ・ 세일즈 ・ 교육 ・ Sales Coach 인슈어런스",
-      "url": "https://toss.im/career/job-detail?job_id=5160641003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8039736003",
-      "title": "Savings Operations Specialist 수신 ・ 운영 ・ 정산 ・ 광고 심의 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=8039736003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7787980003",
-      "title": "Securities Settlement Manager 증권 ・ 결제 ・ 권리 ・ 배당 증권",
-      "url": "https://toss.im/career/job-detail?job_id=7787980003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7569891003",
-      "title": "Security Analyst 보안 ・ 보안관제 ・ SIEM ・ 침해대응 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=7569891003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:5988332003",
-      "title": "Security Audit Manager 보안 ・ 보안감사 ・ 자체감사 ・ 정보보호 토스 뱅크 증권",
-      "url": "https://toss.im/career/job-detail?job_id=5988332003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7725867003",
-      "title": "Security Audit Team Leader (정보보호 자체감사자) 내부통제 ・ 자체감사 ・ 정보보호 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=7725867003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6959638003",
-      "title": "Security Engineer 엔드포인트 ・ 네트워크 ・ 솔루션 ・ 접근통제 토스 외 4개 계열사",
-      "url": "https://toss.im/career/job-detail?job_id=6959638003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6586572003",
-      "title": "Security Engineer [산업기능요원/전문연구요원] 병역특례 ・ 보안 ・ 엔드포인트 ・ 솔루션 토스",
-      "url": "https://toss.im/career/job-detail?job_id=6586572003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8039740003",
-      "title": "Security Engineering Team Leader 보안 ・ 팀리더 ・ 보안플랫폼 ・ 보안자동화 증권",
-      "url": "https://toss.im/career/job-detail?job_id=8039740003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8047083003",
-      "title": "Security Operations Engineer SIEM ・ 보안관제 ・ 침해사고 대응 ・ ELK Stack 페이먼츠",
-      "url": "https://toss.im/career/job-detail?job_id=8047083003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8014310003",
-      "title": "Security Policy Team Leader 보안 ・ 정보보호 ・ 보안점검 ・ 정책 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=8014310003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8066268003",
-      "title": "Security Research Specialist 보안 ・ 기술 ・ 웹/앱 보안진단 페이먼츠",
-      "url": "https://toss.im/career/job-detail?job_id=8066268003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:4076085003",
-      "title": "Security Researcher 보안 ・ 기술 ・ 웹/앱 보안진단 토스 외 3개 계열사",
-      "url": "https://toss.im/career/job-detail?job_id=4076085003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:4770540003",
-      "title": "Security Researcher [산업기능요원/전문연구요원] 병역특례 ・ 보안 ・ 기술 ・ 웹/앱 보안진단 토스",
-      "url": "https://toss.im/career/job-detail?job_id=4770540003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8214669003",
-      "title": "Senior AML Analyst (Analista Sênior de PLD/FT) AML ・ Compliance ・ Anti-Money Laundering ・ Brazil ・ Global 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8214669003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:4071141003",
-      "title": "Server Developer Kotlin ・ Java ・ Spring ・ Backend 토스 외 6개 계열사",
-      "url": "https://toss.im/career/job-detail?job_id=4071141003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6095529003",
-      "title": "Server Developer (Ads) Kotlin ・ Java ・ Spring ・ Backend 토스",
-      "url": "https://toss.im/career/job-detail?job_id=6095529003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6085421003",
-      "title": "Server Developer (Commerce) Kotlin ・ Java ・ Spring ・ Backend 토스",
-      "url": "https://toss.im/career/job-detail?job_id=6085421003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:4773428003",
-      "title": "Server Developer [산업기능요원/전문연구요원] 병역특례 ・ 개발 ・ Kotlin ・ Spring 토스",
-      "url": "https://toss.im/career/job-detail?job_id=4773428003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:4700949003",
-      "title": "Site Reliability Engineer MSA ・ Kubernetes ・ Kotlin ・ Java 토스 외 3개 계열사",
-      "url": "https://toss.im/career/job-detail?job_id=4700949003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7984222003",
-      "title": "Solution Account Manager 솔루션 영업 ・ 테크 세일즈 ・ Account Management ・ POS 플레이스",
-      "url": "https://toss.im/career/job-detail?job_id=7984222003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7673255003",
-      "title": "SOX Manager K-SOX ・ US-SOX ・ 내부회계관리제도 ・ 재무회계 ・ 결산 인슈어런스",
-      "url": "https://toss.im/career/job-detail?job_id=7673255003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:5015455003",
-      "title": "STR Monitoring Specialist AML ・ STR ・ 모니터링 ・ 자금세탁방지 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=5015455003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7988678003",
-      "title": "Strategy Manager 경영전략 ・ 마켓리서치 ・ IB/VC/PE ・ 재무모델링 인슈어런스 인컴",
-      "url": "https://toss.im/career/job-detail?job_id=7988678003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8204580003",
-      "title": "Strategy Manager (Ads) Business ・ Analyst ・ 전략 ・ 인사이트 ・ 데이터 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8204580003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7687346003",
-      "title": "System Security Team Leader 보안 ・ 시스템보안 ・ 단말보안 ・ 리더십 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=7687346003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7795677003",
-      "title": "Systems Engineer 인프라 ・ 시스템 ・ GPU 토스 외 3개 계열사",
-      "url": "https://toss.im/career/job-detail?job_id=7795677003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8016620003",
-      "title": "Talent Development Specialist HR ・ 조직문화 ・ 교육 ・ 온보딩 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=8016620003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6282926003",
-      "title": "Tax Counsel 세무사 ・ 세금환급 ・ 세무서비스 ・ 민원대응 인컴",
-      "url": "https://toss.im/career/job-detail?job_id=6282926003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6524406003",
-      "title": "Tax Manager 세무 ・ TAX ・ 세무회계 ・ 결산지원 토스",
-      "url": "https://toss.im/career/job-detail?job_id=6524406003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7519850003",
-      "title": "Tech Lead (Server) Backend ・ Tech ・ Leadership ・ Server 토스",
-      "url": "https://toss.im/career/job-detail?job_id=7519850003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8011265003",
-      "title": "Technical Account Manager (POS) 기술지원 ・ 기술연동 ・ 프로세스 리딩 ・ POS 플레이스",
-      "url": "https://toss.im/career/job-detail?job_id=8011265003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6600534003",
-      "title": "Technical Account Manager (결제/플랫폼) 기술지원 ・ 기술연동 ・ 프로세스 리딩 ・ 가맹점관리 플레이스",
-      "url": "https://toss.im/career/job-detail?job_id=6600534003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:5452510003",
-      "title": "Technical Product Owner 프로덕트 ・ 기술기반 ・ 제품고도화 토스 뱅크 플레이스",
-      "url": "https://toss.im/career/job-detail?job_id=5452510003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7998166003",
-      "title": "Technical Program Manager (AI) AI 거버넌스 ・ AI 인프라 ・ Program Management ・ Project Managenent 증권",
-      "url": "https://toss.im/career/job-detail?job_id=7998166003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8099818003",
-      "title": "Treasury Manager 자금운용 ・ 자금조달 ・ 자금분석 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8099818003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8217449003",
-      "title": "Treasury Operations Specialist Finance ・ 자금운영 ・ 예산·비용 관리 ・ 내부통제 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=8217449003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7983321003",
-      "title": "User Interview Assistant 유저리크루팅 ・ 사용자모집 ・ 고객응대 토스",
-      "url": "https://toss.im/career/job-detail?job_id=7983321003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:5865632003",
-      "title": "UX Researcher UX ・ UX 리서치 ・ Research ・ 사용자 리서치 토스 외 4개 계열사",
-      "url": "https://toss.im/career/job-detail?job_id=5865632003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8040939003",
-      "title": "UX Writer (Japan) 모바일 ・ 라이팅 ・ 카피라이팅 ・ 시스템 증권",
-      "url": "https://toss.im/career/job-detail?job_id=8040939003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7725883003",
-      "title": "Validation Manager (리스크 적합성 검증) 리스크 ・ 여신감리 ・ 적합성 검증 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=7725883003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7779710003",
-      "title": "Visual Design Assistant 디자인 ・ Visual ・ VD ・ Brand Design 토스 뱅크 증권",
-      "url": "https://toss.im/career/job-detail?job_id=7779710003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7810507003",
-      "title": "Visual Designer (Brand Team) Visual ・ Branding ・ Graphic ・ BX 플레이스",
-      "url": "https://toss.im/career/job-detail?job_id=7810507003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8006738003",
-      "title": "Visual Designer (Brand) Design ・ Visual ・ Brand ・ Graphic 토스 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=8006738003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6255627003",
-      "title": "Visual Designer (Design Platform Team) Design ・ Visual ・ Design System ・ Interaction 플레이스",
-      "url": "https://toss.im/career/job-detail?job_id=6255627003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7792204003",
-      "title": "Visual Designer (Product) Design ・ Visual ・ Interaction ・ Design System 토스",
-      "url": "https://toss.im/career/job-detail?job_id=7792204003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8220724003",
-      "title": "보험 리드 운영 담당자 DB 운영 ・ 리드 운영 ・ 영업 지원 ・ 문의 응대 ・ 행정 사무 인슈어런스",
-      "url": "https://toss.im/career/job-detail?job_id=8220724003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6699192003",
-      "title": "보험업 관련 포지션 인재풀 등록 보험 ・ 보험대리점 ・ GA ・ 영업관리 인슈어런스",
-      "url": "https://toss.im/career/job-detail?job_id=6699192003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7627894003",
-      "title": "보험총무(토스인슈어런스 직영, 일산) 보험총무 ・ 생명보험 ・ 손해보험 ・ 토스인슈어런스직영 ・ 일산 씨엑스",
-      "url": "https://toss.im/career/job-detail?job_id=7627894003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7997905003",
-      "title": "보훈특별채용 인재풀 등록 인재풀 ・ 보훈 뱅크 인슈어런스",
-      "url": "https://toss.im/career/job-detail?job_id=7997905003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7496941003",
-      "title": "부산센터 계약직 (상시 인재풀 운영) 부산 ・ 사무보조 ・ 서류처리 ・ 운영성업무 씨엑스",
-      "url": "https://toss.im/career/job-detail?job_id=7496941003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7797504003",
-      "title": "상담팀 리드 (토스플랫폼 전담팀) 상담팀 리드 ・ 상담팀장 ・ CS팀장 ・ CS리드 ・ 고객센터 팀장 ・ 고객센터 매니저 씨엑스",
-      "url": "https://toss.im/career/job-detail?job_id=7797504003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:5586214003",
-      "title": "수신 상품 Manager 상품기획 ・ 운영 ・ 규정 ・ 제도 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=5586214003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8152756003",
-      "title": "수신상품 기획 담당자 (기업뱅킹) 수신 ・ 수신상품기획 ・ 기업뱅킹 ・ 법인통장 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=8152756003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8101130003",
-      "title": "안산 글로벌 라운지 세일즈 어시스턴트 (Field Sales Assistant) 베트남 ・ 우즈베키스탄 ・ 캄보디아 ・ 인도네시아 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8101130003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:4078740003",
-      "title": "여신 상품 Manager (개인대출) 상품기획 ・ 상품운영 ・ 여신 ・ 개인대출 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=4078740003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7621499003",
-      "title": "여신 상품 Manager (기업여신 심사) 상품기획 ・ 여신 ・ 기업여신 ・ 심사 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=7621499003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:5417612003",
-      "title": "여신 제도 Manager 상품기획 ・ 운영 ・ 규정 ・ 제도 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=5417612003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8215133003",
-      "title": "음성 검수 어시스턴트 데이터라벨링 ・ 음성라벨링 ・ 오퍼레이션 ・ 사무보조 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8215133003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7884532003",
-      "title": "이체/출납 도메인 운영 Manager 증권 ・ 서비스/상품기획&운영 ・ 이체출납 ・ 원장 ・ 업무개발 증권",
-      "url": "https://toss.im/career/job-detail?job_id=7884532003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7798665003",
-      "title": "자문 상품 운영 Manager (Wrap 운영) 증권 ・ 서비스/상품기획 ・ 자산관리 ・ 투자자문 증권",
-      "url": "https://toss.im/career/job-detail?job_id=7798665003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8215134003",
-      "title": "절세 상품 운영 Manager (ISA) 증권 ・ 서비스/상품기획 ・ 절세 ・ ISA 증권",
-      "url": "https://toss.im/career/job-detail?job_id=8215134003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8152755003",
-      "title": "카드상품 Manager (기업뱅킹) 카드 ・ 카드상품기획 ・ 결제서비스 ・ 기업뱅킹 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=8152755003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7481097003",
-      "title": "토스쇼핑 데이터 라벨러 (팀원) 부산 ・ 쇼핑 ・ 데이터 ・ 머신러닝 ・ 라벨링 ・ 사무보조 씨엑스",
-      "url": "https://toss.im/career/job-detail?job_id=7481097003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7820053003",
-      "title": "토스페이먼츠 신사업 초기멤버 인재풀 등록 신사업 ・ 초기멤버 ・ 인재풀 페이먼츠",
-      "url": "https://toss.im/career/job-detail?job_id=7820053003"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakao:S-4789",
-      "title": "[공동체] 카카오스타일 Product Owner (배송&물류) 영입마감일 영입종료시 근무지 직군 태그 회사정보 카카오스타일 직원유형 정규직",
-      "url": "https://careers.kakao.com/jobs/S-4789?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakao:S-4788",
-      "title": "[공동체] 카카오스타일 MLOps 엔지니어 영입마감일 영입종료시 근무지 직군 태그 회사정보 카카오스타일 직원유형 정규직",
-      "url": "https://careers.kakao.com/jobs/S-4788?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakao:S-4787",
-      "title": "[공동체] 카카오스타일 비즈니스 분석가 파트리더 영입마감일 영입종료시 근무지 직군 태그 회사정보 카카오스타일 직원유형 정규직",
-      "url": "https://careers.kakao.com/jobs/S-4787?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakao:S-4786",
-      "title": "[공동체] 카카오스타일 백엔드 개발자 (글로벌뷰티) 영입마감일 영입종료시 근무지 직군 태그 회사정보 카카오스타일 직원유형 정규직",
-      "url": "https://careers.kakao.com/jobs/S-4786?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakao:S-4785",
-      "title": "[공동체] 카카오스타일 백엔드 개발자 (지그재그 서비스) 영입마감일 영입종료시 근무지 직군 태그 회사정보 카카오스타일 직원유형 정규직",
-      "url": "https://careers.kakao.com/jobs/S-4785?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakao:S-4784",
-      "title": "[공동체] 카카오스타일 백엔드 개발자 (물류 시스템) 영입마감일 영입종료시 근무지 직군 태그 회사정보 카카오스타일 직원유형 정규직",
-      "url": "https://careers.kakao.com/jobs/S-4784?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakao:S-4781",
-      "title": "[공동체] 카카오페이 DevOps 엔지니어 - 클러스터 구축/운영 및 CICD 파이프라인 개발/운영 영입마감일 영입종료시 근무지 직군 태그 회사정보 카카오페이 직원유형 정규직",
-      "url": "https://careers.kakao.com/jobs/S-4781?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakao:S-4777",
-      "title": "[공동체] 카카오페이 TPM (Technical Project Manager) 영입마감일 영입종료시 근무지 직군 태그 회사정보 카카오페이 직원유형 정규직",
-      "url": "https://careers.kakao.com/jobs/S-4777?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakao:S-4778",
-      "title": "[공동체] 카카오페이 IT 예산 관리 담당자 영입마감일 영입종료시 근무지 직군 태그 회사정보 카카오페이 직원유형 정규직",
-      "url": "https://careers.kakao.com/jobs/S-4778?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakao:S-4775",
-      "title": "[공동체] 카카오모빌리티 보안운영 시니어 엔지니어 영입마감일 영입종료시 근무지 직군 태그 회사정보 카카오모빌리티 직원유형 정규직",
-      "url": "https://careers.kakao.com/jobs/S-4775?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakao:S-4771",
-      "title": "[공동체] 카카오모빌리티 정보보호 관리체계 및 컴플라이언스 담당자 영입마감일 영입종료시 근무지 직군 태그 회사정보 카카오모빌리티 직원유형 정규직",
-      "url": "https://careers.kakao.com/jobs/S-4771?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakao:S-4737",
-      "title": "[공동체] 카카오모빌리티 자율주행 시스템 엔지니어 (R&D) 영입마감일 영입종료시 근무지 직군 태그 회사정보 카카오모빌리티 직원유형 정규직",
-      "url": "https://careers.kakao.com/jobs/S-4737?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakao:S-4761",
-      "title": "[공동체] 카카오페이 IT 자체감사 담당자 영입마감일 영입종료시 근무지 직군 태그 회사정보 카카오페이 직원유형 정규직",
-      "url": "https://careers.kakao.com/jobs/S-4761?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakao:S-4757",
-      "title": "[공동체] 카카오모빌리티 백엔드 개발자(공간정보 시스템 개발) 영입마감일 영입종료시 근무지 직군 태그 회사정보 카카오모빌리티 직원유형 정규직",
-      "url": "https://careers.kakao.com/jobs/S-4757?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakao:S-4754",
-      "title": "[공동체] 카카오페이 프로덕트 엔지니어 - 사내 생산성 플랫폼 영입마감일 영입종료시 근무지 직군 태그 회사정보 카카오페이 직원유형 정규직",
-      "url": "https://careers.kakao.com/jobs/S-4754?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakao:P-14402",
-      "title": "Multimodal LLM Research Engineer (경력) 영입마감일 영입종료시 근무지 직군 태그 # Algorithm/ML 회사정보 카카오 직원유형 정규직",
-      "url": "https://careers.kakao.com/jobs/P-14402?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakao:P-14324",
-      "title": "Data Scientist (경력) 영입마감일 영입종료시 근무지 직군 태그 # Algorithm/ML 회사정보 카카오 직원유형 정규직",
-      "url": "https://careers.kakao.com/jobs/P-14324?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakao:P-14519",
-      "title": "AI Research Engineer (Search & Agent) (경력) 영입마감일 영입종료시 근무지 직군 태그 # Algorithm/ML 회사정보 카카오 직원유형 정규직",
-      "url": "https://careers.kakao.com/jobs/P-14519?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakao:P-14276",
-      "title": "Data Analytics Engineer (경력) 영입마감일 영입종료시 근무지 직군 태그 # 기타 회사정보 카카오 직원유형 정규직",
-      "url": "https://careers.kakao.com/jobs/P-14276?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakao:P-14593",
-      "title": "Foundation Model Research Engineer_인턴 영입마감일 영입종료시 근무지 직군 태그 # Algorithm/ML 회사정보 카카오 직원유형 인턴",
-      "url": "https://careers.kakao.com/jobs/P-14593?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakao:P-14595",
-      "title": "Multimodal LLM Application Research Engineer_인턴 영입마감일 영입종료시 근무지 직군 태그 # Algorithm/ML 회사정보 카카오 직원유형 인턴",
-      "url": "https://careers.kakao.com/jobs/P-14595?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakao:P-14581",
-      "title": "생성형 모델 Research Engineer (Post-training) (신입/경력) 영입마감일 영입종료시 근무지 직군 태그 # Algorithm/ML 회사정보 카카오 직원유형 정규직",
-      "url": "https://careers.kakao.com/jobs/P-14581?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakao:P-14558",
-      "title": "LLM Research Engineer (Post-training) (신입/경력) 영입마감일 영입종료시 근무지 직군 태그 # Algorithm/ML 회사정보 카카오 직원유형 정규직",
-      "url": "https://careers.kakao.com/jobs/P-14558?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakao:P-14559",
-      "title": "LLM Research Engineer (Pre-training) (신입/경력) 영입마감일 영입종료시 근무지 직군 태그 # Algorithm/ML 회사정보 카카오 직원유형 정규직",
-      "url": "https://careers.kakao.com/jobs/P-14559?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1"
+      "url": "https://toss.im/career/job-detail?job_id=7528516003",
+      "observed_at": "2026-12-02T13:37:14+09:00"
     },
     {
       "event": "detail_recovered",
-      "id": "coupang:8360398",
-      "title": "Staff IT Operation Engineer",
-      "url": "https://www.coupang.jobs/kr/jobs/8360398/staff-it-operation-engineer/?gh_jid=8360398"
+      "id": "coupang:8416336",
+      "title": "Senior Enterprise Data Governance Platform Engineer",
+      "url": "https://www.coupang.jobs/kr/jobs/8416336/senior-enterprise-data-governance-platform-engineer/?gh_jid=8416336",
+      "observed_at": "2026-12-02T13:37:14+09:00"
     },
     {
       "event": "detail_recovered",
-      "id": "coupang:8275829",
-      "title": "Sr. Staff Backend Engineer",
-      "url": "https://www.coupang.jobs/kr/jobs/8275829/sr-staff-backend-engineer/?gh_jid=8275829"
+      "id": "coupang:8319602",
+      "title": "Staff Security Engineer (AI GRC)",
+      "url": "https://www.coupang.jobs/kr/jobs/8319602/staff-security-engineer-ai-grc/?gh_jid=8319602",
+      "observed_at": "2026-12-02T13:37:14+09:00"
     },
     {
       "event": "detail_recovered",
-      "id": "coupang:8124210",
-      "title": "Senior Staff, Security Engineer",
-      "url": "https://www.coupang.jobs/kr/jobs/8124210/senior-staff-security-engineer/?gh_jid=8124210"
+      "id": "coupang:8090443",
+      "title": "Senior Staff ll, Machine Learning Engineer - Relevance",
+      "url": "https://www.coupang.jobs/kr/jobs/8090443/senior-staff-ll-machine-learning-engineer-relevance/?gh_jid=8090443",
+      "observed_at": "2026-12-02T13:37:14+09:00"
     },
     {
-      "event": "detail_recovered",
-      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/rRc98jGW",
-      "title": "매매 백엔드 개발자(시니어)",
-      "url": "https://career.kakaopaysec.com/job_posting/rRc98jGW"
+      "event": "first_discovered",
+      "id": "kbds:https://kbds.career.greetinghr.com/en/o/246019",
+      "title": "N/W 보안솔루션 운영 인프라/보안 Experienced 4-15 years Fixed-term contract KB데이타시스템",
+      "url": "https://kbds.career.greetinghr.com/en/o/246019",
+      "observed_at": "2026-12-02T13:37:14+09:00"
     },
     {
-      "event": "web_first_checked",
-      "id": "samsung:no:23523",
-      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
-      "url": "https://www.samsungcareers.com/hr/?no=23523"
+      "event": "first_discovered",
+      "id": "kbds:https://kbds.career.greetinghr.com/en/o/243957",
+      "title": "정보보호컨설팅 (모의해킹) 정보보호 Experienced 9-5 years Fixed-term contract 서울 마포구",
+      "url": "https://kbds.career.greetinghr.com/en/o/243957",
+      "observed_at": "2026-12-02T13:37:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kbds:https://kbds.career.greetinghr.com/en/o/243945",
+      "title": "정보보호컨설팅 (관리 진단) 정보보호 Experienced 10 years or more Fixed-term contract 서울 마포구",
+      "url": "https://kbds.career.greetinghr.com/en/o/243945",
+      "observed_at": "2026-12-02T13:37:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kbds:https://kbds.career.greetinghr.com/en/o/240526",
+      "title": "데이터베이스 운영(DBA) 인프라/보안 Experienced 2-8 years Fixed-term contract 서울 영등포구",
+      "url": "https://kbds.career.greetinghr.com/en/o/240526",
+      "observed_at": "2026-12-02T13:37:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kbds:https://kbds.career.greetinghr.com/en/o/235380",
+      "title": "인프라 운영 관리자 (Admin) 인프라/보안 Experienced 2-8 years Fixed-term contract KB데이타시스템",
+      "url": "https://kbds.career.greetinghr.com/en/o/235380",
+      "observed_at": "2026-12-02T13:37:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kbds:https://kbds.career.greetinghr.com/en/o/235378",
+      "title": "데이터베이스 관리자 (DBA) 인프라/보안 Experienced 8-16 years Fixed-term contract KB데이타시스템",
+      "url": "https://kbds.career.greetinghr.com/en/o/235378",
+      "observed_at": "2026-12-02T13:37:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kbds:https://kbds.career.greetinghr.com/en/o/226814",
+      "title": "통합보안관제 운영 인프라/보안 Experienced 3-7 years Fixed-term contract KB데이타시스템",
+      "url": "https://kbds.career.greetinghr.com/en/o/226814",
+      "observed_at": "2026-12-02T13:37:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kbds:https://kbds.career.greetinghr.com/en/o/192076",
+      "title": "Private 클라우드 운영 및 관리 (Infra운영, k8s 등) 인프라/보안 Experienced 5 years or more Fixed-term contract KB데이타시스템",
+      "url": "https://kbds.career.greetinghr.com/en/o/192076",
+      "observed_at": "2026-12-02T13:37:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kbds:https://kbds.career.greetinghr.com/en/o/150877",
+      "title": "[KB데이타시스템] 인재풀 등록 Experience irrelevant Fixed-term contract KB데이타시스템",
+      "url": "https://kbds.career.greetinghr.com/en/o/150877",
+      "observed_at": "2026-12-02T13:37:14+09:00"
     }
   ],
   "watchlist": [],
   "web_review_only": [],
   "excluded_outside_korea": [
+    {
+      "id": "coupang:8416336",
+      "title": "Senior Enterprise Data Governance Platform Engineer",
+      "url": "https://www.coupang.jobs/kr/jobs/8416336/senior-enterprise-data-governance-platform-engineer/?gh_jid=8416336",
+      "workplace": "USA Seattle Seattle, USA"
+    },
     {
       "id": "coupang:8416347",
       "title": "Senior Enterprise Data Governance Operations Engineer",
@@ -1958,10 +386,22 @@
       "workplace": "USA Washington DC Washington DC, USA"
     },
     {
+      "id": "coupang:8319602",
+      "title": "Staff Security Engineer (AI GRC)",
+      "url": "https://www.coupang.jobs/kr/jobs/8319602/staff-security-engineer-ai-grc/?gh_jid=8319602",
+      "workplace": "USA Mountain View Mountain View, USA"
+    },
+    {
       "id": "coupang:8275829",
       "title": "Sr. Staff Backend Engineer",
       "url": "https://www.coupang.jobs/kr/jobs/8275829/sr-staff-backend-engineer/?gh_jid=8275829",
       "workplace": "USA Seattle Seattle, USA"
+    },
+    {
+      "id": "coupang:8090443",
+      "title": "Senior Staff ll, Machine Learning Engineer - Relevance",
+      "url": "https://www.coupang.jobs/kr/jobs/8090443/senior-staff-ll-machine-learning-engineer-relevance/?gh_jid=8090443",
+      "workplace": "USA Mountain View Mountain View, USA"
     }
   ],
   "audits": [
@@ -1983,12 +423,12 @@
       "source": "lg",
       "name": "LG Careers",
       "group": "LG",
-      "identified": 0,
-      "related": 0,
-      "status": "not_collected",
-      "unique_pages": 0,
+      "identified": 12,
+      "related": 7,
+      "status": "partial_list",
+      "unique_pages": 3,
       "repeated_pages": 0,
-      "minimum_pages_with_items_met": false,
+      "minimum_pages_with_items_met": true,
       "errors": [
         "no_identifiable_job_links"
       ]
@@ -2023,15 +463,13 @@
       "source": "shinhanbank",
       "name": "신한은행",
       "group": "금융",
-      "identified": 0,
-      "related": 0,
-      "status": "not_collected",
-      "unique_pages": 0,
+      "identified": 11,
+      "related": 2,
+      "status": "partial_list",
+      "unique_pages": 2,
       "repeated_pages": 0,
-      "minimum_pages_with_items_met": false,
-      "errors": [
-        "no_identifiable_job_links"
-      ]
+      "minimum_pages_with_items_met": true,
+      "errors": []
     },
     {
       "source": "shinhands",
@@ -2043,7 +481,9 @@
       "unique_pages": 1,
       "repeated_pages": 0,
       "minimum_pages_with_items_met": true,
-      "errors": []
+      "errors": [
+        "http_500"
+      ]
     },
     {
       "source": "kbbank",
@@ -2069,7 +509,9 @@
       "unique_pages": 1,
       "repeated_pages": 0,
       "minimum_pages_with_items_met": true,
-      "errors": []
+      "errors": [
+        "http_500"
+      ]
     },
     {
       "source": "hyundaicapital",
@@ -2143,10 +585,10 @@
       "related": 9,
       "status": "partial_list",
       "unique_pages": 1,
-      "repeated_pages": 0,
+      "repeated_pages": 1,
       "minimum_pages_with_items_met": true,
       "errors": [
-        "http_403"
+        "repeated_page_no_progress"
       ]
     },
     {
@@ -2202,149 +644,327 @@
       "repeated_pages": 0,
       "minimum_pages_with_items_met": true,
       "errors": []
+    },
+    {
+      "source": "kbfg",
+      "name": "KB금융그룹 통합 채용",
+      "group": "금융",
+      "identified": 0,
+      "related": 0,
+      "status": "not_collected",
+      "unique_pages": 0,
+      "repeated_pages": 0,
+      "minimum_pages_with_items_met": false,
+      "errors": [
+        "Page.goto: Timeout 20000ms exceeded."
+      ]
+    },
+    {
+      "source": "kbds",
+      "name": "KB데이타시스템",
+      "group": "금융",
+      "identified": 9,
+      "related": 7,
+      "status": "partial_list",
+      "unique_pages": 1,
+      "repeated_pages": 0,
+      "minimum_pages_with_items_met": true,
+      "errors": [
+        "no_identifiable_job_links"
+      ]
+    },
+    {
+      "source": "hanwha",
+      "name": "한화인 통합 채용",
+      "group": "금융/대기업",
+      "identified": 0,
+      "related": 0,
+      "status": "not_collected",
+      "unique_pages": 0,
+      "repeated_pages": 0,
+      "minimum_pages_with_items_met": false,
+      "errors": [
+        "no_identifiable_job_links"
+      ]
     }
   ],
   "candidates": [
+    {
+      "id": "lg:1002063",
+      "source": "lg",
+      "source_name": "LG Careers",
+      "group": "LG",
+      "title": "[LG CNS] 클라우드 데이터센터 구축/운영 분야 모집(경력) 상시 경력",
+      "url": "https://careers.lg.com/apply/detail?id=1002063",
+      "listed": true,
+      "discovery": "list",
+      "first_seen": "2026-12-02T13:37:14+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "identity_unproven",
+      "employment": "unknown",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-02T13:40:45+09:00",
+      "detail_checked_at": "2026-12-02T13:40:45+09:00"
+    },
+    {
+      "id": "lg:1001511",
+      "source": "lg",
+      "source_name": "LG Careers",
+      "group": "LG",
+      "title": "[정보보안센터] 개인정보정책팀 Manager 경력채용 D-18 경력",
+      "url": "https://careers.lg.com/apply/detail?id=1001511",
+      "listed": true,
+      "discovery": "list",
+      "first_seen": "2026-12-02T13:37:14+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "identity_unproven",
+      "employment": "unknown",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-02T13:41:12+09:00",
+      "detail_checked_at": "2026-12-02T13:41:12+09:00"
+    },
+    {
+      "id": "lg:1002216",
+      "source": "lg",
+      "source_name": "LG Careers",
+      "group": "LG",
+      "title": "[CHO] 사내노무사 경력채용 D-4 경력",
+      "url": "https://careers.lg.com/apply/detail?id=1002216",
+      "listed": true,
+      "discovery": "list",
+      "first_seen": "2026-12-02T13:37:14+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "identity_unproven",
+      "employment": "unknown",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-02T13:40:04+09:00",
+      "detail_checked_at": "2026-12-02T13:40:04+09:00"
+    },
+    {
+      "id": "lg:1001513",
+      "source": "lg",
+      "source_name": "LG Careers",
+      "group": "LG",
+      "title": "[정보보안센터] 퍼블릭 클라우드 보안 경력채용 D-4 경력",
+      "url": "https://careers.lg.com/apply/detail?id=1001513",
+      "listed": true,
+      "discovery": "list",
+      "first_seen": "2026-12-02T13:37:14+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "not_attempted"
+    },
+    {
+      "id": "lg:1002062",
+      "source": "lg",
+      "source_name": "LG Careers",
+      "group": "LG",
+      "title": "[CTO] Speech AI 경력 채용 D-4 경력",
+      "url": "https://careers.lg.com/apply/detail?id=1002062",
+      "listed": true,
+      "discovery": "list",
+      "first_seen": "2026-12-02T13:37:14+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "identity_unproven",
+      "employment": "unknown",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-02T13:40:18+09:00",
+      "detail_checked_at": "2026-12-02T13:40:18+09:00"
+    },
+    {
+      "id": "lg:1002035",
+      "source": "lg",
+      "source_name": "LG Careers",
+      "group": "LG",
+      "title": "[CTO] ixi O mVoIP 내재화 개발 PM 경력 채용 D-4 경력",
+      "url": "https://careers.lg.com/apply/detail?id=1002035",
+      "listed": true,
+      "discovery": "list",
+      "first_seen": "2026-12-02T13:37:14+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "identity_unproven",
+      "employment": "unknown",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-02T13:40:32+09:00",
+      "detail_checked_at": "2026-12-02T13:40:32+09:00"
+    },
+    {
+      "id": "lg:1002441",
+      "source": "lg",
+      "source_name": "LG Careers",
+      "group": "LG",
+      "title": "[VS본부] 차량용 차세대 통신(Smart Antenna·5G/6G) 분야 경력 채용 D-8 경력",
+      "url": "https://careers.lg.com/apply/detail?id=1002441",
+      "listed": true,
+      "discovery": "list",
+      "first_seen": "2026-12-02T13:37:14+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "identity_unproven",
+      "employment": "unknown",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-02T13:40:59+09:00",
+      "detail_checked_at": "2026-12-02T13:40:59+09:00"
+    },
     {
       "id": "woorifis:https://careers.woorifis.com/job_posting/73Fu9eGz",
       "source": "woorifis",
       "source_name": "우리에프아이에스",
       "group": "금융",
-      "title": "(인재풀) 개발 부문 상시 모집 인재Pool 정규직 · 계약직 우리금융상암센터",
+      "title": "(인재풀) 개발 부문",
       "url": "https://careers.woorifis.com/job_posting/73Fu9eGz",
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "identity_unproven",
-      "employment": "unknown",
-      "technologies": [],
-      "application": "unverified",
-      "last_detail_attempt_at": "2026-12-02T13:32:30+09:00",
-      "detail_checked_at": "2026-12-02T13:32:30+09:00"
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "not_attempted",
+      "last_detail_attempt_at": "2026-12-02T13:32:30+09:00"
     },
     {
       "id": "woorifis:https://careers.woorifis.com/job_posting/uqDNelUp",
       "source": "woorifis",
       "source_name": "우리에프아이에스",
       "group": "금융",
-      "title": "(인재풀) 인프라 부문 상시 모집 인재Pool 정규직 · 계약직 우리금융상암센터",
+      "title": "(인재풀) 인프라 부문",
       "url": "https://careers.woorifis.com/job_posting/uqDNelUp",
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "identity_unproven",
-      "employment": "unknown",
-      "technologies": [],
-      "application": "unverified",
-      "last_detail_attempt_at": "2026-12-02T13:32:44+09:00",
-      "detail_checked_at": "2026-12-02T13:32:44+09:00"
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "not_attempted",
+      "last_detail_attempt_at": "2026-12-02T13:32:44+09:00"
     },
     {
       "id": "woorifis:https://careers.woorifis.com/job_posting/iGBMTHrR",
       "source": "woorifis",
       "source_name": "우리에프아이에스",
       "group": "금융",
-      "title": "인사 담당자 경력 채용 경영지원부 경영관리/지원 인사 경력 6년 이상 정규직 우리금융상암센터",
+      "title": "인사 담당자 경력 채용",
       "url": "https://careers.woorifis.com/job_posting/iGBMTHrR",
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "not_attempted",
-      "last_detail_attempt_at": "2026-12-02T13:16:36+09:00"
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "matched_detail_review",
+      "employment": "permanent_text",
+      "geography": "unknown",
+      "experience": "경력 6년 이상",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-02T13:39:59+09:00",
+      "detail_checked_at": "2026-12-02T13:39:59+09:00"
     },
     {
       "id": "woorifis:https://careers.woorifis.com/job_posting/TTYD7rpV",
       "source": "woorifis",
       "source_name": "우리에프아이에스",
       "group": "금융",
-      "title": "네트워크 운영/관리 경력 채용 채용 시 마감 인프라운영부 인프라 네트워크 운영/관리 경력 5 ~ 15년 정규직 우리금융상암센터",
+      "title": "네트워크 운영/관리 경력 채용",
       "url": "https://careers.woorifis.com/job_posting/TTYD7rpV",
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "not_attempted",
-      "last_detail_attempt_at": "2026-12-02T13:16:14+09:00"
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "matched_detail_review",
+      "employment": "permanent_text",
+      "geography": "unknown",
+      "experience": "경력 5 ~ 15년 ",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-02T13:39:52+09:00",
+      "detail_checked_at": "2026-12-02T13:39:52+09:00"
     },
     {
       "id": "woorifis:https://careers.woorifis.com/job_posting/MC7Udsm4",
       "source": "woorifis",
       "source_name": "우리에프아이에스",
       "group": "금융",
-      "title": "PCMS/원장 정정 운영 경력 채용 채용 시 마감 인프라운영부 인프라 PCMS/원장정정 경력 9 ~ 15년 정규직 우리금융상암센터",
+      "title": "PCMS/원장 정정 운영 경력 채용",
       "url": "https://careers.woorifis.com/job_posting/MC7Udsm4",
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "matched_detail_review",
-      "employment": "permanent_text",
-      "geography": "unknown",
-      "experience": "경력 9 ~ 15년 ",
-      "technologies": [
-        "Java",
-        "SQL"
-      ],
-      "application": "unverified",
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-02T13:32:45+09:00",
-      "detail_checked_at": "2026-12-02T13:32:45+09:00"
+      "previous_verified": {
+        "detail_checked_at": "2026-12-02T13:32:45+09:00",
+        "employment": "permanent_text",
+        "deadline": null,
+        "deadline_time": null,
+        "technologies": [
+          "Java",
+          "SQL"
+        ],
+        "workplace": null,
+        "workplace_country": null,
+        "geography": "unknown",
+        "experience": "경력 9 ~ 15년 ",
+        "posted_date": null,
+        "detail_hash": "105da8121e0acb4dff70",
+        "detail_hash_version": null
+      }
     },
     {
       "id": "woorifis:https://careers.woorifis.com/job_posting/8EJjdCKB",
       "source": "woorifis",
       "source_name": "우리에프아이에스",
       "group": "금융",
-      "title": "솔루션 개발 PL 경력 채용 채용 시 마감 IT공통부 개발 솔루션 개발 경력 8 ~ 15년 정규직 우리금융상암센터",
+      "title": "솔루션 개발 PL 경력 채용",
       "url": "https://careers.woorifis.com/job_posting/8EJjdCKB",
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "not_attempted",
-      "last_detail_attempt_at": "2026-12-02T13:16:18+09:00"
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "matched_detail_review",
+      "employment": "permanent_text",
+      "geography": "unknown",
+      "experience": "경력 8 ~ 15년 ",
+      "technologies": [
+        "Java",
+        "Spring"
+      ],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-02T13:39:54+09:00",
+      "detail_checked_at": "2026-12-02T13:39:54+09:00"
     },
     {
       "id": "woorifis:https://careers.woorifis.com/job_posting/95TSWFxh",
       "source": "woorifis",
       "source_name": "우리에프아이에스",
       "group": "금융",
-      "title": "시스템 개발 및 운영(책임급) 경력 채용 채용 시 마감 IT공통부 개발 시스템 개발 및 운영 경력 9 ~ 15년 정규직 우리금융상암센터 · 광화문 우리카드 본사",
+      "title": "시스템 개발 및 운영(책임급) 경력 채용",
       "url": "https://careers.woorifis.com/job_posting/95TSWFxh",
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "not_attempted",
-      "last_detail_attempt_at": "2026-12-02T13:16:27+09:00"
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "matched_detail_review",
+      "employment": "permanent_text",
+      "geography": "unknown",
+      "experience": "경력 9 ~ 15년 ",
+      "technologies": [
+        "SQL"
+      ],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-02T13:39:56+09:00",
+      "detail_checked_at": "2026-12-02T13:39:56+09:00"
     },
     {
       "id": "woorifis:https://careers.woorifis.com/job_posting/ErdHqpeH",
       "source": "woorifis",
       "source_name": "우리에프아이에스",
       "group": "금융",
-      "title": "시스템 개발 및 운영 경력(대리급/계약직) 채용 채용 시 마감 IT공통부 개발 시스템 개발 및 운영 경력 2 ~ 8년 계약직 우리금융상암센터 · 광화문 우리카드 본사",
+      "title": "시스템 개발 및 운영 경력(대리급/계약직) 채용",
       "url": "https://careers.woorifis.com/job_posting/ErdHqpeH",
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "not_attempted",
-      "last_detail_attempt_at": "2026-12-02T13:16:23+09:00"
-    },
-    {
-      "id": "woorifis:https://careers.woorifis.com/job_posting/Vw1Zh7nE",
-      "source": "woorifis",
-      "source_name": "우리에프아이에스",
-      "group": "금융",
-      "title": "RPA 개발/운영 경력(계약직) 채용 채용 시 마감 IT공통부 개발 RPA 개발/운영 경력 2 ~ 8년 계약직 우리금융상암센터 · 광화문 우리카드 본사",
-      "url": "https://careers.woorifis.com/job_posting/Vw1Zh7nE",
-      "listed": true,
-      "discovery": "list",
-      "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "matched_detail_review",
       "employment": "nonpermanent_or_mixed",
       "geography": "unknown",
@@ -2354,80 +974,172 @@
         "SQL"
       ],
       "application": "unverified",
+      "last_detail_attempt_at": "2026-12-02T13:39:55+09:00",
+      "detail_checked_at": "2026-12-02T13:39:55+09:00"
+    },
+    {
+      "id": "woorifis:https://careers.woorifis.com/job_posting/Vw1Zh7nE",
+      "source": "woorifis",
+      "source_name": "우리에프아이에스",
+      "group": "금융",
+      "title": "RPA 개발/운영 경력(계약직) 채용",
+      "url": "https://careers.woorifis.com/job_posting/Vw1Zh7nE",
+      "listed": true,
+      "discovery": "list",
+      "first_seen": "2026-12-02T13:04:30+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-02T13:32:47+09:00",
-      "detail_checked_at": "2026-12-02T13:32:47+09:00"
+      "previous_verified": {
+        "detail_checked_at": "2026-12-02T13:32:47+09:00",
+        "employment": "nonpermanent_or_mixed",
+        "deadline": null,
+        "deadline_time": null,
+        "technologies": [
+          "Java",
+          "SQL"
+        ],
+        "workplace": null,
+        "workplace_country": null,
+        "geography": "unknown",
+        "experience": "경력 2 ~ 8년 ",
+        "posted_date": null,
+        "detail_hash": "2c4ba4abc40020a9f845",
+        "detail_hash_version": null
+      }
     },
     {
       "id": "woorifis:https://careers.woorifis.com/job_posting/WXI3Fr76",
       "source": "woorifis",
       "source_name": "우리에프아이에스",
       "group": "금융",
-      "title": "x86서버 운영/관리 경력 채용 채용 시 마감 인프라운영부 인프라 x86 경력 2 ~ 15년 정규직 우리금융상암센터",
+      "title": "x86서버 운영/관리 경력 채용",
       "url": "https://careers.woorifis.com/job_posting/WXI3Fr76",
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "matched_detail_review",
-      "employment": "permanent_text",
-      "geography": "unknown",
-      "experience": "경력 2 ~ 15년 ",
-      "technologies": [],
-      "application": "unverified",
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-02T13:32:49+09:00",
-      "detail_checked_at": "2026-12-02T13:32:49+09:00"
+      "previous_verified": {
+        "detail_checked_at": "2026-12-02T13:32:49+09:00",
+        "employment": "permanent_text",
+        "deadline": null,
+        "deadline_time": null,
+        "technologies": [],
+        "workplace": null,
+        "workplace_country": null,
+        "geography": "unknown",
+        "experience": "경력 2 ~ 15년 ",
+        "posted_date": null,
+        "detail_hash": "5fe9f3920c0a12b711bb",
+        "detail_hash_version": null
+      }
     },
     {
       "id": "woorifis:https://careers.woorifis.com/job_posting/DsJt5G2F",
       "source": "woorifis",
       "source_name": "우리에프아이에스",
       "group": "금융",
-      "title": "VDI 운영/관리 경력 채용 채용 시 마감 인프라운영부 인프라 VDI 경력 5 ~ 15년 정규직 우리금융상암센터",
+      "title": "VDI 운영/관리 경력 채용",
       "url": "https://careers.woorifis.com/job_posting/DsJt5G2F",
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "matched_detail_review",
-      "employment": "permanent_text",
-      "geography": "unknown",
-      "experience": "경력 5 ~ 15년 ",
-      "technologies": [],
-      "application": "unverified",
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-02T13:32:48+09:00",
-      "detail_checked_at": "2026-12-02T13:32:48+09:00"
+      "previous_verified": {
+        "detail_checked_at": "2026-12-02T13:32:48+09:00",
+        "employment": "permanent_text",
+        "deadline": null,
+        "deadline_time": null,
+        "technologies": [],
+        "workplace": null,
+        "workplace_country": null,
+        "geography": "unknown",
+        "experience": "경력 5 ~ 15년 ",
+        "posted_date": null,
+        "detail_hash": "945a45839c86dab805de",
+        "detail_hash_version": null
+      }
     },
     {
       "id": "woorifis:https://careers.woorifis.com/job_posting/9PoX7kBx",
       "source": "woorifis",
       "source_name": "우리에프아이에스",
       "group": "금융",
-      "title": "시스템 운영 경력 채용 채용 시 마감 인프라적용부 인프라 시스템 운영 경력 5년 이상 정규직 우리금융상암센터",
+      "title": "시스템 운영 경력 채용",
       "url": "https://careers.woorifis.com/job_posting/9PoX7kBx",
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "not_attempted",
-      "last_detail_attempt_at": "2026-12-02T13:16:31+09:00"
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "matched_detail_review",
+      "employment": "permanent_text",
+      "geography": "unknown",
+      "experience": "경력 5년 이상",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-02T13:39:58+09:00",
+      "detail_checked_at": "2026-12-02T13:39:58+09:00"
+    },
+    {
+      "id": "shinhanbank:https://shinhan.recruiter.co.kr/career/jobs/135618",
+      "source": "shinhanbank",
+      "source_name": "신한은행",
+      "group": "금융",
+      "title": "접수중 [신한은행] 2026년 운전원 경력직 채용 공고 D-6 2026.12.01 ~ 2026.12.08 23:00 상시 일반채용 경력 (새 창)",
+      "url": "https://shinhan.recruiter.co.kr/career/jobs/135618",
+      "listed": true,
+      "discovery": "list",
+      "first_seen": "2026-12-02T13:37:14+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "matched_detail_review",
+      "employment": "unknown",
+      "geography": "unknown",
+      "experience": "경력 5년 이상",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-02T13:40:01+09:00",
+      "detail_checked_at": "2026-12-02T13:40:01+09:00"
+    },
+    {
+      "id": "shinhanbank:https://shinhan.recruiter.co.kr/career/jobs/129990",
+      "source": "shinhanbank",
+      "source_name": "신한은행",
+      "group": "금융",
+      "title": "접수마감 [신한은행] 퇴직연금솔루션부 퇴직연금 마케팅 및 보험계리사 채용 2026.10.02 ~ 2026.10.14 14:00 상시 일반채용 경력 (새 창)",
+      "url": "https://shinhan.recruiter.co.kr/career/jobs/129990",
+      "listed": true,
+      "discovery": "list",
+      "first_seen": "2026-12-02T13:37:14+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "matched_detail_review",
+      "employment": "unknown",
+      "geography": "unknown",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-02T13:39:56+09:00",
+      "detail_checked_at": "2026-12-02T13:39:56+09:00"
     },
     {
       "id": "shinhands:https://shinhands.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=271677&systemKindCode=MRS2",
       "source": "shinhands",
       "source_name": "신한DS",
       "group": "금융",
-      "title": "진행 2026/11/06 ~ 2026/12/31 프레임웍 시스템 운영 경력직 채용 (~채용 시 마감)",
+      "title": "프레임웍 시스템 운영 경력직 채용 (~채용 시 마감)",
       "url": "https://shinhands.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=271677",
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "identity_unproven",
       "employment": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-02T13:32:30+09:00",
-      "detail_checked_at": "2026-12-02T13:32:30+09:00"
+      "last_detail_attempt_at": "2026-12-02T13:40:16+09:00",
+      "detail_checked_at": "2026-12-02T13:40:16+09:00"
     },
     {
       "id": "hanati:https://hanati.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=269478&systemKindCode=MRS2",
@@ -2439,79 +1151,93 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "identity_unproven",
       "employment": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-02T13:32:31+09:00",
-      "detail_checked_at": "2026-12-02T13:32:31+09:00"
+      "last_detail_attempt_at": "2026-12-02T13:40:18+09:00",
+      "detail_checked_at": "2026-12-02T13:40:18+09:00"
     },
     {
       "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/rrskdOF6",
       "source": "kakaopaysec",
       "source_name": "카카오페이증권",
       "group": "금융/플랫폼",
-      "title": "플랫폼 프로덕트 매니저(시니어) 채용 시 마감 프로덕트 매니지먼트 경력 10년 이상 정규직 카카오페이증권(판교 오피스)",
+      "title": "플랫폼 프로덕트 매니저(시니어)",
       "url": "https://career.kakaopaysec.com/job_posting/rrskdOF6",
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "not_attempted",
-      "last_detail_attempt_at": "2026-12-02T13:16:44+09:00"
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "matched_detail_review",
+      "employment": "permanent_text",
+      "geography": "unknown",
+      "experience": "경력 10년 이상",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-02T13:40:05+09:00",
+      "detail_checked_at": "2026-12-02T13:40:05+09:00"
     },
     {
       "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/iytpdOlF",
       "source": "kakaopaysec",
       "source_name": "카카오페이증권",
       "group": "금융/플랫폼",
-      "title": "프로덕트 백엔드 개발자(시니어) 채용 시 마감 백엔드 개발 경력 7년 이상 정규직 카카오페이증권(판교 오피스)",
+      "title": "프로덕트 백엔드 개발자(시니어)",
       "url": "https://career.kakaopaysec.com/job_posting/iytpdOlF",
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "matched_detail_review",
-      "employment": "permanent_text",
-      "geography": "unknown",
-      "experience": "경력 7년 이상",
-      "technologies": [],
-      "application": "unverified",
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-02T13:32:33+09:00",
-      "detail_checked_at": "2026-12-02T13:32:33+09:00"
+      "previous_verified": {
+        "detail_checked_at": "2026-12-02T13:32:33+09:00",
+        "employment": "permanent_text",
+        "deadline": null,
+        "deadline_time": null,
+        "technologies": [],
+        "workplace": null,
+        "workplace_country": null,
+        "geography": "unknown",
+        "experience": "경력 7년 이상",
+        "posted_date": null,
+        "detail_hash": "06a2fa536fae34c5bdac",
+        "detail_hash_version": null
+      }
     },
     {
       "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/iBa82s53",
       "source": "kakaopaysec",
       "source_name": "카카오페이증권",
       "group": "금융/플랫폼",
-      "title": "원장 백엔드 개발자(시니어) 채용 시 마감 백엔드 개발 경력 7년 이상 정규직 카카오페이증권(판교 오피스)",
+      "title": "원장 백엔드 개발자(시니어)",
       "url": "https://career.kakaopaysec.com/job_posting/iBa82s53",
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "matched_detail_review",
       "employment": "permanent_text",
       "geography": "unknown",
       "experience": "경력 7년 이상",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-02T13:32:30+09:00",
-      "detail_checked_at": "2026-12-02T13:32:30+09:00"
+      "last_detail_attempt_at": "2026-12-02T13:40:12+09:00",
+      "detail_checked_at": "2026-12-02T13:40:12+09:00"
     },
     {
       "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/SVVQeONa",
       "source": "kakaopaysec",
       "source_name": "카카오페이증권",
       "group": "금융/플랫폼",
-      "title": "플랫폼 프론트엔드 개발자(시니어) 채용 시 마감 프론트엔드 개발 경력 7년 이상 정규직 카카오페이증권(판교 오피스)",
+      "title": "플랫폼 프론트엔드 개발자(시니어)",
       "url": "https://career.kakaopaysec.com/job_posting/SVVQeONa",
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "matched_detail_review",
       "employment": "permanent_text",
       "geography": "unknown",
@@ -2521,20 +1247,20 @@
         "Grafana"
       ],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-02T13:32:26+09:00",
-      "detail_checked_at": "2026-12-02T13:32:26+09:00"
+      "last_detail_attempt_at": "2026-12-02T13:40:07+09:00",
+      "detail_checked_at": "2026-12-02T13:40:07+09:00"
     },
     {
       "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/p8sLPrHG",
       "source": "kakaopaysec",
       "source_name": "카카오페이증권",
       "group": "금융/플랫폼",
-      "title": "클라우드 보안 담당자(시니어) 채용 시 마감 정보 보안 경력 7년 이상 정규직 카카오페이증권(판교 오피스)",
+      "title": "클라우드 보안 담당자(시니어)",
       "url": "https://career.kakaopaysec.com/job_posting/p8sLPrHG",
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "matched_detail_review",
       "employment": "nonpermanent_or_mixed",
       "geography": "unknown",
@@ -2544,28 +1270,28 @@
         "MSA"
       ],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-02T13:32:31+09:00",
-      "detail_checked_at": "2026-12-02T13:32:31+09:00"
+      "last_detail_attempt_at": "2026-12-02T13:40:13+09:00",
+      "detail_checked_at": "2026-12-02T13:40:13+09:00"
     },
     {
       "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/oBPJGGMR",
       "source": "kakaopaysec",
       "source_name": "카카오페이증권",
       "group": "금융/플랫폼",
-      "title": "디지털지점 고객지원 담당자(계약직) 채용 시 마감 고객 지원 경력 1년 이상 계약직 카카오페이증권(여의도 파이낸스 오피스)",
+      "title": "디지털지점 고객지원 담당자(계약직)",
       "url": "https://career.kakaopaysec.com/job_posting/oBPJGGMR",
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "matched_detail_review",
       "employment": "nonpermanent_or_mixed",
       "geography": "unknown",
       "experience": "경력 1년 이상",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-02T13:32:29+09:00",
-      "detail_checked_at": "2026-12-02T13:32:29+09:00"
+      "last_detail_attempt_at": "2026-12-02T13:40:10+09:00",
+      "detail_checked_at": "2026-12-02T13:40:10+09:00"
     },
     {
       "id": "toss:8209047003",
@@ -2577,7 +1303,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -2590,8 +1316,13 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "not_attempted"
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "detail_scope_unproven",
+      "employment": "unknown",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-02T13:40:32+09:00",
+      "detail_checked_at": "2026-12-02T13:40:32+09:00"
     },
     {
       "id": "toss:7990802003",
@@ -2603,13 +1334,9 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "detail_scope_unproven",
-      "employment": "unknown",
-      "technologies": [],
-      "application": "unverified",
-      "last_detail_attempt_at": "2026-12-02T13:32:46+09:00",
-      "detail_checked_at": "2026-12-02T13:32:46+09:00"
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "not_attempted",
+      "last_detail_attempt_at": "2026-12-02T13:32:46+09:00"
     },
     {
       "id": "toss:8217490003",
@@ -2621,13 +1348,9 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "identity_unproven",
-      "employment": "unknown",
-      "technologies": [],
-      "application": "unverified",
-      "last_detail_attempt_at": "2026-12-02T13:33:16+09:00",
-      "detail_checked_at": "2026-12-02T13:33:16+09:00"
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "not_attempted",
+      "last_detail_attempt_at": "2026-12-02T13:33:16+09:00"
     },
     {
       "id": "toss:8219288003",
@@ -2639,13 +1362,9 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "detail_scope_unproven",
-      "employment": "unknown",
-      "technologies": [],
-      "application": "unverified",
-      "last_detail_attempt_at": "2026-12-02T13:33:47+09:00",
-      "detail_checked_at": "2026-12-02T13:33:47+09:00"
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "not_attempted",
+      "last_detail_attempt_at": "2026-12-02T13:33:47+09:00"
     },
     {
       "id": "toss:8000575003",
@@ -2657,13 +1376,9 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "detail_scope_unproven",
-      "employment": "unknown",
-      "technologies": [],
-      "application": "unverified",
-      "last_detail_attempt_at": "2026-12-02T13:34:02+09:00",
-      "detail_checked_at": "2026-12-02T13:34:02+09:00"
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "not_attempted",
+      "last_detail_attempt_at": "2026-12-02T13:34:02+09:00"
     },
     {
       "id": "toss:7702581003",
@@ -2675,8 +1390,15 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "not_attempted"
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "matched_detail_review",
+      "employment": "permanent_text",
+      "geography": "unknown",
+      "experience": "경력 3년 이상",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-02T13:40:15+09:00",
+      "detail_checked_at": "2026-12-02T13:40:15+09:00"
     },
     {
       "id": "toss:6576715003",
@@ -2688,8 +1410,17 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "not_attempted"
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "matched_detail_review",
+      "employment": "permanent_text",
+      "geography": "unknown",
+      "experience": "경력 3년 이상",
+      "technologies": [
+        "Kotlin"
+      ],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-02T13:40:33+09:00",
+      "detail_checked_at": "2026-12-02T13:40:33+09:00"
     },
     {
       "id": "toss:7798373003",
@@ -2701,8 +1432,19 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "not_attempted"
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "matched_detail_review",
+      "employment": "permanent_text",
+      "geography": "unknown",
+      "technologies": [
+        "Java",
+        "Spring",
+        "Kafka",
+        "Redis"
+      ],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-02T13:40:36+09:00",
+      "detail_checked_at": "2026-12-02T13:40:36+09:00"
     },
     {
       "id": "toss:8044385003",
@@ -2714,8 +1456,14 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "not_attempted"
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "matched_detail_review",
+      "employment": "permanent_text",
+      "geography": "unknown",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-02T13:40:38+09:00",
+      "detail_checked_at": "2026-12-02T13:40:38+09:00"
     },
     {
       "id": "toss:7478795003",
@@ -2727,7 +1475,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -2740,7 +1488,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -2753,7 +1501,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -2766,7 +1514,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -2779,7 +1527,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -2792,8 +1540,14 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "not_attempted"
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "matched_detail_review",
+      "employment": "permanent_text",
+      "geography": "unknown",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-02T13:40:35+09:00",
+      "detail_checked_at": "2026-12-02T13:40:35+09:00"
     },
     {
       "id": "toss:7998884003",
@@ -2805,7 +1559,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -2818,7 +1572,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -2831,7 +1585,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -2844,7 +1598,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -2857,7 +1611,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -2870,7 +1624,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -2883,7 +1637,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -2896,7 +1650,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -2909,7 +1663,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -2922,7 +1676,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -2935,7 +1689,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -2948,7 +1702,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -2961,7 +1715,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -2974,7 +1728,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -2987,7 +1741,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3000,7 +1754,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3013,7 +1767,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3026,7 +1780,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3039,7 +1793,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3052,7 +1806,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3065,7 +1819,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3078,7 +1832,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3091,7 +1845,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3104,7 +1858,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3117,7 +1871,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3130,7 +1884,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3143,7 +1897,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3156,7 +1910,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3169,7 +1923,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3182,7 +1936,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3195,7 +1949,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3208,7 +1962,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3221,7 +1975,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3234,7 +1988,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3247,7 +2001,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3260,7 +2014,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3273,7 +2027,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3286,7 +2040,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3299,7 +2053,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3312,7 +2066,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3325,7 +2079,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3338,7 +2092,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3351,7 +2105,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3364,7 +2118,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3377,7 +2131,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3390,7 +2144,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3403,7 +2157,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3416,7 +2170,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3429,7 +2183,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3442,7 +2196,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3455,7 +2209,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3468,7 +2222,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3481,7 +2235,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3494,7 +2248,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3507,7 +2261,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3520,7 +2274,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3533,7 +2287,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3546,7 +2300,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3559,7 +2313,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3572,7 +2326,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3585,7 +2339,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3598,7 +2352,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3611,7 +2365,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3624,7 +2378,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3637,7 +2391,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3650,7 +2404,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3663,7 +2417,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3676,7 +2430,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3689,7 +2443,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3702,7 +2456,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3715,7 +2469,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3728,7 +2482,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3741,7 +2495,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3754,7 +2508,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3767,7 +2521,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3780,7 +2534,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3793,7 +2547,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3806,7 +2560,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3819,7 +2573,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3832,7 +2586,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3845,7 +2599,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3858,7 +2612,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3871,7 +2625,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3884,7 +2638,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3897,7 +2651,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3910,7 +2664,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3923,7 +2677,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3936,7 +2690,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3944,51 +2698,66 @@
       "source": "kakao",
       "source_name": "카카오",
       "group": "플랫폼",
-      "title": "[공동체] 카카오스타일 백엔드 개발자 (글로벌뷰티) 영입마감일 영입종료시 근무지 직군 태그 회사정보 카카오스타일 직원유형 정규직",
+      "title": "[공동체] 카카오스타일 백엔드 개발자 (글로벌뷰티)",
       "url": "https://careers.kakao.com/jobs/S-4786?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1",
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "not_attempted"
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "identity_unproven",
+      "employment": "unknown",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-02T13:41:22+09:00",
+      "detail_checked_at": "2026-12-02T13:41:22+09:00"
     },
     {
       "id": "kakao:S-4785",
       "source": "kakao",
       "source_name": "카카오",
       "group": "플랫폼",
-      "title": "[공동체] 카카오스타일 백엔드 개발자 (지그재그 서비스) 영입마감일 영입종료시 근무지 직군 태그 회사정보 카카오스타일 직원유형 정규직",
+      "title": "[공동체] 카카오스타일 백엔드 개발자 (지그재그 서비스)",
       "url": "https://careers.kakao.com/jobs/S-4785?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1",
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "not_attempted"
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "identity_unproven",
+      "employment": "unknown",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-02T13:41:54+09:00",
+      "detail_checked_at": "2026-12-02T13:41:54+09:00"
     },
     {
       "id": "kakao:S-4784",
       "source": "kakao",
       "source_name": "카카오",
       "group": "플랫폼",
-      "title": "[공동체] 카카오스타일 백엔드 개발자 (물류 시스템) 영입마감일 영입종료시 근무지 직군 태그 회사정보 카카오스타일 직원유형 정규직",
+      "title": "[공동체] 카카오스타일 백엔드 개발자 (물류 시스템)",
       "url": "https://careers.kakao.com/jobs/S-4784?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1",
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "not_attempted"
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "identity_unproven",
+      "employment": "unknown",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-02T13:41:38+09:00",
+      "detail_checked_at": "2026-12-02T13:41:38+09:00"
     },
     {
       "id": "kakao:S-4781",
       "source": "kakao",
       "source_name": "카카오",
       "group": "플랫폼",
-      "title": "[공동체] 카카오페이 DevOps 엔지니어 - 클러스터 구축/운영 및 CICD 파이프라인 개발/운영 영입마감일 영입종료시 근무지 직군 태그 회사정보 카카오페이 직원유형 정규직",
+      "title": "[공동체] 카카오페이 DevOps 엔지니어 - 클러스터 구축/운영 및 CICD 파이프라인 개발/운영",
       "url": "https://careers.kakao.com/jobs/S-4781?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1",
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3996,12 +2765,12 @@
       "source": "kakao",
       "source_name": "카카오",
       "group": "플랫폼",
-      "title": "[공동체] 카카오페이 IT 예산 관리 담당자 영입마감일 영입종료시 근무지 직군 태그 회사정보 카카오페이 직원유형 정규직",
+      "title": "[공동체] 카카오페이 IT 예산 관리 담당자",
       "url": "https://careers.kakao.com/jobs/S-4778?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1",
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -4009,25 +2778,30 @@
       "source": "kakao",
       "source_name": "카카오",
       "group": "플랫폼",
-      "title": "[공동체] 카카오모빌리티 자율주행 시스템 엔지니어 (R&D) 영입마감일 영입종료시 근무지 직군 태그 회사정보 카카오모빌리티 직원유형 정규직",
+      "title": "[공동체] 카카오모빌리티 자율주행 시스템 엔지니어 (R&D)",
       "url": "https://careers.kakao.com/jobs/S-4737?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1",
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "not_attempted"
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "identity_unproven",
+      "employment": "unknown",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-02T13:41:06+09:00",
+      "detail_checked_at": "2026-12-02T13:41:06+09:00"
     },
     {
       "id": "kakao:S-4761",
       "source": "kakao",
       "source_name": "카카오",
       "group": "플랫폼",
-      "title": "[공동체] 카카오페이 IT 자체감사 담당자 영입마감일 영입종료시 근무지 직군 태그 회사정보 카카오페이 직원유형 정규직",
+      "title": "[공동체] 카카오페이 IT 자체감사 담당자",
       "url": "https://careers.kakao.com/jobs/S-4761?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1",
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -4035,25 +2809,30 @@
       "source": "kakao",
       "source_name": "카카오",
       "group": "플랫폼",
-      "title": "[공동체] 카카오모빌리티 백엔드 개발자(공간정보 시스템 개발) 영입마감일 영입종료시 근무지 직군 태그 회사정보 카카오모빌리티 직원유형 정규직",
+      "title": "[공동체] 카카오모빌리티 백엔드 개발자(공간정보 시스템 개발)",
       "url": "https://careers.kakao.com/jobs/S-4757?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1",
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "not_attempted"
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "identity_unproven",
+      "employment": "unknown",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-02T13:40:49+09:00",
+      "detail_checked_at": "2026-12-02T13:40:49+09:00"
     },
     {
       "id": "kakao:S-4754",
       "source": "kakao",
       "source_name": "카카오",
       "group": "플랫폼",
-      "title": "[공동체] 카카오페이 프로덕트 엔지니어 - 사내 생산성 플랫폼 영입마감일 영입종료시 근무지 직군 태그 회사정보 카카오페이 직원유형 정규직",
+      "title": "[공동체] 카카오페이 프로덕트 엔지니어 - 사내 생산성 플랫폼",
       "url": "https://careers.kakao.com/jobs/S-4754?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1",
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -4061,97 +2840,86 @@
       "source": "kakao",
       "source_name": "카카오",
       "group": "플랫폼",
-      "title": "Multimodal LLM Research Engineer (경력) 영입마감일 영입종료시 근무지 직군 태그 # Algorithm/ML 회사정보 카카오 직원유형 정규직",
+      "title": "Multimodal LLM Research Engineer (경력)",
       "url": "https://careers.kakao.com/jobs/P-14402?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1",
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "not_attempted"
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "identity_unproven",
+      "employment": "unknown",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-02T13:40:33+09:00",
+      "detail_checked_at": "2026-12-02T13:40:33+09:00"
     },
     {
       "id": "kakao:P-14519",
       "source": "kakao",
       "source_name": "카카오",
       "group": "플랫폼",
-      "title": "AI Research Engineer (Search & Agent) (경력) 영입마감일 영입종료시 근무지 직군 태그 # Algorithm/ML 회사정보 카카오 직원유형 정규직",
+      "title": "AI Research Engineer (Search & Agent) (경력)",
       "url": "https://careers.kakao.com/jobs/P-14519?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1",
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "identity_unproven",
-      "employment": "unknown",
-      "technologies": [],
-      "application": "unverified",
-      "last_detail_attempt_at": "2026-12-02T13:32:47+09:00",
-      "detail_checked_at": "2026-12-02T13:32:47+09:00"
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "not_attempted",
+      "last_detail_attempt_at": "2026-12-02T13:32:47+09:00"
     },
     {
       "id": "kakao:P-14276",
       "source": "kakao",
       "source_name": "카카오",
       "group": "플랫폼",
-      "title": "Data Analytics Engineer (경력) 영입마감일 영입종료시 근무지 직군 태그 # 기타 회사정보 카카오 직원유형 정규직",
+      "title": "Data Analytics Engineer (경력)",
       "url": "https://careers.kakao.com/jobs/P-14276?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1",
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "identity_unproven",
-      "employment": "unknown",
-      "technologies": [],
-      "application": "unverified",
-      "last_detail_attempt_at": "2026-12-02T13:33:02+09:00",
-      "detail_checked_at": "2026-12-02T13:33:02+09:00"
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "not_attempted",
+      "last_detail_attempt_at": "2026-12-02T13:33:02+09:00"
     },
     {
       "id": "kakao:P-14593",
       "source": "kakao",
       "source_name": "카카오",
       "group": "플랫폼",
-      "title": "Foundation Model Research Engineer_인턴 영입마감일 영입종료시 근무지 직군 태그 # Algorithm/ML 회사정보 카카오 직원유형 인턴",
+      "title": "Foundation Model Research Engineer_인턴",
       "url": "https://careers.kakao.com/jobs/P-14593?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1",
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "identity_unproven",
-      "employment": "unknown",
-      "technologies": [],
-      "application": "unverified",
-      "last_detail_attempt_at": "2026-12-02T13:33:18+09:00",
-      "detail_checked_at": "2026-12-02T13:33:18+09:00"
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "not_attempted",
+      "last_detail_attempt_at": "2026-12-02T13:33:18+09:00"
     },
     {
       "id": "kakao:P-14595",
       "source": "kakao",
       "source_name": "카카오",
       "group": "플랫폼",
-      "title": "Multimodal LLM Application Research Engineer_인턴 영입마감일 영입종료시 근무지 직군 태그 # Algorithm/ML 회사정보 카카오 직원유형 인턴",
+      "title": "Multimodal LLM Application Research Engineer_인턴",
       "url": "https://careers.kakao.com/jobs/P-14595?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1",
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "identity_unproven",
-      "employment": "unknown",
-      "technologies": [],
-      "application": "unverified",
-      "last_detail_attempt_at": "2026-12-02T13:34:05+09:00",
-      "detail_checked_at": "2026-12-02T13:34:05+09:00"
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "not_attempted",
+      "last_detail_attempt_at": "2026-12-02T13:34:05+09:00"
     },
     {
       "id": "kakao:P-14581",
       "source": "kakao",
       "source_name": "카카오",
       "group": "플랫폼",
-      "title": "생성형 모델 Research Engineer (Post-training) (신입/경력) 영입마감일 영입종료시 근무지 직군 태그 # Algorithm/ML 회사정보 카카오 직원유형 정규직",
+      "title": "생성형 모델 Research Engineer (Post-training) (신입/경력)",
       "url": "https://careers.kakao.com/jobs/P-14581?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1",
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -4159,36 +2927,28 @@
       "source": "kakao",
       "source_name": "카카오",
       "group": "플랫폼",
-      "title": "LLM Research Engineer (Post-training) (신입/경력) 영입마감일 영입종료시 근무지 직군 태그 # Algorithm/ML 회사정보 카카오 직원유형 정규직",
+      "title": "LLM Research Engineer (Post-training) (신입/경력)",
       "url": "https://careers.kakao.com/jobs/P-14558?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1",
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "identity_unproven",
-      "employment": "unknown",
-      "technologies": [],
-      "application": "unverified",
-      "last_detail_attempt_at": "2026-12-02T13:33:34+09:00",
-      "detail_checked_at": "2026-12-02T13:33:34+09:00"
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "not_attempted",
+      "last_detail_attempt_at": "2026-12-02T13:33:34+09:00"
     },
     {
       "id": "kakao:P-14559",
       "source": "kakao",
       "source_name": "카카오",
       "group": "플랫폼",
-      "title": "LLM Research Engineer (Pre-training) (신입/경력) 영입마감일 영입종료시 근무지 직군 태그 # Algorithm/ML 회사정보 카카오 직원유형 정규직",
+      "title": "LLM Research Engineer (Pre-training) (신입/경력)",
       "url": "https://careers.kakao.com/jobs/P-14559?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1",
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "identity_unproven",
-      "employment": "unknown",
-      "technologies": [],
-      "application": "unverified",
-      "last_detail_attempt_at": "2026-12-02T13:33:50+09:00",
-      "detail_checked_at": "2026-12-02T13:33:50+09:00"
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "not_attempted",
+      "last_detail_attempt_at": "2026-12-02T13:33:50+09:00"
     },
     {
       "id": "coupang:8436068",
@@ -4200,73 +2960,22 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "matched_detail_review",
-      "employment": "unknown",
-      "posted_date": "2026-12-02",
-      "workplace": "South Korea South Korea South Korea",
-      "geography": "korea",
-      "technologies": [],
-      "application": "unverified",
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-02T13:32:35+09:00",
-      "detail_checked_at": "2026-12-02T13:32:35+09:00"
-    },
-    {
-      "id": "coupang:8416336",
-      "source": "coupang",
-      "source_name": "쿠팡·쿠팡페이",
-      "group": "플랫폼",
-      "title": "Senior Enterprise Data Governance Platform Engineer",
-      "url": "https://www.coupang.jobs/kr/jobs/8416336/senior-enterprise-data-governance-platform-engineer/?gh_jid=8416336",
-      "listed": true,
-      "discovery": "list",
-      "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "not_attempted",
-      "last_detail_attempt_at": "2026-12-02T13:16:19+09:00",
       "previous_verified": {
-        "detail_checked_at": "2026-12-02T13:16:19+09:00",
+        "detail_checked_at": "2026-12-02T13:32:35+09:00",
         "employment": "unknown",
         "deadline": null,
         "deadline_time": null,
-        "technologies": [
-          "Java"
-        ],
-        "workplace": "Seattle Seattle, USA",
-        "workplace_country": null,
-        "geography": null,
+        "technologies": [],
+        "workplace": "South Korea South Korea South Korea",
+        "workplace_country": "South Korea",
+        "geography": "korea",
         "experience": null,
         "posted_date": "2026-12-02",
-        "detail_hash": "12eec1a7d9650d9f1fc1"
-      }
-    },
-    {
-      "id": "coupang:8319602",
-      "source": "coupang",
-      "source_name": "쿠팡·쿠팡페이",
-      "group": "플랫폼",
-      "title": "Staff Security Engineer (AI GRC)",
-      "url": "https://www.coupang.jobs/kr/jobs/8319602/staff-security-engineer-ai-grc/?gh_jid=8319602",
-      "listed": true,
-      "discovery": "list",
-      "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "not_attempted",
-      "last_detail_attempt_at": "2026-12-02T13:16:18+09:00",
-      "previous_verified": {
-        "detail_checked_at": "2026-12-02T13:16:18+09:00",
-        "employment": "unknown",
-        "deadline": null,
-        "deadline_time": null,
-        "technologies": [
-          "AWS"
-        ],
-        "workplace": "Mountain View Mountain View, USA",
-        "workplace_country": null,
-        "geography": null,
-        "experience": null,
-        "posted_date": "2026-12-02",
-        "detail_hash": "2d04dc52b31fd153bdb1"
+        "detail_hash": "ccf67510c2b5a54b9bb4",
+        "detail_hash_version": null
       }
     },
     {
@@ -4279,7 +2988,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "matched_detail_review",
       "employment": "unknown",
       "posted_date": "2026-12-02",
@@ -4289,35 +2998,8 @@
         "Java"
       ],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-02T13:32:33+09:00",
-      "detail_checked_at": "2026-12-02T13:32:33+09:00"
-    },
-    {
-      "id": "coupang:8090443",
-      "source": "coupang",
-      "source_name": "쿠팡·쿠팡페이",
-      "group": "플랫폼",
-      "title": "Senior Staff ll, Machine Learning Engineer - Relevance",
-      "url": "https://www.coupang.jobs/kr/jobs/8090443/senior-staff-ll-machine-learning-engineer-relevance/?gh_jid=8090443",
-      "listed": true,
-      "discovery": "list",
-      "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
-      "detail_status": "not_attempted",
-      "last_detail_attempt_at": "2026-12-02T13:16:20+09:00",
-      "previous_verified": {
-        "detail_checked_at": "2026-12-02T13:16:20+09:00",
-        "employment": "unknown",
-        "deadline": null,
-        "deadline_time": null,
-        "technologies": [],
-        "workplace": "Mountain View Mountain View, USA",
-        "workplace_country": null,
-        "geography": null,
-        "experience": null,
-        "posted_date": "2026-12-01",
-        "detail_hash": "9d12f34cfcc4a9282efc"
-      }
+      "last_detail_attempt_at": "2026-12-02T13:40:21+09:00",
+      "detail_checked_at": "2026-12-02T13:40:21+09:00"
     },
     {
       "id": "cj:https://recruit.cj.net/recruit/ko/recruit/recruit/detail.fo?zz_jo_num=8634",
@@ -4329,13 +3011,134 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-02T13:30:51+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
       "detail_status": "identity_unproven",
       "employment": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-02T13:32:54+09:00",
-      "detail_checked_at": "2026-12-02T13:32:54+09:00"
+      "last_detail_attempt_at": "2026-12-02T13:40:43+09:00",
+      "detail_checked_at": "2026-12-02T13:40:43+09:00"
+    },
+    {
+      "id": "kbds:https://kbds.career.greetinghr.com/en/o/246019",
+      "source": "kbds",
+      "source_name": "KB데이타시스템",
+      "group": "금융",
+      "title": "N/W 보안솔루션 운영 인프라/보안 Experienced 4-15 years Fixed-term contract KB데이타시스템",
+      "url": "https://kbds.career.greetinghr.com/en/o/246019",
+      "listed": true,
+      "discovery": "list",
+      "first_seen": "2026-12-02T13:37:14+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "identity_mismatch",
+      "employment": "unknown",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-02T13:40:54+09:00",
+      "detail_checked_at": "2026-12-02T13:40:54+09:00"
+    },
+    {
+      "id": "kbds:https://kbds.career.greetinghr.com/en/o/240526",
+      "source": "kbds",
+      "source_name": "KB데이타시스템",
+      "group": "금융",
+      "title": "데이터베이스 운영(DBA) 인프라/보안 Experienced 2-8 years Fixed-term contract 서울 영등포구",
+      "url": "https://kbds.career.greetinghr.com/en/o/240526",
+      "listed": true,
+      "discovery": "list",
+      "first_seen": "2026-12-02T13:37:14+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "identity_mismatch",
+      "employment": "unknown",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-02T13:41:52+09:00",
+      "detail_checked_at": "2026-12-02T13:41:52+09:00"
+    },
+    {
+      "id": "kbds:https://kbds.career.greetinghr.com/en/o/235380",
+      "source": "kbds",
+      "source_name": "KB데이타시스템",
+      "group": "금융",
+      "title": "인프라 운영 관리자 (Admin) 인프라/보안 Experienced 2-8 years Fixed-term contract KB데이타시스템",
+      "url": "https://kbds.career.greetinghr.com/en/o/235380",
+      "listed": true,
+      "discovery": "list",
+      "first_seen": "2026-12-02T13:37:14+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "identity_mismatch",
+      "employment": "unknown",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-02T13:42:06+09:00",
+      "detail_checked_at": "2026-12-02T13:42:06+09:00"
+    },
+    {
+      "id": "kbds:https://kbds.career.greetinghr.com/en/o/235378",
+      "source": "kbds",
+      "source_name": "KB데이타시스템",
+      "group": "금융",
+      "title": "데이터베이스 관리자 (DBA) 인프라/보안 Experienced 8-16 years Fixed-term contract KB데이타시스템",
+      "url": "https://kbds.career.greetinghr.com/en/o/235378",
+      "listed": true,
+      "discovery": "list",
+      "first_seen": "2026-12-02T13:37:14+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "identity_mismatch",
+      "employment": "unknown",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-02T13:41:38+09:00",
+      "detail_checked_at": "2026-12-02T13:41:38+09:00"
+    },
+    {
+      "id": "kbds:https://kbds.career.greetinghr.com/en/o/226814",
+      "source": "kbds",
+      "source_name": "KB데이타시스템",
+      "group": "금융",
+      "title": "통합보안관제 운영 인프라/보안 Experienced 3-7 years Fixed-term contract KB데이타시스템",
+      "url": "https://kbds.career.greetinghr.com/en/o/226814",
+      "listed": true,
+      "discovery": "list",
+      "first_seen": "2026-12-02T13:37:14+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "not_attempted"
+    },
+    {
+      "id": "kbds:https://kbds.career.greetinghr.com/en/o/192076",
+      "source": "kbds",
+      "source_name": "KB데이타시스템",
+      "group": "금융",
+      "title": "Private 클라우드 운영 및 관리 (Infra운영, k8s 등) 인프라/보안 Experienced 5 years or more Fixed-term contract KB데이타시스템",
+      "url": "https://kbds.career.greetinghr.com/en/o/192076",
+      "listed": true,
+      "discovery": "list",
+      "first_seen": "2026-12-02T13:37:14+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "identity_mismatch",
+      "employment": "unknown",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-02T13:41:09+09:00",
+      "detail_checked_at": "2026-12-02T13:41:09+09:00"
+    },
+    {
+      "id": "kbds:https://kbds.career.greetinghr.com/en/o/150877",
+      "source": "kbds",
+      "source_name": "KB데이타시스템",
+      "group": "금융",
+      "title": "[KB데이타시스템] 인재풀 등록 Experience irrelevant Fixed-term contract KB데이타시스템",
+      "url": "https://kbds.career.greetinghr.com/en/o/150877",
+      "listed": true,
+      "discovery": "list",
+      "first_seen": "2026-12-02T13:37:14+09:00",
+      "last_seen": "2026-12-02T13:37:14+09:00",
+      "detail_status": "identity_mismatch",
+      "employment": "unknown",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-02T13:41:24+09:00",
+      "detail_checked_at": "2026-12-02T13:41:24+09:00"
     },
     {
       "id": "samsung:no:23547",
@@ -4349,15 +3152,14 @@
       "first_seen": "2026-12-02T13:04:30+09:00",
       "detail_status": "matched_detail_review",
       "employment": "unknown",
-      "deadline": "2026-12-07",
       "geography": "unknown",
       "technologies": [
         "Java",
         "Spring"
       ],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-02T13:32:24+09:00",
-      "detail_checked_at": "2026-12-02T13:32:24+09:00"
+      "last_detail_attempt_at": "2026-12-02T13:40:03+09:00",
+      "detail_checked_at": "2026-12-02T13:40:03+09:00"
     },
     {
       "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/rRc98jGW",
@@ -4381,8 +3183,8 @@
         "MSA"
       ],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-02T13:32:27+09:00",
-      "detail_checked_at": "2026-12-02T13:32:27+09:00"
+      "last_detail_attempt_at": "2026-12-02T13:40:08+09:00",
+      "detail_checked_at": "2026-12-02T13:40:08+09:00"
     },
     {
       "id": "toss:4076131003",
@@ -4394,12 +3196,8 @@
       "listed": false,
       "discovery": "seed",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "detail_status": "identity_unproven",
-      "employment": "unknown",
-      "technologies": [],
-      "application": "unverified",
-      "last_detail_attempt_at": "2026-12-02T13:33:31+09:00",
-      "detail_checked_at": "2026-12-02T13:33:31+09:00"
+      "detail_status": "not_attempted",
+      "last_detail_attempt_at": "2026-12-02T13:33:31+09:00"
     },
     {
       "id": "toss:4521687003",
@@ -4411,12 +3209,8 @@
       "listed": false,
       "discovery": "seed",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "detail_status": "identity_unproven",
-      "employment": "unknown",
-      "technologies": [],
-      "application": "unverified",
-      "last_detail_attempt_at": "2026-12-02T13:33:01+09:00",
-      "detail_checked_at": "2026-12-02T13:33:01+09:00"
+      "detail_status": "not_attempted",
+      "last_detail_attempt_at": "2026-12-02T13:33:01+09:00"
     },
     {
       "id": "samsung:no:23523",
@@ -4435,8 +3229,10 @@
       "experience": "경력 2년 이상",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-02T13:32:20+09:00",
-      "detail_checked_at": "2026-12-02T13:32:20+09:00"
+      "last_detail_attempt_at": "2026-12-02T13:39:57+09:00",
+      "detail_checked_at": "2026-12-02T13:39:57+09:00"
     }
-  ]
+  ],
+  "existing_detail_recheck_count": 35,
+  "new_detail_check_count": 14
 }

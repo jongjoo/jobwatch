@@ -1,0 +1,77 @@
+import json
+from pathlib import Path
+from collector import extract_links, detail_metadata, merge_state, job_key, block_reason, next_links, canonical
+
+C=json.loads((Path(__file__).parents[1]/'sources.json').read_text())
+S={s['id']:s for s in C['sources']}
+
+def test_samsung_link_identity():
+    u=S['samsung']['urls'][0]
+    h='<a href="/hr/?no=23547">경력사원 채용(AI·IT)</a><a href="/hr/?no=23548">경력사원 채용(AI·IT)</a><a href="/hr/?ty=B">채용공고</a>'
+    out=extract_links(h,u,S['samsung'])
+    assert len(out)==2 and len({j['id'] for j in out})==2 and all(j['related'] for j in out)
+
+def test_kofia_mobile_dedup():
+    assert job_key('kofia','https://www.kofia.or.kr/brd/m_96/view.do?seq=12345')==job_key('kofia','https://m.kofia.or.kr/brd/m_33/view.do?seq=12345')
+
+def test_unknown_query_identity_preserved():
+    assert canonical('https://example.com/detail?annoId=1')!=canonical('https://example.com/detail?annoId=2')
+
+def test_block_detection():
+    assert block_reason(403,'지원하기')=='http_403'
+    assert block_reason(200,'Please verify you are human')=='challenge_or_block'
+    assert block_reason(200,'채용 공고') is None
+
+def job():
+    u='https://career.kakaopaysec.com/job_posting/abc123'
+    return {'id':job_key('kakaopaysec',u),'url':u,'title':'백엔드 개발자 시니어','listed':True,'related':True}
+def res(h,u=None):return {'html':h,'url':u or job()['url'],'error':None,'status':200}
+
+def test_common_template_not_validated():
+    h='<main><h1>채용 공고</h1>지원하기 공고마감 백엔드 개발자 시니어</main>'
+    assert detail_metadata(res(h),job(),S['kakaopaysec'])['detail_status']=='identity_unproven'
+
+def test_redirect_not_validated():
+    assert detail_metadata(res('<h1>백엔드 개발자 시니어</h1>','https://career.kakaopaysec.com/invalid'),job(),S['kakaopaysec'])['detail_status']=='identity_mismatch'
+
+def test_permanent_not_live_proof():
+    h='<main><h1>백엔드 개발자 시니어</h1>고용형태: 정규직. 경력 7년 이상. 업무 Java Spring Kafka Kubernetes 기반 시스템 개발 및 운영. 지원기간 2026.11.25 ~ 2026.12.07 17:00. 신규 플랫폼 설계 및 운영 개선을 담당합니다. 지원하기</main>'
+    d=detail_metadata(res(h),job(),S['kakaopaysec']);assert d['detail_status']=='matched_detail_review';assert d['employment']=='permanent_text';assert d['deadline']=='2026-12-07';assert d['application']=='unverified';assert d['review_needed']
+
+def test_contract_conflict():
+    h='<article><h1>백엔드 개발자 시니어</h1>계약직 채용, 평가 후 정규직 전환. 업무 Java Spring Kafka Kubernetes 기반 시스템 개발 및 운영. 경력 7년 이상. 개발 및 운영 기술 설계 개발 협업 지원하기.</article>'
+    assert detail_metadata(res(h),job(),S['kakaopaysec'])['employment']=='nonpermanent_or_mixed'
+
+def test_no_closure_on_failure():
+    j=job()|{'detail_status':'matched_detail_review','detail_hash':'abc','employment':'permanent_text'}
+    s,events=merge_state({},[j],'t1');assert len(events)==1
+    t,events=merge_state(s,[],'t2');assert j['id'] in t['jobs'] and not events
+
+def test_duplicate_notification_and_recovery():
+    j=job()|{'detail_status':'unverified'}
+    s,e=merge_state({},[j],'t1');assert e[0]['event']=='first_discovered'
+    s,e=merge_state(s,[j],'t2');assert not e and s['jobs'][j['id']]['first_seen']=='t1'
+    s,e=merge_state(s,[j|{'detail_status':'matched_detail_review','detail_hash':'x'}],'t3');assert e[0]['event']=='detail_recovered'
+
+def test_previous_evidence_not_current():
+    j=job()|{'detail_status':'matched_detail_review','detail_hash':'abc','employment':'permanent_text','deadline':'2026-12-07'}
+    s,e=merge_state({},[j],'t1');s,e=merge_state(s,[job()|{'detail_status':'unverified'}],'t2')
+    v=s['jobs'][j['id']];assert v['detail_status']=='unverified' and v['previous_verified']['employment']=='permanent_text' and v.get('employment') is None
+
+def test_only_follow_observed_same_source_next_links():
+    b=S['kofia']['urls'][0];h='<a href="?page=2">2</a><a href="https://bad.example/?page=2">다음</a>'
+    assert next_links(h,b,S['kofia'])==[b+'?page=2']
+
+def test_external_detail_rejected():
+    h='<a href="https://bad.example/job_posting/abc">백엔드 개발자</a>'
+    assert extract_links(h,S['kakaopaysec']['urls'][0],S['kakaopaysec'])==[]
+
+def test_seed_not_newly_posted():
+    j=job()|{'listed':False,'detail_status':'unverified'}
+    s,e=merge_state({},[j],'t1');assert e[0]['event']=='seed_first_checked' and s['jobs'][j['id']]['last_seen'] is None
+    s,e=merge_state(s,[job()|{'detail_status':'unverified'}],'t2');assert e[0]['event']=='first_list_discovery'
+
+def test_previous_evidence_retained_through_multiple_failures():
+    j=job()|{'detail_status':'matched_detail_review','detail_hash':'abc','employment':'permanent_text'}
+    s,e=merge_state({},[j],'t1');s,e=merge_state(s,[job()|{'detail_status':'unverified'}],'t2');s,e=merge_state(s,[job()|{'detail_status':'unverified'}],'t3')
+    assert s['jobs'][j['id']]['previous_verified']['employment']=='permanent_text'

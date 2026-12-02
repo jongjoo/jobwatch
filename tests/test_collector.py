@@ -232,3 +232,31 @@ def test_vendor_detail_ids():
 def test_unknown_current_geo_retains_prior_exclusion():
     from collector import previous_geography
     assert previous_geography({'geography':'unknown','previous_verified':{'geography':'outside_korea'}})=='outside_korea'
+
+
+def test_public_card_browser_navigation():
+    # Local browser routing only: exercises Playwright click without a live site,
+    # application, login, or outbound connection.
+    import pytest
+    from playwright.sync_api import sync_playwright
+    from collector import Fetcher
+    source=S['naver'];base=source['urls'][0]
+    detail='https://recruit.navercorp.com/rcrt/view.do?annoId=300001&lang=ko'
+    title='백엔드 개발자 (경력)'
+    html='<ul><li><a href="#" onclick="location.href='+repr(detail)+';return false;">'+title+'</a><span>모집 부서 Tech 모집 기간 2026.12.01 ~ 2026.12.15 근로 조건 정규</span></li><li><button onclick="location.href=\'/apply\'">지원하기</button></li></ul>'
+    with sync_playwright() as p:
+        browser=p.chromium.launch(headless=True)
+        try:
+            page=browser.new_page()
+            paths=[]
+            def route(r):
+                paths.append(r.request.url)
+                r.fulfill(status=200,content_type='text/html; charset=utf-8',body=html if r.request.url==base else '<h1>백엔드 개발자 (경력)</h1>')
+            page.route('**/*',route)
+            page.goto(base)
+            jobs,attempted,eligible=Fetcher().click_public_cards(page,source,base)
+            assert len(jobs)==1 and jobs[0]['id']=='naver:300001'
+            assert attempted==eligible==1
+            assert not any('/apply' in u for u in paths)
+        finally:
+            browser.close()

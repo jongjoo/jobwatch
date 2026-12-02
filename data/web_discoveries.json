@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T13:26:50+09:00",
+  "updated_at": "2026-12-02T13:37:13+09:00",
   "jobs": {
     "https://www.samsungcareers.com/hr/?no=23547": {
       "company": "삼성생명",
@@ -90,6 +90,49 @@
       "posted_date": null,
       "first_seen": "2026-12-02T13:04:30+09:00",
       "last_checked_at": "2026-12-02T13:26:50+09:00"
+    },
+    "https://careers.kakao.com/jobs/S-4752": {
+      "company": "카카오모빌리티",
+      "title": "[공동체] 카카오모빌리티 백엔드 개발자(내비 서비스)",
+      "url": "https://careers.kakao.com/jobs/S-4752",
+      "deadline": null,
+      "employment": "정규직",
+      "verification_status": "official_index_detail_application_unverified",
+      "evidence_urls": [
+        "https://careers.kakao.com/jobs/S-4752",
+        "https://kakaomobility.career.greetinghr.com/ko/o/236686"
+      ],
+      "first_seen": "2026-12-02T13:37:13+09:00",
+      "last_checked_at": "2026-12-02T13:37:13+09:00",
+      "posted_date": null
+    },
+    "https://careers.lg.com/apply/detail?id=1002372": {
+      "company": "비즈테크아이",
+      "title": "[비즈테크아이] 데이터엔지니어링 PL 모집 (경력)",
+      "url": "https://careers.lg.com/apply/detail?id=1002372",
+      "deadline": "2026-12-31",
+      "employment": "정규직 또는 기간제",
+      "verification_status": "official_index_detail_application_unverified",
+      "evidence_urls": [
+        "https://careers.lg.com/apply/detail?id=1002372"
+      ],
+      "first_seen": "2026-12-02T13:37:13+09:00",
+      "last_checked_at": "2026-12-02T13:37:13+09:00",
+      "posted_date": null
+    },
+    "https://toss.im/career/job-detail?job_id=4076131003": {
+      "company": "토스인슈어런스",
+      "title": "Server Developer (Platform)",
+      "url": "https://toss.im/career/job-detail?job_id=4076131003",
+      "deadline": null,
+      "employment": "정규직",
+      "verification_status": "official_detail_application_unverified",
+      "evidence_urls": [
+        "https://toss.im/career/job-detail?job_id=4076131003"
+      ],
+      "first_seen": "2026-12-02T13:04:30+09:00",
+      "last_checked_at": "2026-12-02T13:37:13+09:00",
+      "posted_date": null
     }
   }
 }

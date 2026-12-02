@@ -1,5 +1,95 @@
 {
   "schema_version": 1,
-  "updated_at": null,
-  "jobs": {}
+  "updated_at": "2026-12-02T13:26:50+09:00",
+  "jobs": {
+    "https://www.samsungcareers.com/hr/?no=23547": {
+      "company": "삼성생명",
+      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
+      "url": "https://www.samsungcareers.com/hr/?no=23547",
+      "deadline": "2026-12-07",
+      "employment": "unknown",
+      "verification_status": "official_index_detail_application_unverified",
+      "evidence_urls": [
+        "https://www.samsungcareers.com/hr/?no=23547",
+        "https://www.samsungcareers.com/subsid/detail/E11"
+      ],
+      "posted_date": null,
+      "first_seen": "2026-12-02T13:04:30+09:00",
+      "last_checked_at": "2026-12-02T13:26:50+09:00"
+    },
+    "https://www.samsungcareers.com/hr/?no=23523": {
+      "company": "삼성디스플레이",
+      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
+      "url": "https://www.samsungcareers.com/hr/?no=23523",
+      "deadline": "2026-12-07",
+      "employment": "unknown",
+      "verification_status": "official_index_detail_application_unverified",
+      "evidence_urls": [
+        "https://www.samsungcareers.com/hr/?no=23523",
+        "https://www.samsungcareers.com/hr/"
+      ],
+      "posted_date": null,
+      "first_seen": "2026-12-02T13:26:50+09:00",
+      "last_checked_at": "2026-12-02T13:26:50+09:00"
+    },
+    "https://careers.kakao.com/jobs/S-4757?company=SUBSIDIARY&employeeType=&page=1&part=TECHNOLOGY&skillSet=": {
+      "company": "카카오모빌리티",
+      "title": "백엔드 개발자(공간정보 시스템 개발)",
+      "url": "https://careers.kakao.com/jobs/S-4757?company=SUBSIDIARY&employeeType=&page=1&part=TECHNOLOGY&skillSet=",
+      "deadline": null,
+      "employment": "정규직",
+      "verification_status": "official_index_detail_and_list_application_unverified",
+      "evidence_urls": [
+        "https://careers.kakao.com/jobs/S-4757?company=SUBSIDIARY&employeeType=&page=1&part=TECHNOLOGY&skillSet=",
+        "https://careers.kakao.com/jobs?company=SUBSIDIARY&page=1"
+      ],
+      "posted_date": null,
+      "first_seen": "2026-12-02T13:26:50+09:00",
+      "last_checked_at": "2026-12-02T13:26:50+09:00"
+    },
+    "https://careers.kakao.com/jobs/S-4786": {
+      "company": "카카오스타일",
+      "title": "[공동체] 카카오스타일 백엔드 개발자 (글로벌뷰티)",
+      "url": "https://careers.kakao.com/jobs/S-4786",
+      "deadline": null,
+      "employment": "정규직",
+      "verification_status": "official_index_detail_application_unverified",
+      "evidence_urls": [
+        "https://careers.kakao.com/jobs/S-4786",
+        "https://careers.kakao.com/jobs?company=SUBSIDIARY&page=1"
+      ],
+      "posted_date": null,
+      "first_seen": "2026-12-02T13:26:50+09:00",
+      "last_checked_at": "2026-12-02T13:26:50+09:00"
+    },
+    "https://careers.woorifis.com/job_posting/95TSWFxh": {
+      "company": "우리에프아이에스",
+      "title": "시스템 개발 및 운영(책임급) 경력 채용",
+      "url": "https://careers.woorifis.com/job_posting/95TSWFxh",
+      "deadline": null,
+      "employment": "정규직",
+      "verification_status": "official_index_detail_application_unverified",
+      "evidence_urls": [
+        "https://careers.woorifis.com/job_posting/95TSWFxh",
+        "https://careers.woorifis.com/jobpositions"
+      ],
+      "posted_date": null,
+      "first_seen": "2026-12-02T13:04:30+09:00",
+      "last_checked_at": "2026-12-02T13:26:50+09:00"
+    },
+    "https://career.kakaopaysec.com/job_posting/iytpdOlF": {
+      "company": "카카오페이증권",
+      "title": "프로덕트 백엔드 개발자(시니어)",
+      "url": "https://career.kakaopaysec.com/job_posting/iytpdOlF",
+      "deadline": null,
+      "employment": "정규직",
+      "verification_status": "official_index_detail_application_unverified",
+      "evidence_urls": [
+        "https://career.kakaopaysec.com/job_posting/iytpdOlF"
+      ],
+      "posted_date": null,
+      "first_seen": "2026-12-02T13:04:30+09:00",
+      "last_checked_at": "2026-12-02T13:26:50+09:00"
+    }
+  }
 }

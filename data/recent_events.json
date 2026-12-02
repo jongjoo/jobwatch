@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:25:53+09:00",
+  "generated_at": "2026-12-02T20:35:02+09:00",
   "window_days": 7,
   "events": [
     {
@@ -3480,6 +3480,202 @@
       "title": "백엔드 개발자(공간정보 시스템 개발)",
       "url": "https://kakaomobility.career.greetinghr.com/ko/o/236791",
       "observed_at": "2026-12-02T17:20:23+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "woorifis:https://careers.woorifis.com/job_posting/iGBMTHrR",
+      "title": "인사 담당자 경력 채용",
+      "url": "https://careers.woorifis.com/job_posting/iGBMTHrR",
+      "observed_at": "2026-12-02T20:29:34+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "woorifis:https://careers.woorifis.com/job_posting/TTYD7rpV",
+      "title": "네트워크 운영/관리 경력 채용",
+      "url": "https://careers.woorifis.com/job_posting/TTYD7rpV",
+      "observed_at": "2026-12-02T20:29:34+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "woorifis:https://careers.woorifis.com/job_posting/8EJjdCKB",
+      "title": "솔루션 개발 PL 경력 채용",
+      "url": "https://careers.woorifis.com/job_posting/8EJjdCKB",
+      "observed_at": "2026-12-02T20:29:34+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "woorifis:https://careers.woorifis.com/job_posting/95TSWFxh",
+      "title": "시스템 개발 및 운영(책임급) 경력 채용",
+      "url": "https://careers.woorifis.com/job_posting/95TSWFxh",
+      "observed_at": "2026-12-02T20:29:34+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "woorifis:https://careers.woorifis.com/job_posting/WXI3Fr76",
+      "title": "x86서버 운영/관리 경력 채용",
+      "url": "https://careers.woorifis.com/job_posting/WXI3Fr76",
+      "observed_at": "2026-12-02T20:29:34+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "woorifis:https://careers.woorifis.com/job_posting/9PoX7kBx",
+      "title": "시스템 운영 경력 채용",
+      "url": "https://careers.woorifis.com/job_posting/9PoX7kBx",
+      "observed_at": "2026-12-02T20:29:34+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "shinhanbank:https://shinhan.recruiter.co.kr/career/jobs/135618",
+      "title": "접수중 [신한은행] 2026년 운전원 경력직 채용 공고 D-6 2026.12.01 ~ 2026.12.08 23:00 상시 일반채용 경력 (새 창)",
+      "url": "https://shinhan.recruiter.co.kr/career/jobs/135618",
+      "observed_at": "2026-12-02T20:29:34+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/9lexc4wo",
+      "title": "AI 거버넌스 담당자(시니어)",
+      "url": "https://career.kakaopaysec.com/job_posting/9lexc4wo",
+      "observed_at": "2026-12-02T20:29:34+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8436683",
+      "title": "[쿠팡] 개인정보보호 컴플라이언스 담당자",
+      "url": "https://www.coupang.jobs/kr/jobs/8436683/쿠팡-개인정보보호-컴플라이언스-담당자/?gh_jid=8436683",
+      "observed_at": "2026-12-02T20:29:34+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8225993",
+      "title": "Staff Data Analyst (SCM Automation)",
+      "url": "https://www.coupang.jobs/kr/jobs/8225993/staff-data-analyst-scm-automation/?gh_jid=8225993",
+      "observed_at": "2026-12-02T20:29:34+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8203574",
+      "title": "Senior Data Analyst, Growth Marketing",
+      "url": "https://www.coupang.jobs/kr/jobs/8203574/senior-data-analyst-growth-marketing/?gh_jid=8203574",
+      "observed_at": "2026-12-02T20:29:34+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8416629",
+      "title": "Staff Data Governance Operation Analyst",
+      "url": "https://www.coupang.jobs/kr/jobs/8416629/staff-data-governance-operation-analyst/?gh_jid=8416629",
+      "observed_at": "2026-12-02T20:29:34+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8073912",
+      "title": "Senior Data Analyst (Marketing)",
+      "url": "https://www.coupang.jobs/kr/jobs/8073912/senior-data-analyst-marketing/?gh_jid=8073912",
+      "observed_at": "2026-12-02T20:29:34+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8280302",
+      "title": "Staff Data Analyst",
+      "url": "https://www.coupang.jobs/kr/jobs/8280302/staff-data-analyst/?gh_jid=8280302",
+      "observed_at": "2026-12-02T20:29:34+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8317551",
+      "title": "Senior Manager, CS QA & Performance Management",
+      "url": "https://www.coupang.jobs/kr/jobs/8317551/senior-manager-cs-qa-performance-management/?gh_jid=8317551",
+      "observed_at": "2026-12-02T20:29:34+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8317549",
+      "title": "Senior Manager, CS Training",
+      "url": "https://www.coupang.jobs/kr/jobs/8317549/senior-manager-cs-training/?gh_jid=8317549",
+      "observed_at": "2026-12-02T20:29:34+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8317547",
+      "title": "Senior Manager, Customer Service Operations",
+      "url": "https://www.coupang.jobs/kr/jobs/8317547/senior-manager-customer-service-operations/?gh_jid=8317547",
+      "observed_at": "2026-12-02T20:29:34+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8316984",
+      "title": "Senior Program Manager - Last Mile & Logistics Operations",
+      "url": "https://www.coupang.jobs/kr/jobs/8316984/senior-program-manager-last-mile-logistics-operations/?gh_jid=8316984",
+      "observed_at": "2026-12-02T20:29:34+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "hanwha:20236",
+      "title": "[한화투자증권] CX성장팀_퍼포먼스 마케팅 경력 채용",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20236",
+      "observed_at": "2026-12-02T20:29:34+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "hanwha:20232",
+      "title": "[한화투자증권] 브랜드성장팀_브랜드 전략/기획 경력 채용",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20232",
+      "observed_at": "2026-12-02T20:29:34+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "kakaostyle:https://career.kakaostyle.com/job_posting/1nvcIqTA",
+      "title": "백엔드 개발자 (글로벌뷰티)",
+      "url": "https://career.kakaostyle.com/job_posting/1nvcIqTA",
+      "observed_at": "2026-12-02T20:29:34+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "kakaostyle:https://career.kakaostyle.com/job_posting/W2RjpUDV",
+      "title": "백엔드 개발자 (물류 시스템)",
+      "url": "https://career.kakaostyle.com/job_posting/W2RjpUDV",
+      "observed_at": "2026-12-02T20:29:34+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "kakaostyle:https://career.kakaostyle.com/job_posting/4CYXPV46",
+      "title": "백엔드 개발자 (전시 시스템)",
+      "url": "https://career.kakaostyle.com/job_posting/4CYXPV46",
+      "observed_at": "2026-12-02T20:29:34+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "kakaostyle:https://career.kakaostyle.com/job_posting/PRRnrNZa",
+      "title": "백엔드 개발자 (지그재그 서비스)",
+      "url": "https://career.kakaostyle.com/job_posting/PRRnrNZa",
+      "observed_at": "2026-12-02T20:29:34+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23547",
+      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
+      "url": "https://www.samsungcareers.com/hr/?no=23547",
+      "observed_at": "2026-12-02T20:29:34+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "toss:6600650003",
+      "title": "ML Backend Engineer ML ・ Backend ・ Python ・ 모델서빙 뱅크",
+      "url": "https://toss.im/career/job-detail?job_id=6600650003",
+      "observed_at": "2026-12-02T20:29:34+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "toss:6620395003",
+      "title": "Network Software Engineer golang ・ 백엔드 ・ 제로트러스트 ・ 네트워크 토스",
+      "url": "https://toss.im/career/job-detail?job_id=6620395003",
+      "observed_at": "2026-12-02T20:29:34+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "toss:6095529003",
+      "title": "Server Developer (Ads) Kotlin ・ Java ・ Spring ・ Backend 토스",
+      "url": "https://toss.im/career/job-detail?job_id=6095529003",
+      "observed_at": "2026-12-02T20:29:34+09:00"
     }
   ]
 }

@@ -48,9 +48,29 @@ def public_url(url):
     p=urlsplit(url)
     return not p.username and not p.password and not any(re.search(r'token|secret|password|csrf|session|signature|credential|auth|api.?key',k,re.I) for k,v in parse_qsl(p.query))
 
+def same_source_origin(url,source):
+    p=urlsplit(url)
+    origins={(urlsplit(x).scheme.lower(),urlsplit(x).netloc.lower()) for x in source['urls']}
+    return p.scheme in ('http','https') and (p.scheme.lower(),p.netloc.lower()) in origins and not p.username and not p.password
+
 def allowed(url,source):
-    p=urlsplit(url); hosts={urlsplit(x).netloc.lower() for x in source['urls']}
-    return p.scheme in ('http','https') and p.netloc.lower() in hosts and public_url(url)
+    return same_source_origin(url,source) and public_url(url)
+
+def diagnostic_counts(html,base,source):
+    """Counts only. Never persist page text, response bodies, session tokens or URLs."""
+    soup=parse_html(html)
+    selectors='a[href], [data-href], [data-url], [data-link]'
+    elements=soup.select(selectors)
+    pattern=re.compile(source['detail_pattern'],re.I)
+    matching=0; non_anchor=0
+    for el in elements:
+        raw=next((el.get(k) for k in ('href','data-href','data-url','data-link') if el.get(k)),None)
+        if not isinstance(raw,str):continue
+        u=urljoin(base,raw)
+        if allowed(u,source) and pattern.search(u):
+            matching+=1
+            if el.name!='a':non_anchor+=1
+    return {'link_elements':len(elements),'detail_url_matches':matching,'non_anchor_matches':non_anchor,'headings':len(soup.select('h1,h2,h3,h4')),'embedded_json':len(soup.select('script[type="application/json"],script[type="application/ld+json"]'))}
 
 def parse_html(html): return BeautifulSoup(html,'html.parser')
 def block_reason(status,text):
@@ -66,8 +86,10 @@ def visible_text(soup):
 
 def extract_links(html,base,source):
     soup=parse_html(html); pattern=re.compile(source['detail_pattern'],re.I); out={}
-    for a in soup.select('a[href]'):
-        raw=a.get('href',''); url=urljoin(base,raw)
+    for a in soup.select('a[href], [data-href], [data-url], [data-link]'):
+        raw=next((a.get(k) for k in ('href','data-href','data-url','data-link') if a.get(k)),None)
+        if not isinstance(raw,str):continue
+        url=urljoin(base,raw)
         if not allowed(url,source) or not pattern.search(url): continue
         title=clean(a.get_text(' ',strip=True) or a.get('aria-label','') or a.get('title',''))
         if not title or BOILER.fullmatch(title): continue
@@ -142,11 +164,17 @@ class Fetcher:
                 from playwright.sync_api import sync_playwright
                 self.pw=sync_playwright().start();self.chromium=self.pw.chromium.launch(headless=True)
             page=self.chromium.new_page(); responses=[]; found={}
-            def observe(r):
-                # Listen only to anonymous same-source JSON delivered to the ordinary public page.
-                if source and len(responses)<35 and allowed(r.url,source) and r.status==200 and 'application/json' in r.headers.get('content-type','').lower():
-                    responses.append(r)
-            page.on('response',observe)
+            def observe(req):
+                # Observe completed first-party responses delivered by normal, anonymous
+                # navigation. A browser-generated CSRF query is not replayed or stored.
+                # Detail links still undergo allowed() and public_url() independently.
+                if not source or len(responses)>=50 or req.resource_type not in ('xhr','fetch'):return
+                try:
+                    r=req.response()
+                    if r and same_source_origin(r.url,source) and r.status==200 and 'json' in r.headers.get('content-type','').lower():
+                        responses.append(r)
+                except Exception:pass
+            page.on('requestfinished',observe)
             response=page.goto(url,wait_until='domcontentloaded',timeout=20000)
             status=response.status if response else None
             end=time.monotonic()+12
@@ -163,7 +191,7 @@ class Fetcher:
                             if len(body)>2000000:continue
                             for j in json_job_links(json.loads(body),page.url,source):found[j['id']]=j
                         except Exception:pass
-                result={'url':page.url,'html':page.content(),'status':status,'method':'js','error':error,'visible':text,'json_links':list(found.values()),'public_json_links':len(found)}
+                result={'url':page.url,'html':page.content(),'status':status,'method':'js','error':error,'visible':text,'json_links':list(found.values()),'public_json_links':len(found),'public_json_responses':len(responses)}
                 if error or time.monotonic()>=end or (accept and accept(result)):return result
                 page.wait_for_timeout(500)
         except Exception as e: return {'url':url,'html':'','status':None,'method':'js','error':str(e).split('\n')[0][:160]}
@@ -175,6 +203,9 @@ class Fetcher:
         if not h['error'] and accept(h): return h,['http:accepted']
         if not self.browser: return h,['http:'+str(h['error'] or 'insufficient_content'),'js:disabled']
         j=self.render(url,accept,source)
+        # Preserve observed HTTP evidence if the browser fallback itself failed.
+        if j['error'] and not h['error'] and source and allowed(h['url'],source) and extract_result(h,source):
+            return h,['http:partial_content','js:'+str(j['error'])]
         return j,['http:'+str(h['error'] or 'insufficient_content'),'js:'+str(j['error'] or ('accepted' if accept(j) else 'insufficient_content'))]
 
 def collect_source(source,browser=True):
@@ -205,7 +236,7 @@ def collect_source(source,browser=True):
                 # Keep independent configured entry points, discard repeated pagination chain.
                 queue=[v for v in queue if v in source['urls']]
             queue += [v for v in nxt if v not in visited and v not in queue]
-            audit.append({'url':url,'final_url':result['url'],'attempts':attempts,'items':len(found),'new_unique':added,'repeated_page':repeated,'public_json_links':result.get('public_json_links',0),'list_fingerprint':fp,'error':result['error'] or ('repeated_page_no_progress' if repeated else 'no_identifiable_job_links' if not found else None)})
+            audit.append({'url':url,'final_url':result['url'],'attempts':attempts,'items':len(found),'new_unique':added,'repeated_page':repeated,'public_json_links':result.get('public_json_links',0),'public_json_responses':result.get('public_json_responses',0),'diagnostics':diagnostic_counts(result['html'],result['url'],source) if not result['error'] and allowed(result['url'],source) else {},'list_fingerprint':fp,'error':result['error'] or ('repeated_page_no_progress' if repeated else 'no_identifiable_job_links' if not found else None)})
             time.sleep(.5)
         # No count/absence guarantee: link-based page traversal can miss JS-only pagination or titles.
         return list(records.values()), {'source':source['id'],'name':source['name'],'group':source['group'],'pages_attempted':pages,'identified':len(records),'related':sum(j['related'] for j in records.values()),'status':'partial_list' if records else 'not_collected','pagination_exhaustive':False,'queue_remaining':len(queue),'attempts':audit,'minimum_pages_target':source.get('min_pages'),'minimum_pages_with_items_met':len({a['list_fingerprint'] for a in audit if a['items']>0})>=source.get('min_pages',1),'unique_pages':len(fingerprints),'repeated_pages':sum(a['repeated_page'] for a in audit)}
@@ -216,6 +247,12 @@ def date_iso(s):
     if not m: return None
     try: return datetime(int(m[1]),int(m[2]),int(m[3]),tzinfo=KST).date().isoformat()
     except ValueError: return None
+
+def stable_detail_hash(body):
+    # Ignore presentation-only counter updates, never remove absolute dates or requirements.
+    body=re.sub(r'(?<![A-Za-z0-9])D\s*[-+]\s*\d+\b','',body,flags=re.I)
+    body=re.sub(r'(?:조회수|조회 수|스크랩 수)\s*[:：]?\s*[\d,]+','',body)
+    return digest(clean(body))
 
 def detail_metadata(result,job,source):
     html=result['html']; soup=parse_html(html); text=visible_text(parse_html(html)); out={'detail_status':'unverified','employment':'unknown','deadline':None,'deadline_time':None,'posted_date':None,'start_date':None,'workplace':None,'technologies':[], 'experience':None,'application':'unverified','review_needed':True,'detail_hash':None}
@@ -290,7 +327,7 @@ def detail_metadata(result,job,source):
     elif location and re.search(r'대한민국|서울|경기|판교|성남|여의도|광화문|상암|South Korea|Seoul|Pangyo',location,re.I):geo='korea'
     elif location and re.search(r'\b(?:USA|Seattle|Singapore|Taiwan|Tokyo|Shanghai|Beijing|India|China|United States|Japan)\b',location,re.I):geo='outside_korea'
     out.update(workplace_country=country,geography=geo)
-    out.update(detail_status='matched_detail_review',employment=employment,deadline=deadline,deadline_time=deadline_time,posted_date=posted,start_date=start,workplace=location or None,technologies=tech,experience=exp[0] if exp else None,detail_hash=digest(body))
+    out.update(detail_status='matched_detail_review',employment=employment,deadline=deadline,deadline_time=deadline_time,posted_date=posted,start_date=start,workplace=location or None,technologies=tech,experience=exp[0] if exp else None,detail_hash=stable_detail_hash(body),detail_hash_version=2)
     if deadline and deadline<now().date().isoformat(): out['application']='deadline_passed_extension_unverified'
     # Every machine extracted job stays review_needed; scope cannot prove active application control.
     return out
@@ -349,15 +386,17 @@ def merge_state(old,current,stamp):
         n['last_record_update_at']=stamp
         if prev and j.get('detail_status')!='matched_detail_review' and prev.get('detail_status')=='matched_detail_review':
             # Retain historical evidence separately, never mistake it for current proof.
-            n['previous_verified']={k:prev.get(k) for k in ('detail_checked_at','employment','deadline','deadline_time','technologies','workplace','workplace_country','geography','experience','posted_date','detail_hash')}
+            n['previous_verified']={k:prev.get(k) for k in ('detail_checked_at','employment','deadline','deadline_time','technologies','workplace','workplace_country','geography','experience','posted_date','detail_hash','detail_hash_version')}
         elif prev and prev.get('previous_verified') and j.get('detail_status')!='matched_detail_review':
             n['previous_verified']=prev['previous_verified']
         if prev is None: event='first_discovered' if j.get('listed') else 'web_first_checked' if j.get('discovery')=='web_discovery' else 'seed_first_checked'
-        elif j.get('detail_hash') and (prev.get('detail_hash') or (prev.get('previous_verified') or {}).get('detail_hash')) and j['detail_hash']!=(prev.get('detail_hash') or (prev.get('previous_verified') or {}).get('detail_hash')): event='detail_changed_review'
+        elif j.get('detail_hash') and (prev.get('detail_hash') or (prev.get('previous_verified') or {}).get('detail_hash')) and j.get('detail_hash_version')==(prev.get('detail_hash_version') if prev.get('detail_hash') else (prev.get('previous_verified') or {}).get('detail_hash_version')) and j['detail_hash']!=(prev.get('detail_hash') or (prev.get('previous_verified') or {}).get('detail_hash')): event='detail_changed_review'
         elif j.get('detail_status')=='matched_detail_review' and prev.get('detail_status')!='matched_detail_review': event='detail_recovered'
         elif j.get('listed') and not prev.get('last_seen'): event='first_list_discovery'
         else: event=None
-        if event: changes.append({'event':event,'id':key,'title':n['title'],'url':n['url']})
+        if event: changes.append({'event':event,'id':key,'title':n['title'],'url':n['url'],'observed_at':stamp})
+        if prev and j.get('listed') and not prev.get('last_seen') and event!='first_list_discovery':
+            changes.append({'event':'first_list_discovery','id':key,'title':n['title'],'url':n['url'],'observed_at':stamp})
         records[key]=n
     # No destructive deletions or closure inference if a source fails or list is partial.
     return {'jobs':records,'updated_at':stamp},changes
@@ -423,6 +462,8 @@ def run(args):
     report['stored_job_count']=len(state['jobs'])
     report['stored_related_count']=sum(bool(j.get('related')) for j in state['jobs'].values())
     report['history_recheck_count']=sum(j.get('discovery')=='history_recheck' and j.get('detail_checked_at') is not None for j in current)
+    report['existing_detail_recheck_count']=sum(j['id'] in old.get('jobs',{}) for j in checked)
+    report['new_detail_check_count']=sum(j['id'] not in old.get('jobs',{}) for j in checked)
     report['detail_attempt_count']=len(checked)
     report['detail_matched_count']=sum(j.get('detail_status')=='matched_detail_review' for j in checked)
     report['excluded_outside_korea']=[{'id':j['id'],'title':j['title'],'url':j['url'],'workplace':j.get('workplace') or (j.get('previous_verified') or {}).get('workplace')} for j in report['candidates'] if previous_geography(j)=='outside_korea']
@@ -437,7 +478,25 @@ def run(args):
     index={k:report[k] for k in ('generated_at','started_at','mode','collection_status','source_count','list_sources_with_items','source_link_coverage','detail_attempt_count','detail_matched_count','detail_match_rate','overall_recall','stored_job_count','stored_related_count','supplemental_web_count','history_recheck_count','unconfigured','baseline','changes','watchlist','web_review_only','excluded_outside_korea')}
     index['audits']=[{k:a.get(k) for k in ('source','name','group','identified','related','status','unique_pages','repeated_pages','minimum_pages_with_items_met')}|{'errors':list(dict.fromkeys(x.get('error') for x in a.get('attempts',[]) if x.get('error')))} for a in audits]
     index['candidates']=[{k:j[k] for k in fields if k in j and j[k] is not None} for j in report['candidates']]
+    # Keep scheduled windows separate from manual runs. Persist recent event history
+    # so repeated executions between reports do not erase earlier discoveries.
+    index['existing_detail_recheck_count']=report['existing_detail_recheck_count']
+    index['new_detail_check_count']=report['new_detail_check_count']
+    events_path=outdir/'recent_events.json'
+    prior_events=[]
+    if events_path.exists():
+        try: prior_events=json.loads(events_path.read_text()).get('events',[])
+        except (ValueError,TypeError,AttributeError):pass
+    cutoff=(now()-timedelta(days=7)).isoformat(timespec='seconds')
+    events={}
+    for e in prior_events+changes:
+        if not isinstance(e,dict) or not isinstance(e.get('observed_at'),str) or e['observed_at']<cutoff:continue
+        events[(e.get('id'),e.get('event'),e['observed_at'])]=e
+    recent=sorted(events.values(),key=lambda e:e['observed_at'])
+    atomic_json(events_path,{'generated_at':report['generated_at'],'window_days':7,'events':recent})
     atomic_json(outdir/'report_index.json',index)
+    if args.mode in ('morning','evening'):
+        atomic_json(outdir/('report_'+args.mode+'.json'),index)
     # Per-run immutable audit history; keep only public metadata and explicit uncertainty.
     history_path=outdir/'history'/now().strftime('%Y-%m-%d')/(now().strftime('%H%M%S%f')+'_'+args.mode+'.json')
     atomic_json(history_path,report)

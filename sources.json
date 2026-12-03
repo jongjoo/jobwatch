@@ -9,11 +9,18 @@
         "https://www.samsungcareers.com/subsid/detail/E21",
         "https://www.samsungcareers.com/hr/?ty=B",
         "https://www.samsungcareers.com/subsid/detail/C60",
+        "https://www.samsungcareers.com/subsid/detail/E31",
+        "https://www.samsungcareers.com/subsid/detail/E40",
+        "https://www.samsungcareers.com/subsid/detail/C10CAA",
+        "https://www.samsungcareers.com/subsid/detail/C10CAH",
+        "https://www.samsungcareers.com/subsid/detail/C90",
+        "https://www.samsungcareers.com/subsid/detail/C40",
         "https://www.samsungcareers.com/hr/",
         "https://www.samsungcareers.com/subsid/detail/C90?taskCode=G11007"
       ],
       "detail_pattern": "[?&](?:no|seq)=\\d+",
-      "max_pages": 5
+      "max_pages": 5,
+      "list_budget_seconds": 180
     },
     {
       "id": "lg",
@@ -102,6 +109,7 @@
       "group": "금융",
       "name": "현대캐피탈",
       "urls": [
+        "https://career.hyundaicapital.com/apply",
         "https://career.hyundaicapital.com/"
       ],
       "detail_pattern": "(?:/job_posting/[A-Za-z0-9_-]+|/jobs/RC\\d+(?:[/?#]|$))",

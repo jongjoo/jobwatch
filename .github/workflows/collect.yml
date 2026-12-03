@@ -11,6 +11,17 @@ on:
       - 'sources.json'
       - 'tests/**'
       - 'requirements.txt'
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/collect.yml'
+      - 'collector.py'
+      - 'schedule_gate.py'
+      - 'reliability.py'
+      - 'adapters/**'
+      - 'sources.json'
+      - 'tests/**'
+      - 'requirements.txt'
   schedule:
     - cron: '17 20 * * *' # 05:17 KST primary
     - cron: '43 21 * * *' # 06:43 KST backup
@@ -30,10 +41,26 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: jobwatch-collector
+  group: ${{ github.event_name == 'pull_request' && format('jobwatch-validation-{0}', github.event.pull_request.number) || 'jobwatch-collector' }}
   cancel-in-progress: false
 jobs:
+  validate:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m playwright install --with-deps chromium
+      - run: python -m pytest -q
   collect:
+    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:

@@ -547,7 +547,32 @@ def detail_metadata(result,job,source):
     """Only promote site-specific metadata after a real-site comparison.
     For this source, a failed strict check never falls back to a weaker success."""
     old=generic_detail_metadata(result,job,source)
-    if source['id']!='kakaostyle':return old
+    sid=source['id']
+    if sid in ('lg','shinhansec'):
+        if sid=='lg':
+            from adapters.lg import lg_shadow as parser
+        else:
+            from adapters.shinhansec import shinhansec_shadow as parser
+        m=parser(result,job,source)
+        if m['status']!='matched_detail_review':
+            # These formats are not exhaustive. Preserve existing independently matched generic evidence.
+            return old
+        exp=None
+        if m.get('experience_years') is not None:
+            exp='경력 '+str(m['experience_years'])+'년 '+('이상' if m['experience_bound']=='minimum' else '이하')
+        deadline=m.get('deadline'); deadline_time=m.get('deadline_time')
+        application='unverified'
+        current=now()
+        if deadline and (deadline<current.date().isoformat() or (deadline==current.date().isoformat() and deadline_time and deadline_time[:5]<=current.strftime('%H:%M'))):
+            application='deadline_passed_extension_unverified'
+        # Only copy fields that were actually verified in this adapter, not generic page guesses.
+        return old|{'detail_status':'matched_detail_review','employment':m['employment'],'experience':exp,
+                    'experience_years':m.get('experience_years'),'experience_bound':m.get('experience_bound'),
+                    'deadline':deadline,'deadline_time':deadline_time,'start_date':None,'posted_date':None,
+                    'workplace':None,'workplace_country':None,'geography':'unknown','technologies':[],
+                    'application':application,'review_needed':True,'detail_hash':m['section_hash'],
+                    'detail_hash_version':4,'detail_adapter':sid+'_v1'}
+    if sid!='kakaostyle':return old
     from adapters.kakaostyle import parse_detail
     m=parse_detail(result,job,source)
     if m['status']!='matched_detail_review':

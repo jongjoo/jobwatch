@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "origin": "production observation, not independent ground truth",
+  "run_id": "47104897922",
+  "generated_at": "2026-12-03T21:28:26+09:00",
+  "sources": [
+    {
+      "id": "autoever",
+      "cases": [
+        {
+          "id": "autoever:https://career.hyundai-autoever.com/ko/o/220755",
+          "title": "[SDx] Backend Developer - Robot/Smart Factory SDx(스마트제조) Backend 개발 경력 3년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+          "url": "https://career.hyundai-autoever.com/ko/o/220755",
+          "observed_status": "detail_scope_unproven"
+        },
+        {
+          "id": "autoever:https://career.hyundai-autoever.com/ko/o/238637",
+          "title": "[SDV] Embedded SW Platform Developer - OS/Mode 모듈 개발 및 플랫폼 개발 SDV(차량전장SW) Embedded SW Platform Developer 경력 3~7년 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+          "url": "https://career.hyundai-autoever.com/ko/o/238637",
+          "observed_status": "detail_scope_unproven"
+        },
+        {
+          "id": "autoever:https://career.hyundai-autoever.com/ko/o/246232",
+          "title": "[EnIT] IT PM - 글로벌 개인정보 이전 계약 및 운영 관리 Enterprise IT [08] 엔터프라이즈IT 경력 6년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+          "url": "https://career.hyundai-autoever.com/ko/o/246232",
+          "observed_status": "detail_scope_unproven"
+        }
+      ]
+    },
+    {
+      "id": "oliveyoung",
+      "cases": [
+        {
+          "id": "oliveyoung:https://career.oliveyoung.com/ko/o/243825",
+          "title": "Back-end Engineer (광고) IT Back-end Engineering 경력 4년 이상 정규직 CJ올리브영",
+          "url": "https://career.oliveyoung.com/ko/o/243825",
+          "observed_status": "identity_unproven"
+        },
+        {
+          "id": "oliveyoung:https://career.oliveyoung.com/ko/o/213410",
+          "title": "Back-end Engineer (추천) IT Back-end Engineering 경력 5년 이상 정규직 CJ올리브영",
+          "url": "https://career.oliveyoung.com/ko/o/213410",
+          "observed_status": "identity_unproven"
+        },
+        {
+          "id": "oliveyoung:https://career.oliveyoung.com/ko/o/234451",
+          "title": "Data Service Engineer (Back-end) IT Back-end Engineering 경력 5년 이상 정규직 CJ올리브영",
+          "url": "https://career.oliveyoung.com/ko/o/234451",
+          "observed_status": "identity_unproven"
+        }
+      ]
+    }
+  ]
+}

@@ -67,6 +67,13 @@
       "use": "employer posts and official links",
       "access": "public_search_only",
       "api": "not_verified"
+    },
+    {
+      "id": "incruit",
+      "domain": "incruit.com",
+      "use": "large enterprises and official recruitment lead cross-check",
+      "access": "public_search_only",
+      "api": "not_verified"
     }
   ],
   "gap_priority": [
@@ -87,7 +94,8 @@
         "remember",
         "work24",
         "jasoseol",
-        "kjobs"
+        "kjobs",
+        "incruit"
       ]
     },
     {
@@ -105,7 +113,8 @@
         "remember",
         "zighang",
         "jobkorea",
-        "linkedin"
+        "linkedin",
+        "incruit"
       ]
     }
   ],

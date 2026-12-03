@@ -127,6 +127,14 @@ def main():
     if args.source and set(args.source)!={s['id'] for s in sources}:raise SystemExit('unknown source')
     pp={x['id']:x for x in profiles['profiles']};bb={x['id']:x for x in baseline['sources']}
     refs={x['id']:x for x in read(ROOT/'diagnostics/reference_cases.json')['sources']}
+    # Separate recent production failures from independent reference cases.
+    fresh=read(ROOT/'diagnostics/production_samples.json')
+    sm={s['id']:s for s in cfg['sources']}
+    for batch in fresh['sources']:
+        sid=batch['id']; known={j['id'] for j in bb[sid]['detail_sample']}
+        for j in batch['cases']:
+            assert allowed(j['url'],sm[sid]) and job_key(sid,j['url'])==j['id']
+            if j['id'] not in known:bb[sid]['detail_sample'].append(j);known.add(j['id'])
     out=Path(args.output);out.mkdir(parents=True,exist_ok=True)
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
         results=list(pool.map(lambda s:probe(s,pp[s['id']],bb[s['id']],args.live,refs.get(s['id'])),sources))

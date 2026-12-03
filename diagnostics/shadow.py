@@ -17,6 +17,9 @@ def candidate_shadow(r,j,s):
     if s['id']=='kakaostyle':return style_shadow(r,j,s)
     if s['id']=='shinhansec':return shinhansec_shadow(r,j,s)
     if s['id']=='lg':return lg_shadow(r,j,s)
+    if s['id'] in ('autoever','oliveyoung','mobility'):return greeting_shadow(r,j,s)
     return None
 
 from diagnostics.lg_shadow import lg_shadow
+
+from diagnostics.greeting_shadow import greeting_shadow

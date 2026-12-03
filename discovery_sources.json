@@ -74,6 +74,27 @@
       "use": "large enterprises and official recruitment lead cross-check",
       "access": "public_search_only",
       "api": "not_verified"
+    },
+    {
+      "id": "financial_junction",
+      "domain": "financial-junction.com",
+      "use": "financial-sector association posting discovery, dates and employer leads; direct page retrieval unverified",
+      "access": "public_search_only",
+      "api": "not_verified"
+    },
+    {
+      "id": "dealmatch",
+      "domain": "dealmatch.kr",
+      "use": "financial-sector job repost discovery, verify official posting/date independently",
+      "access": "public_search_only",
+      "api": "not_verified"
+    },
+    {
+      "id": "catch",
+      "domain": "catch.co.kr",
+      "use": "corporate and finance job discovery and deadline cross-check",
+      "access": "public_search_only",
+      "api": "not_verified"
     }
   ],
   "gap_priority": [
@@ -95,7 +116,10 @@
         "work24",
         "jasoseol",
         "kjobs",
-        "incruit"
+        "incruit",
+        "financial_junction",
+        "dealmatch",
+        "catch"
       ]
     },
     {

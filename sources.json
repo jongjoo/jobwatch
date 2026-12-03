@@ -5,9 +5,11 @@
       "group": "삼성",
       "name": "삼성 Careers",
       "urls": [
-        "https://www.samsungcareers.com/hr/?ty=B",
-        "https://www.samsungcareers.com/hr/",
         "https://www.samsungcareers.com/subsid/detail/E11",
+        "https://www.samsungcareers.com/subsid/detail/E21",
+        "https://www.samsungcareers.com/hr/?ty=B",
+        "https://www.samsungcareers.com/subsid/detail/C60",
+        "https://www.samsungcareers.com/hr/",
         "https://www.samsungcareers.com/subsid/detail/C90?taskCode=G11007"
       ],
       "detail_pattern": "[?&](?:no|seq)=\\d+",

@@ -93,11 +93,11 @@ def test_old_expired_job_not_rechecked_but_retained():
     state,events=merge_state(old,[],'t2')
     assert oldjob['id'] in state['jobs'] and not events
 
-def test_fair_old_and_new_recheck_order():
+def test_first_discovery_before_rotating_old_rechecks():
     from collector import prioritize_jobs
     a=job()|{'id':'a'};b=job()|{'id':'b'};c=job()|{'id':'c'};d=job()|{'id':'d'}
     old={'jobs':{'b':{'last_detail_attempt_at':'2026-12-02'},'c':{'last_detail_attempt_at':'2026-12-01'}}}
-    assert [x['id'] for x in prioritize_jobs([a,b,c,d],old)]==['a','c','d','b']
+    assert [x['id'] for x in prioritize_jobs([a,b,c,d],old)]==['a','d','c','b']
 
 def test_not_attempted_does_not_erase_rotation_timestamp():
     j=job()|{'detail_status':'matched_detail_review','detail_checked_at':'t1','detail_hash':'abc'}
@@ -344,3 +344,45 @@ def test_toss_bilingual_title_matching_still_requires_correct_id():
 def test_fixed_term_english_listing_deprioritized():
     from collector import candidate_priority
     assert candidate_priority({'title':'Private 클라우드 운영 및 관리 Experienced 5 years or more Fixed-term contract KB데이타시스템'})==3
+
+
+def test_unattempted_and_broad_new_before_known_backend():
+    from collector import prioritize_jobs
+    new=job()|{'id':'new','title':'삼성생명 경력사원 채용(IT, 디지털)'}
+    queued=job()|{'id':'queued','title':'서버 개발자'}
+    old=job()|{'id':'old','title':'백엔드 개발자'}
+    known={'jobs':{'queued':{'detail_status':'not_attempted'},'old':{'last_detail_attempt_at':'2026-12-03'}}}
+    assert [j['id'] for j in prioritize_jobs([old,new,queued],known)]==['queued','new','old']
+
+def test_skipped_detail_is_not_a_recovery():
+    matched=job()|{'detail_status':'matched_detail_review','detail_hash':'x','detail_checked_at':'t1'}
+    state,_=merge_state({},[matched],'t1')
+    state,events=merge_state(state,[job()|{'detail_status':'not_attempted'}],'t2')
+    assert not events and state['jobs'][matched['id']]['last_real_detail_status']=='matched_detail_review'
+    state,events=merge_state(state,[matched|{'detail_checked_at':'t3'}],'t3')
+    assert not events
+
+def test_real_failure_followed_by_skip_then_recovery():
+    matched=job()|{'detail_status':'matched_detail_review','detail_hash':'x','detail_checked_at':'t1'}
+    state,_=merge_state({},[matched],'t1')
+    state,_=merge_state(state,[job()|{'detail_status':'identity_unproven','detail_checked_at':'t2'}],'t2')
+    state,_=merge_state(state,[job()|{'detail_status':'not_attempted'}],'t3')
+    _,events=merge_state(state,[matched|{'detail_checked_at':'t4'}],'t4')
+    assert [e['event'] for e in events]==['detail_recovered']
+
+def test_first_success_after_unattempted_is_first_verification():
+    state,_=merge_state({},[job()|{'detail_status':'not_attempted'}],'t1')
+    _,events=merge_state(state,[job()|{'detail_status':'matched_detail_review','detail_hash':'x'}],'t2')
+    assert [e['event'] for e in events]==['detail_first_verified']
+
+def test_list_only_event_dedup_and_never_active():
+    from collector import list_discovery_events, reconcile_list_observations, listing_observation
+    source=S['samsung']
+    title='삼성생명 플랫폼 개발 경력사원 채용'
+    o=listing_observation(title,title+' 2026.12.01 ~ 2026.12.15',source['urls'][0],source)
+    first,ledger=reconcile_list_observations([o,o],[],{},'t1')
+    events=list_discovery_events(first,{},'t1')
+    assert len(events)==1 and events[0]['event']=='first_list_only_discovery'
+    assert events[0]['application']=='unverified' and events[0]['url']==source['urls'][0]
+    later,_=reconcile_list_observations([o],[],ledger,'t2')
+    assert list_discovery_events(later,ledger,'t2')==[]

@@ -5,7 +5,9 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 KST=ZoneInfo('Asia/Seoul')
 CRONS={'17 20 * * *':('morning','primary'), '43 21 * * *':('morning','backup'),
-       '17 6 * * *':('evening','primary'), '43 7 * * *':('evening','backup')}
+       '13 22 * * *':('morning','pre_report_recovery'), '13 0 * * *':('morning','late_recovery'),
+       '17 6 * * *':('evening','primary'), '43 7 * * *':('evening','backup'),
+       '13 8 * * *':('evening','pre_report_recovery'), '13 10 * * *':('evening','late_recovery')}
 WINDOWS={'morning':(time(5,17),time(12)), 'evening':(time(15,17),time(23))}
 def decide(event,cron,requested,now,data):
     local=now.astimezone(KST)

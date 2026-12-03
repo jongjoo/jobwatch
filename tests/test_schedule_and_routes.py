@@ -39,3 +39,13 @@ def test_lg_shadow_exact_title_and_scope():
     m=lg_shadow({'html':h,'url':u,'error':None},j,s)
     assert m['status']=='matched_detail_review' and m['employment']=='nonpermanent_or_mixed' and m['experience_years']==10 and m['deadline']=='2026-12-31'
     assert lg_shadow({'html':h.replace('필수 사항','공통 메뉴'),'url':u,'error':None},j,s)['status']=='detail_scope_unproven'
+
+
+def test_additional_recovery_crons_preserve_slot_and_skip_saved_report():
+    for cron,h,mode in [('13 22 * * *',7,'morning'),('13 0 * * *',9,'morning'),('13 8 * * *',17,'evening'),('13 10 * * *',19,'evening')]:
+        d=decide('schedule',cron,'manual',dt(h,13),{})
+        assert d['run'] and d['mode']==mode and d['slot_date']=='2026-12-04'
+        saved=data(mode)|{'started_at':dt(5,18).isoformat() if mode=='morning' else dt(15,18).isoformat(),'generated_at':dt(5,30).isoformat() if mode=='morning' else dt(15,30).isoformat()}
+        assert not decide('schedule',cron,'manual',dt(h,13),saved)['run']
+    assert not decide('schedule','13 0 * * *','manual',dt(17,20),{})['run']
+    assert not decide('schedule','13 10 * * *','manual',dt(5,30,5),{})['run']

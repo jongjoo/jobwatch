@@ -386,3 +386,37 @@ def test_list_only_event_dedup_and_never_active():
     assert events[0]['application']=='unverified' and events[0]['url']==source['urls'][0]
     later,_=reconcile_list_observations([o],[],ledger,'t2')
     assert list_discovery_events(later,ledger,'t2')==[]
+
+
+def test_static_samsung_relationship_card_without_deeplink():
+    from collector import static_list_observations
+    s=S['samsung']; u='https://www.samsungcareers.com/subsid/detail/E21'
+    h='<section><h2>삼성화재</h2><ul><li><a href="/my/">삼성화재 경력사원 채용(IT보안) 경력 2026. 12. 03 ~ 2026. 12. 07</a><p>D- 3 정보보호 정책 모의 해킹 보안 아키텍트</p></li></ul></section>'
+    obs=static_list_observations({'url':u,'html':h,'error':None},s)
+    assert len(obs)==1 and obs[0]['title']=='삼성화재 경력사원 채용(IT보안)'
+    assert obs[0]['start_date']=='2026-12-03' and obs[0]['deadline']=='2026-12-07'
+    assert '보안 아키텍트' in obs[0]['list_role_hint']
+    assert obs[0]['detail_url'] is None and obs[0]['application']=='unverified'
+    assert static_list_observations({'url':u,'html':'<div hidden>'+h+'</div>','error':None},s)==[]
+    assert static_list_observations({'url':u,'html':h,'error':'http_403'},s)==[]
+    assert static_list_observations({'url':'https://www.samsungcareers.com/hr/?no=1','html':h,'error':None},s)==[]
+    assert static_list_observations({'url':u,'html':h.replace('/my/','/hr/?no=12345'),'error':None},s)==[]
+
+def test_static_shinhan_shared_href_preserves_employment_hint():
+    from collector import static_list_observations
+    s=S['shinhansec']; u=s['urls'][0]
+    h='<ul><li><a href="#">원신한·제휴서비스부 경력직 채용 경력 계약직 ~2026.12.13 D-9</a></li><li><a href="#">AX본부 경력직 채용 경력 정규직 or 계약직 ~2027.01.03 D-30</a></li><li><a href="#">경력직 채용 입사지원서 작성 경력 계약직 ~2026.12.31 D-27</a></li></ul>'
+    obs=static_list_observations({'url':u,'html':h,'error':None},s)
+    assert len(obs)==2
+    assert {o['employment_hint'] for o in obs}=={'nonpermanent_or_mixed'}
+    assert all(o['detail_url'] is None and o['application']=='unverified' for o in obs)
+
+def test_http_list_evidence_survives_failed_js_without_claiming_link(monkeypatch):
+    from collector import Fetcher
+    s=S['samsung'];u='https://www.samsungcareers.com/subsid/detail/E21'
+    h='<a href="#">삼성화재 경력사원 채용(IT보안) 경력 2026. 12. 03 ~ 2026. 12. 07</a>'
+    f=Fetcher(True)
+    monkeypatch.setattr(f,'http',lambda url:{'url':u,'html':h,'error':None,'method':'http'})
+    monkeypatch.setattr(f,'render',lambda *a:{'url':u,'html':'','error':'http_403','method':'js'})
+    result,attempts=f.fetch(u,lambda r:False,s)
+    assert len(result['list_observations'])==1 and 'js:http_403' in attempts

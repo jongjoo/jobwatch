@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:02:36+09:00",
+  "generated_at": "2026-12-04T08:35:25+09:00",
   "window_days": 7,
   "events": [
     {
@@ -5965,6 +5965,104 @@
       "title": "[비즈테크아이] QMS 구축 프로젝트 PM/PL 모집 (경력)",
       "url": "https://careers.lg.com/apply/detail?id=1002287",
       "observed_at": "2026-12-04T04:56:28+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "lg:1001511",
+      "title": "[정보보안센터] 개인정보정책팀 Manager 경력채용",
+      "url": "https://careers.lg.com/apply/detail?id=1001511",
+      "observed_at": "2026-12-04T08:29:39+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "lg:1002062",
+      "title": "[CTO] Speech AI 경력 채용",
+      "url": "https://careers.lg.com/apply/detail?id=1002062",
+      "observed_at": "2026-12-04T08:29:39+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "lg:1002441",
+      "title": "[VS본부] 차량용 차세대 통신(Smart Antenna·5G/6G) 분야 경력 채용",
+      "url": "https://careers.lg.com/apply/detail?id=1002441",
+      "observed_at": "2026-12-04T08:29:39+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:6088346003",
+      "title": "Business Development Manager 사업개발 ・ B2B제휴 ・ 파트너십 플레이스",
+      "url": "https://toss.im/career/job-detail?job_id=6088346003",
+      "observed_at": "2026-12-04T08:29:39+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:7990802003:company=%ED%86%A0%EC%8A%A4",
+      "title": "AI Engineer LLM ・ RAG ・ Agent 토스 증권",
+      "url": "https://toss.im/career/job-detail?job_id=7990802003&company=%ED%86%A0%EC%8A%A4",
+      "observed_at": "2026-12-04T08:29:39+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:8219288003:company=%ED%86%A0%EC%8A%A4",
+      "title": "AI Platform Engineer AI ・ Agent ・ Agent Platform 토스",
+      "url": "https://toss.im/career/job-detail?job_id=8219288003&company=%ED%86%A0%EC%8A%A4",
+      "observed_at": "2026-12-04T08:29:39+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:8000575003:company=%ED%86%A0%EC%8A%A4",
+      "title": "AI Solution Engineer AI Solution ・ AI Solution Engineer ・ Forward Deployed Engineer 토스",
+      "url": "https://toss.im/career/job-detail?job_id=8000575003&company=%ED%86%A0%EC%8A%A4",
+      "observed_at": "2026-12-04T08:29:39+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:7702581003:company=%ED%86%A0%EC%8A%A4%EB%B1%85%ED%81%AC",
+      "title": "AIOps Platform Engineer Infra ・ AIOps ・ 자동화 ・ 플랫폼 뱅크",
+      "url": "https://toss.im/career/job-detail?job_id=7702581003&company=%ED%86%A0%EC%8A%A4%EB%B1%85%ED%81%AC",
+      "observed_at": "2026-12-04T08:29:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8187816",
+      "title": "Sr. Staff Back-end engineer [Promise Platform]",
+      "url": "https://www.coupang.jobs/kr/jobs/8187816/sr-staff-back-end-engineer-promise-platform/?gh_jid=8187816",
+      "observed_at": "2026-12-04T08:29:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8436646",
+      "title": "Senior Staff Cloud Backend Engineer",
+      "url": "https://www.coupang.jobs/kr/jobs/8436646/senior-staff-cloud-backend-engineer/?gh_jid=8436646",
+      "observed_at": "2026-12-04T08:29:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8205728",
+      "title": "Senior Staff Cloud Backend Engineer",
+      "url": "https://www.coupang.jobs/kr/jobs/8205728/senior-staff-cloud-backend-engineer/?gh_jid=8205728",
+      "observed_at": "2026-12-04T08:29:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:7342961",
+      "title": "Senior Staff Backend Engineer, Security",
+      "url": "https://www.coupang.jobs/kr/jobs/7342961/senior-staff-backend-engineer-security/?gh_jid=7342961",
+      "observed_at": "2026-12-04T08:29:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8107448",
+      "title": "Sr. Staff Observability Software Engineer",
+      "url": "https://www.coupang.jobs/kr/jobs/8107448/sr-staff-observability-software-engineer/?gh_jid=8107448",
+      "observed_at": "2026-12-04T08:29:39+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23547",
+      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
+      "url": "https://www.samsungcareers.com/hr/?no=23547",
+      "observed_at": "2026-12-04T08:29:39+09:00"
     }
   ]
 }

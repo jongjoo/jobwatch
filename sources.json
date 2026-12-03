@@ -165,6 +165,7 @@
       "group": "대기업",
       "name": "현대오토에버",
       "urls": [
+        "https://career.hyundai-autoever.com/ko/apply",
         "https://career.hyundai-autoever.com/"
       ],
       "detail_pattern": "/(?:ko/)?(?:o|job_posting)/[A-Za-z0-9_-]+",

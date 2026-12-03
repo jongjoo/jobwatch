@@ -128,8 +128,10 @@
       "name": "현대오토에버",
       "family": "greeting_or_unknown",
       "priority": "P0",
-      "plan": "홈페이지 셸. 실제 공개 모집목록 링크/공고 ID 확인부터.",
-      "additional_urls": []
+      "plan": "홈페이지 셸. 실제 공개 모집목록 링크/공고 ID 확인부터. 통합 채용 검색에서 발견한 /ko/apply 후보를 실사이트로 검증; 직접 공개 웹 조회 실패, 현재 목록/상세 성공 미확정.",
+      "additional_urls": [
+        "https://career.hyundai-autoever.com/ko/apply"
+      ]
     },
     {
       "id": "mobility",

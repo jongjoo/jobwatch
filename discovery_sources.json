@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "policy": "Use ordinary public web search only for third-party discovery. No automated direct scraping, private API, login, access bypass, paid API, public republishing of third-party datasets, or credentials. Third-party discovery is neither official-source success nor active application confirmation. Persist only independently verified employer/association official public URL metadata in web_discoveries.json. Search-only leads remain in the personal report.",
+  "providers": [
+    {
+      "id": "jobkorea",
+      "domain": "jobkorea.co.kr",
+      "use": "large enterprises, finance, corporate job titles and subsidiary details",
+      "access": "public_search_only",
+      "api": "not_available_for_individual_project",
+      "policy_url": "https://www.jobkorea.co.kr/network/Popup_Xml.asp"
+    },
+    {
+      "id": "saramin",
+      "domain": "saramin.co.kr",
+      "use": "finance, conglomerates, employment and deadlines",
+      "access": "public_search_only",
+      "api": "application_and_approval_required",
+      "policy_url": "https://oapi.saramin.co.kr/introduce"
+    },
+    {
+      "id": "remember",
+      "domain": "career.rememberapp.co.kr",
+      "use": "experienced hiring and backend roles",
+      "access": "public_search_only",
+      "api": "not_verified"
+    },
+    {
+      "id": "wanted",
+      "domain": "wanted.co.kr",
+      "use": "backend, platform and engineering",
+      "access": "public_search_only",
+      "api": "not_verified"
+    },
+    {
+      "id": "work24",
+      "domain": "work24.go.kr",
+      "use": "cross-platform leads and source attribution",
+      "access": "public_search_only",
+      "api": "approved_enterprise_account_and_key_required",
+      "policy_url": "https://www.work24.go.kr/cm/e/a/0110/selectOpenApiIntro.do"
+    },
+    {
+      "id": "jasoseol",
+      "domain": "jasoseol.com",
+      "use": "conglomerate hiring and official detail leads",
+      "access": "public_search_only",
+      "api": "not_verified"
+    },
+    {
+      "id": "zighang",
+      "domain": "zighang.com",
+      "use": "technical role and company discovery",
+      "access": "public_search_only",
+      "api": "not_verified"
+    },
+    {
+      "id": "kjobs",
+      "domain": "kjobs.co.kr",
+      "use": "group and employer recruiting leads",
+      "access": "public_search_only",
+      "api": "not_verified"
+    },
+    {
+      "id": "linkedin",
+      "domain": "linkedin.com",
+      "use": "employer posts and official links",
+      "access": "public_search_only",
+      "api": "not_verified"
+    }
+  ],
+  "gap_priority": [
+    {
+      "sources": [
+        "autoever",
+        "hyundaicapital",
+        "samsung",
+        "lg",
+        "kbbank",
+        "kbfg",
+        "kofia",
+        "shinhansec"
+      ],
+      "providers": [
+        "jobkorea",
+        "saramin",
+        "remember",
+        "work24",
+        "jasoseol",
+        "kjobs"
+      ]
+    },
+    {
+      "sources": [
+        "mobility",
+        "oliveyoung",
+        "kakao",
+        "naver",
+        "coupang",
+        "toss",
+        "kakaostyle"
+      ],
+      "providers": [
+        "wanted",
+        "remember",
+        "zighang",
+        "jobkorea",
+        "linkedin"
+      ]
+    }
+  ],
+  "rules": [
+    "Search each employer independently; use Korean and English role synonyms and recent 3-day overlap. For missing sources include employer-only query because combined postings may not mention backend.",
+    "Compare exact hiring employer and role, official posting ID, dates and explicit official link. Contractors serving a target firm are not the target firm's employees. Do not merge merely similar titles.",
+    "Multiple syndicated copies are not independent evidence of live application. Preserve per-provider access failures separately from absence.",
+    "Check older indexed dates and closed/expired controls. Discovery-only rows have uncertain employer-official status; do not mark verified permanent or active without evidence.",
+    "Report number of unique newly found leads, independently verified official links, duplicate/irrelevant leads and unresolved items separately; no denominator-free recall claim."
+  ]
+}

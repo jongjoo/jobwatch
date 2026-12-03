@@ -628,18 +628,45 @@ def candidate_priority(job):
     return 2
 
 def prioritize_jobs(jobs, old):
-    """Alternate new and historical jobs; rotate old jobs by last attempted time."""
+    """Discover and verify new relevant postings before spending budget on history.
+
+    Previously listed jobs that have never had a real detail attempt still belong
+    to the discovery queue. Prefer a newly seen broad IT posting over a routine
+    recheck of a known backend role. Rotate the remaining historical work.
+    """
     known=old.get('jobs',{})
-    fresh=sorted((j for j in jobs if j['id'] not in known),key=lambda j:(candidate_priority(j),not j['listed'],j['title']))
-    existing=sorted((j for j in jobs if j['id'] in known),key=lambda j:(candidate_priority(j),known[j['id']].get('last_detail_attempt_at') or known[j['id']].get('detail_checked_at') or '',not j['listed'],j['title']))
-    result=[]
-    for tier in range(4):
-        a=[j for j in fresh if candidate_priority(j)==tier]
-        b=[j for j in existing if candidate_priority(j)==tier]
-        for i in range(max(len(a),len(b))):
-            if i<len(a):result.append(a[i])
-            if i<len(b):result.append(b[i])
-    return result
+    def last_attempt(j):
+        p=known.get(j['id'],{})
+        return p.get('last_detail_attempt_at') or p.get('detail_checked_at') or ''
+    def unseen(j):
+        return j['id'] not in known or not last_attempt(j)
+    return sorted(jobs,key=lambda j:(
+        candidate_priority(j)>=3,
+        not (unseen(j) and candidate_priority(j)<=1),
+        candidate_priority(j),
+        not unseen(j),
+        not j.get('listed',False),
+        last_attempt(j),
+        j['title'],j['id']))
+
+def last_real_detail_status(record):
+    """A skipped detail check is not an access failure or a recovery event."""
+    if not record:return None
+    if record.get('last_real_detail_status'):return record['last_real_detail_status']
+    status=record.get('detail_status')
+    if status!='not_attempted':return status
+    previous=record.get('previous_verified') or {}
+    if previous and previous.get('detail_checked_at') and previous['detail_checked_at']==record.get('last_detail_attempt_at'):
+        return 'matched_detail_review'
+    return None
+
+def list_discovery_events(observations, previous, stamp):
+    """Report a first official list observation without inventing a detail URL."""
+    return [{'event':'first_list_only_discovery','id':o['observation_id'],
+             'title':o['title'],'url':o['list_url'],'source':o['source'],
+             'observed_at':stamp,'deadline':o.get('deadline'),
+             'start_date':o.get('start_date'),'application':'unverified'}
+            for o in observations if o['observation_id'] not in (previous or {})]
 
 def merge_state(old,current,stamp):
     records=dict(old.get('jobs',{})); changes=[]
@@ -648,6 +675,8 @@ def merge_state(old,current,stamp):
         n['first_seen']=prev['first_seen'] if prev else stamp
         n['last_seen']=stamp if j.get('listed') else (prev or {}).get('last_seen')
         n['last_detail_attempt_at']=j.get('detail_checked_at') or (prev or {}).get('last_detail_attempt_at') or (prev or {}).get('detail_checked_at')
+        last_status=last_real_detail_status(prev)
+        n['last_real_detail_status']=last_status if j.get('detail_status')=='not_attempted' else j.get('detail_status')
         n['last_observed_at']=stamp if j.get('listed') or j.get('detail_status')=='matched_detail_review' else (prev or {}).get('last_observed_at') or (prev or {}).get('last_seen')
         n['last_record_update_at']=stamp
         if prev and j.get('detail_status')!='matched_detail_review' and prev.get('detail_status')=='matched_detail_review':
@@ -657,7 +686,7 @@ def merge_state(old,current,stamp):
             n['previous_verified']=prev['previous_verified']
         if prev is None: event='first_discovered' if j.get('listed') else 'web_first_checked' if j.get('discovery')=='web_discovery' else 'seed_first_checked'
         elif j.get('detail_hash') and (prev.get('detail_hash') or (prev.get('previous_verified') or {}).get('detail_hash')) and j.get('detail_hash_version')==(prev.get('detail_hash_version') if prev.get('detail_hash') else (prev.get('previous_verified') or {}).get('detail_hash_version')) and j['detail_hash']!=(prev.get('detail_hash') or (prev.get('previous_verified') or {}).get('detail_hash')): event='detail_changed_review'
-        elif j.get('detail_status')=='matched_detail_review' and prev.get('detail_status')!='matched_detail_review': event='detail_recovered'
+        elif j.get('detail_status')=='matched_detail_review' and last_status!='matched_detail_review': event='detail_recovered' if last_status else 'detail_first_verified'
         elif j.get('listed') and not prev.get('last_seen'): event='first_list_discovery'
         else: event=None
         if event: changes.append({'event':event,'id':key,'title':n['title'],'url':n['url'],'observed_at':stamp})
@@ -728,6 +757,7 @@ def run(args):
     observations=[o for a in audits for attempt in a.get('attempts',[]) for o in attempt.get('list_observations',[])]
     reconciled,ledger=reconcile_list_observations(observations,supplemental,old.get('list_observation_ledger',{}),stamp)
     state['list_observation_ledger']=ledger
+    changes.extend(list_discovery_events(reconciled,old.get('list_observation_ledger',{}),stamp))
     atomic_json(statefile,state)
     report={'generated_at':iso(),'started_at':stamp,'mode':args.mode,'source_count':len(sources),'list_sources_with_items':sum(a.get('identified',0)>0 for a in audits),'list_coverage_proven':False,'overall_recall':None,'unconfigured':cfg.get('unconfigured',[]),'audits':audits,'changes':changes,'candidates':[state['jobs'][j['id']] for j in current if j['related']],'baseline':not bool(old.get('jobs')),'verification_policy':'All candidates require human/AI official detail and current application review; no automated confirmed-active assertions.'}
     # Full cumulative state is separate from this run; stale records are never proof of active hiring.
@@ -740,6 +770,10 @@ def run(args):
     report['list_observation_ledger_count']=len(ledger)
     report['list_index_correlated_count']=sum(bool(o.get('index_correlated_url')) for o in reconciled)
     report['list_only_source_count']=len({o['source'] for o in report['list_only_observations']})
+    # List-only evidence is valuable discovery, but never inflate link coverage.
+    list_sources={o['source'] for o in reconciled}
+    report['sources_with_any_list_evidence']=len(list_sources | {a['source'] for a in audits if a.get('identified',0)>0})
+    for a in audits:a['list_observation_count']=sum(o['source']==a['source'] for o in reconciled)
     report['verification_deprioritized_count']=sum(j['related'] and candidate_priority(j)==3 for j in current)
     report['web_review_only']=unmatched
     report['stored_job_count']=len(state['jobs'])
@@ -747,6 +781,12 @@ def run(args):
     report['history_recheck_count']=sum(j.get('discovery')=='history_recheck' and j.get('detail_checked_at') is not None for j in current)
     report['existing_detail_recheck_count']=sum(j['id'] in old.get('jobs',{}) for j in checked)
     report['new_detail_check_count']=sum(j['id'] not in old.get('jobs',{}) for j in checked)
+    def never_attempted(j):
+        p=old.get('jobs',{}).get(j['id'],{})
+        return not (p.get('last_detail_attempt_at') or p.get('detail_checked_at'))
+    report['first_detail_eligible']=sum(never_attempted(j) and candidate_priority(j)<=1 for jobs in by_source.values() for j in jobs)
+    report['first_detail_attempt_count']=sum(never_attempted(j) and candidate_priority(j)<=1 for j in checked)
+    report['first_detail_matched_count']=sum(never_attempted(j) and candidate_priority(j)<=1 and j.get('detail_status')=='matched_detail_review' for j in checked)
     report['detail_worker_errors']=detail_worker_errors
     report['detail_attempt_count']=len(checked)
     report['priority_detail_eligible']=sum(candidate_priority(j)==0 for jobs in by_source.values() for j in jobs)
@@ -768,7 +808,7 @@ def run(args):
     # Small, structured reporting index; full records and evidence remain in latest/state.
     fields=('id','source','source_name','group','title','url','verification_priority','listed','discovery','first_seen','last_seen','detail_status','employment','deadline','deadline_time','posted_date','workplace','geography','experience','technologies','application','experience_years','experience_bound','detail_adapter','last_detail_attempt_at','detail_checked_at','previous_verified')
     index={k:report[k] for k in ('generated_at','started_at','mode','run_id','code_sha','slot_date','trigger','collection_status','source_count','list_sources_with_items','source_link_coverage','detail_attempt_count','detail_matched_count','detail_match_rate','overall_recall','stored_job_count','stored_related_count','supplemental_web_count','history_recheck_count','unconfigured','baseline','changes','watchlist','web_review_only','excluded_outside_korea')}
-    index['audits']=[{k:a.get(k) for k in ('source','name','group','identified','related','status','unique_pages','repeated_pages','minimum_pages_with_items_met')}|{'errors':list(dict.fromkeys(([a['error']] if a.get('error') else [])+[x.get('error') for x in a.get('attempts',[]) if x.get('error')]))} for a in audits]
+    index['audits']=[{k:a.get(k) for k in ('source','name','group','identified','related','status','unique_pages','repeated_pages','minimum_pages_with_items_met','list_observation_count')}|{'errors':list(dict.fromkeys(([a['error']] if a.get('error') else [])+[x.get('error') for x in a.get('attempts',[]) if x.get('error')]))} for a in audits]
     index['candidates']=[{k:j[k] for k in fields if k in j and j[k] is not None} for j in report['candidates']]
     # Keep scheduled windows separate from manual runs. Persist recent event history
     # so repeated executions between reports do not erase earlier discoveries.
@@ -787,6 +827,7 @@ def run(args):
     index['verification_deprioritized_count']=report['verification_deprioritized_count']
     index['existing_detail_recheck_count']=report['existing_detail_recheck_count']
     index['new_detail_check_count']=report['new_detail_check_count']
+    for key in ('sources_with_any_list_evidence','first_detail_eligible','first_detail_attempt_count','first_detail_matched_count'):index[key]=report[key]
     events_path=outdir/'recent_events.json'
     prior_events=[]
     if events_path.exists():
@@ -816,7 +857,7 @@ def run(args):
     lines=[f"# 채용 수집 스냅샷 — {report['generated_at']}",f"- 소스: {report['list_sources_with_items']}/{len(sources)}에서 개별 링크 발견 (목록 전수 확인율 아님)",f"- 기준선 첫 실행: {report['baseline']}",f"- 누적 {report['stored_job_count']}건 / 기술 관련 {report['stored_related_count']}건 / 기존 목록 미노출 재확인 {report['history_recheck_count']}건",'- 전체 공고 발견율: 측정 불가 / 모든 후보는 공식 재검증 필요','', '## 신규 발견 및 변경 후보']
     index={c['id']:c for c in report['candidates']}
     for e in changes:
-        if e['id'] in index:lines.append(f"- {e['event']} | [{e['title']}]({e['url']})")
+        if e['id'] in index or e['event']=='first_list_only_discovery':lines.append(f"- {e['event']} | [{e['title']}]({e['url']})")
     lines+=['','## 개별 주소 미확보 공식 목록 관찰']+[f"- {o['title']} | {o['start_date']}~{o['deadline']} | {o['status']} | 목록: {o['list_url']}" for o in report['list_only_observations']]
     lines+=['','## 전체 관련 후보 (현재 실행에서 관찰)']
     for j in report['candidates']:lines.append(f"- [{j['title']}]({j['url']}) | {j['source_name']} | {j.get('detail_status')} | {j.get('employment','unknown')} | 마감 {j.get('deadline') or '미확인'}")

@@ -1,23 +1,86 @@
-# 채용 수집 스냅샷 — 2026-12-03T19:25:49+09:00
-- 소스: 15/24에서 개별 링크 발견 (목록 전수 확인율 아님)
+# 채용 수집 스냅샷 — 2026-12-03T21:05:50+09:00
+- 소스: 16/24에서 개별 링크 발견 (목록 전수 확인율 아님)
 - 기준선 첫 실행: False
-- 누적 542건 / 기술 관련 225건 / 기존 목록 미노출 재확인 4건
+- 누적 742건 / 기술 관련 295건 / 기존 목록 미노출 재확인 7건
 - 전체 공고 발견율: 측정 불가 / 모든 후보는 공식 재검증 필요
 
 ## 신규 발견 및 변경 후보
-- detail_recovered | [인사 담당자 경력 채용](https://careers.woorifis.com/job_posting/iGBMTHrR)
-- detail_recovered | [네트워크 운영/관리 경력 채용](https://careers.woorifis.com/job_posting/TTYD7rpV)
-- first_discovered | [단말 보안솔루션 운영 경력 채용](https://careers.woorifis.com/job_posting/Kyln9O5x)
-- first_discovered | [Business Development Manager 사업개발 ・ B2B제휴 ・ 파트너십 플레이스](https://toss.im/career/job-detail?job_id=6088346003)
-- detail_recovered | [Server Developer (Commerce) Kotlin ・ Java ・ Spring ・ Backend 토스](https://toss.im/career/job-detail?job_id=6085421003)
-- first_discovered | [Sr. Security Automation Engineer (Detection Engineering)](https://www.coupang.jobs/kr/jobs/8418436/sr-security-automation-engineer-detection-engineering/?gh_jid=8418436)
-- first_discovered | [Senior Threat Detection Engineer](https://www.coupang.jobs/kr/jobs/8188040/senior-threat-detection-engineer/?gh_jid=8188040)
-- first_discovered | [Staff Computer Vision Engineer - Search AI Product Engineering](https://www.coupang.jobs/kr/jobs/8207114/staff-computer-vision-engineer-search-ai-product-engineering/?gh_jid=8207114)
-- first_discovered | [한화커넥트 시설/공사관리 경력직 채용 (보훈대상자 우대)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20244)
-- first_discovered | [[한화라이프랩] IT 기획·운영 리더 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20234)
-- first_discovered | [한화솔루션 운영부문 인사운영 경력직 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20220)
+- first_discovered | [[2026 신입사원 수시채용] IT 개발/운영 부문](https://careers.woorifis.com/job_posting/zqLtaN9b)
+- detail_recovered | [PCMS/원장 정정 운영 경력 채용](https://careers.woorifis.com/job_posting/MC7Udsm4)
+- detail_recovered | [VDI 운영/관리 경력 채용](https://careers.woorifis.com/job_posting/DsJt5G2F)
+- detail_recovered | [ML Backend Engineer ML ・ Backend ・ Python ・ 모델서빙 뱅크](https://toss.im/career/job-detail?job_id=6600650003)
+- detail_recovered | [Network Software Engineer golang ・ 백엔드 ・ 제로트러스트 ・ 네트워크 토스](https://toss.im/career/job-detail?job_id=6620395003)
+- detail_recovered | [Server Developer (Ads) Kotlin ・ Java ・ Spring ・ Backend 토스](https://toss.im/career/job-detail?job_id=6095529003)
+- first_discovered | [QA Engineer (광고) IT SW QA Engineer 경력 4년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/246625)
+- first_discovered | [TPM (광고) IT TPM 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/243832)
+- first_discovered | [ML Engineer (광고) IT AI Engineering 경력 3년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/243830)
+- first_discovered | [SRE (광고) IT SRE 경력 4년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/243828)
+- first_discovered | [Data Engineer (광고) IT Data Engineering 경력 4년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/243827)
+- first_discovered | [Front-end Engineer (광고) IT Front-end Engineering 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/243826)
+- first_discovered | [Back-end Engineer (광고) IT Back-end Engineering 경력 4년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/243825)
+- first_discovered | [Product Manager - Post-Purchase (포스트오더) IT Product Management 경력 4~7년 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/242737)
+- first_discovered | [Product Manager - Beauty Experience (Omnichannel) IT Product Management 경력 8년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/241750)
+- first_discovered | [Product Manager - Catalog & Listing (상품) IT Product Management 경력 4년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/241446)
+- first_discovered | [커머스플랫폼유닛 iOS 개발채용 IT iOS App Engineering 경력 5~15년 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/241348)
+- first_discovered | [Product Manager - Product Detail Page (상품상세) IT Product Management 경력 4~7년 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/240540)
+- first_discovered | [개발 BM (PB 식품/글로벌) 제조 BM 경력 3~7년 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/240437)
+- first_discovered | [개발 BM (PB 식품/올더베러) 제조 BM 경력 3~6년 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/240436)
+- first_discovered | [글로벌B2B 디지털 퍼포먼스 마케터 마케팅 퍼포먼스마케팅 경력 4~11년 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/240257)
+- first_discovered | [Product Manager - Payment/Point (결제&포인트) IT Product Management 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/240029)
+- first_discovered | [Product Manager - 물류/SCM IT Product Management 경력 7년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/239638)
+- first_discovered | [Product Manager - Contact Center Platform (고객센터) IT Product Management 경력 4~10년 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/239595)
+- first_discovered | [AX 전략 담당자 IT AI전략 경력 5~10년 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/237053)
+- first_discovered | [Product Manager - Coupons & Promotions (쿠폰&증정) IT Product Management 경력 5~11년 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/236487)
+- first_discovered | [개발 BM (미용소품, 생활용품) 제조 BM 경력 4~6년 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/235736)
+- first_discovered | [개발 BM (PB 식품/딜라이트 프로젝트) 제조 BM 경력 3~6년 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/235637)
+- first_discovered | [Product Manager - Discovery (US mall) IT Product Management 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/235233)
+- first_discovered | [Product Manager - Product (US mall) IT Product Management 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/235228)
+- first_discovered | [Product Manager - In-store Payment IT Product Management 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/234974)
+- first_discovered | [Data Service Engineer (Back-end) IT Back-end Engineering 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/234451)
+- first_discovered | [Data Analytics Engineer IT Data Engineering 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/234445)
+- first_discovered | [QA Engineer (Domestic) IT SW QA 경력 3년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/233823)
+- first_discovered | [Product Manager - Store Operations IT Product Management 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/233655)
+- first_discovered | [글로벌 재고운영 및 정산지원 담당자(계약직) 경영지원 글로벌플랫폼운영 경력 1년 이상 계약직 CJ올리브영](https://career.oliveyoung.com/ko/o/231484)
+- first_discovered | [글로벌몰 중화권 소셜/바이럴 마케터 (역직구 플랫폼) 마케팅 글로벌마케팅 경력 9년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/228301)
+- first_discovered | [Data Platform&Governance Engineer IT Data Engineering 경력 7년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/227038)
+- first_discovered | [Network RE IT 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/226573)
+- first_discovered | [Data Architect (시니어) IT Data Architect 경력 10년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/225827)
+- first_discovered | [검색 플랫폼 개발자 (Front-end) IT Front-end Engineering 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/220350)
+- first_discovered | [Product Manager - 광고/SSP IT Product Management 경력 5~11년 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/219729)
+- first_discovered | [Product Manager - 광고/DMP IT Product Management 경력 5~11년 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/219728)
+- first_discovered | [개발 BM (기초화장품, 헤어용품) BM 경력 5~9년 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/217561)
+- first_discovered | [Data Analyst (분석) IT Data Analyst 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/215069)
+- first_discovered | [TPM (Tech. Project Management) IT Product Management 경력 10년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/214975)
+- first_discovered | [AI Engineer (추천) IT AI Engineering 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/213973)
+- first_discovered | [Data Scientist (AI 추천) IT Data Scientist 경력 3년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/213964)
+- first_discovered | [글로벌몰 Technical Program Manager (TPM) IT TPM 경력 4년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/213797)
+- first_discovered | [Back-end Engineer (추천) IT Back-end Engineering 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/213410)
+- first_discovered | [Product Manager - Review (리뷰) IT Product Management 경력 3년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/213037)
+- first_discovered | [리테일미디어 사업 기획/데이터분석 담당자 CJ올리브영](https://career.oliveyoung.com/ko/o/211310)
+- first_discovered | [커머스플랫폼유닛 Front-end 개발채용 IT Front-end Engineering 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211292)
+- first_discovered | [코어플랫폼유닛 Back-end 개발채용 IT Back-end Engineering 경력 4년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211293)
+- first_discovered | [커머스플랫폼유닛 Back-end 개발채용 IT Back-end Engineering 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211291)
+- first_discovered | [Product Manager - Global E-Commerce (디스커버리/결제정산) IT Product Management 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211284)
+- first_discovered | [Product Data Analyst - Commerce IT Data Analyst 경력 3년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211277)
+- first_discovered | [Data Architect (주니어) IT Data Architect 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211274)
+- first_discovered | [엔터프라이즈플랫폼유닛 Front-end 개발채용 IT Front-end Engineering 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211265)
+- first_discovered | [엔터프라이즈플랫폼유닛 Back-end 개발채용 IT Back-end Engineering 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211264)
+- first_discovered | [Data Scientist IT Data Scientist 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211262)
+- first_discovered | [검색 플랫폼 개발자 (Back-end) IT Back-end Engineering 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211248)
+- first_discovered | [DBA IT 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211246)
+- first_discovered | [SRE IT 경력 7년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211245)
+- first_discovered | [QA Engineer (Global) IT SW QA 경력 3년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211243)
+- first_discovered | [QA Ops Engineer (Test Automation) IT SW QA 경력 10년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211242)
+- first_discovered | [Product Manager - Merchant Platform (파트너플랫폼) IT Product Management 경력 4년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211236)
+- first_discovered | [Product Manager - Account & Membership (회원&멤버십) IT Product Management 경력 7년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211235)
+- first_discovered | [Product Manager - Commerce Display IT Product Management 경력 8년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211232)
+- first_discovered | [Data Engineer IT Data Engineering 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211233)
+- first_discovered | [IT 인프라 기획 담당자 경영지원 IT전략 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211164)
+- first_discovered | [글로벌 이커머스 해외영업/운영 담당자(아마존/ 틱톡샵) 영업 글로벌플랫폼운영 경력 2년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211157)
 - detail_changed_review | [경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)](https://www.samsungcareers.com/hr/?no=23547)
 - detail_changed_review | [경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)](https://www.samsungcareers.com/hr/?no=23523)
+- web_first_checked | [[비즈테크아이] QMS 구축 프로젝트 PM/PL 모집 (경력)](https://careers.lg.com/apply/detail?id=1002287)
+- web_first_checked | [[비즈테크아이] QMS 구축 프로젝트 분석/설계 담당자 모집 (경력)](https://careers.lg.com/apply/detail?id=1002288)
 
 ## 개별 주소 미확보 공식 목록 관찰
 - 삼성전자 DX부문 경력사원 채용(영덕연수원 가스안전관리) | 2026-12-03~2026-12-07 | list_only | 목록: https://www.samsungcareers.com/hr/?ty=B
@@ -27,6 +90,13 @@
 - 삼성중공업 경력사원 채용(보건관리, 외국인 안전관리) | 2026-11-24~2026-12-07 | list_only | 목록: https://www.samsungcareers.com/hr/?ty=B
 - 삼성문화재단 경력사원 채용(개인정보보호, AI·IT보안) | 2026-11-24~2026-12-07 | list_only | 목록: https://www.samsungcareers.com/hr/?ty=B
 - 삼성디스플레이 경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전) | 2026-11-16~2026-12-07 | list_only | 목록: https://www.samsungcareers.com/hr/?ty=B
+- 원신한·제휴서비스부 경력직 채용 | None~2026-12-13 | list_only | 목록: https://recruit.shinhansec.com/recruit/list.do
+- 데이터마케팅부 경력직 채용 | None~2026-12-20 | list_only | 목록: https://recruit.shinhansec.com/recruit/list.do
+- '26년도 PB 경력직 공개채용 (상시) | None~2026-12-31 | list_only | 목록: https://recruit.shinhansec.com/recruit/list.do
+- AX본부 경력직 채용 | None~2027-01-03 | list_only | 목록: https://recruit.shinhansec.com/recruit/list.do
+- 슈퍼SOL추진단 경력직 채용 | None~2027-01-03 | list_only | 목록: https://recruit.shinhansec.com/recruit/list.do
+- 회계부 경력직 채용 | None~2026-11-29 | list_only | 목록: https://recruit.shinhansec.com/recruit/list.do
+- PE신기술투자부 경력직 채용 | None~2026-11-29 | list_only | 목록: https://recruit.shinhansec.com/recruit/list.do
 
 ## 전체 관련 후보 (현재 실행에서 관찰)
 - [매매 백엔드 개발자(시니어)](https://career.kakaopaysec.com/job_posting/rRc98jGW) | 카카오페이증권 | matched_detail_review | permanent_text | 마감 미확인
@@ -36,10 +106,11 @@
 - [백엔드 개발자 (물류 시스템)](https://career.kakaostyle.com/job_posting/W2RjpUDV) | 카카오스타일 | matched_detail_review | permanent_text | 마감 미확인
 - [백엔드 개발자 (전시 시스템)](https://career.kakaostyle.com/job_posting/4CYXPV46) | 카카오스타일 | matched_detail_review | permanent_text | 마감 미확인
 - [백엔드 개발자 (지그재그 서비스)](https://career.kakaostyle.com/job_posting/PRRnrNZa) | 카카오스타일 | matched_detail_review | permanent_text | 마감 미확인
+- [ML Backend Engineer ML ・ Backend ・ Python ・ 모델서빙 뱅크](https://toss.im/career/job-detail?job_id=6600650003) | 토스 계열 | matched_detail_review | permanent_text | 마감 미확인
+- [Network Software Engineer golang ・ 백엔드 ・ 제로트러스트 ・ 네트워크 토스](https://toss.im/career/job-detail?job_id=6620395003) | 토스 계열 | matched_detail_review | permanent_text | 마감 미확인
+- [Server Developer (Ads) Kotlin ・ Java ・ Spring ・ Backend 토스](https://toss.im/career/job-detail?job_id=6095529003) | 토스 계열 | matched_detail_review | permanent_text | 마감 미확인
 - [Server Developer (Commerce) Kotlin ・ Java ・ Spring ・ Backend 토스](https://toss.im/career/job-detail?job_id=6085421003) | 토스 계열 | matched_detail_review | permanent_text | 마감 미확인
-- [Tech Lead (Server) Backend ・ Tech ・ Leadership ・ Server 토스](https://toss.im/career/job-detail?job_id=7519850003) | 토스 계열 | matched_detail_review | permanent_text | 마감 미확인
-- [서버 개발자 (Platform)](https://toss.im/career/job-detail?job_id=4521687003) | 토스 계열 | matched_detail_review | permanent_text | 마감 미확인
-- [서버 개발자 (Platform/Product)](https://toss.im/career/job-detail?job_id=4076131003) | 토스 계열 | matched_detail_review | permanent_text | 마감 미확인
+- [[2026 신입사원 수시채용] IT 개발/운영 부문](https://careers.woorifis.com/job_posting/zqLtaN9b) | 우리에프아이에스 | matched_detail_review | permanent_text | 마감 미확인
 - [시스템 개발 및 운영(책임급) 경력 채용](https://careers.woorifis.com/job_posting/95TSWFxh) | 우리에프아이에스 | matched_detail_review | permanent_text | 마감 미확인
 - [[공동체] 카카오모빌리티 백엔드 개발자(공간정보 시스템 개발)](https://careers.kakao.com/jobs/S-4757?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1) | 카카오 | identity_unproven | unknown | 마감 미확인
 - [[공동체] 카카오모빌리티 백엔드 개발자(내비 서비스)](https://careers.kakao.com/jobs/S-4752) | 카카오 | identity_unproven | unknown | 마감 미확인
@@ -48,11 +119,19 @@
 - [[공동체] 카카오스타일 백엔드 개발자 (지그재그 서비스)](https://careers.kakao.com/jobs/S-4785?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1) | 카카오 | identity_unproven | unknown | 마감 미확인
 - [백엔드 개발자(공간정보 시스템 개발)](https://kakaomobility.career.greetinghr.com/ko/o/236791) | 카카오모빌리티 | identity_unproven | unknown | 마감 미확인
 - [백엔드 개발자(내비 서비스)](https://kakaomobility.career.greetinghr.com/ko/o/236686) | 카카오모빌리티 | identity_unproven | unknown | 마감 미확인
-- [ML Backend Engineer ML ・ Backend ・ Python ・ 모델서빙 뱅크](https://toss.im/career/job-detail?job_id=6600650003) | 토스 계열 | not_attempted | unknown | 마감 미확인
-- [Network Software Engineer golang ・ 백엔드 ・ 제로트러스트 ・ 네트워크 토스](https://toss.im/career/job-detail?job_id=6620395003) | 토스 계열 | not_attempted | unknown | 마감 미확인
-- [Server Developer (Ads) Kotlin ・ Java ・ Spring ・ Backend 토스](https://toss.im/career/job-detail?job_id=6095529003) | 토스 계열 | not_attempted | unknown | 마감 미확인
+- [Back-end Engineer (광고) IT Back-end Engineering 경력 4년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/243825) | CJ올리브영 | identity_unproven | unknown | 마감 미확인
+- [Back-end Engineer (추천) IT Back-end Engineering 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/213410) | CJ올리브영 | identity_unproven | unknown | 마감 미확인
+- [Data Service Engineer (Back-end) IT Back-end Engineering 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/234451) | CJ올리브영 | identity_unproven | unknown | 마감 미확인
+- [검색 플랫폼 개발자 (Back-end) IT Back-end Engineering 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211248) | CJ올리브영 | identity_unproven | unknown | 마감 미확인
+- [검색 플랫폼 개발자 (Front-end) IT Front-end Engineering 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/220350) | CJ올리브영 | identity_unproven | unknown | 마감 미확인
+- [엔터프라이즈플랫폼유닛 Back-end 개발채용 IT Back-end Engineering 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211264) | CJ올리브영 | identity_unproven | unknown | 마감 미확인
+- [커머스플랫폼유닛 Back-end 개발채용 IT Back-end Engineering 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211291) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [코어플랫폼유닛 Back-end 개발채용 IT Back-end Engineering 경력 4년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211293) | CJ올리브영 | not_attempted | unknown | 마감 미확인
 - [Server Developer Kotlin ・ Java ・ Spring ・ Backend 토스 외 6개 계열사](https://toss.im/career/job-detail?job_id=4071141003) | 토스 계열 | detail_scope_unproven | unknown | 마감 미확인
 - [Server Developer [산업기능요원/전문연구요원] 병역특례 ・ 개발 ・ Kotlin ・ Spring 토스](https://toss.im/career/job-detail?job_id=4773428003) | 토스 계열 | identity_unproven | unknown | 마감 미확인
+- [Tech Lead (Server) Backend ・ Tech ・ Leadership ・ Server 토스](https://toss.im/career/job-detail?job_id=7519850003) | 토스 계열 | not_attempted | unknown | 마감 미확인
+- [서버 개발자 (Platform)](https://toss.im/career/job-detail?job_id=4521687003) | 토스 계열 | not_attempted | unknown | 마감 미확인
+- [서버 개발자 (Platform/Product)](https://toss.im/career/job-detail?job_id=4076131003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [Senior Staff, Security Engineer](https://www.coupang.jobs/kr/jobs/8124210/senior-staff-security-engineer/?gh_jid=8124210) | 쿠팡·쿠팡페이 | matched_detail_review | unknown | 마감 미확인
 - [Senior Threat Detection Engineer](https://www.coupang.jobs/kr/jobs/8188040/senior-threat-detection-engineer/?gh_jid=8188040) | 쿠팡·쿠팡페이 | matched_detail_review | unknown | 마감 미확인
 - [Sr. Security Automation Engineer (Detection Engineering)](https://www.coupang.jobs/kr/jobs/8418436/sr-security-automation-engineer-detection-engineering/?gh_jid=8418436) | 쿠팡·쿠팡페이 | matched_detail_review | unknown | 마감 미확인
@@ -66,19 +145,18 @@
 - [[네이버웹툰] AI Engineer (웹툰/웹소설 자동 번역) (경력)](https://recruit.navercorp.com/rcrt/view.do?annoId=30005755&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=) | NAVER 계열 | matched_detail_review | full_time_only_not_permanent_proof | 마감 2026-12-13
 - [[네이버웹툰] IT Ops Engineer (경력)](https://recruit.navercorp.com/rcrt/view.do?annoId=30005751&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=) | NAVER 계열 | matched_detail_review | full_time_only_not_permanent_proof | 마감 2026-12-13
 - [[네이버웹툰] Jr. IT Ops Engineer (경력)](https://recruit.navercorp.com/rcrt/view.do?annoId=30005710&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=) | NAVER 계열 | matched_detail_review | full_time_only_not_permanent_proof | 마감 2026-12-06
-- [경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)](https://www.samsungcareers.com/hr/?no=23523) | 삼성 Careers | matched_detail_review | unknown | 마감 2026-12-07
-- [경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)](https://www.samsungcareers.com/hr/?no=23547) | 삼성 Careers | matched_detail_review | unknown | 마감 2026-12-07
+- [경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)](https://www.samsungcareers.com/hr/?no=23523) | 삼성 Careers | matched_detail_review | unknown | 마감 미확인
+- [경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)](https://www.samsungcareers.com/hr/?no=23547) | 삼성 Careers | matched_detail_review | unknown | 마감 미확인
 - [솔루션 개발 PL 경력 채용](https://careers.woorifis.com/job_posting/8EJjdCKB) | 우리에프아이에스 | matched_detail_review | permanent_text | 마감 미확인
 - [시스템 운영 경력 채용](https://careers.woorifis.com/job_posting/9PoX7kBx) | 우리에프아이에스 | matched_detail_review | permanent_text | 마감 미확인
 - [IT솔루션부 경력직 채용 관리 IT/디지털 IT운영 경력 2년 이상 BNK투자증권 2026. 12. 06, 14:59까지 D -3](https://careers.bnkfn.co.kr/ko/o/245906) | BNK투자증권 | identity_unproven | unknown | 마감 미확인
-- [Staff Computer Vision Engineer - Search AI Product Engineering](https://www.coupang.jobs/kr/jobs/8207114/staff-computer-vision-engineer-search-ai-product-engineering/?gh_jid=8207114) | 쿠팡·쿠팡페이 | not_attempted | unknown | 마감 미확인
 - [AI Research Engineer (Search & Agent) (경력)](https://careers.kakao.com/jobs/P-14519?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
 - [Data Analytics Engineer (경력)](https://careers.kakao.com/jobs/P-14276?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
 - [Foundation Model Research Engineer_인턴](https://careers.kakao.com/jobs/P-14593?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
 - [LLM Research Engineer (Post-training) (신입/경력)](https://careers.kakao.com/jobs/P-14558?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
 - [LLM Research Engineer (Pre-training) (신입/경력)](https://careers.kakao.com/jobs/P-14559?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
-- [Multimodal LLM Application Research Engineer_인턴](https://careers.kakao.com/jobs/P-14595?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) | 카카오 | identity_unproven | unknown | 마감 미확인
-- [Multimodal LLM Research Engineer (경력)](https://careers.kakao.com/jobs/P-14402?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
+- [Multimodal LLM Application Research Engineer_인턴](https://careers.kakao.com/jobs/P-14595?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
+- [Multimodal LLM Research Engineer (경력)](https://careers.kakao.com/jobs/P-14402?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) | 카카오 | identity_unproven | unknown | 마감 미확인
 - [[공동체] 카카오모빌리티 자율주행 시스템 엔지니어 (R&D)](https://careers.kakao.com/jobs/S-4737?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
 - [[공동체] 카카오페이 DevOps 엔지니어 - 클러스터 구축/운영 및 CICD 파이프라인 개발/운영](https://careers.kakao.com/jobs/S-4781?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
 - [[공동체] 카카오페이 IT 예산 관리 담당자](https://careers.kakao.com/jobs/S-4778?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
@@ -91,6 +169,61 @@
 - [[LG CNS] 클라우드 데이터센터 구축/운영 분야 모집(경력)](https://careers.lg.com/apply/detail?id=1002063) | LG Careers | identity_unproven | unknown | 마감 미확인
 - [[정보보안센터] 퍼블릭 클라우드 보안 경력채용](https://careers.lg.com/apply/detail?id=1001513) | LG Careers | identity_unproven | unknown | 마감 미확인
 - [[NAVER] N배송 주문/배송 플랫폼 기획 (리더급)](https://recruit.navercorp.com/rcrt/view.do?annoId=30005745&sw=&subJobCdArr=&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=) | NAVER 계열 | detail_scope_unproven | unknown | 마감 미확인
+- [AI Engineer (추천) IT AI Engineering 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/213973) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [AX 전략 담당자 IT AI전략 경력 5~10년 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/237053) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [DBA IT 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211246) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [Data Analyst (분석) IT Data Analyst 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/215069) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [Data Analytics Engineer IT Data Engineering 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/234445) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [Data Architect (시니어) IT Data Architect 경력 10년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/225827) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [Data Architect (주니어) IT Data Architect 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211274) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [Data Engineer (광고) IT Data Engineering 경력 4년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/243827) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [Data Engineer IT Data Engineering 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211233) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [Data Platform&Governance Engineer IT Data Engineering 경력 7년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/227038) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [Data Scientist (AI 추천) IT Data Scientist 경력 3년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/213964) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [Data Scientist IT Data Scientist 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211262) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [Front-end Engineer (광고) IT Front-end Engineering 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/243826) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [IT 인프라 기획 담당자 경영지원 IT전략 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211164) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [ML Engineer (광고) IT AI Engineering 경력 3년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/243830) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [Network RE IT 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/226573) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [Product Data Analyst - Commerce IT Data Analyst 경력 3년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211277) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [Product Manager - Account & Membership (회원&멤버십) IT Product Management 경력 7년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211235) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [Product Manager - Beauty Experience (Omnichannel) IT Product Management 경력 8년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/241750) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [Product Manager - Catalog & Listing (상품) IT Product Management 경력 4년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/241446) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [Product Manager - Commerce Display IT Product Management 경력 8년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211232) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [Product Manager - Contact Center Platform (고객센터) IT Product Management 경력 4~10년 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/239595) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [Product Manager - Coupons & Promotions (쿠폰&증정) IT Product Management 경력 5~11년 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/236487) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [Product Manager - Discovery (US mall) IT Product Management 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/235233) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [Product Manager - Global E-Commerce (디스커버리/결제정산) IT Product Management 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211284) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [Product Manager - In-store Payment IT Product Management 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/234974) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [Product Manager - Merchant Platform (파트너플랫폼) IT Product Management 경력 4년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211236) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [Product Manager - Payment/Point (결제&포인트) IT Product Management 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/240029) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [Product Manager - Post-Purchase (포스트오더) IT Product Management 경력 4~7년 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/242737) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [Product Manager - Product (US mall) IT Product Management 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/235228) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [Product Manager - Product Detail Page (상품상세) IT Product Management 경력 4~7년 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/240540) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [Product Manager - Review (리뷰) IT Product Management 경력 3년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/213037) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [Product Manager - Store Operations IT Product Management 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/233655) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [Product Manager - 광고/DMP IT Product Management 경력 5~11년 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/219728) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [Product Manager - 광고/SSP IT Product Management 경력 5~11년 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/219729) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [Product Manager - 물류/SCM IT Product Management 경력 7년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/239638) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [QA Engineer (Domestic) IT SW QA 경력 3년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/233823) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [QA Engineer (Global) IT SW QA 경력 3년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211243) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [QA Engineer (광고) IT SW QA Engineer 경력 4년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/246625) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [QA Ops Engineer (Test Automation) IT SW QA 경력 10년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211242) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [SRE (광고) IT SRE 경력 4년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/243828) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [SRE IT 경력 7년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211245) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [TPM (Tech. Project Management) IT Product Management 경력 10년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/214975) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [TPM (광고) IT TPM 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/243832) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [개발 BM (PB 식품/글로벌) 제조 BM 경력 3~7년 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/240437) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [개발 BM (PB 식품/딜라이트 프로젝트) 제조 BM 경력 3~6년 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/235637) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [개발 BM (PB 식품/올더베러) 제조 BM 경력 3~6년 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/240436) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [개발 BM (기초화장품, 헤어용품) BM 경력 5~9년 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/217561) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [개발 BM (미용소품, 생활용품) 제조 BM 경력 4~6년 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/235736) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [글로벌 이커머스 해외영업/운영 담당자(아마존/ 틱톡샵) 영업 글로벌플랫폼운영 경력 2년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211157) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [글로벌몰 Technical Program Manager (TPM) IT TPM 경력 4년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/213797) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [글로벌몰 중화권 소셜/바이럴 마케터 (역직구 플랫폼) 마케팅 글로벌마케팅 경력 9년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/228301) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [엔터프라이즈플랫폼유닛 Front-end 개발채용 IT Front-end Engineering 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211265) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [커머스플랫폼유닛 Front-end 개발채용 IT Front-end Engineering 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211292) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [커머스플랫폼유닛 iOS 개발채용 IT iOS App Engineering 경력 5~15년 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/241348) | CJ올리브영 | not_attempted | unknown | 마감 미확인
 - [프레임웍 시스템 운영 경력직 채용 (~채용 시 마감)](https://shinhands.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=271677) | 신한DS | identity_unproven | unknown | 마감 미확인
 - [AI Engineer LLM ・ RAG ・ Agent 토스 증권](https://toss.im/career/job-detail?job_id=7990802003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [AI Engineer LLM ・ RAG ・ Agent 토스 증권](https://toss.im/career/job-detail?job_id=7990802003&company=%ED%86%A0%EC%8A%A4) | 토스 계열 | not_attempted | unknown | 마감 미확인
@@ -166,28 +299,31 @@
 - [이체/출납 도메인 운영 Manager 증권 ・ 서비스/상품기획&운영 ・ 이체출납 ・ 원장 ・ 업무개발 증권](https://toss.im/career/job-detail?job_id=7884532003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [토스뱅크 인프라 전직군 집중 채용 (~12/14) 인프라 ・ IDC ・ Systems Engineer ・ Network Engineer 뱅크](https://toss.im/career/job-detail?job_id=8209047003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [토스뱅크 인프라 전직군 집중 채용 (~12/14) 인프라 ・ IDC ・ Systems Engineer ・ Network Engineer 뱅크](https://toss.im/career/job-detail?job_id=8209047003&company=%ED%86%A0%EC%8A%A4%EB%B1%85%ED%81%AC) | 토스 계열 | not_attempted | unknown | 마감 미확인
-- [한화솔루션 운영부문 인사운영 경력직 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20220) | 한화인 통합 채용 | matched_detail_review | permanent_text | 마감 2026-12-06
-- [한화커넥트 시설/공사관리 경력직 채용 (보훈대상자 우대)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20244) | 한화인 통합 채용 | matched_detail_review | permanent_text | 마감 2026-12-06
 - [접수마감 [신한은행] 퇴직연금솔루션부 퇴직연금 마케팅 및 보험계리사 채용 2026.10.02 ~ 2026.10.14 14:00 상시 일반채용 경력 (새 창)](https://shinhan.recruiter.co.kr/career/jobs/129990) | 신한은행 | matched_detail_review | unknown | 마감 미확인
 - [접수중 [신한은행] 2026년 운전원 경력직 채용 공고 D-5 2026.12.01 ~ 2026.12.08 23:00 상시 일반채용 경력 (새 창)](https://shinhan.recruiter.co.kr/career/jobs/135618) | 신한은행 | matched_detail_review | unknown | 마감 미확인
-- [네트워크 운영/관리 경력 채용](https://careers.woorifis.com/job_posting/TTYD7rpV) | 우리에프아이에스 | matched_detail_review | permanent_text | 마감 미확인
-- [단말 보안솔루션 운영 경력 채용](https://careers.woorifis.com/job_posting/Kyln9O5x) | 우리에프아이에스 | matched_detail_review | permanent_text | 마감 미확인
-- [인사 담당자 경력 채용](https://careers.woorifis.com/job_posting/iGBMTHrR) | 우리에프아이에스 | matched_detail_review | permanent_text | 마감 미확인
+- [PCMS/원장 정정 운영 경력 채용](https://careers.woorifis.com/job_posting/MC7Udsm4) | 우리에프아이에스 | matched_detail_review | permanent_text | 마감 미확인
+- [VDI 운영/관리 경력 채용](https://careers.woorifis.com/job_posting/DsJt5G2F) | 우리에프아이에스 | matched_detail_review | permanent_text | 마감 미확인
 - [상시 CJ올리브영 경력 올리브영 경력채용 2026.04.13 ~ 채용시까지](https://recruit.cj.net/recruit/ko/recruit/recruit/detail.fo?zz_jo_num=8634) | CJ그룹 | identity_unproven | unknown | 마감 미확인
 - [[하나금융융합기술원] 2027년 상반기 AI 박사 신입사원 모집 2026.11.09](https://hanati.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=269478) | 하나금융TI | identity_unproven | unknown | 마감 미확인
-- [[한화생명] AX지원팀 'AI 엔지니어(모델링)' 경력채용 (대리급)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20230) | 한화인 통합 채용 | identity_unproven | unknown | 마감 미확인
-- [[한화생명] 데이터전략팀 'Data Scientist' 경력채용 (대리~과장)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20213) | 한화인 통합 채용 | not_attempted | unknown | 마감 미확인
-- [[한화투자증권] CX성장팀_마케팅 전략/기획 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20235) | 한화인 통합 채용 | not_attempted | unknown | 마감 미확인
-- [[한화투자증권] CX성장팀_퍼포먼스 마케팅 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20236) | 한화인 통합 채용 | not_attempted | unknown | 마감 미확인
-- [[한화투자증권] 브랜드성장팀_브랜드 전략/기획 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20232) | 한화인 통합 채용 | not_attempted | unknown | 마감 미확인
+- [[한화생명] AX지원팀 'AI 엔지니어(모델링)' 경력채용 (대리급)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20230) | 한화인 통합 채용 | not_attempted | unknown | 마감 미확인
+- [[한화생명] 데이터전략팀 'Data Scientist' 경력채용 (대리~과장)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20213) | 한화인 통합 채용 | identity_unproven | unknown | 마감 미확인
+- [[한화투자증권] CX성장팀_마케팅 전략/기획 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20235) | 한화인 통합 채용 | identity_unproven | unknown | 마감 미확인
+- [[한화투자증권] CX성장팀_퍼포먼스 마케팅 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20236) | 한화인 통합 채용 | identity_unproven | unknown | 마감 미확인
+- [[한화투자증권] 브랜드성장팀_브랜드 전략/기획 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20232) | 한화인 통합 채용 | identity_unproven | unknown | 마감 미확인
 - [[한화투자증권] 브랜드성장팀_브랜드 통합 마케팅 전략/기획 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20233) | 한화인 통합 채용 | not_attempted | unknown | 마감 미확인
-- [[한화투자증권] 상품운용팀 재산신탁 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20254) | 한화인 통합 채용 | identity_unproven | unknown | 마감 미확인
+- [[한화투자증권] 상품운용팀 재산신탁 경력 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20254) | 한화인 통합 채용 | not_attempted | unknown | 마감 미확인
+- [한화솔루션 운영부문 인사운영 경력직 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20220) | 한화인 통합 채용 | not_attempted | unknown | 마감 미확인
+- [한화커넥트 시설/공사관리 경력직 채용 (보훈대상자 우대)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20244) | 한화인 통합 채용 | not_attempted | unknown | 마감 미확인
 - [AI 거버넌스 담당자(시니어)](https://career.kakaopaysec.com/job_posting/9lexc4wo) | 카카오페이증권 | not_attempted | unknown | 마감 미확인
-- [[CHO] 사내노무사 경력채용](https://careers.lg.com/apply/detail?id=1002216) | LG Careers | not_attempted | unknown | 마감 미확인
+- [[CHO] 사내노무사 경력채용](https://careers.lg.com/apply/detail?id=1002216) | LG Careers | identity_unproven | unknown | 마감 미확인
 - [[CTO] Speech AI 경력 채용](https://careers.lg.com/apply/detail?id=1002062) | LG Careers | not_attempted | unknown | 마감 미확인
-- [[VS본부] 차량용 차세대 통신(Smart Antenna·5G/6G) 분야 경력 채용](https://careers.lg.com/apply/detail?id=1002441) | LG Careers | identity_unproven | unknown | 마감 미확인
-- [[비즈테크아이] 데이터엔지니어링 PL 모집 (경력)](https://careers.lg.com/apply/detail?id=1002372) | LG Careers | identity_unproven | unknown | 마감 미확인
-- [[정보보안센터] 개인정보정책팀 Manager 경력채용](https://careers.lg.com/apply/detail?id=1001511) | LG Careers | identity_unproven | unknown | 마감 미확인
+- [[VS본부] 차량용 차세대 통신(Smart Antenna·5G/6G) 분야 경력 채용](https://careers.lg.com/apply/detail?id=1002441) | LG Careers | not_attempted | unknown | 마감 미확인
+- [[비즈테크아이] QMS 구축 프로젝트 PM/PL 모집 (경력)](https://careers.lg.com/apply/detail?id=1002287) | LG Careers | identity_unproven | unknown | 마감 미확인
+- [[비즈테크아이] QMS 구축 프로젝트 분석/설계 담당자 모집 (경력)](https://careers.lg.com/apply/detail?id=1002288) | LG Careers | identity_unproven | unknown | 마감 미확인
+- [[비즈테크아이] 데이터엔지니어링 PL 모집 (경력)](https://careers.lg.com/apply/detail?id=1002372) | LG Careers | not_attempted | unknown | 마감 미확인
+- [[정보보안센터] 개인정보정책팀 Manager 경력채용](https://careers.lg.com/apply/detail?id=1001511) | LG Careers | not_attempted | unknown | 마감 미확인
+- [글로벌B2B 디지털 퍼포먼스 마케터 마케팅 퍼포먼스마케팅 경력 4~11년 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/240257) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [리테일미디어 사업 기획/데이터분석 담당자 CJ올리브영](https://career.oliveyoung.com/ko/o/211310) | CJ올리브영 | not_attempted | unknown | 마감 미확인
 - [AI Manager AI/ML ・ 거버넌스 ・ 제품전략 ・ 규제대응 뱅크](https://toss.im/career/job-detail?job_id=8217490003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [AI Manager AI/ML ・ 거버넌스 ・ 제품전략 ・ 규제대응 뱅크](https://toss.im/career/job-detail?job_id=8217490003&company=%ED%86%A0%EC%8A%A4%EB%B1%85%ED%81%AC) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [Accounting Admin 회계 ・ 정산 ・ 운영 토스](https://toss.im/career/job-detail?job_id=6558891003) | 토스 계열 | not_attempted | unknown | 마감 미확인
@@ -216,9 +352,10 @@
 - [Visual Designer (Design Platform Team) Design ・ Visual ・ Design System ・ Interaction 플레이스](https://toss.im/career/job-detail?job_id=6255627003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [음성 검수 어시스턴트 데이터라벨링 ・ 음성라벨링 ・ 오퍼레이션 ・ 사무보조 토스](https://toss.im/career/job-detail?job_id=8215133003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [토스쇼핑 데이터 라벨러 (팀원) 부산 ・ 쇼핑 ・ 데이터 ・ 머신러닝 ・ 라벨링 ・ 사무보조 씨엑스](https://toss.im/career/job-detail?job_id=7481097003) | 토스 계열 | not_attempted | unknown | 마감 미확인
-- [PCMS/원장 정정 운영 경력 채용](https://careers.woorifis.com/job_posting/MC7Udsm4) | 우리에프아이에스 | not_attempted | unknown | 마감 미확인
-- [VDI 운영/관리 경력 채용](https://careers.woorifis.com/job_posting/DsJt5G2F) | 우리에프아이에스 | not_attempted | unknown | 마감 미확인
 - [x86서버 운영/관리 경력 채용](https://careers.woorifis.com/job_posting/WXI3Fr76) | 우리에프아이에스 | not_attempted | unknown | 마감 미확인
+- [네트워크 운영/관리 경력 채용](https://careers.woorifis.com/job_posting/TTYD7rpV) | 우리에프아이에스 | not_attempted | unknown | 마감 미확인
+- [단말 보안솔루션 운영 경력 채용](https://careers.woorifis.com/job_posting/Kyln9O5x) | 우리에프아이에스 | not_attempted | unknown | 마감 미확인
+- [인사 담당자 경력 채용](https://careers.woorifis.com/job_posting/iGBMTHrR) | 우리에프아이에스 | not_attempted | unknown | 마감 미확인
 - [디지털지점 고객지원 담당자(계약직)](https://career.kakaopaysec.com/job_posting/oBPJGGMR) | 카카오페이증권 | not_attempted | unknown | 마감 미확인
 - [[산휴대체 계약직] 정산 담당자](https://career.kakaostyle.com/job_posting/t90v3MJq) | 카카오스타일 | not_attempted | unknown | 마감 미확인
 - [N/W 보안솔루션 운영 인프라/보안 Experienced 4-15 years Fixed-term contract KB데이타시스템](https://kbds.career.greetinghr.com/en/o/246019) | KB데이타시스템 | not_attempted | unknown | 마감 미확인
@@ -233,6 +370,7 @@
 - [[2027 상반기 채용연계형 인턴십] 네이버웹툰 백엔드 서버 개발 (Backend Software Development)](https://recruit.navercorp.com/rcrt/view.do?annoId=30005648&sw=&subJobCdArr=1010004&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=) | NAVER 계열 | not_attempted | unknown | 마감 미확인
 - [[NAVER Cloud] 클라우드 비즈니스 영업/파트너 지원 (계약)](https://recruit.navercorp.com/rcrt/view.do?annoId=30005713&sw=&subJobCdArr=&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=) | NAVER 계열 | not_attempted | unknown | 마감 미확인
 - [[NAVER] AI 콘텐츠 제작 및 기획 (계약)](https://recruit.navercorp.com/rcrt/view.do?annoId=30005770&sw=&subJobCdArr=&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=) | NAVER 계열 | not_attempted | unknown | 마감 미확인
+- [글로벌 재고운영 및 정산지원 담당자(계약직) 경영지원 글로벌플랫폼운영 경력 1년 이상 계약직 CJ올리브영](https://career.oliveyoung.com/ko/o/231484) | CJ올리브영 | not_attempted | unknown | 마감 미확인
 - [Customer Hero 플랫폼/쇼핑 (정착지원금 50만원) 신입 ・ 토스앱 ・ 토스쇼핑 ・ 6개월 근속 시 50만원 분할지급 씨엑스](https://toss.im/career/job-detail?job_id=7621552003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [IDC Assistant (단기계약직) 인프라 ・ IDC 토스](https://toss.im/career/job-detail?job_id=7342236003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [IT Admin (일반계약직) IT ・ 인프라 ・ 전산 ・ 기술지원 씨엑스](https://toss.im/career/job-detail?job_id=4980435003) | 토스 계열 | not_attempted | unknown | 마감 미확인
@@ -255,13 +393,13 @@
 - 하나금융TI: observed_partial | 최근 기준 3 / 이번 3 | 재시도 False
 - 현대캐피탈: no_links | 최근 기준 0 / 이번 0 | 재시도 False
 - 카카오페이증권: observed_partial | 최근 기준 20 / 이번 20 | 재시도 False
-- 토스 계열: observed_partial | 최근 기준 280 / 이번 290 | 재시도 False
+- 토스 계열: observed_partial | 최근 기준 290 / 이번 290 | 재시도 False
 - NAVER 계열: observed_partial | 최근 기준 10 / 이번 9 | 재시도 False
 - 카카오: observed_partial | 최근 기준 24 / 이번 24 | 재시도 False
 - 쿠팡·쿠팡페이: restricted | 최근 기준 20 / 이번 20 | 재시도 False
 - 현대오토에버: no_links | 최근 기준 0 / 이번 0 | 재시도 False
 - 카카오모빌리티: no_links | 최근 기준 0 / 이번 0 | 재시도 False
-- CJ올리브영: no_links | 최근 기준 0 / 이번 0 | 재시도 False
+- CJ올리브영: observed_partial | 최근 기준 0 / 이번 193 | 재시도 False
 - CJ그룹: observed_partial | 최근 기준 1 / 이번 3 | 재시도 False
 - KB금융그룹 통합 채용: no_links | 최근 기준 0 / 이번 0 | 재시도 False
 - KB데이타시스템: observed_partial | 최근 기준 9 / 이번 9 | 재시도 False
@@ -287,7 +425,7 @@
 - 쿠팡·쿠팡페이: partial_list / 20건
 - 현대오토에버: not_collected / 0건
 - 카카오모빌리티: not_collected / 0건
-- CJ올리브영: not_collected / 0건
+- CJ올리브영: partial_list / 193건
 - CJ그룹: partial_list / 3건
 - KB금융그룹 통합 채용: not_collected / 0건
 - KB데이타시스템: partial_list / 9건

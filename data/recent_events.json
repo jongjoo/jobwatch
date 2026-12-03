@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T19:25:49+09:00",
+  "generated_at": "2026-12-03T21:05:50+09:00",
   "window_days": 7,
   "events": [
     {
@@ -4012,6 +4012,1462 @@
       "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
       "url": "https://www.samsungcareers.com/hr/?no=23523",
       "observed_at": "2026-12-03T19:20:29+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "woorifis:https://careers.woorifis.com/job_posting/zqLtaN9b",
+      "title": "[2026 신입사원 수시채용] IT 개발/운영 부문",
+      "url": "https://careers.woorifis.com/job_posting/zqLtaN9b",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "woorifis:https://careers.woorifis.com/job_posting/5nkviPgz",
+      "title": "[2026 신입사원 수시채용] 정보보안/보호 부문",
+      "url": "https://careers.woorifis.com/job_posting/5nkviPgz",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "woorifis:https://careers.woorifis.com/job_posting/MC7Udsm4",
+      "title": "PCMS/원장 정정 운영 경력 채용",
+      "url": "https://careers.woorifis.com/job_posting/MC7Udsm4",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "woorifis:https://careers.woorifis.com/job_posting/DsJt5G2F",
+      "title": "VDI 운영/관리 경력 채용",
+      "url": "https://careers.woorifis.com/job_posting/DsJt5G2F",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "toss:6600650003",
+      "title": "ML Backend Engineer ML ・ Backend ・ Python ・ 모델서빙 뱅크",
+      "url": "https://toss.im/career/job-detail?job_id=6600650003",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "toss:6620395003",
+      "title": "Network Software Engineer golang ・ 백엔드 ・ 제로트러스트 ・ 네트워크 토스",
+      "url": "https://toss.im/career/job-detail?job_id=6620395003",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "toss:6095529003",
+      "title": "Server Developer (Ads) Kotlin ・ Java ・ Spring ・ Backend 토스",
+      "url": "https://toss.im/career/job-detail?job_id=6095529003",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8385393",
+      "title": "[쿠팡] 사내 변호사 채용 (Technology)",
+      "url": "https://www.coupang.jobs/kr/jobs/8385393/쿠팡-사내-변호사-채용-technology/?gh_jid=8385393",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8384849",
+      "title": "Legal Counsel (Technology)",
+      "url": "https://www.coupang.jobs/kr/jobs/8384849/legal-counsel-technology/?gh_jid=8384849",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8440712",
+      "title": "Staff Data Engineer",
+      "url": "https://www.coupang.jobs/kr/jobs/8440712/staff-data-engineer/?gh_jid=8440712",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "coupang:8207114",
+      "title": "Staff Computer Vision Engineer - Search AI Product Engineering",
+      "url": "https://www.coupang.jobs/kr/jobs/8207114/staff-computer-vision-engineer-search-ai-product-engineering/?gh_jid=8207114",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/246820",
+      "title": "광고 운영지원 담당자 (계약직) 마케팅 마케팅 경력 1년 이상 계약직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/246820",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/246625",
+      "title": "QA Engineer (광고) IT SW QA Engineer 경력 4년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/246625",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/246306",
+      "title": "도심물류매장 MFC 운영(무기계약직) - 서초점 물류 MFC운영 신입 계약직 MFC 서초",
+      "url": "https://career.oliveyoung.com/ko/o/246306",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/245996",
+      "title": "컨텐츠 디자이너(PB브랜드) 디자인 비주얼디자인 경력 5~10년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/245996",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/245993",
+      "title": "VMD 그래픽 디자이너 디자인 비주얼디자인 경력 4~7년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/245993",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/245990",
+      "title": "비주얼 그래픽 디자이너 디자인 비주얼디자인 경력 3~9년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/245990",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/245975",
+      "title": "MD (파트 리드) MD 경력 8~15년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/245975",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/245135",
+      "title": "글로벌몰 MD 운영기획 (BPO) BPO 경력 8~13년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/245135",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/245131",
+      "title": "MD (리빙용품/올리브베러-온라인) MD 경력 4~7년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/245131",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/245130",
+      "title": "MD (건강식품/올리브베러-오프라인) MD 경력 4~7년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/245130",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/245027",
+      "title": "BX마케팅2팀 팀장 마케팅 브랜딩 경력 12년 이상 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/245027",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/244742",
+      "title": "커머스 전략 담당자 경영지원(전략) 사업전략 경력 6~9년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/244742",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/244636",
+      "title": "HR 인력운영 담당자 (계약직) 경영지원(인사) HRM 경력 1년 이상 계약직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/244636",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/244624",
+      "title": "중국법인 영업지원 담당자 (계약직) 경영지원 글로벌법인지원 경력 1년 이상 계약직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/244624",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/244417",
+      "title": "비주얼디자인 Assistant (계약직) 디자인 비주얼디자인 경력 1년 이상 계약직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/244417",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/244189",
+      "title": "미디어커머스 PD 콘텐츠(제작) 콘텐츠제작 PD 경력 3~5년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/244189",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/244185",
+      "title": "SCM Business Analyst 경영지원(전략) 경력 3~8년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/244185",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/244181",
+      "title": "글로벌 B2B RA담당자 경영지원 RA 경력 2~7년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/244181",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/243832",
+      "title": "TPM (광고) IT TPM 경력 5년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/243832",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/243830",
+      "title": "ML Engineer (광고) IT AI Engineering 경력 3년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/243830",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/243828",
+      "title": "SRE (광고) IT SRE 경력 4년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/243828",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/243827",
+      "title": "Data Engineer (광고) IT Data Engineering 경력 4년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/243827",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/243826",
+      "title": "Front-end Engineer (광고) IT Front-end Engineering 경력 5년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/243826",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/243825",
+      "title": "Back-end Engineer (광고) IT Back-end Engineering 경력 4년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/243825",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/243335",
+      "title": "글로벌 사업 운영지원 (3개월 계약직) 경영지원 글로벌사업운영 경력 1년 이상 계약직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/243335",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/243200",
+      "title": "글로벌 사업운영 경영지원(사업관리/재무) 글로벌사업운영 경력 3~8년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/243200",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/242737",
+      "title": "Product Manager - Post-Purchase (포스트오더) IT Product Management 경력 4~7년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/242737",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/242401",
+      "title": "도심물류매장 MFC 운영(무기계약직) - 부산점 물류 MFC운영 신입 계약직 MFC 부산",
+      "url": "https://career.oliveyoung.com/ko/o/242401",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/242398",
+      "title": "도심물류매장 MFC 운영(무기계약직) - 동탄점 물류 MFC운영 신입 계약직 MFC 동탄",
+      "url": "https://career.oliveyoung.com/ko/o/242398",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/242034",
+      "title": "공간·팝업 콘텐츠 전략/실행 담당자(주니어) 마케팅 마케팅 경력 4년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/242034",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/242033",
+      "title": "공간·팝업 콘텐츠 기획/실행 담당자(시니어/파트장급) 마케팅 마케팅 경력 12년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/242033",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/242031",
+      "title": "FESTA·KCON 전략/실행 담당자(주니어) 마케팅 마케팅 경력 4년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/242031",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/242027",
+      "title": "FESTA·KCON 기획/실행 담당자(시니어/파트장급) 마케팅 마케팅 경력 12년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/242027",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/241970",
+      "title": "프로모션 마케터 마케팅 프로모션마케팅 경력 4~7년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/241970",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/241969",
+      "title": "MD스토어기획 담당자(신규 포맷) 경영지원 MD스토어기획 경력 3~5년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/241969",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/241750",
+      "title": "Product Manager - Beauty Experience (Omnichannel) IT Product Management 경력 8년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/241750",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/241691",
+      "title": "브랜드 디자이너(메이크업) 디자인 브랜드디자인 경력 6~10년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/241691",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/241583",
+      "title": "마케팅 프로모션 운영지원 (계약직) 마케팅 프로모션마케팅 경력 무관 계약직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/241583",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/241450",
+      "title": "국내•외 온라인몰 재고 관리 담당자 물류 SCM 경력 2~6년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/241450",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/241446",
+      "title": "Product Manager - Catalog & Listing (상품) IT Product Management 경력 4년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/241446",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/241435",
+      "title": "파트너사 CX체계 설계 담당자 CS/VOC 경력 7년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/241435",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/241348",
+      "title": "커머스플랫폼유닛 iOS 개발채용 IT iOS App Engineering 경력 5~15년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/241348",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/241331",
+      "title": "MD (건강식품) MD 경력 2~8년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/241331",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/241329",
+      "title": "MD (일반식품) MD 경력 2~8년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/241329",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/241210",
+      "title": "글로벌커머스 중화권 사업전략 담당자 경영지원(전략) 글로벌사업전략 경력 4년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/241210",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/241088",
+      "title": "전략기획 담당자 전략기획(전략) 전략기획 경력 5년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/241088",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/240790",
+      "title": "MD 재고 운영지원 담당자 (계약직) 마케팅 MD운영지원 경력 1년 이상 계약직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/240790",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/240540",
+      "title": "Product Manager - Product Detail Page (상품상세) IT Product Management 경력 4~7년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/240540",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/240496",
+      "title": "MD (PB 운영/식품) 제조 MD운영지원 경력 3~5년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/240496",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/240437",
+      "title": "개발 BM (PB 식품/글로벌) 제조 BM 경력 3~7년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/240437",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/240436",
+      "title": "개발 BM (PB 식품/올더베러) 제조 BM 경력 3~6년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/240436",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/240306",
+      "title": "전략 투자 담당자 (M&A, 소수지분, 사후관리) 전략기획(전략) 전략기획 경력 7~10년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/240306",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/240294",
+      "title": "BM 팀장 (기초사업부) BM 경력 9년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/240294",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/240257",
+      "title": "글로벌B2B 디지털 퍼포먼스 마케터 마케팅 퍼포먼스마케팅 경력 4~11년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/240257",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/240029",
+      "title": "Product Manager - Payment/Point (결제&포인트) IT Product Management 경력 5년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/240029",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/239948",
+      "title": "글로벌B2B MD (헬스) 글로벌MD 경력 3~6년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/239948",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/239947",
+      "title": "MD (맨즈케어) MD 경력 3~7년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/239947",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/239946",
+      "title": "MD (취미-음반) MD 경력 3~7년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/239946",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/239945",
+      "title": "MD (취미-문구/IP) MD 경력 3~7년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/239945",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/239944",
+      "title": "MD (패션용품) MD 경력 3~7년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/239944",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/239943",
+      "title": "MD (건강, 위생용품) MD 경력 2~5년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/239943",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/239638",
+      "title": "Product Manager - 물류/SCM IT Product Management 경력 7년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/239638",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/239595",
+      "title": "Product Manager - Contact Center Platform (고객센터) IT Product Management 경력 4~10년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/239595",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/239239",
+      "title": "글로벌 B2B 영업 담당자 영업 글로벌영업 경력 3년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/239239",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/238475",
+      "title": "US센터 재고 관리 담당자 물류 SCM 경력 2~6년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/238475",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/238403",
+      "title": "CS Risk 관리 담당자 CS/VOC 경력 4년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/238403",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/238306",
+      "title": "IP 비즈니스 기획 담당자 마케팅 IP 경력 7년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/238306",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/237355",
+      "title": "US그로스마케팅팀 팀장 마케팅 퍼포먼스마케팅 경력 12년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/237355",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/237237",
+      "title": "광고·상품 품질 관리 담당자 (계약직) 경영지원 품질관리 경력 1년 이상 계약직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/237237",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/237158",
+      "title": "보안 운영 및 위협 대응 담당자 경영지원 정보보안/개인정보보호 경력 3~7년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/237158",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/237053",
+      "title": "AX 전략 담당자 IT AI전략 경력 5~10년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/237053",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/236757",
+      "title": "글로벌 리테일미디어 컨설턴트 마케팅 퍼포먼스마케팅 경력 5~8년 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/236757",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/236487",
+      "title": "Product Manager - Coupons & Promotions (쿠폰&증정) IT Product Management 경력 5~11년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/236487",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/236472",
+      "title": "B2B 수출 운영 관리 담당자 (안성) 물류 SCM 경력 3년 이상 정규직 안성 물류센터",
+      "url": "https://career.oliveyoung.com/ko/o/236472",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/236283",
+      "title": "글로벌몰 프로모션 마케터 마케팅 글로벌마케팅 경력 4~10년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/236283",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/235872",
+      "title": "글로벌 인허가 (RA) 지원 담당자 (계약직) 경영지원 글로벌법인지원 경력 1년 이상 계약직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/235872",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/235737",
+      "title": "PB 마케터 마케팅 브랜드마케팅 경력 3년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/235737",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/235736",
+      "title": "개발 BM (미용소품, 생활용품) 제조 BM 경력 4~6년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/235736",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/235637",
+      "title": "개발 BM (PB 식품/딜라이트 프로젝트) 제조 BM 경력 3~6년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/235637",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/235233",
+      "title": "Product Manager - Discovery (US mall) IT Product Management 경력 5년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/235233",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/235228",
+      "title": "Product Manager - Product (US mall) IT Product Management 경력 5년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/235228",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/234974",
+      "title": "Product Manager - In-store Payment IT Product Management 경력 5년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/234974",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/234451",
+      "title": "Data Service Engineer (Back-end) IT Back-end Engineering 경력 5년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/234451",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/234445",
+      "title": "Data Analytics Engineer IT Data Engineering 경력 5년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/234445",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/233823",
+      "title": "QA Engineer (Domestic) IT SW QA 경력 3년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/233823",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/233776",
+      "title": "매장 자동발주 기획/관리 담당자 물류 SCM 경력 5년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/233776",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/233739",
+      "title": "글로벌 품질관리 담당자 (식품/건강기능식품/잡화) 경영지원 품질관리 경력 3년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/233739",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/233655",
+      "title": "Product Manager - Store Operations IT Product Management 경력 5년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/233655",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/233054",
+      "title": "글로벌 영업지원 담당자 (계약직) 경영지원 글로벌영업지원 경력 1년 이상 계약직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/233054",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/232445",
+      "title": "어필리에이트 광고 사업 담당자 경력 5~8년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/232445",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/232438",
+      "title": "바이오힐 보 동남아 마케터 (BIOHEAL BOH) 마케팅 마케팅 경력 2~8년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/232438",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/232261",
+      "title": "글로벌몰 CRM 마케터 마케팅 글로벌마케팅 경력 3년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/232261",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/232240",
+      "title": "브랜드 디자이너 디자인 브랜드디자인 경력 5~12년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/232240",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/232189",
+      "title": "Product Designer (팀장급) 디자인 Product Design 경력 10년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/232189",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/232138",
+      "title": "입출고 품질관리 담당자 (양지) 경영지원 품질관리 경력 2년 이상 정규직 양지 물류센터",
+      "url": "https://career.oliveyoung.com/ko/o/232138",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/232052",
+      "title": "PB 글로벌 GTM 담당자 경영지원(사업관리/재무) 경력 10년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/232052",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/232046",
+      "title": "콘텐츠 디자이너 (계약직) 디자인 비주얼디자인 경력 1년 이상 계약직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/232046",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/231484",
+      "title": "글로벌 재고운영 및 정산지원 담당자(계약직) 경영지원 글로벌플랫폼운영 경력 1년 이상 계약직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/231484",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/231326",
+      "title": "일본 EC 영업 담당자 영업 경력 4~10년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/231326",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/231199",
+      "title": "양지물류센터 입/출고 검사 담당자 (계약직) 물류 품질관리 경력 1년 이상 계약직 양지 물류센터",
+      "url": "https://career.oliveyoung.com/ko/o/231199",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/231197",
+      "title": "안성물류센터 입/출고 검사 담당자 (계약직) 물류 품질관리 경력 1년 이상 계약직 안성 물류센터",
+      "url": "https://career.oliveyoung.com/ko/o/231197",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/231134",
+      "title": "글로벌콘텐츠커머스팀 팀장 마케팅 글로벌마케팅 경력 10년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/231134",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/231051",
+      "title": "미주 글로벌 마케터 (컬러그램) 마케팅 브랜드마케팅 경력 5~7년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/231051",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/230020",
+      "title": "글로벌 B2B 마케팅커뮤니케이션 마케터 (Western/Eastern) 마케팅 글로벌마케팅 경력 4~11년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/230020",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/229329",
+      "title": "Global Product Designer 디자인 Product Design 경력 6~10년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/229329",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/229171",
+      "title": "글로벌몰 퍼포먼스 마케터 마케팅 글로벌마케팅 경력 3~10년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/229171",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/228953",
+      "title": "노무관리/조직문화 담당자 경영지원(인사) HRM 경력 4년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/228953",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/228301",
+      "title": "글로벌몰 중화권 소셜/바이럴 마케터 (역직구 플랫폼) 마케팅 글로벌마케팅 경력 9년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/228301",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/228136",
+      "title": "바이오힐보 글로벌 채널 실적 전략 담당자 영업 경력 4년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/228136",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/227322",
+      "title": "제휴 마케팅 담당자 마케팅 제휴마케팅 경력 4~10년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/227322",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/227078",
+      "title": "PB브랜드 콘텐츠 디자인 경력 4~7년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/227078",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/227038",
+      "title": "Data Platform&Governance Engineer IT Data Engineering 경력 7년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/227038",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/226573",
+      "title": "Network RE IT 경력 5년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/226573",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/225827",
+      "title": "Data Architect (시니어) IT Data Architect 경력 10년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/225827",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/225675",
+      "title": "PB화장품 구매 담당자 (소싱/조달) 경영지원 구매 경력 4년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/225675",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/223972",
+      "title": "미주 마케팅 담당자 (바이오힐보) 마케팅 마케팅 경력 3~10년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/223972",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/223617",
+      "title": "기초화장품 BM BM 경력 7년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/223617",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/223592",
+      "title": "PB 화장품 공급운영 관리 (SCM) 물류 SCM 경력 8년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/223592",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/223286",
+      "title": "리테일미디어 광고 상품기획/사업 담당자 (BPO) 마케팅 마케팅 경력 6~8년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/223286",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/220797",
+      "title": "콘텐츠 마케팅 담당자(시니어) 마케팅 브랜드마케팅 경력 5년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/220797",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/220350",
+      "title": "검색 플랫폼 개발자 (Front-end) IT Front-end Engineering 경력 5년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/220350",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/219729",
+      "title": "Product Manager - 광고/SSP IT Product Management 경력 5~11년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/219729",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/219728",
+      "title": "Product Manager - 광고/DMP IT Product Management 경력 5~11년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/219728",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/217729",
+      "title": "오늘드림 기획 운영 담당자 물류 경력 5년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/217729",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/217561",
+      "title": "개발 BM (기초화장품, 헤어용품) BM 경력 5~9년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/217561",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/217091",
+      "title": "전략지원 대관 담당자 전략지원 경력 7년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/217091",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/216551",
+      "title": "컨텐츠 디자이너 디자인 비주얼디자인 경력 3년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/216551",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/216071",
+      "title": "BM 팀장 (색조사업부) 경력 10년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/216071",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/216069",
+      "title": "비주얼 콘텐츠 기획자 (PB 브랜드) 경력 4~7년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/216069",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/215528",
+      "title": "그로스마케터 마케팅 마케팅 경력 5~8년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/215528",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/215483",
+      "title": "도심물류매장 MFC 운영(무기계약직) - 인천점 물류 MFC운영 신입 계약직 MFC 인천",
+      "url": "https://career.oliveyoung.com/ko/o/215483",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/215311",
+      "title": "크리에이터 커머스 담당자 마케팅 마케팅 경력 3년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/215311",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/215069",
+      "title": "Data Analyst (분석) IT Data Analyst 경력 5년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/215069",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/214975",
+      "title": "TPM (Tech. Project Management) IT Product Management 경력 10년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/214975",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/214701",
+      "title": "MD스토어기획 담당자 경영지원 MD스토어기획 경력 4~8년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/214701",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/213973",
+      "title": "AI Engineer (추천) IT AI Engineering 경력 5년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/213973",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/213964",
+      "title": "Data Scientist (AI 추천) IT Data Scientist 경력 3년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/213964",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/213797",
+      "title": "글로벌몰 Technical Program Manager (TPM) IT TPM 경력 4년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/213797",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/213410",
+      "title": "Back-end Engineer (추천) IT Back-end Engineering 경력 5년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/213410",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/213358",
+      "title": "글로벌 B2B SCM 팀장 물류 경력 10년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/213358",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/213037",
+      "title": "Product Manager - Review (리뷰) IT Product Management 경력 3년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/213037",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/212765",
+      "title": "B2C 물류센터 운영 프로세스 기획 담당자 물류 전략기획 경력 7년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/212765",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/212763",
+      "title": "B2C 물류센터 운영 관리 담당자 (본사/양지 병행 근무) 물류 경력 5년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/212763",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/212517",
+      "title": "US E-Commerce 온사이트 마케터 마케팅 글로벌온사이트마케팅 경력 7년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/212517",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/212513",
+      "title": "글로벌 CX체계 설계 담당자 CS/VOC CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/212513",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211334",
+      "title": "전사 마케팅 전략 담당자 마케팅 마케팅 경력 4~10년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211334",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211332",
+      "title": "IP 콜라보 마케팅 기획 담당자 마케팅 IP 경력 4년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211332",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211325",
+      "title": "글로벌 MD 통합 채용 글로벌MD 경력 4~7년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211325",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211323",
+      "title": "뷰티 카테고리 MD MD 경력 2~5년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211323",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211320",
+      "title": "MD사업관리 담당자 경영지원(사업관리/재무) 사업관리 경력 3년 이상 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211320",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211313",
+      "title": "리테일미디어 광고(AD) 퍼포먼스 마케터 마케팅 퍼포먼스마케팅 경력 4~7년 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211313",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211309",
+      "title": "리테일미디어 구좌형 광고 상품기획/운영 담당자 (BPO) 마케팅 BPO 경력 4~10년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211309",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211310",
+      "title": "리테일미디어 사업 기획/데이터분석 담당자 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211310",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211299",
+      "title": "PMO CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211299",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211292",
+      "title": "커머스플랫폼유닛 Front-end 개발채용 IT Front-end Engineering 경력 5년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211292",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211293",
+      "title": "코어플랫폼유닛 Back-end 개발채용 IT Back-end Engineering 경력 4년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211293",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211291",
+      "title": "커머스플랫폼유닛 Back-end 개발채용 IT Back-end Engineering 경력 5년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211291",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211287",
+      "title": "Product Designer 디자인 Product Design 경력 7년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211287",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211285",
+      "title": "Marketing Designer 디자인 Marketing Design 경력 4년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211285",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211284",
+      "title": "Product Manager - Global E-Commerce (디스커버리/결제정산) IT Product Management 경력 5년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211284",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211280",
+      "title": "Product Strategist 사업전략 경력 8년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211280",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211277",
+      "title": "Product Data Analyst - Commerce IT Data Analyst 경력 3년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211277",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211274",
+      "title": "Data Architect (주니어) IT Data Architect 경력 5년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211274",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211265",
+      "title": "엔터프라이즈플랫폼유닛 Front-end 개발채용 IT Front-end Engineering 경력 5년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211265",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211264",
+      "title": "엔터프라이즈플랫폼유닛 Back-end 개발채용 IT Back-end Engineering 경력 5년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211264",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211262",
+      "title": "Data Scientist IT Data Scientist 경력 5년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211262",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211260",
+      "title": "B2B 물류센터 운영 관리 담당자 (경산) 물류 경력 5년 이상 정규직 경산 물류센터",
+      "url": "https://career.oliveyoung.com/ko/o/211260",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211261",
+      "title": "B2B 물류센터 운영 관리 담당자 (양지) 물류 경력 10년 이상 정규직 양지 물류센터",
+      "url": "https://career.oliveyoung.com/ko/o/211261",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211253",
+      "title": "글로벌 SCM 전략/물류거점 구축 PM 물류 경력 7년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211253",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211248",
+      "title": "검색 플랫폼 개발자 (Back-end) IT Back-end Engineering 경력 5년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211248",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211246",
+      "title": "DBA IT 경력 5년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211246",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211245",
+      "title": "SRE IT 경력 7년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211245",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211243",
+      "title": "QA Engineer (Global) IT SW QA 경력 3년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211243",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211242",
+      "title": "QA Ops Engineer (Test Automation) IT SW QA 경력 10년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211242",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211236",
+      "title": "Product Manager - Merchant Platform (파트너플랫폼) IT Product Management 경력 4년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211236",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211235",
+      "title": "Product Manager - Account & Membership (회원&멤버십) IT Product Management 경력 7년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211235",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211232",
+      "title": "Product Manager - Commerce Display IT Product Management 경력 8년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211232",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211233",
+      "title": "Data Engineer IT Data Engineering 경력 5년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211233",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211214",
+      "title": "AMD (정규직 전환형 계약직) 마케팅 AMD 경력 1년 이상 계약직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211214",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211211",
+      "title": "Corporate Strategy Manager (주니어) 전략기획(전략) 전략기획 경력 3년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211211",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211210",
+      "title": "Corporate Strategy Manager (시니어) 전략기획(전략) 전략기획 경력 7년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211210",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211198",
+      "title": "공간디자인(인테리어) 담당자 디자인 인테리어 경력 4~11년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211198",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211186",
+      "title": "패키지 디자이너 디자인 브랜드디자인 경력 3년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211186",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211184",
+      "title": "VMD 담당자 디자인 VMD 경력 4~10년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211184",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211181",
+      "title": "브랜딩 커뮤니케이션 & IMC 캠페인 담당자 마케팅 브랜딩마케팅 경력 4~10년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211181",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211179",
+      "title": "스토어 브랜딩 전략 담당자 마케팅 브랜딩마케팅 경력 7년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211179",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211170",
+      "title": "국내/수출 입출고 품질관리 담당자 (안성) 경영지원 품질관리 경력 2년 이상 정규직 안성 물류센터",
+      "url": "https://career.oliveyoung.com/ko/o/211170",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211164",
+      "title": "IT 인프라 기획 담당자 경영지원 IT전략 경력 5년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211164",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211163",
+      "title": "IT기획 담당자 경영지원 IT전략 경력 8년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211163",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211161",
+      "title": "BX 디자이너 디자인 비주얼디자인 경력 3년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211161",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211159",
+      "title": "글로벌B2B MD (뷰티) 글로벌MD 경력 3~6년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211159",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211157",
+      "title": "글로벌 이커머스 해외영업/운영 담당자(아마존/ 틱톡샵) 영업 글로벌플랫폼운영 경력 2년 이상 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211157",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211138",
+      "title": "글로벌 VMD담당자 디자인 VMD 경력 4~10년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/211138",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23547",
+      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
+      "url": "https://www.samsungcareers.com/hr/?no=23547",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23523",
+      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
+      "url": "https://www.samsungcareers.com/hr/?no=23523",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "web_first_checked",
+      "id": "lg:1002287",
+      "title": "[비즈테크아이] QMS 구축 프로젝트 PM/PL 모집 (경력)",
+      "url": "https://careers.lg.com/apply/detail?id=1002287",
+      "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "web_first_checked",
+      "id": "lg:1002288",
+      "title": "[비즈테크아이] QMS 구축 프로젝트 분석/설계 담당자 모집 (경력)",
+      "url": "https://careers.lg.com/apply/detail?id=1002288",
+      "observed_at": "2026-12-03T20:59:56+09:00"
     }
   ]
 }

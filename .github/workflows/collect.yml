@@ -14,8 +14,12 @@ on:
   schedule:
     - cron: '17 20 * * *' # 05:17 KST primary
     - cron: '43 21 * * *' # 06:43 KST backup
+    - cron: '13 22 * * *' # 07:13 KST pre-report recovery
+    - cron: '13 0 * * *'  # 09:13 KST late recovery (11:00 follow-up)
     - cron: '17 6 * * *'  # 15:17 KST primary
     - cron: '43 7 * * *'  # 16:43 KST backup
+    - cron: '13 8 * * *'  # 17:13 KST pre-report recovery
+    - cron: '13 10 * * *' # 19:13 KST late recovery (21:00 follow-up)
   workflow_dispatch:
     inputs:
       mode:

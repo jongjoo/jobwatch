@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T17:17:00+09:00",
+  "updated_at": "2026-12-03T20:51:00+09:00",
   "jobs": {
     "https://www.samsungcareers.com/hr/?no=23547": {
       "company": "삼성생명",
@@ -251,6 +251,34 @@
       "deadline": null,
       "employment": "정규직",
       "verification_status": "official_index_detail_application_unverified"
+    },
+    "https://careers.lg.com/apply/detail?id=1002287": {
+      "company": "비즈테크아이",
+      "title": "[비즈테크아이] QMS 구축 프로젝트 PM/PL 모집 (경력)",
+      "url": "https://careers.lg.com/apply/detail?id=1002287",
+      "first_seen": "2026-12-03T20:51:00+09:00",
+      "last_checked_at": "2026-12-03T20:51:00+09:00",
+      "posted_date": null,
+      "deadline": "2026-12-31",
+      "employment": "nonpermanent_or_mixed",
+      "verification_status": "official_index_detail_application_unverified",
+      "evidence_urls": [
+        "https://careers.lg.com/apply/detail?id=1002287"
+      ]
+    },
+    "https://careers.lg.com/apply/detail?id=1002288": {
+      "company": "비즈테크아이",
+      "title": "[비즈테크아이] QMS 구축 프로젝트 분석/설계 담당자 모집 (경력)",
+      "url": "https://careers.lg.com/apply/detail?id=1002288",
+      "first_seen": "2026-12-03T20:51:00+09:00",
+      "last_checked_at": "2026-12-03T20:51:00+09:00",
+      "posted_date": null,
+      "deadline": "2026-12-31",
+      "employment": "nonpermanent_or_mixed",
+      "verification_status": "official_index_detail_application_unverified",
+      "evidence_urls": [
+        "https://careers.lg.com/apply/detail?id=1002288"
+      ]
     }
   }
 }

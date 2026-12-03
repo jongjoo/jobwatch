@@ -185,6 +185,7 @@
       "group": "대기업",
       "name": "CJ올리브영",
       "urls": [
+        "https://career.oliveyoung.com/ko/apply",
         "https://career.oliveyoung.com/"
       ],
       "detail_pattern": "/ko/o/\\d+",
@@ -195,6 +196,7 @@
       "group": "대기업",
       "name": "CJ그룹",
       "urls": [
+        "https://recruit.cj.net/recruit/ko/recruit/recruit/list.fo",
         "https://recruit.cj.net/recruit/ko/main/main/main.fo"
       ],
       "detail_pattern": "[?&](?:zz_jo_num|jo_num|jobId|recruitId)=\\d+",

@@ -16,4 +16,7 @@ from diagnostics.finance_shadow import shinhansec_shadow
 def candidate_shadow(r,j,s):
     if s['id']=='kakaostyle':return style_shadow(r,j,s)
     if s['id']=='shinhansec':return shinhansec_shadow(r,j,s)
+    if s['id']=='lg':return lg_shadow(r,j,s)
     return None
+
+from diagnostics.lg_shadow import lg_shadow

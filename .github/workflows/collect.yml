@@ -5,15 +5,24 @@ on:
     paths:
       - '.github/workflows/collect.yml'
       - 'collector.py'
+      - 'schedule_gate.py'
       - 'reliability.py'
       - 'adapters/**'
       - 'sources.json'
       - 'tests/**'
       - 'requirements.txt'
   schedule:
-    - cron: '20 22 * * *' # 07:20 KST
-    - cron: '20 8 * * *'  # 17:20 KST
+    - cron: '17 20 * * *' # 05:17 KST primary
+    - cron: '43 21 * * *' # 06:43 KST backup
+    - cron: '17 6 * * *'  # 15:17 KST primary
+    - cron: '43 7 * * *'  # 16:43 KST backup
   workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Collection slot (KST); manual never overwrites a scheduled slot'
+        type: choice
+        options: [manual, morning, evening]
+        default: manual
 permissions:
   contents: write
 concurrency:
@@ -25,22 +34,37 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Check current slot on latest main
+        id: gate
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_CRON: ${{ github.event.schedule }}
+          REQUESTED_MODE: ${{ inputs.mode || 'manual' }}
+        run: python3 schedule_gate.py
       - uses: actions/setup-python@v5
+        if: steps.gate.outputs.run == 'true'
         with:
           python-version: '3.12'
           cache: pip
       - run: pip install -r requirements.txt
+        if: steps.gate.outputs.run == 'true'
       - run: python -m playwright install --with-deps chromium
+        if: steps.gate.outputs.run == 'true'
       - run: python -m pytest -q
+        if: steps.gate.outputs.run == 'true'
       - name: Collect and persist
         id: collect
+        if: steps.gate.outputs.run == 'true'
         shell: bash
+        env:
+          MODE: ${{ steps.gate.outputs.mode }}
+          JOBWATCH_SLOT_DATE: ${{ steps.gate.outputs.slot_date }}
+          JOBWATCH_TRIGGER: ${{ steps.gate.outputs.trigger }}
         run: |
-          mode=manual
-          case '${{ github.event.schedule }}' in
-            '20 22 * * *') mode=morning ;;
-            '20 8 * * *') mode=evening ;;
-          esac
+          mode="$MODE"
+          export JOBWATCH_CODE_SHA="$(git rev-parse HEAD)"
           code=0
           python collector.py --mode "$mode" || code=$?
           echo "exit_code=$code" >> "$GITHUB_OUTPUT"
@@ -52,7 +76,11 @@ jobs:
           assert all((Path('data') / p).is_file() for p in paths), 'Required output missing'
           result=json.load(open('data/report_index.json'))
           assert result.get('run_id') == os.environ['GITHUB_RUN_ID'], 'Stale report'
-          assert result.get('code_sha') == os.environ['GITHUB_SHA'], 'Wrong collector revision'
+          assert result.get('code_sha') == os.environ['JOBWATCH_CODE_SHA'], 'Wrong collector revision'
+          assert result.get('mode') == os.environ['MODE'], 'Wrong mode'
+          if os.environ['MODE'] in ('morning','evening'):
+              slot=json.load(open('data/report_'+os.environ['MODE']+'.json'))
+              assert slot['run_id']==result['run_id'] and slot['slot_date']==os.environ['JOBWATCH_SLOT_DATE'], 'Wrong scheduled slot'
           assert result.get('collection_status') in ('partial','no_lists_collected')
           assert json.load(open('data/latest.json')).get('run_id') == result['run_id']
           PY
@@ -75,5 +103,5 @@ jobs:
             git push
           fi
       - name: Fail visibly when nothing was collected
-        if: ${{ steps.collect.outputs.exit_code != '0' }}
+        if: ${{ steps.gate.outputs.run == 'true' && steps.collect.outputs.exit_code != '0' }}
         run: exit 1

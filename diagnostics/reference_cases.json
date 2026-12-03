@@ -54,6 +54,13 @@
           "url": "https://recruit.shinhansec.com/recruit/view.do?annoId=4050724",
           "title": "ICT본부(ICT개발부) 경력직 공개채용",
           "kind": "historical_indexed_detail"
+        },
+        {
+          "url": "https://recruit.shinhansec.com/recruit/view.do?annoId=4137412",
+          "title": "AX본부 경력직 채용",
+          "employment": "nonpermanent_or_mixed",
+          "deadline": "2026-09-20",
+          "kind": "historical_closed_official_detail"
         }
       ]
     },
@@ -77,6 +84,28 @@
           "title": "「서버업무개발」 전문직무직원 채용",
           "employment": "nonpermanent_or_mixed",
           "kind": "historical_indexed_detail"
+        }
+      ]
+    },
+    {
+      "id": "lg",
+      "list_url": "https://careers.lg.com/apply?c=BIZ",
+      "cases": [
+        {
+          "url": "https://careers.lg.com/apply/detail?id=1002287",
+          "title": "[비즈테크아이] QMS 구축 프로젝트 PM/PL 모집 (경력)",
+          "employment": "nonpermanent_or_mixed",
+          "deadline": "2026-12-31",
+          "years": 10,
+          "experience_bound": "minimum"
+        },
+        {
+          "url": "https://careers.lg.com/apply/detail?id=1002288",
+          "title": "[비즈테크아이] QMS 구축 프로젝트 분석/설계 담당자 모집 (경력)",
+          "employment": "nonpermanent_or_mixed",
+          "deadline": "2026-12-31",
+          "years": 3,
+          "experience_bound": "minimum"
         }
       ]
     }

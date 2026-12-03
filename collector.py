@@ -166,6 +166,8 @@ def public_card_candidate(text,context,source):
     if not 8<=len(text)<=800 or len(context)>1500 or BOILER.fullmatch(text):return False
     if re.search(r'지원하기|입사지원|지원서\s*작성|회원가입|로그인|신청하기|^(?:save|apply|login|sign in)\b',text,re.I):return False
     if not TECH.search(text):return False
+    if source['id']=='shinhansec':
+        return bool(re.search(r'경력|신입|기타',context) and re.search(r'정규직|계약직|파트타이머|인턴',context) and len(DATE.findall(context))==1 and re.search(r'D\s*-\s*\d+|마감',context))
     if source['id']=='naver':
         return bool(re.search(r'모집\s*(?:부서|분야|경력|기간)',context) and re.search(r'근로\s*조건|모집\s*기간',context))
     if source['id']=='samsung':
@@ -218,6 +220,11 @@ def listing_observation(title,context,base,source,modal_text=None):
     """Keep list-only evidence separate from actual detail URLs and confirmed jobs."""
     if not public_card_candidate(title,context,source):return None
     title=card_discovery_title(title,source)
+    if source['id']=='shinhansec':
+        deadline=date_iso(context)
+        if not title or not deadline or not allowed(base,source):return None
+        emp='nonpermanent_or_mixed' if re.search(r'계약직|인턴|파트타이머',context) else 'permanent_text' if '정규직' in context else 'unknown'
+        return {'observation_id':'shinhansec:list:'+digest(title+'|'+deadline),'source':source['id'],'title':title[:240],'list_url':base,'start_date':None,'deadline':deadline,'employment_hint':emp,'status':'list_only','detail_url':None,'application':'unverified','observed_at':iso()}
     period=DATE_RANGE.search(clean(context))
     if not title or not period or not allowed(base,source):return None
     start=date_iso(period[1]);deadline=date_iso(period[2])
@@ -235,6 +242,7 @@ def listing_observation(title,context,base,source,modal_text=None):
 
 def card_discovery_title(text,source):
     text=clean(text)
+    if source['id']=='shinhansec':return clean(re.split(r'\s+(?:경력|신입|기타)\s+(?:정규직(?:\s*or\s*계약직)?|계약직|파트타이머|인턴)\s*~?',text,maxsplit=1,flags=re.I)[0])
     if source['id']=='naver':return clean(re.split(r'\s*모집\s*(?:부서|분야|경력|기간)',text,maxsplit=1)[0])
     return clean(re.split(r'\s*20\d{2}[./-]\d{1,2}[./-]\d{1,2}|\s*D\s*-\s*\d+',text,maxsplit=1)[0])
 
@@ -267,7 +275,7 @@ class Fetcher:
     def click_public_cards(self,page,source,base):
         """Follow visible public job cards only; never click application/login controls.
         A bounded sample is partial. Accept only an observed, same-source detail URL."""
-        if source['id'] not in ('samsung','naver') or not allowed(page.url,source) or re.search(source['detail_pattern'],page.url,re.I):return [],0,0
+        if source['id'] not in ('samsung','naver','shinhansec') or not allowed(page.url,source) or re.search(source['detail_pattern'],page.url,re.I):return [],0,0
         selector='a, [role="link"], [onclick]:not(button):not(input)'
         try:
             cards=page.locator(selector).evaluate_all("""els=>els.filter(e=>e.getClientRects().length>0&&!e.closest('form')&&!e.querySelector('button,input,[role="button"]')).map(e=>({text:(e.innerText||'').trim(),context:(e.closest('li,article,tr')||e.parentElement||e).innerText||''})).filter(x=>x.text.length>=8&&x.text.length<=800)""")
@@ -276,7 +284,7 @@ class Fetcher:
         texts=list(eligible_cards)
         self.last_card_observations=[]
         observations={}
-        if source['id']=='samsung':
+        if source['id'] in ('samsung','shinhansec'):
             for title,context in eligible_cards.items():
                 item=listing_observation(title,context,base,source)
                 if item:observations[item['observation_id']]=item
@@ -367,7 +375,7 @@ class Fetcher:
                 result={'url':page.url,'html':page.content(),'status':status,'method':'js','error':error,'visible':text,'json_links':list(found.values()),'public_json_links':len(found),'public_json_responses':len(responses)}
                 if error or (accept and accept(result)):return result
                 if time.monotonic()>=end:
-                    if source and source['id'] in ('samsung','naver') and not re.search(source['detail_pattern'],url,re.I) and allowed(page.url,source):
+                    if source and source['id'] in ('samsung','naver','shinhansec') and not re.search(source['detail_pattern'],url,re.I) and allowed(page.url,source):
                         self.last_card_observations=[]
                         extra,attempted,eligible=self.click_public_cards(page,source,result['url'])
                         result['list_observations']=self.last_card_observations
@@ -699,7 +707,9 @@ def run(args):
     report={'generated_at':iso(),'started_at':stamp,'mode':args.mode,'source_count':len(sources),'list_sources_with_items':sum(a.get('identified',0)>0 for a in audits),'list_coverage_proven':False,'overall_recall':None,'unconfigured':cfg.get('unconfigured',[]),'audits':audits,'changes':changes,'candidates':[state['jobs'][j['id']] for j in current if j['related']],'baseline':not bool(old.get('jobs')),'verification_policy':'All candidates require human/AI official detail and current application review; no automated confirmed-active assertions.'}
     # Full cumulative state is separate from this run; stale records are never proof of active hiring.
     report['run_id']=os.environ.get('GITHUB_RUN_ID')
-    report['code_sha']=os.environ.get('GITHUB_SHA')
+    report['code_sha']=os.environ.get('JOBWATCH_CODE_SHA') or os.environ.get('GITHUB_SHA')
+    report['slot_date']=os.environ.get('JOBWATCH_SLOT_DATE') or None
+    report['trigger']=os.environ.get('JOBWATCH_TRIGGER') or args.mode
     report['supplemental_web_count']=len(supplemental)
     report['list_only_observations']=reconciled
     report['list_observation_ledger_count']=len(ledger)
@@ -732,7 +742,7 @@ def run(args):
     atomic_json(outdir/'latest.json',report)
     # Small, structured reporting index; full records and evidence remain in latest/state.
     fields=('id','source','source_name','group','title','url','verification_priority','listed','discovery','first_seen','last_seen','detail_status','employment','deadline','deadline_time','posted_date','workplace','geography','experience','technologies','application','experience_years','experience_bound','detail_adapter','last_detail_attempt_at','detail_checked_at','previous_verified')
-    index={k:report[k] for k in ('generated_at','started_at','mode','run_id','code_sha','collection_status','source_count','list_sources_with_items','source_link_coverage','detail_attempt_count','detail_matched_count','detail_match_rate','overall_recall','stored_job_count','stored_related_count','supplemental_web_count','history_recheck_count','unconfigured','baseline','changes','watchlist','web_review_only','excluded_outside_korea')}
+    index={k:report[k] for k in ('generated_at','started_at','mode','run_id','code_sha','slot_date','trigger','collection_status','source_count','list_sources_with_items','source_link_coverage','detail_attempt_count','detail_matched_count','detail_match_rate','overall_recall','stored_job_count','stored_related_count','supplemental_web_count','history_recheck_count','unconfigured','baseline','changes','watchlist','web_review_only','excluded_outside_korea')}
     index['audits']=[{k:a.get(k) for k in ('source','name','group','identified','related','status','unique_pages','repeated_pages','minimum_pages_with_items_met')}|{'errors':list(dict.fromkeys(([a['error']] if a.get('error') else [])+[x.get('error') for x in a.get('attempts',[]) if x.get('error')]))} for a in audits]
     index['candidates']=[{k:j[k] for k in fields if k in j and j[k] is not None} for j in report['candidates']]
     # Keep scheduled windows separate from manual runs. Persist recent event history

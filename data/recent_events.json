@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:05:50+09:00",
+  "generated_at": "2026-12-03T21:28:26+09:00",
   "window_days": 7,
   "events": [
     {
@@ -5468,6 +5468,391 @@
       "title": "[비즈테크아이] QMS 구축 프로젝트 분석/설계 담당자 모집 (경력)",
       "url": "https://careers.lg.com/apply/detail?id=1002288",
       "observed_at": "2026-12-03T20:59:56+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "woorifis:https://careers.woorifis.com/job_posting/WXI3Fr76",
+      "title": "x86서버 운영/관리 경력 채용",
+      "url": "https://careers.woorifis.com/job_posting/WXI3Fr76",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "toss:7519850003",
+      "title": "Tech Lead (Server) Backend ・ Tech ・ Leadership ・ Server 토스",
+      "url": "https://toss.im/career/job-detail?job_id=7519850003",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/247345",
+      "title": "[SDx] Sales Manager - Robot SI SDx(스마트제조) SDx(스마트제조) 경력 8~20년 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/247345",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/247340",
+      "title": "[SDx] Business Developer - Robot SI SDx(스마트제조) Business Developer 경력 8~20년 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/247340",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/247148",
+      "title": "[Tech] Service Security Engineer - 글로벌 보안 취약점 진단 관리 Core Tech(AI/DATA/Cloud/보안) Security 경력 4~12년 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/247148",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/247146",
+      "title": "[Tech] Security Strategy - 글로벌 보안 체계 고도화 Core Tech(AI/DATA/Cloud/보안) Security 경력 8~15년 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/247146",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/246313",
+      "title": "[공통] Financial & Investment analysis - 투자분석 리더(팀장) 공통/신사업/기타 Financial & Investment Analysis 경력 13년 이상 정규직 서울/경기",
+      "url": "https://career.hyundai-autoever.com/ko/o/246313",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/246232",
+      "title": "[EnIT] IT PM - 글로벌 개인정보 이전 계약 및 운영 관리 Enterprise IT [08] 엔터프라이즈IT 경력 6년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/246232",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/246229",
+      "title": "[EnIT] Solution Architect - 글로벌 Microsoft 365 운영 및 멀티테넌트 관리 Enterprise IT 경력 6년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/246229",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/246190",
+      "title": "[Tech] Security Strategy - 글로벌 개인정보보호 담당 Core Tech(AI/DATA/Cloud/보안) Security 경력 5년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/246190",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/246187",
+      "title": "[EnIT] 이노션 SAP FI/TR (재무회계/자금관리) 모듈 운영 Enterprise IT IT시스템 BA/운영/개발 경력 5년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/246187",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/245062",
+      "title": "[SDV] Embedded SW Platform Developer - 클래식 오토사 툴 개발 (mobilgene C Studio/RTE Generator) SDV(차량전장SW) [02] 보안 Embedded SW Platform Developer 경력 4~12년 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/245062",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/245051",
+      "title": "[Tech] Infra Security Engineer - 퍼블릭클라우드 보안 Technical Architect Core Tech(AI/DATA/Cloud/보안) [02] 보안 Infra Security Engineer 경력 3~10년 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/245051",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/244270",
+      "title": "[공통] PR - PR담당 공통/신사업/기타 경영기획/관리/지원 경력 8년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/244270",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/243073",
+      "title": "[Tech] Solution Architect - AI플랫폼 연구개발 아키텍트 Core Tech(AI/DATA/Cloud/보안) Data/AI(인공지능) 경력 10년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/243073",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/241873",
+      "title": "[Tech] Security Engineer - 인도 법인 보안&인프라 주재원 Core Tech(AI/DATA/Cloud/보안) [02] 보안 Service Security Engineer 경력 10~20년 정규직 서울/경기",
+      "url": "https://career.hyundai-autoever.com/ko/o/241873",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/241829",
+      "title": "[Tech] Database Administrator - DBMS 운영/관리 DBA Core Tech(AI/DATA/Cloud/보안) Infra/Cloud 경력 5년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/241829",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/240485",
+      "title": "[Tech] Security Engineer - 클라우드 보안성 검토 및 관리 Core Tech(AI/DATA/Cloud/보안) [02] 보안 Service Security Engineer 경력 6년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/240485",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/238817",
+      "title": "[공통] HRM - HR 전략/제도 기획 공통/신사업/기타 HRM 경력 5년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/238817",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/238649",
+      "title": "[SDV] Embedded SW Platform Developer - 진단/Crypto 모듈 개발 SDV(차량전장SW) Embedded SW Platform Developer 경력 3~7년 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/238649",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/238644",
+      "title": "[SDV] Embedded SW Platform Developer - Classic Autosar 통신 스택 개발 SDV(차량전장SW) Embedded SW Platform Developer 경력 3~7년 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/238644",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/238637",
+      "title": "[SDV] Embedded SW Platform Developer - OS/Mode 모듈 개발 및 플랫폼 개발 SDV(차량전장SW) Embedded SW Platform Developer 경력 3~7년 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/238637",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/238037",
+      "title": "[EnIT] IT PM - 서비스 Robot PM 및 필드/HW/SW 엔지니어 Enterprise IT IT PM 경력 4~20년 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/238037",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/238027",
+      "title": "[EnIT] Solution Architect - SAP ERP 컨설팅/운영 (FI) Enterprise IT 솔루션아키텍트/개발(ERP/CRM/MS 등) 경력 3~10년 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/238027",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/235625",
+      "title": "[Tech] Service Strategy - Robot 플랫폼 기술 기획 Core Tech(AI/DATA/Cloud/보안) Strategy 경력 10년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/235625",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/233221",
+      "title": "[Tech] RX 기술 리더(팀장) Core Tech(AI/DATA/Cloud/보안) Data/AI(인공지능) 경력 10년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/233221",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/232348",
+      "title": "[Tech] Infra Security Engineer - 북미 기술 보안 주재원(네트웍 보안) Core Tech(AI/DATA/Cloud/보안) Security 경력 7년 이상 정규직 서울/경기",
+      "url": "https://career.hyundai-autoever.com/ko/o/232348",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/232234",
+      "title": "[EnIT] Solution Architect - ERP 컨설팅(Canias 경험 무관 / ERP 경력자 채용) Enterprise IT 솔루션아키텍트/개발(ERP/CRM/MS 등) 경력 6년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/232234",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/231922",
+      "title": "[Tech] Infra Security Engineer - 북미 기술 보안 주재원(Endpoint) Core Tech(AI/DATA/Cloud/보안) Security 경력 7년 이상 정규직 서울/경기",
+      "url": "https://career.hyundai-autoever.com/ko/o/231922",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/231400",
+      "title": "[공통] Legal - 사내 변호사(국내) 공통/신사업/기타 경영기획/관리/지원 경력 4년 이상 정규직 서울/경기",
+      "url": "https://career.hyundai-autoever.com/ko/o/231400",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/229348",
+      "title": "[Tech] AI Engineer - Physical AI Engineer Core Tech(AI/DATA/Cloud/보안) Data/AI(인공지능) 경력 3년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/229348",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/229073",
+      "title": "[SDx] Data Engineer - Robot Data Engineer SDx(스마트제조) Data/AI(인공지능) 경력 9년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/229073",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/228233",
+      "title": "[SDx] Business Planning - Robot SI SDx(스마트제조) Platform Developer 경력 10~15년 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/228233",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/226439",
+      "title": "[Tech] IDC Architect - 데이터센터 설비 기획 및 운영 (전기/기계/소방/안전) Core Tech(AI/DATA/Cloud/보안) Infra/Cloud 경력 5년 이상 정규직 ＊전국(다지역) 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/226439",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/225007",
+      "title": "[SDx] IT PM - Robot Field Application Engineer SDx(스마트제조) Project Manager 경력 4년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/225007",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/221287",
+      "title": "[SDx] Service Engineer - 스마트팩토리 시스템(스마트태그) 개발 및 운영 SDx(스마트제조) Service Engineer 경력 5년 이상 정규직 영남권역 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/221287",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/220755",
+      "title": "[SDx] Backend Developer - Robot/Smart Factory SDx(스마트제조) Backend 개발 경력 3년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/220755",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/220742",
+      "title": "[SDx] Platform Developer - Robot SDx(스마트제조) Platform Developer 경력 3년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/220742",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/220736",
+      "title": "[SDx] IT PM - Agile SDx(스마트제조) Project Manager 경력 3년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/220736",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/215834",
+      "title": "[EnIT] Service Analyst - SAP Presales 및 모듈 컨설팅 Enterprise IT 경력 5년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/215834",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/215441",
+      "title": "[Tech] Service Security Engineer - DAST 솔루션 운영 및 피싱 모의해킹 플랫폼 운영 Core Tech(AI/DATA/Cloud/보안) Security 경력 2년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/215441",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/213899",
+      "title": "[EnIT] Solution Architect - SAP ERP 운영 (SuccessFactors) Enterprise IT 솔루션아키텍트/개발(ERP/CRM/MS 등) 경력 6년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/213899",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/213503",
+      "title": "[EnIT] Solution Architect - SAP ERP 컨설팅/운영 (SD, MM, PM) Enterprise IT 솔루션아키텍트/개발(ERP/CRM/MS 등) 경력 3년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/213503",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/213468",
+      "title": "[EnIT] IT Planner - SAP ERP 서비스 체계 및 품질 관리 Enterprise IT IT아키텍트/기획/품질 경력 3년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/213468",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/210274",
+      "title": "[Tech] AI Engineer - AI Researcher Core Tech(AI/DATA/Cloud/보안) Data/AI(인공지능) 경력 5년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/210274",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/210269",
+      "title": "[Tech] AI Engineer - AI Agent 엔지니어 Core Tech(AI/DATA/Cloud/보안) Data/AI(인공지능) 경력 5년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/210269",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/210263",
+      "title": "[Tech] AI Engineer - LLM 엔지니어 Core Tech(AI/DATA/Cloud/보안) Data/AI(인공지능) 경력 5년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -25",
+      "url": "https://career.hyundai-autoever.com/ko/o/210263",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/144754",
+      "title": "[공통] Construction Field Specialist - 정보통신공사현장 계약직(전국) 공통/신사업/기타 정보통신공사(현장직) 경력 2년 이상 계약직 ＊전국(다지역)",
+      "url": "https://career.hyundai-autoever.com/ko/o/144754",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "hanwha:20244",
+      "title": "한화커넥트 시설/공사관리 경력직 채용 (보훈대상자 우대)",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20244",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "hanwha:20220",
+      "title": "한화솔루션 운영부문 인사운영 경력직 채용",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20220",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23547",
+      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
+      "url": "https://www.samsungcareers.com/hr/?no=23547",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "toss:4076131003",
+      "title": "서버 개발자 (Platform/Product)",
+      "url": "https://toss.im/career/job-detail?job_id=4076131003",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "toss:4521687003",
+      "title": "서버 개발자 (Platform)",
+      "url": "https://toss.im/career/job-detail?job_id=4521687003",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23523",
+      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
+      "url": "https://www.samsungcareers.com/hr/?no=23523",
+      "observed_at": "2026-12-03T21:22:39+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "woorifis:https://careers.woorifis.com/job_posting/Kyln9O5x",
+      "title": "단말 보안솔루션 운영 경력 채용",
+      "url": "https://careers.woorifis.com/job_posting/Kyln9O5x",
+      "observed_at": "2026-12-03T21:22:39+09:00"
     }
   ]
 }

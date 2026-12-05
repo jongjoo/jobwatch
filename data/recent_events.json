@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:30:54+09:00",
+  "generated_at": "2026-12-05T22:51:16+09:00",
   "window_days": 7,
   "events": [
     {
@@ -6406,6 +6406,62 @@
       "title": "IT Audit Team Leader IT자체감사 ・ IT내부통제 ・ IT컴플라이언스 토스",
       "url": "https://toss.im/career/job-detail?job_id=8047098003",
       "observed_at": "2026-12-05T20:25:11+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "lg:1001513",
+      "title": "[정보보안센터] 퍼블릭 클라우드 보안 경력채용",
+      "url": "https://careers.lg.com/apply/detail?id=1001513",
+      "observed_at": "2026-12-05T22:45:08+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23547",
+      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
+      "url": "https://www.samsungcareers.com/hr/?no=23547",
+      "observed_at": "2026-12-05T22:45:08+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:8042416003",
+      "title": "IT Governance Manager IT거버넌스 ・ 협력사점검 ・ 업무위수탁 ・ 제3자리스크 뱅크",
+      "url": "https://toss.im/career/job-detail?job_id=8042416003",
+      "observed_at": "2026-12-05T22:45:08+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "toss:6600650003",
+      "title": "ML Backend Engineer ML ・ Backend ・ Python ・ 모델서빙 뱅크",
+      "url": "https://toss.im/career/job-detail?job_id=6600650003",
+      "observed_at": "2026-12-05T22:45:08+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "toss:6620395003",
+      "title": "Network Software Engineer golang ・ 백엔드 ・ 제로트러스트 ・ 네트워크 토스",
+      "url": "https://toss.im/career/job-detail?job_id=6620395003",
+      "observed_at": "2026-12-05T22:45:08+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "toss:4071141003",
+      "title": "Server Developer Kotlin ・ Java ・ Spring ・ Backend 토스 외 6개 계열사",
+      "url": "https://toss.im/career/job-detail?job_id=4071141003",
+      "observed_at": "2026-12-05T22:45:08+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "toss:6095529003",
+      "title": "Server Developer (Ads) Kotlin ・ Java ・ Spring ・ Backend 토스",
+      "url": "https://toss.im/career/job-detail?job_id=6095529003",
+      "observed_at": "2026-12-05T22:45:08+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "toss:6085421003",
+      "title": "Server Developer (Commerce) Kotlin ・ Java ・ Spring ・ Backend 토스",
+      "url": "https://toss.im/career/job-detail?job_id=6085421003",
+      "observed_at": "2026-12-05T22:45:08+09:00"
     }
   ]
 }

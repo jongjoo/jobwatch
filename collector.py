@@ -194,6 +194,7 @@ def reconcile_list_observations(items,supplemental,previous,stamp):
         if existing:
             existing['list_urls']=sorted(set(existing['list_urls']+[o['list_url']]))
             if o['status']=='visible_dialog_title_matched_review':existing['status']=o['status']
+            if o.get('list_role_hint') and not existing.get('list_role_hint'):existing['list_role_hint']=o['list_role_hint']
             continue
         o['list_urls']=[o['list_url']]
         o['first_seen']=stored.get(key,{}).get('first_seen',stamp)
@@ -239,6 +240,41 @@ def listing_observation(title,context,base,source,modal_text=None):
             'source':source['id'],'title':title[:240],'list_url':base,'start_date':start,'deadline':deadline,
             'status':'visible_dialog_title_matched_review' if matched else 'list_only',
             'detail_url':None,'application':'unverified','observed_at':iso()}
+
+def static_list_observations(result,source):
+    """Collect bounded dated public cards, never infer individual URLs."""
+    sid=source['id'];base=result.get('url','')
+    if sid not in ('samsung','shinhansec') or result.get('error') or not allowed(base,source):return []
+    if re.search(source['detail_pattern'],base,re.I):return []
+    soup=parse_html(result.get('html',''))
+    for e in soup.select('script,style,template,noscript,form,[hidden],[aria-hidden="true"],[style*="display:none"],[style*="display: none"]'):e.decompose()
+    rows={}
+    for el in soup.select('a,[role="link"],li,article,tr'):
+        body=clean(el.get_text(' ',strip=True))
+        if not 8<=len(body)<=800:continue
+        if sid=='samsung':
+            period=DATE_RANGE.search(body)
+            if not period or len(DATE.findall(body))!=2:continue
+            title=clean(body[:period.start()])
+            if not re.search(r'채용',title) or not re.search(r'경력',title):continue
+            if not re.match(r'^(?:삼성|제일기획|에스원|호텔신라)',title):continue
+            title=clean(re.sub(r'\s+경력$','',title))
+        else:
+            if len(DATE.findall(body))!=1:continue
+            title=card_discovery_title(body,source)
+            if title==body:continue
+        item=listing_observation(title,body,base,source)
+        if not item:continue
+        link=el if el.name=='a' else el.select_one('a[href]')
+        href=link.get('href','') if link else ''
+        dest=urljoin(base,href)
+        if href and allowed(dest,source) and re.search(source['detail_pattern'],dest,re.I):continue
+        item['observation_method']='public_html_card'
+        if sid=='samsung':
+            item['list_role_hint']=clean(re.sub(r'^\s*D\s*-\s*\d+\s*','',body[period.end():]))[:240] or None
+        old=rows.get(item['observation_id'])
+        if not old or len(item.get('list_role_hint') or '')>len(old.get('list_role_hint') or ''):rows[item['observation_id']]=item
+    return list(rows.values())
 
 def card_discovery_title(text,source):
     text=clean(text)
@@ -391,26 +427,33 @@ class Fetcher:
     def fetch(self,url,accept,source=None):
         h=self.http(url)
         if h['error'] and (h['error'] in ('http_401','http_403','http_404','http_410','http_429','challenge_or_block')): return h, [h['method']+':'+h['error']]
+        if not h['error'] and source:
+            h['list_observations']=static_list_observations(h,source)
         if not h['error'] and accept(h): return h,['http:accepted']
         if not self.browser: return h,['http:'+str(h['error'] or 'insufficient_content'),'js:disabled']
         j=self.render(url,accept,source)
-        # Preserve observed HTTP evidence if the browser fallback itself failed.
-        if j['error'] and not h['error'] and source and allowed(h['url'],source) and extract_result(h,source):
+        # Preserve observed HTTP list evidence if ordinary JS fallback fails.
+        if not j['error'] and source:
+            j['list_observations']=j.get('list_observations',[])+static_list_observations(j,source)+h.get('list_observations',[])
+        if j['error'] and not h['error'] and source and allowed(h['url'],source) and (extract_result(h,source) or h.get('list_observations')):
             return h,['http:partial_content','js:'+str(j['error'])]
         return j,['http:'+str(h['error'] or 'insufficient_content'),'js:'+str(j['error'] or ('accepted' if accept(j) else 'insufficient_content'))]
 
 def collect_source(source,browser=True):
     f=Fetcher(browser); records={}; audit=[]; pages=0; pagination_unverified=True
     try:
-        queue=list(source['urls']); visited=set(); fingerprints=set(); limit=source.get('max_pages',4)+len(queue)-1; deadline=time.monotonic()+120
+        queue=list(source['urls']); visited=set(); fingerprints=set(); limit=source.get('max_pages',4)+len(queue)-1; deadline=time.monotonic()+source.get('list_budget_seconds',120)
         while queue and pages<limit and time.monotonic()<deadline:
             url=queue.pop(0)
             if url in visited: continue
             visited.add(url); pages+=1
             def accept(x):
                 if not allowed(x['url'],source):return False
+                if source['id']=='samsung' and '/subsid/detail/' in urlsplit(url).path and static_list_observations(x,source):return True
                 return bool((fp:=page_fingerprint(extract_result(x,source))) and fp not in fingerprints)
             result,attempts=f.fetch(url,accept,source)
+            if not result.get('error'):
+                result['list_observations']=result.get('list_observations',[])+static_list_observations(result,source)
             found=extract_result(result,source) if not result['error'] and allowed(result['url'],source) else []
             fp=page_fingerprint(found)
             repeated=bool(fp and fp in fingerprints)
@@ -430,7 +473,7 @@ def collect_source(source,browser=True):
             audit.append({'url':url,'final_url':result['url'] if allowed(result['url'],source) else None,'attempts':attempts,'items':len(found),'new_unique':added,'repeated_page':repeated,'public_json_links':result.get('public_json_links',0),'public_json_responses':result.get('public_json_responses',0),'card_navigation_eligible':result.get('card_navigation_eligible',0),'card_navigation_attempted':result.get('card_navigation_attempted',0),'card_navigation_found':result.get('card_navigation_found',0),'list_observations':result.get('list_observations',[]),'diagnostics':diagnostic_counts(result['html'],result['url'],source) if not result['error'] and allowed(result['url'],source) else {},'list_fingerprint':fp,'error':result['error'] or ('repeated_page_no_progress' if repeated else 'no_identifiable_job_links' if not found else None)})
             time.sleep(.5)
         # No count/absence guarantee: link-based page traversal can miss JS-only pagination or titles.
-        return list(records.values()), {'source':source['id'],'name':source['name'],'group':source['group'],'pages_attempted':pages,'identified':len(records),'related':sum(j['related'] for j in records.values()),'status':'partial_list' if records else 'not_collected','pagination_exhaustive':False,'queue_remaining':len(queue),'attempts':audit,'minimum_pages_target':source.get('min_pages'),'minimum_pages_with_items_met':len({a['list_fingerprint'] for a in audit if a['items']>0})>=source.get('min_pages',1),'unique_pages':len(fingerprints),'repeated_pages':sum(a['repeated_page'] for a in audit)}
+        return list(records.values()), {'source':source['id'],'name':source['name'],'group':source['group'],'pages_attempted':pages,'identified':len(records),'related':sum(j['related'] for j in records.values()),'status':'partial_list' if records else 'not_collected','pagination_exhaustive':False,'queue_remaining':len(queue),'configured_routes_unvisited':[u for u in source['urls'] if u not in visited],'attempts':audit,'minimum_pages_target':source.get('min_pages'),'minimum_pages_with_items_met':len({a['list_fingerprint'] for a in audit if a['items']>0})>=source.get('min_pages',1),'unique_pages':len(fingerprints),'repeated_pages':sum(a['repeated_page'] for a in audit)}
     finally: f.close()
 
 def date_iso(s):
@@ -665,7 +708,7 @@ def list_discovery_events(observations, previous, stamp):
     return [{'event':'first_list_only_discovery','id':o['observation_id'],
              'title':o['title'],'url':o['list_url'],'source':o['source'],
              'observed_at':stamp,'deadline':o.get('deadline'),
-             'start_date':o.get('start_date'),'application':'unverified'}
+             'start_date':o.get('start_date'),'list_role_hint':o.get('list_role_hint'),'application':'unverified'}
             for o in observations if o['observation_id'] not in (previous or {})]
 
 def merge_state(old,current,stamp):
@@ -808,7 +851,7 @@ def run(args):
     # Small, structured reporting index; full records and evidence remain in latest/state.
     fields=('id','source','source_name','group','title','url','verification_priority','listed','discovery','first_seen','last_seen','detail_status','employment','deadline','deadline_time','posted_date','workplace','geography','experience','technologies','application','experience_years','experience_bound','detail_adapter','last_detail_attempt_at','detail_checked_at','previous_verified')
     index={k:report[k] for k in ('generated_at','started_at','mode','run_id','code_sha','slot_date','trigger','collection_status','source_count','list_sources_with_items','source_link_coverage','detail_attempt_count','detail_matched_count','detail_match_rate','overall_recall','stored_job_count','stored_related_count','supplemental_web_count','history_recheck_count','unconfigured','baseline','changes','watchlist','web_review_only','excluded_outside_korea')}
-    index['audits']=[{k:a.get(k) for k in ('source','name','group','identified','related','status','unique_pages','repeated_pages','minimum_pages_with_items_met','list_observation_count')}|{'errors':list(dict.fromkeys(([a['error']] if a.get('error') else [])+[x.get('error') for x in a.get('attempts',[]) if x.get('error')]))} for a in audits]
+    index['audits']=[{k:a.get(k) for k in ('source','name','group','identified','related','status','unique_pages','repeated_pages','minimum_pages_with_items_met','list_observation_count','configured_routes_unvisited')}|{'errors':list(dict.fromkeys(([a['error']] if a.get('error') else [])+[x.get('error') for x in a.get('attempts',[]) if x.get('error')]))} for a in audits]
     index['candidates']=[{k:j[k] for k in fields if k in j and j[k] is not None} for j in report['candidates']]
     # Keep scheduled windows separate from manual runs. Persist recent event history
     # so repeated executions between reports do not erase earlier discoveries.

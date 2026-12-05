@@ -49,3 +49,25 @@ def test_additional_recovery_crons_preserve_slot_and_skip_saved_report():
         assert not decide('schedule',cron,'manual',dt(h,13),saved)['run']
     assert not decide('schedule','13 0 * * *','manual',dt(17,20),{})['run']
     assert not decide('schedule','13 10 * * *','manual',dt(5,30,5),{})['run']
+
+
+def test_late_wakeup_recovers_current_missing_slot():
+    from schedule_gate import reconcile_schedule
+    # Observed delayed 09:13 invocation at 16:45 should recover evening.
+    evening=reconcile_schedule('schedule','13 0 * * *','manual',dt(16,45),{'morning':data()})
+    assert evening['run'] and evening['mode']=='evening'
+    assert evening['trigger']=='cross_slot_recovery' and evening['original_slot']=='morning'
+    assert evening['slot_date']=='2026-12-04'
+    # Earlier delay at 12:38 can still recover today's morning.
+    morning=reconcile_schedule('schedule','13 22 * * *','manual',dt(12,38),{})
+    assert morning['run'] and morning['mode']=='morning'
+    assert not reconcile_schedule('schedule','13 22 * * *','manual',dt(12,38),{'morning':data()})['run']
+
+def test_cross_slot_recovery_checks_current_report_not_old_report():
+    from schedule_gate import reconcile_schedule
+    saved=data('evening')|{'started_at':dt(15,18).isoformat(),'generated_at':dt(15,30).isoformat()}
+    assert not reconcile_schedule('schedule','13 0 * * *','manual',dt(16,45),{'evening':saved})['run']
+    assert reconcile_schedule('schedule','13 10 * * *','manual',dt(5,30,5),{'evening':saved})['mode']=='morning'
+    assert not reconcile_schedule('schedule','13 10 * * *','manual',dt(2,30,5),{})['run']
+    assert not reconcile_schedule('schedule','unknown','manual',dt(17),{})['run']
+    assert reconcile_schedule('push','','morning',dt(17),{})['mode']=='manual'

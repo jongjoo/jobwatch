@@ -692,6 +692,29 @@ def prioritize_jobs(jobs, old):
         last_attempt(j),
         j['title'],j['id']))
 
+def detail_lane_order(jobs,old):
+    """Keep discovery-first, but reserve real attempts for core backend roles.
+    A large broad-IT first-check backlog must not consume every source's cap.
+    At most one first-time broad candidate precedes the remaining core queue.
+    No extra requests, and no candidate is removed from discovery.
+    """
+    ranked=prioritize_jobs(jobs,old)
+    known=old.get('jobs',{})
+    def first(j):
+        p=known.get(j['id'],{})
+        return not (p.get('last_detail_attempt_at') or p.get('detail_checked_at'))
+    core=[j for j in ranked if candidate_priority(j)==0]
+    if not core:return ranked
+    new_core=[j for j in core if first(j)]
+    new_broad=[j for j in ranked if candidate_priority(j)==1 and first(j)]
+    prefix=new_core[:1]+new_broad[:1]
+    # One core request first even if every core candidate was checked before.
+    if not new_core:prefix=core[:1]+new_broad[:1]
+    used={j['id'] for j in prefix}
+    rest_core=[j for j in core if j['id'] not in used]
+    used.update(j['id'] for j in rest_core)
+    return prefix+rest_core+[j for j in ranked if j['id'] not in used]
+
 def last_real_detail_status(record):
     """A skipped detail check is not an access failure or a recovery event."""
     if not record:return None
@@ -782,7 +805,7 @@ def run(args):
     alljobs=list(by_id.values());by_source={s['id']:[] for s in sources}
     for j in alljobs:
         if j['related'] and candidate_priority(j)<3 and previous_geography(old.get('jobs',{}).get(j['id'],{}))!='outside_korea':by_source[j['source']].append(j)
-    for sid,jobs in by_source.items():by_source[sid]=prioritize_jobs(jobs,old)
+    for sid,jobs in by_source.items():by_source[sid]=detail_lane_order(jobs,old)
     def check(s):
         try:return verify_jobs(s,by_source[s['id']],not args.no_browser,args.detail_cap),None
         except Exception as e:return [],{'source':s['id'],'error_type':type(e).__name__}
@@ -833,6 +856,12 @@ def run(args):
     report['detail_worker_errors']=detail_worker_errors
     report['detail_attempt_count']=len(checked)
     report['priority_detail_eligible']=sum(candidate_priority(j)==0 for jobs in by_source.values() for j in jobs)
+    planned=[j for jobs in by_source.values() for j in jobs[:args.detail_cap]]
+    report['priority_detail_planned_count']=sum(candidate_priority(j)==0 for j in planned)
+    report['detail_planned_count']=len(planned)
+    # Planned slots are not actual requests: wall-time caps can still stop a source.
+    checked_by_source={sid:[j for j in checked if j['source']==sid] for sid in by_source}
+    report['detail_queue_audits']=[{'source':sid,'eligible':len(jobs),'planned':len(jobs[:args.detail_cap]),'attempted':len(checked_by_source[sid]),'core_eligible':sum(candidate_priority(j)==0 for j in jobs),'core_planned':sum(candidate_priority(j)==0 for j in jobs[:args.detail_cap]),'core_attempted':sum(candidate_priority(j)==0 for j in checked_by_source[sid])} for sid,jobs in by_source.items()]
     report['priority_detail_attempt_count']=sum(candidate_priority(j)==0 for j in checked)
     report['priority_detail_matched_count']=sum(candidate_priority(j)==0 and j.get('detail_status')=='matched_detail_review' for j in checked)
     report['detail_failure_counts']={k:sum(j.get('detail_status')==k for j in checked) for k in sorted({j.get('detail_status','unknown') for j in checked})}
@@ -865,7 +894,7 @@ def run(args):
         index['audits'][i]['health']={k:v for k,v in health.items() if k!='retry'}
         retry=health.get('retry')
         index['audits'][i]['health']['retry']={k:v for k,v in retry.items() if k!='attempts'} if retry else None
-    for key in ('list_observation_ledger_count','list_index_correlated_count','priority_detail_eligible','priority_detail_attempt_count','priority_detail_matched_count','detail_failure_counts'):
+    for key in ('list_observation_ledger_count','list_index_correlated_count','priority_detail_eligible','priority_detail_attempt_count','priority_detail_matched_count','priority_detail_planned_count','detail_planned_count','detail_queue_audits','detail_failure_counts'):
         index[key]=report[key]
     index['verification_deprioritized_count']=report['verification_deprioritized_count']
     index['existing_detail_recheck_count']=report['existing_detail_recheck_count']

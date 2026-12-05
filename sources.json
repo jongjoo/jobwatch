@@ -109,7 +109,6 @@
       "group": "금융",
       "name": "현대캐피탈",
       "urls": [
-        "https://career.hyundaicapital.com/apply",
         "https://career.hyundaicapital.com/"
       ],
       "detail_pattern": "(?:/job_posting/[A-Za-z0-9_-]+|/jobs/RC\\d+(?:[/?#]|$))",

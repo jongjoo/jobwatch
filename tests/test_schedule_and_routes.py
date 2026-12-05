@@ -70,4 +70,18 @@ def test_cross_slot_recovery_checks_current_report_not_old_report():
     assert reconcile_schedule('schedule','13 10 * * *','manual',dt(5,30,5),{'evening':saved})['mode']=='morning'
     assert not reconcile_schedule('schedule','13 10 * * *','manual',dt(2,30,5),{})['run']
     assert not reconcile_schedule('schedule','unknown','manual',dt(17),{})['run']
-    assert reconcile_schedule('push','','morning',dt(17),{})['mode']=='manual'
+    assert reconcile_schedule('workflow_dispatch','','manual',dt(17),{})['mode']=='manual'
+
+
+def test_deployment_recovery_does_not_promote_manual_or_overwrite_valid_slot():
+    from schedule_gate import reconcile_schedule
+    manual=data('manual')|{'started_at':dt(20,25).isoformat(),'generated_at':dt(20,30).isoformat()}
+    d=reconcile_schedule('push','','manual',dt(22,43),{'evening':manual})
+    assert d['run'] and d['mode']=='evening' and d['trigger']=='deployment_recovery'
+    assert d['slot_date']=='2026-12-04'
+    saved=data('evening')|{'started_at':dt(15,18).isoformat(),'generated_at':dt(15,30).isoformat()}
+    d=reconcile_schedule('push','','manual',dt(22,43),{'evening':saved})
+    assert d['run'] and d['mode']=='manual' and d['slot_date']==''
+    assert reconcile_schedule('push','','manual',dt(2),{})['mode']=='manual'
+    assert reconcile_schedule('workflow_dispatch','','manual',dt(22,43),{})['mode']=='manual'
+    assert reconcile_schedule('push','','manual',dt(6),{})['mode']=='morning'

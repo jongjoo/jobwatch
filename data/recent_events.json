@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:33:46+09:00",
+  "generated_at": "2026-12-05T20:24:37+09:00",
   "window_days": 7,
   "events": [
     {
@@ -6287,6 +6287,83 @@
       "title": "Android Developer 개발 ・ Android ・ Kotlin 토스",
       "url": "https://toss.im/career/job-detail?job_id=6576715003&company=%ED%86%A0%EC%8A%A4",
       "observed_at": "2026-12-05T11:28:01+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8428609",
+      "title": "[쿠팡] 로켓배송 스포츠용품 직매입MD/브랜드매니저 채용 (Leisure) (경력)",
+      "url": "https://www.coupang.jobs/kr/jobs/8428609/쿠팡-로켓배송-스포츠용품-직매입md브랜드매니저-채용-leisure-경력/?gh_jid=8428609",
+      "observed_at": "2026-12-05T20:18:46+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8239021",
+      "title": "Senior Staff Data Scientist",
+      "url": "https://www.coupang.jobs/kr/jobs/8239021/senior-staff-data-scientist/?gh_jid=8239021",
+      "observed_at": "2026-12-05T20:18:46+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8063701",
+      "title": "Staff Data Engineer",
+      "url": "https://www.coupang.jobs/kr/jobs/8063701/staff-data-engineer/?gh_jid=8063701",
+      "observed_at": "2026-12-05T20:18:46+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:7892589",
+      "title": "Staff Technical Program Manager - Engineering Controls & Compliance",
+      "url": "https://www.coupang.jobs/kr/jobs/7892589/staff-technical-program-manager-engineering-controls-compliance/?gh_jid=7892589",
+      "observed_at": "2026-12-05T20:18:46+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23523",
+      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
+      "url": "https://www.samsungcareers.com/hr/?no=23523",
+      "observed_at": "2026-12-05T20:18:46+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:6544397003",
+      "title": "Device Software Quality Engineer (Android) 엔지니어 ・ 하드웨어 플레이스",
+      "url": "https://toss.im/career/job-detail?job_id=6544397003",
+      "observed_at": "2026-12-05T20:18:46+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:8009265003",
+      "title": "FDS Manager (토스앱 플랫폼 / 뱅크) FDS ・ 금융 ・ 고객관리 ・ 상담 ・ 모니터링 ・ 이상거래 씨엑스",
+      "url": "https://toss.im/career/job-detail?job_id=8009265003",
+      "observed_at": "2026-12-05T20:18:46+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:5682361003",
+      "title": "Financial Systems Manager (SAP) 재무시스템 ・ 회계시스템 ・ 시스템운영 토스",
+      "url": "https://toss.im/career/job-detail?job_id=5682361003",
+      "observed_at": "2026-12-05T20:18:46+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:7996773003",
+      "title": "Forward Deployed Engineer FDE ・ Forward Deployed Engineer ・ Forward Deployed 토스",
+      "url": "https://toss.im/career/job-detail?job_id=7996773003",
+      "observed_at": "2026-12-05T20:18:46+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:8032705003",
+      "title": "Fraud Risk Manager 이상거래탐지시스템 ・ 리스크 ・ 결제 ・ 정산 토스",
+      "url": "https://toss.im/career/job-detail?job_id=8032705003",
+      "observed_at": "2026-12-05T20:18:46+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:6615122003",
+      "title": "Frontend Developer (보훈특별채용) 개발 ・ Frontend ・ TypeScript ・ JavaScript ・ 보훈 증권",
+      "url": "https://toss.im/career/job-detail?job_id=6615122003",
+      "observed_at": "2026-12-05T20:18:46+09:00"
     }
   ]
 }

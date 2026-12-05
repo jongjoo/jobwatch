@@ -242,9 +242,7 @@ def listing_observation(title,context,base,source,modal_text=None):
             'detail_url':None,'application':'unverified','observed_at':iso()}
 
 def static_list_observations(result,source):
-    """Read explicit dated public cards even when their href is a common modal route.
-    No URL is inferred from scripts, button handlers or a card title.
-    """
+    """Collect bounded dated public cards, never infer individual URLs."""
     sid=source['id'];base=result.get('url','')
     if sid not in ('samsung','shinhansec') or result.get('error') or not allowed(base,source):return []
     if re.search(source['detail_pattern'],base,re.I):return []
@@ -252,17 +250,33 @@ def static_list_observations(result,source):
     for e in soup.select('script,style,template,noscript,form,[hidden],[aria-hidden="true"],[style*="display:none"],[style*="display: none"]'):e.decompose()
     rows={}
     for el in soup.select('a,[role="link"],li,article,tr'):
-        text=clean(el.get_text(' ',strip=True))
-        if not 8<=len(text)<=800:continue
+        body=clean(el.get_text(' ',strip=True))
+        if not 8<=len(body)<=800:continue
         if sid=='samsung':
-            # Actual affiliate/group card contains recruitment title and absolute range.
-            # Dates in a surrounding common modal or job-introduction section do not qualify.
-            period=DATE_RANGE.search(text)
-            if not period or len(DATE.findall(text))!=2:continue
-            title=clean(text[:period.start()])
+            period=DATE_RANGE.search(body)
+            if not period or len(DATE.findall(body))!=2:continue
+            title=clean(body[:period.start()])
             if not re.search(r'채용',title) or not re.search(r'경력',title):continue
             if not re.match(r'^(?:삼성|제일기획|에스원|호텔신라)',title):continue
-            title=clean(re.sub(r'\s+경력
+            title=clean(re.sub(r'\s+경력$','',title))
+        else:
+            if len(DATE.findall(body))!=1:continue
+            title=card_discovery_title(body,source)
+            if title==body:continue
+        item=listing_observation(title,body,base,source)
+        if not item:continue
+        link=el if el.name=='a' else el.select_one('a[href]')
+        href=link.get('href','') if link else ''
+        dest=urljoin(base,href)
+        if href and allowed(dest,source) and re.search(source['detail_pattern'],dest,re.I):continue
+        item['observation_method']='public_html_card'
+        if sid=='samsung':
+            item['list_role_hint']=clean(re.sub(r'^\s*D\s*-\s*\d+\s*','',body[period.end():]))[:240] or None
+        old=rows.get(item['observation_id'])
+        if not old or len(item.get('list_role_hint') or '')>len(old.get('list_role_hint') or ''):rows[item['observation_id']]=item
+    return list(rows.values())
+
+def card_discovery_title(text,source):
     text=clean(text)
     if source['id']=='shinhansec':return clean(re.split(r'\s+(?:경력|신입|기타)\s+(?:정규직(?:\s*or\s*계약직)?|계약직|파트타이머|인턴)\s*~?',text,maxsplit=1,flags=re.I)[0])
     if source['id']=='naver':return clean(re.split(r'\s*모집\s*(?:부서|분야|경력|기간)',text,maxsplit=1)[0])

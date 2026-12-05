@@ -85,14 +85,22 @@ jobs:
         if: steps.gate.outputs.run == 'true'
       - run: python -m pytest -q
         if: steps.gate.outputs.run == 'true'
+      - name: Recheck slot immediately before collection
+        id: gate_final
+        if: steps.gate.outputs.run == 'true'
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_CRON: ${{ github.event.schedule }}
+          REQUESTED_MODE: ${{ inputs.mode || 'manual' }}
+        run: python3 schedule_gate.py
       - name: Collect and persist
         id: collect
-        if: steps.gate.outputs.run == 'true'
+        if: steps.gate_final.outputs.run == 'true'
         shell: bash
         env:
-          MODE: ${{ steps.gate.outputs.mode }}
-          JOBWATCH_SLOT_DATE: ${{ steps.gate.outputs.slot_date }}
-          JOBWATCH_TRIGGER: ${{ steps.gate.outputs.trigger }}
+          MODE: ${{ steps.gate_final.outputs.mode }}
+          JOBWATCH_SLOT_DATE: ${{ steps.gate_final.outputs.slot_date }}
+          JOBWATCH_TRIGGER: ${{ steps.gate_final.outputs.trigger }}
         run: |
           mode="$MODE"
           export JOBWATCH_CODE_SHA="$(git rev-parse HEAD)"
@@ -134,5 +142,5 @@ jobs:
             git push
           fi
       - name: Fail visibly when nothing was collected
-        if: ${{ steps.gate.outputs.run == 'true' && steps.collect.outputs.exit_code != '0' }}
+        if: ${{ steps.gate_final.outputs.run == 'true' && steps.collect.outputs.exit_code != '0' }}
         run: exit 1

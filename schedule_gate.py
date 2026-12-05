@@ -35,9 +35,17 @@ def reconcile_schedule(event,cron,requested,now,reports):
     """
     local=now.astimezone(KST)
     original=CRONS.get(cron,('manual','unknown_schedule'))[0] if event=='schedule' else requested
+    active=next((mode for mode,(start,end) in WINDOWS.items() if start<=local.time()<end),None)
+    # A deployment is another opportunity to actually collect a missing slot.
+    # This is a fresh collection, not promotion of an old manual snapshot.
+    # Keep explicit manual dispatch and normal pushes with a saved slot manual.
+    if event=='push' and active:
+        primary=next(key for key,value in CRONS.items() if value==(active,'primary'))
+        recovery=decide('schedule',primary,'manual',now,reports.get(active,{}))
+        if recovery['run']:
+            return recovery|{'trigger':'deployment_recovery','original_slot':'manual'}
     if event!='schedule' or cron not in CRONS:
         return decide(event,cron,requested,now,reports.get(original,{}))
-    active=next((mode for mode,(start,end) in WINDOWS.items() if start<=local.time()<end),None)
     if active is None:
         return decide(event,cron,requested,now,reports.get(original,{}))
     if active==original:

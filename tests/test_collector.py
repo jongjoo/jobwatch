@@ -420,3 +420,25 @@ def test_http_list_evidence_survives_failed_js_without_claiming_link(monkeypatch
     monkeypatch.setattr(f,'render',lambda *a:{'url':u,'html':'','error':'http_403','method':'js'})
     result,attempts=f.fetch(u,lambda r:False,s)
     assert len(result['list_observations'])==1 and 'js:http_403' in attempts
+
+
+def test_detail_lanes_reserve_core_slots_against_broad_backlog():
+    from collector import detail_lane_order
+    broad=[job()|{'id':f'b{i}','title':f'경력사원 채용(IT, 디지털) {i}'} for i in range(20)]
+    core=[job()|{'id':f'c{i}','title':f'백엔드 개발자 {i}'} for i in range(5)]
+    old={'jobs':{j['id']:{'last_detail_attempt_at':'2026-12-03'} for j in core}}
+    ordered=detail_lane_order(broad+core,old)
+    assert len(ordered)==25 and len({j['id'] for j in ordered})==25
+    assert ordered[0]['id'].startswith('c')
+    assert ordered[1]['id'].startswith('b')
+    assert sum(j['id'].startswith('c') for j in ordered[:6])==5
+
+def test_detail_lanes_new_core_and_no_core_source():
+    from collector import detail_lane_order,prioritize_jobs
+    a=job()|{'id':'a','title':'서버 개발자'}
+    b=job()|{'id':'b','title':'경력사원 채용(IT, 디지털)'}
+    c=job()|{'id':'c','title':'백엔드 개발자'}
+    d=job()|{'id':'d','title':'클라우드 엔지니어'}
+    old={'jobs':{'c':{'last_detail_attempt_at':'2026-12-03'},'d':{'last_detail_attempt_at':'2026-12-03'}}}
+    assert [j['id'] for j in detail_lane_order([c,b,a,d],old)]==['a','b','c','d']
+    assert detail_lane_order([d,b],old)==prioritize_jobs([d,b],old)

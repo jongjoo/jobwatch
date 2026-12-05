@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:24:37+09:00",
+  "generated_at": "2026-12-05T20:30:54+09:00",
   "window_days": 7,
   "events": [
     {
@@ -6364,6 +6364,48 @@
       "title": "Frontend Developer (보훈특별채용) 개발 ・ Frontend ・ TypeScript ・ JavaScript ・ 보훈 증권",
       "url": "https://toss.im/career/job-detail?job_id=6615122003",
       "observed_at": "2026-12-05T20:18:46+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23523",
+      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
+      "url": "https://www.samsungcareers.com/hr/?no=23523",
+      "observed_at": "2026-12-05T20:25:11+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:7545902003",
+      "title": "Frontend Platform Engineer 개발 ・ Frontend ・ TypeScript ・ JavaScript 토스 증권",
+      "url": "https://toss.im/career/job-detail?job_id=7545902003",
+      "observed_at": "2026-12-05T20:25:11+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:7719156003",
+      "title": "IDC Infrastructure Engineer (Network & System) 인프라 ・ 네트워크 ・ 시스템 ・ IDC 증권",
+      "url": "https://toss.im/career/job-detail?job_id=7719156003",
+      "observed_at": "2026-12-05T20:25:11+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:4270742003",
+      "title": "IDC Manager 인프라 ・ IDC 토스 뱅크",
+      "url": "https://toss.im/career/job-detail?job_id=4270742003",
+      "observed_at": "2026-12-05T20:25:11+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:7497931003",
+      "title": "IT Audit Manager IT자체감사 ・ IT내부통제 토스 뱅크",
+      "url": "https://toss.im/career/job-detail?job_id=7497931003",
+      "observed_at": "2026-12-05T20:25:11+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:8047098003",
+      "title": "IT Audit Team Leader IT자체감사 ・ IT내부통제 ・ IT컴플라이언스 토스",
+      "url": "https://toss.im/career/job-detail?job_id=8047098003",
+      "observed_at": "2026-12-05T20:25:11+09:00"
     }
   ]
 }

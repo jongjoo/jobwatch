@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:37:46+09:00",
+  "generated_at": "2026-12-06T18:27:12+09:00",
   "window_days": 7,
   "events": [
     {
@@ -6553,6 +6553,41 @@
       "title": "IT Operations Specialist (Call Infra)(2년 이하) IT General Admin ・ IT운영 ・ Helpdesk 뱅크",
       "url": "https://toss.im/career/job-detail?job_id=7736910003",
       "observed_at": "2026-12-06T16:32:09+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8370284",
+      "title": "글로벌 결제정산 담당자(계약직) (Global Marketplace ROW)",
+      "url": "https://www.coupang.jobs/kr/jobs/8370284/글로벌-결제정산-담당자-계약직-global-marketplace-row/?gh_jid=8370284",
+      "observed_at": "2026-12-06T18:21:38+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8436735",
+      "title": "Senior Manager, Supply Chain Management",
+      "url": "https://www.coupang.jobs/kr/jobs/8436735/senior-manager-supply-chain-management/?gh_jid=8436735",
+      "observed_at": "2026-12-06T18:21:38+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23547",
+      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
+      "url": "https://www.samsungcareers.com/hr/?no=23547",
+      "observed_at": "2026-12-06T18:21:38+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23523",
+      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
+      "url": "https://www.samsungcareers.com/hr/?no=23523",
+      "observed_at": "2026-12-06T18:21:38+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:7996948003",
+      "title": "IT Planning Manager IT기획 ・ 장애관리 ・ 내부통제 ・ IT GRC 증권 인슈어런스",
+      "url": "https://toss.im/career/job-detail?job_id=7996948003",
+      "observed_at": "2026-12-06T18:21:38+09:00"
     }
   ]
 }

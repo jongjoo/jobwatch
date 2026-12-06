@@ -452,6 +452,19 @@
       ],
       "cross_source_fallback": null,
       "live_probe": false
+    },
+    {
+      "id": "nextsec",
+      "family": "greeting",
+      "production_links": 0,
+      "detail_failure_count": 0,
+      "stage": "structure_probe_required",
+      "test_plan": "Official corporate career navigation links to Greeting recruitment list; direct public web retrieval unavailable; verify list/detail identity and scope before claiming success.",
+      "synthetic_detail_path": "/ko/o/999001",
+      "list_url": "https://nextsecurities.career.greetinghr.com/ko/apply",
+      "detail_leads": [],
+      "cross_source_fallback": null,
+      "live_probe": true
     }
   ],
   "unconfigured": [

@@ -10,7 +10,7 @@ from concurrent.futures import ThreadPoolExecutor
 from bs4 import BeautifulSoup
 import requests
 from requests.exceptions import RequestException
-from reliability import baseline_counts, collect_reliable, health_summary
+from reliability import baseline_counts, collect_reliable, health_summary, blocked_origins, access_restricted
 
 KST = ZoneInfo('Asia/Seoul')
 ROOT = Path(__file__).resolve().parent
@@ -299,7 +299,15 @@ def next_links(html,base,source):
     return list(dict.fromkeys(links))
 
 class Fetcher:
-    def __init__(self,browser=True): self.browser=browser; self.pw=None; self.chromium=None
+    def __init__(self,browser=True,restricted_hosts=()):
+        self.browser=browser; self.pw=None; self.chromium=None
+        self.restricted_hosts=set(restricted_hosts)
+    def is_restricted(self,url):
+        return urlsplit(url).netloc.lower() in self.restricted_hosts
+    def remember_restriction(self,url,result):
+        if access_restricted(result.get('error')):
+            self.restricted_hosts.add(urlsplit(url).netloc.lower())
+            self.restricted_hosts.add(urlsplit(result.get('url') or url).netloc.lower())
     def close(self):
         if self.chromium: self.chromium.close()
         if self.pw: self.pw.stop()
@@ -425,13 +433,17 @@ class Fetcher:
         finally:
             if page: page.close()
     def fetch(self,url,accept,source=None):
+        if self.is_restricted(url):
+            return {'url':url,'html':'','method':'none','error':'restricted_origin_skipped'},[]
         h=self.http(url)
+        self.remember_restriction(url,h)
         if h['error'] and (h['error'] in ('http_401','http_403','http_404','http_410','http_429','challenge_or_block')): return h, [h['method']+':'+h['error']]
         if not h['error'] and source:
             h['list_observations']=static_list_observations(h,source)
         if not h['error'] and accept(h): return h,['http:accepted']
         if not self.browser: return h,['http:'+str(h['error'] or 'insufficient_content'),'js:disabled']
         j=self.render(url,accept,source)
+        self.remember_restriction(url,j)
         # Preserve observed HTTP list evidence if ordinary JS fallback fails.
         if not j['error'] and source:
             j['list_observations']=j.get('list_observations',[])+static_list_observations(j,source)+h.get('list_observations',[])
@@ -446,7 +458,11 @@ def collect_source(source,browser=True):
         while queue and pages<limit and time.monotonic()<deadline:
             url=queue.pop(0)
             if url in visited: continue
-            visited.add(url); pages+=1
+            visited.add(url)
+            if f.is_restricted(url):
+                audit.append({'url':url,'final_url':None,'attempts':[],'items':0,'new_unique':0,'repeated_page':False,'list_observations':[],'list_fingerprint':None,'error':'restricted_origin_skipped'})
+                continue
+            pages+=1
             def accept(x):
                 if not allowed(x['url'],source):return False
                 if source['id']=='samsung' and '/subsid/detail/' in urlsplit(url).path and static_list_observations(x,source):return True
@@ -473,7 +489,7 @@ def collect_source(source,browser=True):
             audit.append({'url':url,'final_url':result['url'] if allowed(result['url'],source) else None,'attempts':attempts,'items':len(found),'new_unique':added,'repeated_page':repeated,'public_json_links':result.get('public_json_links',0),'public_json_responses':result.get('public_json_responses',0),'card_navigation_eligible':result.get('card_navigation_eligible',0),'card_navigation_attempted':result.get('card_navigation_attempted',0),'card_navigation_found':result.get('card_navigation_found',0),'list_observations':result.get('list_observations',[]),'diagnostics':diagnostic_counts(result['html'],result['url'],source) if not result['error'] and allowed(result['url'],source) else {},'list_fingerprint':fp,'error':result['error'] or ('repeated_page_no_progress' if repeated else 'no_identifiable_job_links' if not found else None)})
             time.sleep(.5)
         # No count/absence guarantee: link-based page traversal can miss JS-only pagination or titles.
-        return list(records.values()), {'source':source['id'],'name':source['name'],'group':source['group'],'pages_attempted':pages,'identified':len(records),'related':sum(j['related'] for j in records.values()),'status':'partial_list' if records else 'not_collected','pagination_exhaustive':False,'queue_remaining':len(queue),'configured_routes_unvisited':[u for u in source['urls'] if u not in visited],'attempts':audit,'minimum_pages_target':source.get('min_pages'),'minimum_pages_with_items_met':len({a['list_fingerprint'] for a in audit if a['items']>0})>=source.get('min_pages',1),'unique_pages':len(fingerprints),'repeated_pages':sum(a['repeated_page'] for a in audit)}
+        return list(records.values()), {'source':source['id'],'name':source['name'],'group':source['group'],'pages_attempted':pages,'identified':len(records),'related':sum(j['related'] for j in records.values()),'status':'partial_list' if records else 'not_collected','pagination_exhaustive':False,'queue_remaining':len(queue),'configured_routes_unvisited':[u for u in source['urls'] if u not in visited],'restricted_hosts':sorted(f.restricted_hosts),'attempts':audit,'minimum_pages_target':source.get('min_pages'),'minimum_pages_with_items_met':len({a['list_fingerprint'] for a in audit if a['items']>0})>=source.get('min_pages',1),'unique_pages':len(fingerprints),'repeated_pages':sum(a['repeated_page'] for a in audit)}
     finally: f.close()
 
 def date_iso(s):
@@ -634,12 +650,13 @@ def planned_detail_cap(source,jobs,default_cap):
     ceiling=max(default_cap,source.get('core_detail_cap',default_cap))
     return min(len(jobs),max(default_cap,min(ceiling,core+1))) if core else min(len(jobs),default_cap)
 
-def verify_jobs(source,jobs,browser,cap):
-    f=Fetcher(browser); out=[]
+def verify_jobs(source,jobs,browser,cap,restricted_hosts=()):
+    f=Fetcher(browser,restricted_hosts); out=[]
     try:
         deadline=time.monotonic()+90
         for j in jobs[:cap]:
             if time.monotonic()>deadline:break
+            if f.is_restricted(j['url']):continue
             accept=lambda r: detail_metadata(r,j,source)['detail_status']=='matched_detail_review'
             result,attempts=f.fetch(j['url'],accept,source)
             meta=detail_metadata(result,j,source)
@@ -817,8 +834,9 @@ def run(args):
         if j['related'] and candidate_priority(j)<3 and previous_geography(old.get('jobs',{}).get(j['id'],{}))!='outside_korea':by_source[j['source']].append(j)
     for sid,jobs in by_source.items():by_source[sid]=detail_lane_order(jobs,old)
     detail_caps={s['id']:planned_detail_cap(s,by_source[s['id']],args.detail_cap) for s in sources}
+    blocked_by_source={a['source']:blocked_origins(a) for a in audits}
     def check(s):
-        try:return verify_jobs(s,by_source[s['id']],not args.no_browser,detail_caps[s['id']]),None
+        try:return verify_jobs(s,by_source[s['id']],not args.no_browser,detail_caps[s['id']],blocked_by_source.get(s['id'],())),None
         except Exception as e:return [],{'source':s['id'],'error_type':type(e).__name__}
     checked=[];detail_worker_errors=[]
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
@@ -891,7 +909,7 @@ def run(args):
     # Small, structured reporting index; full records and evidence remain in latest/state.
     fields=('id','source','source_name','group','title','url','verification_priority','listed','discovery','first_seen','last_seen','detail_status','employment','deadline','deadline_time','posted_date','workplace','geography','experience','technologies','application','experience_years','experience_bound','detail_adapter','last_detail_attempt_at','detail_checked_at','previous_verified')
     index={k:report[k] for k in ('generated_at','started_at','mode','run_id','code_sha','slot_date','trigger','collection_status','source_count','list_sources_with_items','source_link_coverage','detail_attempt_count','detail_matched_count','detail_match_rate','overall_recall','stored_job_count','stored_related_count','supplemental_web_count','history_recheck_count','unconfigured','baseline','changes','watchlist','web_review_only','excluded_outside_korea')}
-    index['audits']=[{k:a.get(k) for k in ('source','name','group','identified','related','status','unique_pages','repeated_pages','minimum_pages_with_items_met','list_observation_count','configured_routes_unvisited')}|{'errors':list(dict.fromkeys(([a['error']] if a.get('error') else [])+[x.get('error') for x in a.get('attempts',[]) if x.get('error')]))} for a in audits]
+    index['audits']=[{k:a.get(k) for k in ('source','name','group','identified','related','status','unique_pages','repeated_pages','minimum_pages_with_items_met','list_observation_count','configured_routes_unvisited','restricted_hosts')}|{'errors':list(dict.fromkeys(([a['error']] if a.get('error') else [])+[x.get('error') for x in a.get('attempts',[]) if x.get('error')]))} for a in audits]
     index['candidates']=[{k:j[k] for k in fields if k in j and j[k] is not None} for j in report['candidates']]
     # Keep scheduled windows separate from manual runs. Persist recent event history
     # so repeated executions between reports do not erase earlier discoveries.

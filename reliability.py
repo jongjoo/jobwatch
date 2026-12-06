@@ -6,15 +6,29 @@ historical links to current observations. Counts are per source and per route.
 from datetime import datetime,timedelta
 from statistics import median
 import json
+from urllib.parse import urlsplit
 
 BLOCKS=('http_401','http_403','http_429','challenge_or_block')
 MIN_BASE=5
 DROP_RATIO=.5
+def access_restricted(error):
+    return any(b in str(error or '').lower() for b in BLOCKS)
+
+def blocked_origins(audit):
+    """Explicit blocks only, not timeouts or ordinary no-link observations."""
+    hosts=set(audit.get('restricted_hosts',[]))
+    attempts=list(audit.get('attempts',[]))
+    retry=(audit.get('health') or {}).get('retry') or {}
+    attempts+=retry.get('attempts',[])
+    for a in attempts:
+        if any(access_restricted(e) for e in [a.get('error'),*a.get('attempts',[])]):
+            for u in (a.get('url'),a.get('final_url')):
+                if u:hosts.add(urlsplit(u).netloc.lower())
+    return sorted(hosts)
+
 def restricted(audit):
-    errors=[audit.get('error')]
-    for a in audit.get('attempts',[]):
-        errors.extend([a.get('error'),*a.get('attempts',[])])
-    return any(any(b in str(e or '').lower() for b in BLOCKS) for e in errors)
+    return bool(blocked_origins(audit) or access_restricted(audit.get('error')) or
+                any(access_restricted(e) for a in audit.get('attempts',[]) for e in [a.get('error'),*a.get('attempts',[])]))
 
 def baseline_counts(outdir,stamp,max_files=12):
     """Use recent retained observations; ignore expired/invalid/future snapshots.

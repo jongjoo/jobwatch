@@ -457,3 +457,26 @@ def test_observed_core_queue_misclassifications_and_bounded_cap():
     assert planned_detail_cap({},jobs,6)==6
     assert planned_detail_cap({'core_detail_cap':10},jobs[:2],6)==2
     assert planned_detail_cap({'core_detail_cap':10},[{'title':'IT 경력사원 채용'}]*12,6)==6
+
+
+def test_fetcher_stops_same_host_after_explicit_block(monkeypatch):
+    from collector import Fetcher
+    f=Fetcher(True)
+    calls=[]
+    def http(url):
+        calls.append(url)
+        return {'url':url,'html':'','error':'http_403','method':'http'}
+    monkeypatch.setattr(f,'http',http)
+    monkeypatch.setattr(f,'render',lambda *a: (_ for _ in ()).throw(AssertionError('blocked HTTP must not render')))
+    a='https://example.org/jobs/1'
+    b='https://example.org/jobs/2'
+    c='https://another.example/jobs/1'
+    assert f.fetch(a,lambda r:False)[0]['error']=='http_403'
+    assert f.fetch(b,lambda r:False)==({'url':b,'html':'','method':'none','error':'restricted_origin_skipped'},[])
+    assert f.fetch(c,lambda r:False)[0]['error']=='http_403'
+    assert calls==[a,c]
+
+def test_blocked_list_origin_does_not_consume_detail_attempt(monkeypatch):
+    from collector import Fetcher,verify_jobs
+    monkeypatch.setattr(Fetcher,'http',lambda *a: (_ for _ in ()).throw(AssertionError('must not request blocked origin')))
+    assert verify_jobs({'id':'toss'},[{'url':'https://toss.im/career/job-detail?job_id=1'}],True,6,['toss.im'])==[]

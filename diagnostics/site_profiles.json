@@ -96,8 +96,11 @@
       "name": "토스 계열",
       "family": "toss_subposition",
       "priority": "P0",
-      "plan": "부모/세부 포지션과 회사 선택값 분리. 부모를 개별 지원으로 계산 금지.",
-      "additional_urls": []
+      "plan": "부모/세부 포지션과 회사 선택값 분리. 부모를 개별 지원으로 계산 금지. 공식 Engineering/AI·data 카테고리 목록으로 홈 리디렉션과 계열사 목록 상한을 보완.",
+      "additional_urls": [
+        "https://toss.im/career/jobs?job_category=engineering",
+        "https://toss.im/career/jobs?job_category=data"
+      ]
     },
     {
       "id": "naver",
@@ -203,6 +206,14 @@
       "family": "ninehire",
       "priority": "P0",
       "plan": "목록 정상, 상세 본문 영역 검증 실패. 직무/자격 구역 구조 확인.",
+      "additional_urls": []
+    },
+    {
+      "id": "nextsec",
+      "name": "넥스트증권",
+      "family": "greeting",
+      "priority": "P0",
+      "plan": "기업 공식 채용 메뉴 연결 확인. 직접 목록 접근 및 상세 본문 미검증. 공식 리스트 링크만 사용.",
       "additional_urls": []
     }
   ]

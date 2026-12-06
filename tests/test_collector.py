@@ -442,3 +442,18 @@ def test_detail_lanes_new_core_and_no_core_source():
     old={'jobs':{'c':{'last_detail_attempt_at':'2026-12-03'},'d':{'last_detail_attempt_at':'2026-12-03'}}}
     assert [j['id'] for j in detail_lane_order([c,b,a,d],old)]==['a','b','c','d']
     assert detail_lane_order([d,b],old)==prioritize_jobs([d,b],old)
+
+
+def test_observed_core_queue_misclassifications_and_bounded_cap():
+    from collector import candidate_priority,planned_detail_cap
+    excluded=['Server Developer [산업기능요원/전문연구요원] 병역특례 ・ 개발 ・ Kotlin ・ Spring 토스','[2026 신입사원 수시채용] IT 개발/운영 부문']
+    conditional=['검색 플랫폼 개발자 (Front-end) IT Front-end Engineering 경력 5년 이상 정규직 CJ올리브영','[SDV] Embedded SW Platform Developer - OS/Mode 모듈 개발 및 플랫폼 개발','Network Software Engineer golang ・ 백엔드 ・ 제로트러스트','ML Backend Engineer ML ・ Backend ・ Python']
+    core=['Back-end Engineer (광고) IT Back-end Engineering 경력 4년 이상 정규직 CJ올리브영','Server Developer (Commerce)','서버 개발자 (Platform/Product)']
+    assert all(candidate_priority({'title':t})==3 for t in excluded)
+    assert all(candidate_priority({'title':t})==1 for t in conditional)
+    assert all(candidate_priority({'title':t})==0 for t in core)
+    jobs=[{'id':str(i),'title':'백엔드 개발자'} for i in range(9)]+[{'id':'b','title':'IT 경력사원 채용'}]
+    assert planned_detail_cap({'core_detail_cap':10},jobs,6)==10
+    assert planned_detail_cap({},jobs,6)==6
+    assert planned_detail_cap({'core_detail_cap':10},jobs[:2],6)==2
+    assert planned_detail_cap({'core_detail_cap':10},[{'title':'IT 경력사원 채용'}]*12,6)==6

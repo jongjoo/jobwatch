@@ -1253,6 +1253,13 @@
       "detail_counts": {
         "detail_scope_unproven": 4
       }
+    },
+    {
+      "id": "nextsec",
+      "links": null,
+      "detail_counts": {},
+      "detail_sample": [],
+      "baseline_status": "not_observed_in_baseline_run"
     }
   ]
 }

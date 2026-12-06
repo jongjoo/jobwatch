@@ -628,6 +628,12 @@ def detail_metadata(result,job,source):
                 'deadline':None,'deadline_time':None,'start_date':None,'posted_date':None,'workplace':None,'workplace_country':None,'geography':'unknown','technologies':m['technologies'],
                 'application':'unverified','review_needed':True,'detail_hash':m['section_hash'],'detail_hash_version':3,'detail_adapter':'kakaostyle_v1'}
 
+def planned_detail_cap(source,jobs,default_cap):
+    """Expand only a configured core backlog, retaining per-source wall-time limit."""
+    core=sum(candidate_priority(j)==0 for j in jobs)
+    ceiling=max(default_cap,source.get('core_detail_cap',default_cap))
+    return min(len(jobs),max(default_cap,min(ceiling,core+1))) if core else min(len(jobs),default_cap)
+
 def verify_jobs(source,jobs,browser,cap):
     f=Fetcher(browser); out=[]
     try:
@@ -664,9 +670,13 @@ def carry_watchlist(old, by_id, sources, today):
 def candidate_priority(job):
     """Rank verification budget, not a decision to hire or exclude a person."""
     title=clean(job.get('title',''))
-    if re.search(r'인턴십|채용연계형\s*인턴|인재\s*pool|인재풀|\bintern(?:ship)?\b|계약직|\(계약\)|fixed[- ]term contract|파트타이머|고객상담|customer hero',title,re.I):
+    # Keep explicit non-target roles in discovery, not scarce core detail slots.
+    # Remove only the observed Olive Young metadata suffix for classification.
+    role=re.split(r'\s+IT\s+(?:Back-end|Front-end|Full-stack)\s+Engineering\s+경력\s+',title,maxsplit=1,flags=re.I)[0]
+    if re.search(r'산업기능요원|전문연구요원|병역특례|\b신입사원\b|인턴십|채용연계형\s*인턴|인재\s*pool|인재풀|\bintern(?:ship)?\b|계약직|\(계약\)|fixed[- ]term contract|파트타이머|고객상담|customer hero',title,re.I):
         return 3
-    if re.search(r'백\s*엔드|back[- ]?end|server developer|server engineer|서버\s*(?:개발|엔지니어)|아키텍처|software architect|플랫폼\s*개발|시스템\s*개발|전산\s*개발|디지털플랫폼|IT\s*개발|교통\s*경로',title,re.I):return 0
+    if re.search(r'프론트\s*엔드|front[- ]?end|embedded\s+sw|임베디드|network software engineer|ML\s+backend',role,re.I) and not re.search(r'풀\s*스택|full[- ]?stack',role,re.I):return 1
+    if re.search(r'백\s*엔드|back[- ]?end|server developer|server engineer|서버\s*(?:개발|엔지니어)|아키텍처|software architect|플랫폼\s*개발|시스템\s*개발|전산\s*개발|디지털플랫폼|IT\s*개발|교통\s*경로',role,re.I):return 0
     if re.search(r'\b(?:SRE|DevOps|DBA)\b|클라우드|인프라|플랫폼|software|engineer|개발|시스템|전산|IT|경력사원\s*채용',title,re.I):return 1
     return 2
 
@@ -806,8 +816,9 @@ def run(args):
     for j in alljobs:
         if j['related'] and candidate_priority(j)<3 and previous_geography(old.get('jobs',{}).get(j['id'],{}))!='outside_korea':by_source[j['source']].append(j)
     for sid,jobs in by_source.items():by_source[sid]=detail_lane_order(jobs,old)
+    detail_caps={s['id']:planned_detail_cap(s,by_source[s['id']],args.detail_cap) for s in sources}
     def check(s):
-        try:return verify_jobs(s,by_source[s['id']],not args.no_browser,args.detail_cap),None
+        try:return verify_jobs(s,by_source[s['id']],not args.no_browser,detail_caps[s['id']]),None
         except Exception as e:return [],{'source':s['id'],'error_type':type(e).__name__}
     checked=[];detail_worker_errors=[]
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
@@ -856,12 +867,12 @@ def run(args):
     report['detail_worker_errors']=detail_worker_errors
     report['detail_attempt_count']=len(checked)
     report['priority_detail_eligible']=sum(candidate_priority(j)==0 for jobs in by_source.values() for j in jobs)
-    planned=[j for jobs in by_source.values() for j in jobs[:args.detail_cap]]
+    planned=[j for sid,jobs in by_source.items() for j in jobs[:detail_caps[sid]]]
     report['priority_detail_planned_count']=sum(candidate_priority(j)==0 for j in planned)
     report['detail_planned_count']=len(planned)
     # Planned slots are not actual requests: wall-time caps can still stop a source.
     checked_by_source={sid:[j for j in checked if j['source']==sid] for sid in by_source}
-    report['detail_queue_audits']=[{'source':sid,'eligible':len(jobs),'planned':len(jobs[:args.detail_cap]),'attempted':len(checked_by_source[sid]),'core_eligible':sum(candidate_priority(j)==0 for j in jobs),'core_planned':sum(candidate_priority(j)==0 for j in jobs[:args.detail_cap]),'core_attempted':sum(candidate_priority(j)==0 for j in checked_by_source[sid])} for sid,jobs in by_source.items()]
+    report['detail_queue_audits']=[{'source':sid,'eligible':len(jobs),'planned':len(jobs[:detail_caps[sid]]),'attempted':len(checked_by_source[sid]),'core_eligible':sum(candidate_priority(j)==0 for j in jobs),'core_planned':sum(candidate_priority(j)==0 for j in jobs[:detail_caps[sid]]),'core_attempted':sum(candidate_priority(j)==0 for j in checked_by_source[sid])} for sid,jobs in by_source.items()]
     report['priority_detail_attempt_count']=sum(candidate_priority(j)==0 for j in checked)
     report['priority_detail_matched_count']=sum(candidate_priority(j)==0 and j.get('detail_status')=='matched_detail_review' for j in checked)
     report['detail_failure_counts']={k:sum(j.get('detail_status')==k for j in checked) for k in sorted({j.get('detail_status','unknown') for j in checked})}

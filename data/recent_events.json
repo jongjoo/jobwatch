@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:51:16+09:00",
+  "generated_at": "2026-12-06T10:48:57+09:00",
   "window_days": 7,
   "events": [
     {
@@ -6462,6 +6462,83 @@
       "title": "Server Developer (Commerce) Kotlin ・ Java ・ Spring ・ Backend 토스",
       "url": "https://toss.im/career/job-detail?job_id=6085421003",
       "observed_at": "2026-12-05T22:45:08+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "lg:1002216",
+      "title": "[CHO] 사내노무사 경력채용",
+      "url": "https://careers.lg.com/apply/detail?id=1002216",
+      "observed_at": "2026-12-06T10:42:39+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "lg:1001513",
+      "title": "[정보보안센터] 퍼블릭 클라우드 보안 경력채용",
+      "url": "https://careers.lg.com/apply/detail?id=1001513",
+      "observed_at": "2026-12-06T10:42:39+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "lg:1002062",
+      "title": "[CTO] Speech AI 경력 채용",
+      "url": "https://careers.lg.com/apply/detail?id=1002062",
+      "observed_at": "2026-12-06T10:42:39+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "lg:1002035",
+      "title": "[CTO] ixi O mVoIP 내재화 개발 PM 경력 채용",
+      "url": "https://careers.lg.com/apply/detail?id=1002035",
+      "observed_at": "2026-12-06T10:42:39+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "hanwha:20244",
+      "title": "한화커넥트 시설/공사관리 경력직 채용 (보훈대상자 우대)",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20244",
+      "observed_at": "2026-12-06T10:42:39+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "hanwha:20234",
+      "title": "[한화라이프랩] IT 기획·운영 리더 채용",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20234",
+      "observed_at": "2026-12-06T10:42:39+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "hanwha:20220",
+      "title": "한화솔루션 운영부문 인사운영 경력직 채용",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20220",
+      "observed_at": "2026-12-06T10:42:39+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "toss:4076131003",
+      "title": "서버 개발자 (Platform/Product)",
+      "url": "https://toss.im/career/job-detail?job_id=4076131003",
+      "observed_at": "2026-12-06T10:42:39+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "toss:4521687003",
+      "title": "서버 개발자 (Platform)",
+      "url": "https://toss.im/career/job-detail?job_id=4521687003",
+      "observed_at": "2026-12-06T10:42:39+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23523",
+      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
+      "url": "https://www.samsungcareers.com/hr/?no=23523",
+      "observed_at": "2026-12-06T10:42:39+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "toss:7519850003",
+      "title": "Tech Lead (Server) Backend ・ Tech ・ Leadership ・ Server 토스",
+      "url": "https://toss.im/career/job-detail?job_id=7519850003",
+      "observed_at": "2026-12-06T10:42:39+09:00"
     }
   ]
 }

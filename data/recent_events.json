@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:27:12+09:00",
+  "generated_at": "2026-12-06T18:34:52+09:00",
   "window_days": 7,
   "events": [
     {
@@ -6588,6 +6588,377 @@
       "title": "IT Planning Manager IT기획 ・ 장애관리 ・ 내부통제 ・ IT GRC 증권 인슈어런스",
       "url": "https://toss.im/career/job-detail?job_id=7996948003",
       "observed_at": "2026-12-06T18:21:38+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "shinhanbank:https://shinhan.recruiter.co.kr/career/jobs/129990",
+      "title": "접수마감 [신한은행] 퇴직연금솔루션부 퇴직연금 마케팅 및 보험계리사 채용 2026.10.02 ~ 2026.10.14 14:00 상시 일반채용 경력 (새 창)",
+      "url": "https://shinhan.recruiter.co.kr/career/jobs/129990",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "toss:7825510003",
+      "title": "AI Engineer LLM · RAG · Agent",
+      "url": "https://toss.im/career/job-detail?job_id=7990802003&sub_position_id=7825510003&company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "toss:4221550003:company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C",
+      "title": "Customer Protection Manager 소비자보호 · 민원대응 · 사전협의 · 투자광고 · FDS/금융사기대응",
+      "url": "https://toss.im/career/job-detail?job_id=4221550003&company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "toss:7998884003:company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C",
+      "title": "Data Analyst Data · 데이터분석 · SQL · Python",
+      "url": "https://toss.im/career/job-detail?job_id=7998884003&company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "toss:5960616003:company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C",
+      "title": "Data Analytics Engineer Data · SQL · DW DM",
+      "url": "https://toss.im/career/job-detail?job_id=5960616003&company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "toss:4695176003:company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C",
+      "title": "Data Engineer Data · 데이터플랫폼 · Airflow · Hadoop",
+      "url": "https://toss.im/career/job-detail?job_id=4695176003&company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "toss:4076052003",
+      "title": "DBA Data · MySQL · Oracle",
+      "url": "https://toss.im/career/job-detail?job_id=4071131003&sub_position_id=4076052003&company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "toss:5502598003:company=%ED%86%A0%EC%8A%A4%EC%9D%B8%EC%8A%88%EC%96%B4%EB%9F%B0%EC%8A%A4",
+      "title": "Compliance Manager 컴플라이언스 · 준법감시 · 내부통제",
+      "url": "https://toss.im/career/job-detail?job_id=5502598003&company=%ED%86%A0%EC%8A%A4%EC%9D%B8%EC%8A%88%EC%96%B4%EB%9F%B0%EC%8A%A4",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "toss:7998994003",
+      "title": "IT Planning Manager IT기획 · 장애관리 · 내부통제 · IT GRC",
+      "url": "https://toss.im/career/job-detail?job_id=7996948003&sub_position_id=7998994003&company=%ED%86%A0%EC%8A%A4%EC%9D%B8%EC%8A%88%EC%96%B4%EB%9F%B0%EC%8A%A4",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "toss:7586070003",
+      "title": "Privacy Manager 보안 · 정책 · 보안 규제 · 개인정보보호",
+      "url": "https://toss.im/career/job-detail?job_id=5841414003&sub_position_id=7586070003&company=%ED%86%A0%EC%8A%A4%EC%9D%B8%EC%8A%88%EC%96%B4%EB%9F%B0%EC%8A%A4",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "toss:7767934003",
+      "title": "DBA Data · MySQL · Oracle",
+      "url": "https://toss.im/career/job-detail?job_id=4071131003&sub_position_id=7767934003&company=%ED%86%A0%EC%8A%A4%ED%8E%98%EC%9D%B4%EB%A8%BC%EC%B8%A0",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "toss:8047069003",
+      "title": "Information Security Manager 보안 · 정책 · 금융보안 · 컴플라이언스",
+      "url": "https://toss.im/career/job-detail?job_id=7804462003&sub_position_id=8047069003&company=%ED%86%A0%EC%8A%A4%ED%8E%98%EC%9D%B4%EB%A8%BC%EC%B8%A0",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "toss:4104924003",
+      "title": "QA Manager Quality Assurance · 테스트 · SQA",
+      "url": "https://toss.im/career/job-detail?job_id=6303138003&sub_position_id=4104924003&company=%ED%86%A0%EC%8A%A4%ED%8E%98%EC%9D%B4%EB%A8%BC%EC%B8%A0",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/242291",
+      "title": "AI Governance Manager Engineer 경력 3~7년 정규직 넥스트증권 강남 오피스",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/242291",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/238020",
+      "title": "Backend Engineer (AI Content Platform) Engineer 경력 5~12년 정규직 넥스트증권 강남 오피스",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/238020",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/237998",
+      "title": "Backend Engineer (채널 서비스·플랫폼) Engineer 경력 5년 이상 정규직 넥스트증권 여의도 본사",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/237998",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/245528",
+      "title": "Backend Engineer(Accounts & Transfers) Engineer 경력 7년 이상 정규직 넥스트증권 여의도 본사",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/245528",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/232377",
+      "title": "Backend Engineer(Data) Engineer 경력 5년 이상 정규직 넥스트증권 강남 오피스",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/232377",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/245530",
+      "title": "Backend Engineer(Market Data & FEP) Engineer 경력 7년 이상 정규직 넥스트증권 여의도 본사",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/245530",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/245533",
+      "title": "Backend Engineer(Platform) Engineer 경력 5년 이상 정규직 넥스트증권 여의도 본사",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/245533",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/245526",
+      "title": "Backend Engineer(Trading) Engineer 경력 7년 이상 정규직 넥스트증권 여의도 본사",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/245526",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/213478",
+      "title": "Brand Marketer Marketing 경력 8~12년 정규직 넥스트증권 여의도 본사",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/213478",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/234282",
+      "title": "BX Design Lead BX Design 경력 13년 이상 정규직 넥스트증권 여의도 본사",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/234282",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/231437",
+      "title": "Cloud Architect Engineer 경력 3년 이상 정규직 넥스트증권 여의도 본사",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/231437",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/238182",
+      "title": "Data Analytics Engineer Engineer 경력 5년 이상 정규직 넥스트증권 강남 오피스",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/238182",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/237238",
+      "title": "Data Engineer (AI Content Platform) Engineer 경력 5~12년 정규직 넥스트증권 강남 오피스",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/237238",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/238292",
+      "title": "Data Engineer (Data Platform) Engineer 경력 5년 이상 정규직 넥스트증권 강남 오피스",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/238292",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/245534",
+      "title": "ERP Developer Engineer 경력 3년 이상 정규직 넥스트증권 여의도 본사",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/245534",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/224216",
+      "title": "Finance Manager(Treasury) Finance 경력 6년 이상 정규직 넥스트증권 여의도 본사",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/224216",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/245539",
+      "title": "Frontend Engineer(Internal Platform) Engineer 경력 3년 이상 정규직 넥스트증권 여의도 본사",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/245539",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/234276",
+      "title": "Growth Marketing Manager (Mobile App) Growth Manager 경력 5년 이상 정규직 넥스트증권 여의도 본사",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/234276",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/232371",
+      "title": "ML엔지니어(NLP·LLM) Engineer 경력 4년 이상 정규직 넥스트증권 강남 오피스",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/232371",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/242298",
+      "title": "Senior AI Governance Specialist Engineer 경력 8년 이상 정규직 넥스트증권 강남 오피스",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/242298",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/240628",
+      "title": "Settlement Manager(기관 파생/주식 결제)-정규직 경력 3~6년 정규직 넥스트증권 여의도 본사",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/240628",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/243660",
+      "title": "Sr. HRBP HR 경력 8년 이상 정규직 넥스트증권 여의도 본사",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/243660",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/215321",
+      "title": "Sr. Product Designer Product Designer 경력 6년 이상 정규직 넥스트증권 여의도 본사",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/215321",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/241397",
+      "title": "Sr. Settlement Manager(결제 담당자/정규직) Finance 경력 5~10년 정규직 넥스트증권 여의도 본사",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/241397",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/240644",
+      "title": "Tax Manager (세무사) 경력 7~12년 정규직 넥스트증권 여의도 본사",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/240644",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/246660",
+      "title": "Trust & Safety Manager (Policy & Quality) Compliance 경력 3년 이상 정규직 넥스트증권 여의도 본사",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/246660",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/234280",
+      "title": "UX Design Lead UX Design 경력 13년 이상 정규직 넥스트증권 여의도 본사",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/234280",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/172327",
+      "title": "국내 주식 결제 및 권리 업무 경력 2년 이상 정규직 넥스트증권 여의도 본사",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/172327",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/246656",
+      "title": "국내 주식 결제 및 권리 업무(신입/1년 계약직)* 신입 계약직 넥스트증권 여의도 본사",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/246656",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/244129",
+      "title": "금융 콘텐츠 에디터 (Financial Content Editor) Content 경력 3년 이상 정규직 넥스트증권 강남 오피스",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/244129",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/237920",
+      "title": "법인지원 담당자 (정규직) Operations 경력 7년 이상 정규직 넥스트증권 여의도 본사",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/237920",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/237317",
+      "title": "시니어 법인지원 담당자 (정규직) Operations 경력 7년 이상 정규직 넥스트증권 여의도 본사",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/237317",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/172335",
+      "title": "업무개발 담당자 (정규직) 업무개발 담당자 경력 3년 이상 정규직 넥스트증권 여의도 본사",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/172335",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/172338",
+      "title": "지점 업무 담당자 (정규직) 지점 업무 담당자 경력 2년 이상 정규직 넥스트증권 여의도 본사",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/172338",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/231113",
+      "title": "파생 업무개발 담당자 (정규직) 업무개발 담당자 경력 3년 이상 정규직 넥스트증권 여의도 본사",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/231113",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/239753",
+      "title": "해외 주식 결제 및 권리 업무 경력 4년 이상 정규직 넥스트증권 여의도 본사",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/239753",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/218246",
+      "title": "해외주식 야간데스크 담당자 (신입/계약직)* 신입 계약직 넥스트증권 여의도 본사",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/218246",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/236274",
+      "title": "해외주식 야간데스크 담당자(1년 계약직)* 경력 1~3년 계약직 넥스트증권 여의도 본사",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/236274",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23547",
+      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
+      "url": "https://www.samsungcareers.com/hr/?no=23547",
+      "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23523",
+      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
+      "url": "https://www.samsungcareers.com/hr/?no=23523",
+      "observed_at": "2026-12-06T18:28:18+09:00"
     }
   ]
 }

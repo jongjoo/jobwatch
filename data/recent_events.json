@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T10:48:57+09:00",
+  "generated_at": "2026-12-06T16:37:46+09:00",
   "window_days": 7,
   "events": [
     {
@@ -6539,6 +6539,20 @@
       "title": "Tech Lead (Server) Backend ・ Tech ・ Leadership ・ Server 토스",
       "url": "https://toss.im/career/job-detail?job_id=7519850003",
       "observed_at": "2026-12-06T10:42:39+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23547",
+      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
+      "url": "https://www.samsungcareers.com/hr/?no=23547",
+      "observed_at": "2026-12-06T16:32:09+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:7736910003",
+      "title": "IT Operations Specialist (Call Infra)(2년 이하) IT General Admin ・ IT운영 ・ Helpdesk 뱅크",
+      "url": "https://toss.im/career/job-detail?job_id=7736910003",
+      "observed_at": "2026-12-06T16:32:09+09:00"
     }
   ]
 }

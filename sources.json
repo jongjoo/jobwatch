@@ -42,8 +42,8 @@
       "group": "금융",
       "name": "금융투자협회",
       "urls": [
-        "https://kofia.or.kr/brd/m_96/list.do",
         "https://www.kofia.or.kr/brd/m_96/list.do",
+        "https://kofia.or.kr/brd/m_96/list.do",
         "https://m.kofia.or.kr/brd/m_33/list.do"
       ],
       "detail_pattern": "/brd/m_(?:96|33)/view\\.do.*[?&]seq=\\d+",
@@ -129,12 +129,19 @@
       "group": "금융/플랫폼",
       "name": "토스 계열",
       "urls": [
+        "https://toss.im/career/jobs?job_category=engineering",
+        "https://toss.im/career/jobs?job_category=data",
+        "https://toss.im/career/community/tosssecurities",
+        "https://toss.im/career/community/tossinsurance",
+        "https://toss.im/career/community/tosspayments",
         "https://toss.im/career/jobs",
         "https://toss.im/career/community/toss",
         "https://toss.im/career/community/tossbank"
       ],
       "detail_pattern": "/career/job-detail\\?[^#]*job_id=\\d+",
-      "max_pages": 6
+      "max_pages": 8,
+      "list_budget_seconds": 150,
+      "core_detail_cap": 10
     },
     {
       "id": "naver",
@@ -199,7 +206,8 @@
         "https://career.oliveyoung.com/"
       ],
       "detail_pattern": "/ko/o/\\d+",
-      "max_pages": 6
+      "max_pages": 6,
+      "core_detail_cap": 10
     },
     {
       "id": "cj",
@@ -275,6 +283,16 @@
         "https://career.kakaostyle.com/jobs"
       ],
       "detail_pattern": "/job_posting/[A-Za-z0-9_-]+(?:[/?#]|$)",
+      "max_pages": 5
+    },
+    {
+      "id": "nextsec",
+      "group": "금융",
+      "name": "넥스트증권",
+      "urls": [
+        "https://nextsecurities.career.greetinghr.com/ko/apply"
+      ],
+      "detail_pattern": "/ko/o/\\d+(?:[/?#]|$)",
       "max_pages": 5
     }
   ],

@@ -51,3 +51,11 @@ def test_reference_survives_one_bad_run(tmp_path):
     assert b['toss']['count']==292 and b['toss']['samples']==4
 def test_health_counts_not_full_recall():
     assert health_summary([{'health':{'status':'degraded'}},{'health':{'status':'observed_partial'}}])=={'degraded':1,'observed_partial':1}
+
+
+def test_blocked_origins_keep_retry_evidence_and_ignore_timeouts():
+    from reliability import blocked_origins
+    a={'attempts':[{'url':'https://example.org/jobs','error':'ConnectTimeout','attempts':[]}],
+       'health':{'retry':{'attempts':[{'url':'https://second.example/jobs','final_url':'https://third.example/jobs','error':'http_429','attempts':[]}]}}}
+    assert blocked_origins(a)==['second.example','third.example']
+    assert blocked_origins({'attempts':[{'url':'https://example.org/jobs','error':'Page.goto: Timeout 20000ms exceeded.','attempts':[]}]})==[]

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:34:52+09:00",
+  "generated_at": "2026-12-06T18:42:29+09:00",
   "window_days": 7,
   "events": [
     {
@@ -6959,6 +6959,13 @@
       "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
       "url": "https://www.samsungcareers.com/hr/?no=23523",
       "observed_at": "2026-12-06T18:28:18+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23547",
+      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
+      "url": "https://www.samsungcareers.com/hr/?no=23547",
+      "observed_at": "2026-12-06T18:35:25+09:00"
     }
   ]
 }

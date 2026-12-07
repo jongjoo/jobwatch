@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:42:29+09:00",
+  "generated_at": "2026-12-07T11:00:13+09:00",
   "window_days": 7,
   "events": [
     {
@@ -6966,6 +6966,104 @@
       "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
       "url": "https://www.samsungcareers.com/hr/?no=23547",
       "observed_at": "2026-12-06T18:35:25+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "lg:1001677",
+      "title": "[LG CNS] 생명보험/손해보험/증권부문 모집 (경력)",
+      "url": "https://careers.lg.com/apply/detail?id=1001677",
+      "observed_at": "2026-12-07T10:53:24+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "lg:1002309",
+      "title": "[Consumer부문] 전남소매영업팀 회계/정산 계약직 채용",
+      "url": "https://careers.lg.com/apply/detail?id=1002309",
+      "observed_at": "2026-12-07T10:53:24+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8245219",
+      "title": "[Coupang] Senior Manager, HRM",
+      "url": "https://www.coupang.jobs/kr/jobs/8245219/coupang-senior-manager-hrm/?gh_jid=8245219",
+      "observed_at": "2026-12-07T10:53:24+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8188914",
+      "title": "Senior Product Manager - Coupang Play",
+      "url": "https://www.coupang.jobs/kr/jobs/8188914/senior-product-manager-coupang-play/?gh_jid=8188914",
+      "observed_at": "2026-12-07T10:53:24+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/214255",
+      "title": "글로벌B2B 리테일 운영 담당자 영업 리테일운영 경력 3~7년 정규직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/214255",
+      "observed_at": "2026-12-07T10:53:24+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "hanwha:20260",
+      "title": "[한화63시티] 기술지원팀 전기부문 경력 채용 (계약직)",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20260",
+      "observed_at": "2026-12-07T10:53:24+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "hanwha:20256",
+      "title": "[한화토탈에너지스] 2026년 NCC, PP공장 생산운전 전문직 경력사원 채용",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20256",
+      "observed_at": "2026-12-07T10:53:24+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "hanwha:20249",
+      "title": "[한화투자증권] 투자금융2팀 인수금융 경력 채용",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20249",
+      "observed_at": "2026-12-07T10:53:24+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "hanwha:20245",
+      "title": "(주)한화 글로벌부문 ESH실 안전보건기획 팀장 채용",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20245",
+      "observed_at": "2026-12-07T10:53:24+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "hanwha:20247",
+      "title": "[한화생명] 대체투자사업부 '국내 실물자산(부동산/인프라), 인수금융 투자 및 운용' 경력채용(과~차장급)",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20247",
+      "observed_at": "2026-12-07T10:53:24+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "hanwha:20240",
+      "title": "[한화생명] 대체투자사업부 '글로벌 실물자산(부동산/인프라), PD 투자 및 운용' 경력채용(과~차장급)",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20240",
+      "observed_at": "2026-12-07T10:53:24+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23547",
+      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
+      "url": "https://www.samsungcareers.com/hr/?no=23547",
+      "observed_at": "2026-12-07T10:53:24+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23523",
+      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
+      "url": "https://www.samsungcareers.com/hr/?no=23523",
+      "observed_at": "2026-12-07T10:53:24+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "lg:1002288",
+      "title": "[비즈테크아이] QMS 구축 프로젝트 분석/설계 담당자 모집 (경력)",
+      "url": "https://careers.lg.com/apply/detail?id=1002288",
+      "observed_at": "2026-12-07T10:53:24+09:00"
     }
   ]
 }

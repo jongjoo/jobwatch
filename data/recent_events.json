@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:00:13+09:00",
+  "generated_at": "2026-12-08T13:09:14+09:00",
   "window_days": 7,
   "events": [
     {
@@ -7064,6 +7064,230 @@
       "title": "[비즈테크아이] QMS 구축 프로젝트 분석/설계 담당자 모집 (경력)",
       "url": "https://careers.lg.com/apply/detail?id=1002288",
       "observed_at": "2026-12-07T10:53:24+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "lg:1002490",
+      "title": "[LG CNS] 전략투자팀 Staff 모집 (경력)",
+      "url": "https://careers.lg.com/apply/detail?id=1002490",
+      "observed_at": "2026-12-08T13:01:57+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "lg:1002471",
+      "title": "[생산기술원] 체험형 HR 인턴 모집 D-8 인턴",
+      "url": "https://careers.lg.com/apply/detail?id=1002471",
+      "observed_at": "2026-12-08T13:01:57+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:5960616003:company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C",
+      "title": "Data Analytics Engineer Data · SQL · DW DM",
+      "url": "https://toss.im/career/job-detail?job_id=5960616003&company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C",
+      "observed_at": "2026-12-08T13:01:57+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "toss:6677963003",
+      "title": "세일즈 어시스턴트 (단기계약직) 영업지원 · 인바운드 · 어시스턴트",
+      "url": "https://toss.im/career/job-detail?job_id=6677963003&sub_position_id=6677963003&company=%ED%86%A0%EC%8A%A4%ED%8E%98%EC%9D%B4%EB%A8%BC%EC%B8%A0",
+      "observed_at": "2026-12-08T13:01:57+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "naver:30005778",
+      "title": "[NAVER] AI 연구 엔지니어 (경력)",
+      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005778&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=",
+      "observed_at": "2026-12-08T13:01:57+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8394976",
+      "title": "Senior Staff Data Security Engineer",
+      "url": "https://www.coupang.jobs/kr/jobs/8394976/senior-staff-data-security-engineer/?gh_jid=8394976",
+      "observed_at": "2026-12-08T13:01:57+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8040821",
+      "title": "Principal, Program Management (Logistics Operation Center)",
+      "url": "https://www.coupang.jobs/kr/jobs/8040821/principal-program-management-logistics-operation-center/?gh_jid=8040821",
+      "observed_at": "2026-12-08T13:01:57+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8440128",
+      "title": "Principal, Program Management (Logistics Operation Center)",
+      "url": "https://www.coupang.jobs/kr/jobs/8440128/principal-program-management-logistics-operation-center/?gh_jid=8440128",
+      "observed_at": "2026-12-08T13:01:57+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8146429",
+      "title": "廠務設備工程師(桃園)",
+      "url": "https://www.coupang.jobs/kr/jobs/8146429/廠務設備工程師-桃園/?gh_jid=8146429",
+      "observed_at": "2026-12-08T13:01:57+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8404687",
+      "title": "Quality Assurance Associate (Customer Experience)",
+      "url": "https://www.coupang.jobs/kr/jobs/8404687/quality-assurance-associate-customer-experience/?gh_jid=8404687",
+      "observed_at": "2026-12-08T13:01:57+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8417787",
+      "title": "Staff Security Software Engineer",
+      "url": "https://www.coupang.jobs/kr/jobs/8417787/staff-security-software-engineer/?gh_jid=8417787",
+      "observed_at": "2026-12-08T13:01:57+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8225023",
+      "title": "Manager, HRM (桃園大園 or 桃園觀音)",
+      "url": "https://www.coupang.jobs/kr/jobs/8225023/manager-hrm-桃園大園-or-桃園觀音/?gh_jid=8225023",
+      "observed_at": "2026-12-08T13:01:57+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8442190",
+      "title": "[쿠팡로지스틱스서비스] Process Innovation Specialist (Quickflex Process Inspection)",
+      "url": "https://www.coupang.jobs/kr/jobs/8442190/쿠팡로지스틱스서비스-process-innovation-specialist-quickflex-process-inspection/?gh_jid=8442190",
+      "observed_at": "2026-12-08T13:01:57+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8336224",
+      "title": "Data Analysis Director",
+      "url": "https://www.coupang.jobs/kr/jobs/8336224/data-analysis-director/?gh_jid=8336224",
+      "observed_at": "2026-12-08T13:01:57+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8226078",
+      "title": "Principal, Employee Relation",
+      "url": "https://www.coupang.jobs/kr/jobs/8226078/principal-employee-relation/?gh_jid=8226078",
+      "observed_at": "2026-12-08T13:01:57+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:7915251",
+      "title": "Director, Employee Relation",
+      "url": "https://www.coupang.jobs/kr/jobs/7915251/director-employee-relation/?gh_jid=7915251",
+      "observed_at": "2026-12-08T13:01:57+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8210081",
+      "title": "HRBP Director",
+      "url": "https://www.coupang.jobs/kr/jobs/8210081/hrbp-director/?gh_jid=8210081",
+      "observed_at": "2026-12-08T13:01:57+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:7515067",
+      "title": "Director, Employee Relation",
+      "url": "https://www.coupang.jobs/kr/jobs/7515067/director-employee-relation/?gh_jid=7515067",
+      "observed_at": "2026-12-08T13:01:57+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8245207",
+      "title": "[쿠팡로지스틱스서비스] 급여 담당자 (5년 이상)",
+      "url": "https://www.coupang.jobs/kr/jobs/8245207/쿠팡로지스틱스서비스-급여-담당자-5년-이상/?gh_jid=8245207",
+      "observed_at": "2026-12-08T13:01:57+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8455797",
+      "title": "[쿠팡] 물류보안&손실방지 (동/서부권역 담당)",
+      "url": "https://www.coupang.jobs/kr/jobs/8455797/쿠팡-물류보안손실방지-동서부권역-담당/?gh_jid=8455797",
+      "observed_at": "2026-12-08T13:01:57+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/245500",
+      "title": "[HMG AI 팩토리] 정보보호 및 IT 보안 관리 Core Tech(AI/DATA/Cloud/보안) [HMG AI 팩토리] Security Strategy 경력 5년 이상 정규직",
+      "url": "https://career.hyundai-autoever.com/ko/o/245500",
+      "observed_at": "2026-12-08T13:01:57+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/245498",
+      "title": "[HMG AI 팩토리] GPUaaS 운영 관리 Core Tech(AI/DATA/Cloud/보안) [HMG AI 팩토리] 경력 10년 이상 정규직",
+      "url": "https://career.hyundai-autoever.com/ko/o/245498",
+      "observed_at": "2026-12-08T13:01:57+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/240192",
+      "title": "리테일미디어 사업관리/전략 리드 경영지원(사업관리/재무) 사업관리 경력 13~8년 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/240192",
+      "observed_at": "2026-12-08T13:01:57+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "hanwha:20255",
+      "title": "[한화생명] Media&Marketing실 '디지털 채널 및 콘텐츠 담당' 경력채용(대리~과장급)",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20255",
+      "observed_at": "2026-12-08T13:01:57+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "hanwha:20276",
+      "title": "경력직 채용_재무팀",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20276",
+      "observed_at": "2026-12-08T13:01:57+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "hanwha:20253",
+      "title": "경력직 채용_RSP운용팀 (LDI 주식 운용)",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20253",
+      "observed_at": "2026-12-08T13:01:57+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "hanwha:20251",
+      "title": "[판교R&D센터] 우주용 태양광 어레이(PVA) 공정 및 구조 개발",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20251",
+      "observed_at": "2026-12-08T13:01:57+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "hanwha:20250",
+      "title": "[판교R&D센터] 우주용 태양전지 CIC/SCA 공정 및 구조 개발",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20250",
+      "observed_at": "2026-12-08T13:01:57+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "hanwha:20219",
+      "title": "[한화투자증권] 경력 변호사 채용(차장급)",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20219",
+      "observed_at": "2026-12-08T13:01:57+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/247598",
+      "title": "법인지원 담당자 (신입/계약직)* Operations 신입 계약직 넥스트증권 여의도 본사",
+      "url": "https://nextsecurities.career.greetinghr.com/ko/o/247598",
+      "observed_at": "2026-12-08T13:01:57+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23547",
+      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
+      "url": "https://www.samsungcareers.com/hr/?no=23547",
+      "observed_at": "2026-12-08T13:01:57+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23523",
+      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
+      "url": "https://www.samsungcareers.com/hr/?no=23523",
+      "observed_at": "2026-12-08T13:01:57+09:00"
     }
   ]
 }

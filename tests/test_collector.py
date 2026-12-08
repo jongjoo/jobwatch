@@ -1,4 +1,8 @@
 import json
+from datetime import datetime
+from zoneinfo import ZoneInfo
+
+import collector
 from pathlib import Path
 from collector import extract_links, detail_metadata, merge_state, job_key, block_reason, next_links, canonical
 
@@ -34,9 +38,21 @@ def test_common_template_not_validated():
 def test_redirect_not_validated():
     assert detail_metadata(res('<h1>백엔드 개발자 시니어</h1>','https://career.kakaopaysec.com/invalid'),job(),S['kakaopaysec'])['detail_status']=='identity_mismatch'
 
-def test_permanent_not_live_proof():
+def test_permanent_not_live_proof(monkeypatch):
     h='<main><h1>백엔드 개발자 시니어</h1>고용형태: 정규직. 경력 7년 이상. 업무 Java Spring Kafka Kubernetes 기반 시스템 개발 및 운영. 지원기간 2026.11.25 ~ 2026.12.07 17:00. 신규 플랫폼 설계 및 운영 개선을 담당합니다. 지원하기</main>'
-    d=detail_metadata(res(h),job(),S['kakaopaysec']);assert d['detail_status']=='matched_detail_review';assert d['employment']=='permanent_text';assert d['deadline']=='2026-12-07';assert d['application']=='unverified';assert d['review_needed']
+    kst = ZoneInfo("Asia/Seoul")
+    for hour, minute, expected in (
+        (16, 59, "unverified"),
+        (17, 0, "deadline_passed_extension_unverified"),
+    ):
+        current = datetime(2026, 12, 7, hour, minute, tzinfo=kst)
+        monkeypatch.setattr(collector, "now", lambda current=current: current)
+        result = detail_metadata(res(h), job(), S["kakaopaysec"])
+        assert result["detail_status"] == "matched_detail_review"
+        assert result["employment"] == "permanent_text"
+        assert result["deadline"] == "2026-12-07"
+        assert result["application"] == expected
+        assert result["review_needed"]
 
 def test_contract_conflict():
     h='<article><h1>백엔드 개발자 시니어</h1>계약직 채용, 평가 후 정규직 전환. 업무 Java Spring Kafka Kubernetes 기반 시스템 개발 및 운영. 경력 7년 이상. 개발 및 운영 기술 설계 개발 협업 지원하기.</article>'

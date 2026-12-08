@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:09:14+09:00",
+  "generated_at": "2026-12-08T15:53:48+09:00",
   "window_days": 7,
   "events": [
     {
@@ -7288,6 +7288,125 @@
       "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
       "url": "https://www.samsungcareers.com/hr/?no=23523",
       "observed_at": "2026-12-08T13:01:57+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "shinhanbank:https://shinhan.recruiter.co.kr/career/jobs/136906",
+      "title": "접수중 [신한은행] (26-12) 김포공항/청주공항 환전소 업무지원계약인력 채용 D-8 2026.12.08 ~ 2026.12.16 22:00 수시 일반채용 신입 (새 창)",
+      "url": "https://shinhan.recruiter.co.kr/career/jobs/136906",
+      "observed_at": "2026-12-08T15:46:28+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "toss:8228200003",
+      "title": "Data Analyst (Search Understanding) 데이터분석 · 데이터사이언스 토스",
+      "url": "https://toss.im/career/job-detail?job_id=8228200003&sub_position_id=8228200003&company=%ED%86%A0%EC%8A%A4&job_category=data",
+      "observed_at": "2026-12-08T15:46:28+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:4695176003:company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C",
+      "title": "Data Engineer Data · 데이터플랫폼 · Airflow · Hadoop",
+      "url": "https://toss.im/career/job-detail?job_id=4695176003&company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C",
+      "observed_at": "2026-12-08T15:46:28+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8302736",
+      "title": "Staff Backend Engineer (Fintech Data Platform)",
+      "url": "https://www.coupang.jobs/kr/jobs/8302736/staff-backend-engineer-fintech-data-platform/?gh_jid=8302736",
+      "observed_at": "2026-12-08T15:46:28+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8332766",
+      "title": "Senior Accountant (Japan Accounting)",
+      "url": "https://www.coupang.jobs/kr/jobs/8332766/senior-accountant-japan-accounting/?gh_jid=8332766",
+      "observed_at": "2026-12-08T15:46:28+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8455962",
+      "title": "Senior EHS Specialist 【資深職業安全衛生專員】(大園區)",
+      "url": "https://www.coupang.jobs/kr/jobs/8455962/senior-ehs-specialist-資深職業安全衛生專員-大園區/?gh_jid=8455962",
+      "observed_at": "2026-12-08T15:46:28+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8404952",
+      "title": "Senior, Technical Program Manager (Rocket Pay)",
+      "url": "https://www.coupang.jobs/kr/jobs/8404952/senior-technical-program-manager-rocket-pay/?gh_jid=8404952",
+      "observed_at": "2026-12-08T15:46:28+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8418381",
+      "title": "Staff Security Engineer (Platform Security)",
+      "url": "https://www.coupang.jobs/kr/jobs/8418381/staff-security-engineer-platform-security/?gh_jid=8418381",
+      "observed_at": "2026-12-08T15:46:28+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8455818",
+      "title": "[쿠팡 자회사 떠나요] 영업 및 영업관리 (경력 3년 이상)",
+      "url": "https://www.coupang.jobs/kr/jobs/8455818/쿠팡-자회사-떠나요-영업-및-영업관리-경력-3년-이상/?gh_jid=8455818",
+      "observed_at": "2026-12-08T15:46:28+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8460992",
+      "title": "Staff Front-end Engineer (Experimentation Platform)",
+      "url": "https://www.coupang.jobs/kr/jobs/8460992/staff-front-end-engineer-experimentation-platform/?gh_jid=8460992",
+      "observed_at": "2026-12-08T15:46:28+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8410899",
+      "title": "[쿠팡] 고객경험 운영 담당자 (신입)",
+      "url": "https://www.coupang.jobs/kr/jobs/8410899/쿠팡-고객경험-운영-담당자-신입/?gh_jid=8410899",
+      "observed_at": "2026-12-08T15:46:28+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8461093",
+      "title": "[쿠팡] Senior Program Management (리테일 전략기획 PM)",
+      "url": "https://www.coupang.jobs/kr/jobs/8461093/쿠팡-senior-program-management-리테일-전략기획-pm/?gh_jid=8461093",
+      "observed_at": "2026-12-08T15:46:28+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8428698",
+      "title": "[쿠팡] 리테일 이커머스 Program Management (기획·운영 PM)",
+      "url": "https://www.coupang.jobs/kr/jobs/8428698/쿠팡-리테일-이커머스-program-management-기획-운영-pm/?gh_jid=8428698",
+      "observed_at": "2026-12-08T15:46:28+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:7945637",
+      "title": "SAP S/4 HANA Solution Architect",
+      "url": "https://www.coupang.jobs/kr/jobs/7945637/sap-s4-hana-solution-architect/?gh_jid=7945637",
+      "observed_at": "2026-12-08T15:46:28+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/247806",
+      "title": "비서(사무지원) 담당자 (계약직) 경영지원 비서 경력 2년 이상 계약직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/247806",
+      "observed_at": "2026-12-08T15:46:28+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23547",
+      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
+      "url": "https://www.samsungcareers.com/hr/?no=23547",
+      "observed_at": "2026-12-08T15:46:28+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23523",
+      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
+      "url": "https://www.samsungcareers.com/hr/?no=23523",
+      "observed_at": "2026-12-08T15:46:28+09:00"
     }
   ]
 }

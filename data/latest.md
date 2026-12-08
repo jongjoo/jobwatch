@@ -1,21 +1,16 @@
-# 채용 수집 스냅샷 — 2026-12-08T13:09:14+09:00
+# 채용 수집 스냅샷 — 2026-12-08T15:53:48+09:00
 - 소스: 18/25에서 개별 링크 발견 (목록 전수 확인율 아님)
 - 기준선 첫 실행: False
-- 누적 919건 / 기술 관련 397건 / 기존 목록 미노출 재확인 8건
+- 누적 933건 / 기술 관련 402건 / 기존 목록 미노출 재확인 8건
 - 전체 공고 발견율: 측정 불가 / 모든 후보는 공식 재검증 필요
 
 ## 신규 발견 및 변경 후보
-- detail_first_verified | [Data Analytics Engineer Data · SQL · DW DM](https://toss.im/career/job-detail?job_id=5960616003&company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C)
-- first_discovered | [[NAVER] AI 연구 엔지니어 (경력)](https://recruit.navercorp.com/rcrt/view.do?annoId=30005778&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=)
-- first_discovered | [Senior Staff Data Security Engineer](https://www.coupang.jobs/kr/jobs/8394976/senior-staff-data-security-engineer/?gh_jid=8394976)
-- first_discovered | [Staff Security Software Engineer](https://www.coupang.jobs/kr/jobs/8417787/staff-security-software-engineer/?gh_jid=8417787)
-- first_discovered | [[HMG AI 팩토리] 정보보호 및 IT 보안 관리 Core Tech(AI/DATA/Cloud/보안) [HMG AI 팩토리] Security Strategy 경력 5년 이상 정규직](https://career.hyundai-autoever.com/ko/o/245500)
-- first_discovered | [[HMG AI 팩토리] GPUaaS 운영 관리 Core Tech(AI/DATA/Cloud/보안) [HMG AI 팩토리] 경력 10년 이상 정규직](https://career.hyundai-autoever.com/ko/o/245498)
-- first_discovered | [[한화생명] Media&Marketing실 '디지털 채널 및 콘텐츠 담당' 경력채용(대리~과장급)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20255)
-- first_discovered | [경력직 채용_재무팀](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20276)
-- first_discovered | [경력직 채용_RSP운용팀 (LDI 주식 운용)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20253)
-- first_discovered | [[판교R&D센터] 우주용 태양광 어레이(PVA) 공정 및 구조 개발](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20251)
-- first_discovered | [[판교R&D센터] 우주용 태양전지 CIC/SCA 공정 및 구조 개발](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20250)
+- first_discovered | [Data Analyst (Search Understanding) 데이터분석 · 데이터사이언스 토스](https://toss.im/career/job-detail?job_id=8228200003&sub_position_id=8228200003&company=%ED%86%A0%EC%8A%A4&job_category=data)
+- detail_first_verified | [Data Engineer Data · 데이터플랫폼 · Airflow · Hadoop](https://toss.im/career/job-detail?job_id=4695176003&company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C)
+- first_discovered | [Staff Backend Engineer (Fintech Data Platform)](https://www.coupang.jobs/kr/jobs/8302736/staff-backend-engineer-fintech-data-platform/?gh_jid=8302736)
+- first_discovered | [Staff Security Engineer (Platform Security)](https://www.coupang.jobs/kr/jobs/8418381/staff-security-engineer-platform-security/?gh_jid=8418381)
+- first_discovered | [Staff Front-end Engineer (Experimentation Platform)](https://www.coupang.jobs/kr/jobs/8460992/staff-front-end-engineer-experimentation-platform/?gh_jid=8460992)
+- first_discovered | [SAP S/4 HANA Solution Architect](https://www.coupang.jobs/kr/jobs/7945637/sap-s4-hana-solution-architect/?gh_jid=7945637)
 - detail_changed_review | [경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)](https://www.samsungcareers.com/hr/?no=23547)
 - detail_changed_review | [경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)](https://www.samsungcareers.com/hr/?no=23523)
 
@@ -42,6 +37,7 @@
 - [서버 개발자 (Platform/Product)](https://toss.im/career/job-detail?job_id=4076131003) | 토스 계열 | matched_detail_review | permanent_text | 마감 미확인
 - [시스템 개발 및 운영(책임급) 경력 채용](https://careers.woorifis.com/job_posting/95TSWFxh) | 우리에프아이에스 | matched_detail_review | permanent_text | 마감 미확인
 - [[SDx] Backend Developer - Robot/Smart Factory SDx(스마트제조) Backend 개발 경력 3년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -20](https://career.hyundai-autoever.com/ko/o/220755) | 현대오토에버 | detail_scope_unproven | unknown | 마감 미확인
+- [Staff Backend Engineer (Fintech Data Platform)](https://www.coupang.jobs/kr/jobs/8302736/staff-backend-engineer-fintech-data-platform/?gh_jid=8302736) | 쿠팡·쿠팡페이 | not_attempted | unknown | 마감 미확인
 - [[공동체] 카카오모빌리티 백엔드 개발자(공간정보 시스템 개발)](https://careers.kakao.com/jobs/S-4757?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1) | 카카오 | identity_unproven | unknown | 마감 미확인
 - [[공동체] 카카오모빌리티 백엔드 개발자(내비 서비스)](https://careers.kakao.com/jobs/S-4752) | 카카오 | identity_unproven | unknown | 마감 미확인
 - [[공동체] 카카오스타일 백엔드 개발자 (글로벌뷰티)](https://careers.kakao.com/jobs/S-4786?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1) | 카카오 | identity_unproven | unknown | 마감 미확인
@@ -49,23 +45,23 @@
 - [[공동체] 카카오스타일 백엔드 개발자 (지그재그 서비스)](https://careers.kakao.com/jobs/S-4785?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1) | 카카오 | identity_unproven | unknown | 마감 미확인
 - [백엔드 개발자(공간정보 시스템 개발)](https://kakaomobility.career.greetinghr.com/ko/o/236791) | 카카오모빌리티 | identity_unproven | unknown | 마감 미확인
 - [백엔드 개발자(내비 서비스)](https://kakaomobility.career.greetinghr.com/ko/o/236686) | 카카오모빌리티 | identity_unproven | unknown | 마감 미확인
-- [Backend Engineer (AI Content Platform) Engineer 경력 5~12년 정규직 넥스트증권 강남 오피스](https://nextsecurities.career.greetinghr.com/ko/o/238020) | 넥스트증권 | not_attempted | unknown | 마감 미확인
+- [Backend Engineer (AI Content Platform) Engineer 경력 5~12년 정규직 넥스트증권 강남 오피스](https://nextsecurities.career.greetinghr.com/ko/o/238020) | 넥스트증권 | identity_unproven | unknown | 마감 미확인
 - [Backend Engineer (채널 서비스·플랫폼) Engineer 경력 5년 이상 정규직 넥스트증권 여의도 본사](https://nextsecurities.career.greetinghr.com/ko/o/237998) | 넥스트증권 | identity_unproven | unknown | 마감 미확인
 - [Backend Engineer(Accounts & Transfers) Engineer 경력 7년 이상 정규직 넥스트증권 여의도 본사](https://nextsecurities.career.greetinghr.com/ko/o/245528) | 넥스트증권 | identity_unproven | unknown | 마감 미확인
 - [Backend Engineer(Data) Engineer 경력 5년 이상 정규직 넥스트증권 강남 오피스](https://nextsecurities.career.greetinghr.com/ko/o/232377) | 넥스트증권 | identity_unproven | unknown | 마감 미확인
-- [Backend Engineer(Market Data & FEP) Engineer 경력 7년 이상 정규직 넥스트증권 여의도 본사](https://nextsecurities.career.greetinghr.com/ko/o/245530) | 넥스트증권 | identity_unproven | unknown | 마감 미확인
-- [Backend Engineer(Platform) Engineer 경력 5년 이상 정규직 넥스트증권 여의도 본사](https://nextsecurities.career.greetinghr.com/ko/o/245533) | 넥스트증권 | identity_unproven | unknown | 마감 미확인
-- [Backend Engineer(Trading) Engineer 경력 7년 이상 정규직 넥스트증권 여의도 본사](https://nextsecurities.career.greetinghr.com/ko/o/245526) | 넥스트증권 | not_attempted | unknown | 마감 미확인
-- [Back-end Engineer (광고) IT Back-end Engineering 경력 4년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/243825) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [Backend Engineer(Market Data & FEP) Engineer 경력 7년 이상 정규직 넥스트증권 여의도 본사](https://nextsecurities.career.greetinghr.com/ko/o/245530) | 넥스트증권 | not_attempted | unknown | 마감 미확인
+- [Backend Engineer(Platform) Engineer 경력 5년 이상 정규직 넥스트증권 여의도 본사](https://nextsecurities.career.greetinghr.com/ko/o/245533) | 넥스트증권 | not_attempted | unknown | 마감 미확인
+- [Backend Engineer(Trading) Engineer 경력 7년 이상 정규직 넥스트증권 여의도 본사](https://nextsecurities.career.greetinghr.com/ko/o/245526) | 넥스트증권 | identity_unproven | unknown | 마감 미확인
+- [Back-end Engineer (광고) IT Back-end Engineering 경력 4년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/243825) | CJ올리브영 | identity_unproven | unknown | 마감 미확인
 - [Back-end Engineer (추천) IT Back-end Engineering 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/213410) | CJ올리브영 | identity_unproven | unknown | 마감 미확인
 - [Data Service Engineer (Back-end) IT Back-end Engineering 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/234451) | CJ올리브영 | identity_unproven | unknown | 마감 미확인
 - [검색 플랫폼 개발자 (Back-end) IT Back-end Engineering 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211248) | CJ올리브영 | not_attempted | unknown | 마감 미확인
 - [엔터프라이즈플랫폼유닛 Back-end 개발채용 IT Back-end Engineering 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211264) | CJ올리브영 | identity_unproven | unknown | 마감 미확인
 - [커머스플랫폼유닛 Back-end 개발채용 IT Back-end Engineering 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211291) | CJ올리브영 | identity_unproven | unknown | 마감 미확인
-- [코어플랫폼유닛 Back-end 개발채용 IT Back-end Engineering 경력 4년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211293) | CJ올리브영 | identity_unproven | unknown | 마감 미확인
+- [코어플랫폼유닛 Back-end 개발채용 IT Back-end Engineering 경력 4년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211293) | CJ올리브영 | not_attempted | unknown | 마감 미확인
 - [[판교R&D센터] 우주용 태양광 어레이(PVA) 공정 및 구조 개발](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20251) | 한화인 통합 채용 | matched_detail_review | permanent_text | 마감 2026-12-09
 - [[판교R&D센터] 우주용 태양전지 CIC/SCA 공정 및 구조 개발](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20250) | 한화인 통합 채용 | matched_detail_review | permanent_text | 마감 2026-12-09
-- [플랫폼 업무기획 담당자(시니어)](https://career.kakaopaysec.com/job_posting/4p2vKgZe) | 카카오페이증권 | matched_detail_review | permanent_text | 마감 미확인
+- [클라우드 보안 담당자(시니어)](https://career.kakaopaysec.com/job_posting/p8sLPrHG) | 카카오페이증권 | matched_detail_review | nonpermanent_or_mixed | 마감 미확인
 - [플랫폼 프로덕트 매니저(시니어)](https://career.kakaopaysec.com/job_posting/rrskdOF6) | 카카오페이증권 | matched_detail_review | permanent_text | 마감 미확인
 - [플랫폼 프론트엔드 개발자(시니어)](https://career.kakaopaysec.com/job_posting/SVVQeONa) | 카카오페이증권 | matched_detail_review | permanent_text | 마감 미확인
 - [[NAVER Cloud] LINE WORKS AI Infrastructure Operations Engineer (경력)](https://recruit.navercorp.com/rcrt/view.do?annoId=30005773&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=) | NAVER 계열 | matched_detail_review | full_time_only_not_permanent_proof | 마감 2026-12-16
@@ -73,12 +69,12 @@
 - [[네이버웹툰] IT Ops Engineer (경력)](https://recruit.navercorp.com/rcrt/view.do?annoId=30005751&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=) | NAVER 계열 | matched_detail_review | full_time_only_not_permanent_proof | 마감 2026-12-13
 - [경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)](https://www.samsungcareers.com/hr/?no=23523) | 삼성 Careers | matched_detail_review | unknown | 마감 미확인
 - [경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)](https://www.samsungcareers.com/hr/?no=23547) | 삼성 Careers | matched_detail_review | unknown | 마감 미확인
-- [Data Analytics Engineer Data · SQL · DW DM](https://toss.im/career/job-detail?job_id=5960616003&company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C) | 토스 계열 | matched_detail_review | unknown | 마감 미확인
+- [Data Engineer Data · 데이터플랫폼 · Airflow · Hadoop](https://toss.im/career/job-detail?job_id=4695176003&company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C) | 토스 계열 | matched_detail_review | unknown | 마감 미확인
 - [솔루션 개발 PL 경력 채용](https://careers.woorifis.com/job_posting/8EJjdCKB) | 우리에프아이에스 | matched_detail_review | permanent_text | 마감 미확인
 - [시스템 운영 경력 채용](https://careers.woorifis.com/job_posting/9PoX7kBx) | 우리에프아이에스 | matched_detail_review | permanent_text | 마감 미확인
 - [[EnIT] IT PM - Robot Integration PM Enterprise IT IT PM 경력 7~20년 정규직 서울/경기 2026. 12. 28, 14:59까지 D -20](https://career.hyundai-autoever.com/ko/o/247425) | 현대오토에버 | not_attempted | unknown | 마감 미확인
-- [[EnIT] IT PM - 글로벌 개인정보 이전 계약 및 운영 관리 Enterprise IT [08] 엔터프라이즈IT 경력 6년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -20](https://career.hyundai-autoever.com/ko/o/246232) | 현대오토에버 | not_attempted | unknown | 마감 미확인
-- [[EnIT] IT PM - 서비스 Robot PM 및 필드/HW/SW 엔지니어 Enterprise IT IT PM 경력 4~20년 정규직 서울/경기 2026. 12. 28, 14:59까지 D -20](https://career.hyundai-autoever.com/ko/o/238037) | 현대오토에버 | not_attempted | unknown | 마감 미확인
+- [[EnIT] IT PM - 글로벌 개인정보 이전 계약 및 운영 관리 Enterprise IT [08] 엔터프라이즈IT 경력 6년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -20](https://career.hyundai-autoever.com/ko/o/246232) | 현대오토에버 | detail_scope_unproven | unknown | 마감 미확인
+- [[EnIT] IT PM - 서비스 Robot PM 및 필드/HW/SW 엔지니어 Enterprise IT IT PM 경력 4~20년 정규직 서울/경기 2026. 12. 28, 14:59까지 D -20](https://career.hyundai-autoever.com/ko/o/238037) | 현대오토에버 | detail_scope_unproven | unknown | 마감 미확인
 - [[EnIT] IT Planner - SAP ERP 서비스 체계 및 품질 관리 Enterprise IT IT아키텍트/기획/품질 경력 3년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -20](https://career.hyundai-autoever.com/ko/o/213468) | 현대오토에버 | not_attempted | unknown | 마감 미확인
 - [[EnIT] Service Analyst - SAP Presales 및 모듈 컨설팅 Enterprise IT 경력 5년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -20](https://career.hyundai-autoever.com/ko/o/215834) | 현대오토에버 | not_attempted | unknown | 마감 미확인
 - [[EnIT] Solution Architect - ERP 컨설팅(Canias 경험 무관 / ERP 경력자 채용) Enterprise IT 솔루션아키텍트/개발(ERP/CRM/MS 등) 경력 6년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -20](https://career.hyundai-autoever.com/ko/o/232234) | 현대오토에버 | not_attempted | unknown | 마감 미확인
@@ -87,7 +83,7 @@
 - [[EnIT] Solution Architect - SAP ERP 컨설팅/운영 (SD, MM, PM) Enterprise IT 솔루션아키텍트/개발(ERP/CRM/MS 등) 경력 3년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -20](https://career.hyundai-autoever.com/ko/o/213503) | 현대오토에버 | not_attempted | unknown | 마감 미확인
 - [[EnIT] Solution Architect - 글로벌 Microsoft 365 운영 및 멀티테넌트 관리 Enterprise IT 경력 6년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -20](https://career.hyundai-autoever.com/ko/o/246229) | 현대오토에버 | not_attempted | unknown | 마감 미확인
 - [[EnIT] 이노션 SAP FI/TR (재무회계/자금관리) 모듈 운영 Enterprise IT IT시스템 BA/운영/개발 경력 5년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -20](https://career.hyundai-autoever.com/ko/o/246187) | 현대오토에버 | not_attempted | unknown | 마감 미확인
-- [[HMG AI 팩토리] 정보보호 및 IT 보안 관리 Core Tech(AI/DATA/Cloud/보안) [HMG AI 팩토리] Security Strategy 경력 5년 이상 정규직](https://career.hyundai-autoever.com/ko/o/245500) | 현대오토에버 | detail_scope_unproven | unknown | 마감 미확인
+- [[HMG AI 팩토리] 정보보호 및 IT 보안 관리 Core Tech(AI/DATA/Cloud/보안) [HMG AI 팩토리] Security Strategy 경력 5년 이상 정규직](https://career.hyundai-autoever.com/ko/o/245500) | 현대오토에버 | not_attempted | unknown | 마감 미확인
 - [[SDV] Embedded SW Platform Developer - Classic Autosar 통신 스택 개발 SDV(차량전장SW) Embedded SW Platform Developer 경력 3~7년 정규직 서울/경기 2026. 12. 28, 14:59까지 D -20](https://career.hyundai-autoever.com/ko/o/238644) | 현대오토에버 | not_attempted | unknown | 마감 미확인
 - [[SDV] Embedded SW Platform Developer - OS/Mode 모듈 개발 및 플랫폼 개발 SDV(차량전장SW) Embedded SW Platform Developer 경력 3~7년 정규직 서울/경기 2026. 12. 28, 14:59까지 D -20](https://career.hyundai-autoever.com/ko/o/238637) | 현대오토에버 | not_attempted | unknown | 마감 미확인
 - [[SDV] Embedded SW Platform Developer - 진단/Crypto 모듈 개발 SDV(차량전장SW) Embedded SW Platform Developer 경력 3~7년 정규직 서울/경기 2026. 12. 28, 14:59까지 D -20](https://career.hyundai-autoever.com/ko/o/238649) | 현대오토에버 | not_attempted | unknown | 마감 미확인
@@ -106,28 +102,31 @@
 - [[Tech] Infra Security Engineer - 북미 기술 보안 주재원(네트웍 보안) Core Tech(AI/DATA/Cloud/보안) Security 경력 7년 이상 정규직 서울/경기](https://career.hyundai-autoever.com/ko/o/232348) | 현대오토에버 | not_attempted | unknown | 마감 미확인
 - [[Tech] Infra Security Engineer - 퍼블릭클라우드 보안 Technical Architect Core Tech(AI/DATA/Cloud/보안) [02] 보안 Infra Security Engineer 경력 3~10년 정규직 서울/경기 2026. 12. 28, 14:59까지 D -20](https://career.hyundai-autoever.com/ko/o/245051) | 현대오토에버 | not_attempted | unknown | 마감 미확인
 - [[Tech] Security Engineer - 인도 법인 보안&인프라 주재원 Core Tech(AI/DATA/Cloud/보안) [02] 보안 Service Security Engineer 경력 10~20년 정규직 서울/경기](https://career.hyundai-autoever.com/ko/o/241873) | 현대오토에버 | not_attempted | unknown | 마감 미확인
-- [[Tech] Security Engineer - 클라우드 보안성 검토 및 관리 Core Tech(AI/DATA/Cloud/보안) [02] 보안 Service Security Engineer 경력 6년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -20](https://career.hyundai-autoever.com/ko/o/240485) | 현대오토에버 | detail_scope_unproven | unknown | 마감 미확인
-- [[Tech] Security Strategy - 글로벌 개인정보보호 담당 Core Tech(AI/DATA/Cloud/보안) Security 경력 5년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -20](https://career.hyundai-autoever.com/ko/o/246190) | 현대오토에버 | detail_scope_unproven | unknown | 마감 미확인
-- [[Tech] Security Strategy - 글로벌 보안 체계 고도화 Core Tech(AI/DATA/Cloud/보안) Security 경력 8~15년 정규직 서울/경기 2026. 12. 28, 14:59까지 D -20](https://career.hyundai-autoever.com/ko/o/247146) | 현대오토에버 | detail_scope_unproven | unknown | 마감 미확인
-- [[Tech] Service Security Engineer - DAST 솔루션 운영 및 피싱 모의해킹 플랫폼 운영 Core Tech(AI/DATA/Cloud/보안) Security 경력 2년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -20](https://career.hyundai-autoever.com/ko/o/215441) | 현대오토에버 | detail_scope_unproven | unknown | 마감 미확인
-- [[Tech] Service Security Engineer - 글로벌 보안 취약점 진단 관리 Core Tech(AI/DATA/Cloud/보안) Security 경력 4~12년 정규직 서울/경기 2026. 12. 28, 14:59까지 D -20](https://career.hyundai-autoever.com/ko/o/247148) | 현대오토에버 | not_attempted | unknown | 마감 미확인
-- [[Tech] Service Strategy - Robot 플랫폼 기술 기획 Core Tech(AI/DATA/Cloud/보안) Strategy 경력 10년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -20](https://career.hyundai-autoever.com/ko/o/235625) | 현대오토에버 | not_attempted | unknown | 마감 미확인
-- [[Tech] Solution Architect - AI플랫폼 연구개발 아키텍트 Core Tech(AI/DATA/Cloud/보안) Data/AI(인공지능) 경력 10년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -20](https://career.hyundai-autoever.com/ko/o/243073) | 현대오토에버 | not_attempted | unknown | 마감 미확인
+- [[Tech] Security Engineer - 클라우드 보안성 검토 및 관리 Core Tech(AI/DATA/Cloud/보안) [02] 보안 Service Security Engineer 경력 6년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -20](https://career.hyundai-autoever.com/ko/o/240485) | 현대오토에버 | not_attempted | unknown | 마감 미확인
+- [[Tech] Security Strategy - 글로벌 개인정보보호 담당 Core Tech(AI/DATA/Cloud/보안) Security 경력 5년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -20](https://career.hyundai-autoever.com/ko/o/246190) | 현대오토에버 | not_attempted | unknown | 마감 미확인
+- [[Tech] Security Strategy - 글로벌 보안 체계 고도화 Core Tech(AI/DATA/Cloud/보안) Security 경력 8~15년 정규직 서울/경기 2026. 12. 28, 14:59까지 D -20](https://career.hyundai-autoever.com/ko/o/247146) | 현대오토에버 | not_attempted | unknown | 마감 미확인
+- [[Tech] Service Security Engineer - DAST 솔루션 운영 및 피싱 모의해킹 플랫폼 운영 Core Tech(AI/DATA/Cloud/보안) Security 경력 2년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -20](https://career.hyundai-autoever.com/ko/o/215441) | 현대오토에버 | not_attempted | unknown | 마감 미확인
+- [[Tech] Service Security Engineer - 글로벌 보안 취약점 진단 관리 Core Tech(AI/DATA/Cloud/보안) Security 경력 4~12년 정규직 서울/경기 2026. 12. 28, 14:59까지 D -20](https://career.hyundai-autoever.com/ko/o/247148) | 현대오토에버 | detail_scope_unproven | unknown | 마감 미확인
+- [[Tech] Service Strategy - Robot 플랫폼 기술 기획 Core Tech(AI/DATA/Cloud/보안) Strategy 경력 10년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -20](https://career.hyundai-autoever.com/ko/o/235625) | 현대오토에버 | detail_scope_unproven | unknown | 마감 미확인
+- [[Tech] Solution Architect - AI플랫폼 연구개발 아키텍트 Core Tech(AI/DATA/Cloud/보안) Data/AI(인공지능) 경력 10년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -20](https://career.hyundai-autoever.com/ko/o/243073) | 현대오토에버 | detail_scope_unproven | unknown | 마감 미확인
 - [IT솔루션부 경력직 채용 관리 IT/디지털 IT운영 경력 2년 이상 BNK투자증권 2026. 12. 06, 14:59까지 D -day](https://careers.bnkfn.co.kr/ko/o/245906) | BNK투자증권 | unverified | unknown | 마감 미확인
 - [디자이너 경력직 채용 관리 IT/디지털 디지털전략 경력 3년 이상 BNK투자증권 2026. 12. 20, 14:59까지 D -12](https://careers.bnkfn.co.kr/ko/o/247461) | BNK투자증권 | identity_unproven | unknown | 마감 미확인
+- [SAP S/4 HANA Solution Architect](https://www.coupang.jobs/kr/jobs/7945637/sap-s4-hana-solution-architect/?gh_jid=7945637) | 쿠팡·쿠팡페이 | not_attempted | unknown | 마감 미확인
 - [Senior Staff Data Security Engineer](https://www.coupang.jobs/kr/jobs/8394976/senior-staff-data-security-engineer/?gh_jid=8394976) | 쿠팡·쿠팡페이 | not_attempted | unknown | 마감 미확인
 - [Senior Staff, Security Engineer](https://www.coupang.jobs/kr/jobs/8124210/senior-staff-security-engineer/?gh_jid=8124210) | 쿠팡·쿠팡페이 | not_attempted | unknown | 마감 미확인
 - [Senior Threat Detection Engineer](https://www.coupang.jobs/kr/jobs/8188040/senior-threat-detection-engineer/?gh_jid=8188040) | 쿠팡·쿠팡페이 | not_attempted | unknown | 마감 미확인
 - [Sr. Security Automation Engineer (Detection Engineering)](https://www.coupang.jobs/kr/jobs/8418436/sr-security-automation-engineer-detection-engineering/?gh_jid=8418436) | 쿠팡·쿠팡페이 | not_attempted | unknown | 마감 미확인
+- [Staff Front-end Engineer (Experimentation Platform)](https://www.coupang.jobs/kr/jobs/8460992/staff-front-end-engineer-experimentation-platform/?gh_jid=8460992) | 쿠팡·쿠팡페이 | not_attempted | unknown | 마감 미확인
 - [Staff IAM Engineer (IAM Architecture & Governance)](https://www.coupang.jobs/kr/jobs/8172668/staff-iam-engineer-iam-architecture-governance/?gh_jid=8172668) | 쿠팡·쿠팡페이 | not_attempted | unknown | 마감 미확인
 - [Staff IT Operations Engineer (대구3 물류센터)](https://www.coupang.jobs/kr/jobs/8436068/staff-it-operations-engineer-대구3-물류센터/?gh_jid=8436068) | 쿠팡·쿠팡페이 | not_attempted | unknown | 마감 미확인
+- [Staff Security Engineer (Platform Security)](https://www.coupang.jobs/kr/jobs/8418381/staff-security-engineer-platform-security/?gh_jid=8418381) | 쿠팡·쿠팡페이 | not_attempted | unknown | 마감 미확인
 - [Staff Security Engineer (Vendor Security Assurance)](https://www.coupang.jobs/kr/jobs/8376991/staff-security-engineer-vendor-security-assurance/?gh_jid=8376991) | 쿠팡·쿠팡페이 | not_attempted | unknown | 마감 미확인
 - [Staff Security Software Engineer](https://www.coupang.jobs/kr/jobs/8417787/staff-security-software-engineer/?gh_jid=8417787) | 쿠팡·쿠팡페이 | not_attempted | unknown | 마감 미확인
-- [[한화라이프랩] IT 기획·운영 리더 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20234) | 한화인 통합 채용 | identity_unproven | unknown | 마감 미확인
+- [[한화라이프랩] IT 기획·운영 리더 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20234) | 한화인 통합 채용 | not_attempted | unknown | 마감 미확인
 - [[한화생명] 대체투자사업부 '국내 실물자산(부동산/인프라), 인수금융 투자 및 운용' 경력채용(과~차장급)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20247) | 한화인 통합 채용 | identity_unproven | unknown | 마감 미확인
 - [[한화생명] 대체투자사업부 '글로벌 실물자산(부동산/인프라), PD 투자 및 운용' 경력채용(과~차장급)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20240) | 한화인 통합 채용 | identity_unproven | unknown | 마감 미확인
 - [[한화토탈에너지스] 2026년 NCC, PP공장 생산운전 전문직 경력사원 채용](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20256) | 한화인 통합 채용 | identity_unproven | unknown | 마감 미확인
-- [경력직 채용_IT보안팀 (보안 엔지니어)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20229) | 한화인 통합 채용 | not_attempted | unknown | 마감 미확인
+- [경력직 채용_IT보안팀 (보안 엔지니어)](https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20229) | 한화인 통합 채용 | identity_unproven | unknown | 마감 미확인
 - [AI Research Engineer (Search & Agent) (경력)](https://careers.kakao.com/jobs/P-14519?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
 - [Data Analytics Engineer (경력)](https://careers.kakao.com/jobs/P-14276?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
 - [Foundation Model Research Engineer_인턴](https://careers.kakao.com/jobs/P-14593?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
@@ -135,13 +134,13 @@
 - [LLM Research Engineer (Pre-training) (신입/경력)](https://careers.kakao.com/jobs/P-14559?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
 - [Multimodal LLM Application Research Engineer_인턴](https://careers.kakao.com/jobs/P-14595?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
 - [Multimodal LLM Research Engineer (경력)](https://careers.kakao.com/jobs/P-14402?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
-- [[공동체] 카카오모빌리티 자율주행 시스템 엔지니어 (R&D)](https://careers.kakao.com/jobs/S-4737?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1) | 카카오 | identity_unproven | unknown | 마감 미확인
-- [[공동체] 카카오페이 DevOps 엔지니어 - 클러스터 구축/운영 및 CICD 파이프라인 개발/운영](https://careers.kakao.com/jobs/S-4781?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
+- [[공동체] 카카오모빌리티 자율주행 시스템 엔지니어 (R&D)](https://careers.kakao.com/jobs/S-4737?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
+- [[공동체] 카카오페이 DevOps 엔지니어 - 클러스터 구축/운영 및 CICD 파이프라인 개발/운영](https://careers.kakao.com/jobs/S-4781?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1) | 카카오 | identity_unproven | unknown | 마감 미확인
 - [[공동체] 카카오페이 IT 예산 관리 담당자](https://careers.kakao.com/jobs/S-4778?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
 - [[공동체] 카카오페이 IT 자체감사 담당자](https://careers.kakao.com/jobs/S-4761?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
 - [[공동체] 카카오페이 프로덕트 엔지니어 - 사내 생산성 플랫폼](https://careers.kakao.com/jobs/S-4754?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
 - [생성형 모델 Research Engineer (Post-training) (신입/경력)](https://careers.kakao.com/jobs/P-14581?skillSet=&part=TECHNOLOGY&company=KAKAO&keyword=&employeeType=&page=1) | 카카오 | not_attempted | unknown | 마감 미확인
-- [클라우드 보안 담당자(시니어)](https://career.kakaopaysec.com/job_posting/p8sLPrHG) | 카카오페이증권 | not_attempted | unknown | 마감 미확인
+- [플랫폼 업무기획 담당자(시니어)](https://career.kakaopaysec.com/job_posting/4p2vKgZe) | 카카오페이증권 | not_attempted | unknown | 마감 미확인
 - [[우리투자증권] IT본부 인프라운영부 경력직 채용](https://www.kofia.or.kr/brd/m_96/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43191&srchFr=&srchTo=&srchTp=&srchWord=) | 금융투자협회 | unverified | unknown | 마감 미확인
 - [[우리투자증권] IT본부 정보시스템부 경력직 채용](https://m.kofia.or.kr/brd/m_33/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&seq=43181&srchFr=&srchTo=&srchTp=&srchWord=) | 금융투자협회 | unverified | unknown | 마감 미확인
 - [[CTO] ixi O mVoIP 내재화 개발 PM 경력 채용](https://careers.lg.com/apply/detail?id=1002035) | LG Careers | identity_mismatch | unknown | 마감 미확인
@@ -152,8 +151,8 @@
 - [AI Governance Manager Engineer 경력 3~7년 정규직 넥스트증권 강남 오피스](https://nextsecurities.career.greetinghr.com/ko/o/242291) | 넥스트증권 | not_attempted | unknown | 마감 미확인
 - [Cloud Architect Engineer 경력 3년 이상 정규직 넥스트증권 여의도 본사](https://nextsecurities.career.greetinghr.com/ko/o/231437) | 넥스트증권 | not_attempted | unknown | 마감 미확인
 - [Data Analytics Engineer Engineer 경력 5년 이상 정규직 넥스트증권 강남 오피스](https://nextsecurities.career.greetinghr.com/ko/o/238182) | 넥스트증권 | not_attempted | unknown | 마감 미확인
-- [Data Engineer (AI Content Platform) Engineer 경력 5~12년 정규직 넥스트증권 강남 오피스](https://nextsecurities.career.greetinghr.com/ko/o/237238) | 넥스트증권 | identity_unproven | unknown | 마감 미확인
-- [Data Engineer (Data Platform) Engineer 경력 5년 이상 정규직 넥스트증권 강남 오피스](https://nextsecurities.career.greetinghr.com/ko/o/238292) | 넥스트증권 | not_attempted | unknown | 마감 미확인
+- [Data Engineer (AI Content Platform) Engineer 경력 5~12년 정규직 넥스트증권 강남 오피스](https://nextsecurities.career.greetinghr.com/ko/o/237238) | 넥스트증권 | not_attempted | unknown | 마감 미확인
+- [Data Engineer (Data Platform) Engineer 경력 5년 이상 정규직 넥스트증권 강남 오피스](https://nextsecurities.career.greetinghr.com/ko/o/238292) | 넥스트증권 | identity_unproven | unknown | 마감 미확인
 - [ERP Developer Engineer 경력 3년 이상 정규직 넥스트증권 여의도 본사](https://nextsecurities.career.greetinghr.com/ko/o/245534) | 넥스트증권 | not_attempted | unknown | 마감 미확인
 - [Frontend Engineer(Internal Platform) Engineer 경력 3년 이상 정규직 넥스트증권 여의도 본사](https://nextsecurities.career.greetinghr.com/ko/o/245539) | 넥스트증권 | not_attempted | unknown | 마감 미확인
 - [ML엔지니어(NLP·LLM) Engineer 경력 4년 이상 정규직 넥스트증권 강남 오피스](https://nextsecurities.career.greetinghr.com/ko/o/232371) | 넥스트증권 | not_attempted | unknown | 마감 미확인
@@ -194,8 +193,8 @@
 - [Product Manager - Review (리뷰) IT Product Management 경력 3년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/213037) | CJ올리브영 | not_attempted | unknown | 마감 미확인
 - [Product Manager - Store Operations IT Product Management 경력 5년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/233655) | CJ올리브영 | not_attempted | unknown | 마감 미확인
 - [Product Manager - 광고/DMP IT Product Management 경력 5~11년 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/219728) | CJ올리브영 | not_attempted | unknown | 마감 미확인
-- [Product Manager - 광고/SSP IT Product Management 경력 5~11년 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/219729) | CJ올리브영 | identity_unproven | unknown | 마감 미확인
-- [Product Manager - 물류/SCM IT Product Management 경력 7년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/239638) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [Product Manager - 광고/SSP IT Product Management 경력 5~11년 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/219729) | CJ올리브영 | not_attempted | unknown | 마감 미확인
+- [Product Manager - 물류/SCM IT Product Management 경력 7년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/239638) | CJ올리브영 | identity_unproven | unknown | 마감 미확인
 - [QA Engineer (Domestic) IT SW QA 경력 3년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/233823) | CJ올리브영 | not_attempted | unknown | 마감 미확인
 - [QA Engineer (Global) IT SW QA 경력 3년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/211243) | CJ올리브영 | not_attempted | unknown | 마감 미확인
 - [QA Engineer (광고) IT SW QA Engineer 경력 4년 이상 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/246625) | CJ올리브영 | not_attempted | unknown | 마감 미확인
@@ -237,8 +236,8 @@
 - [DBA Data · MySQL · Oracle](https://toss.im/career/job-detail?job_id=4071131003&sub_position_id=4076052003&company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [DBA Data · MySQL · Oracle](https://toss.im/career/job-detail?job_id=4071131003&sub_position_id=7767934003&company=%ED%86%A0%EC%8A%A4%ED%8E%98%EC%9D%B4%EB%A8%BC%EC%B8%A0) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [DBA Data · MySQL · Oracle 토스 뱅크 증권 페이먼츠 플레이스](https://toss.im/career/job-detail?job_id=4071131003&job_category=data) | 토스 계열 | not_attempted | unknown | 마감 미확인
+- [Data Analytics Engineer Data · SQL · DW DM](https://toss.im/career/job-detail?job_id=5960616003&company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [Data Analytics Engineer Data · SQL · DW DM 토스 뱅크 증권](https://toss.im/career/job-detail?job_id=5960616003&job_category=data) | 토스 계열 | not_attempted | unknown | 마감 미확인
-- [Data Engineer Data · 데이터플랫폼 · Airflow · Hadoop](https://toss.im/career/job-detail?job_id=4695176003&company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [Data Engineer Data · 데이터플랫폼 · Airflow · Hadoop 뱅크 인컴 증권 토스 플레이스](https://toss.im/career/job-detail?job_id=4695176003&job_category=data) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [DevOps Engineer Kubernetes · Istio · CI/CD · Cloud Native 토스 뱅크 플레이스 인컴](https://toss.im/career/job-detail?job_id=4071151003&job_category=engineering) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [Developer Relations Manager DevRel · 기술조직문화 · 개발자경험 · 기술브랜딩 토스](https://toss.im/career/job-detail?job_id=7858223003&sub_position_id=7858223003&company=%ED%86%A0%EC%8A%A4&job_category=engineering) | 토스 계열 | not_attempted | unknown | 마감 미확인
@@ -295,13 +294,13 @@
 - [이체/출납 도메인 운영 Manager 증권 · 서비스/상품기획&운영 · 이체출납 · 원장 · 업무개발](https://toss.im/career/job-detail?job_id=7884532003&sub_position_id=7884532003&company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [토스뱅크 인프라 전직군 집중 채용 (~12/14) 이벤트 인프라 · IDC · Systems Engineer · Network Engineer 뱅크](https://toss.im/career/job-detail?job_id=8209047003&sub_position_id=8209047003&company=%ED%86%A0%EC%8A%A4%EB%B1%85%ED%81%AC&job_category=engineering) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [토스뱅크 인프라 전직군 집중 채용 (~12/14) 인프라 ・ IDC ・ Systems Engineer ・ Network Engineer 뱅크](https://toss.im/career/job-detail?job_id=8209047003&company=%ED%86%A0%EC%8A%A4%EB%B1%85%ED%81%AC) | 토스 계열 | not_attempted | unknown | 마감 미확인
-- [[비즈테크아이] 데이터엔지니어링 PL 모집 (경력)](https://careers.lg.com/apply/detail?id=1002372) | LG Careers | matched_detail_review | nonpermanent_or_mixed | 마감 2026-12-31
+- [[비즈테크아이] QMS 구축 프로젝트 PM/PL 모집 (경력)](https://careers.lg.com/apply/detail?id=1002287) | LG Careers | matched_detail_review | nonpermanent_or_mixed | 마감 2026-12-31
 - [[정보보안센터] 개인정보정책팀 Manager 경력채용](https://careers.lg.com/apply/detail?id=1001511) | LG Careers | matched_detail_review | unknown | 마감 2026-12-20
 - [접수마감 [신한은행] 퇴직연금솔루션부 퇴직연금 마케팅 및 보험계리사 채용 2026.10.02 ~ 2026.10.14 14:00 상시 일반채용 경력 (새 창)](https://shinhan.recruiter.co.kr/career/jobs/129990) | 신한은행 | matched_detail_review | unknown | 마감 미확인
 - [접수중 [신한은행] 2026년 운전원 경력직 채용 공고 D-Day 2026.12.01 ~ 2026.12.08 23:00 상시 일반채용 경력 (새 창)](https://shinhan.recruiter.co.kr/career/jobs/135618) | 신한은행 | matched_detail_review | unknown | 마감 미확인
 - [PCMS/원장 정정 운영 경력 채용](https://careers.woorifis.com/job_posting/MC7Udsm4) | 우리에프아이에스 | matched_detail_review | permanent_text | 마감 미확인
 - [VDI 운영/관리 경력 채용](https://careers.woorifis.com/job_posting/DsJt5G2F) | 우리에프아이에스 | matched_detail_review | permanent_text | 마감 미확인
-- [x86서버 운영/관리 경력 채용](https://careers.woorifis.com/job_posting/WXI3Fr76) | 우리에프아이에스 | matched_detail_review | permanent_text | 마감 미확인
+- [네트워크 운영/관리 경력 채용](https://careers.woorifis.com/job_posting/TTYD7rpV) | 우리에프아이에스 | matched_detail_review | permanent_text | 마감 미확인
 - [[HMG AI 팩토리] GPUaaS 기술 관리 Core Tech(AI/DATA/Cloud/보안) [HMG AI 팩토리] 경력 8년 이상 정규직](https://career.hyundai-autoever.com/ko/o/245495) | 현대오토에버 | not_attempted | unknown | 마감 미확인
 - [[HMG AI 팩토리] GPUaaS 운영 관리 Core Tech(AI/DATA/Cloud/보안) [HMG AI 팩토리] 경력 10년 이상 정규직](https://career.hyundai-autoever.com/ko/o/245498) | 현대오토에버 | not_attempted | unknown | 마감 미확인
 - [[SDx] Business Planning - Robot SI SDx(스마트제조) Platform Developer 경력 10~15년 정규직 서울/경기 2026. 12. 28, 14:59까지 D -20](https://career.hyundai-autoever.com/ko/o/228233) | 현대오토에버 | not_attempted | unknown | 마감 미확인
@@ -325,8 +324,8 @@
 - [[CHO] 사내노무사 경력채용](https://careers.lg.com/apply/detail?id=1002216) | LG Careers | not_attempted | unknown | 마감 미확인
 - [[CTO] Speech AI 경력 채용](https://careers.lg.com/apply/detail?id=1002062) | LG Careers | not_attempted | unknown | 마감 미확인
 - [[VS본부] 차량용 차세대 통신(Smart Antenna·5G/6G) 분야 경력 채용](https://careers.lg.com/apply/detail?id=1002441) | LG Careers | identity_unproven | unknown | 마감 미확인
-- [[비즈테크아이] QMS 구축 프로젝트 PM/PL 모집 (경력)](https://careers.lg.com/apply/detail?id=1002287) | LG Careers | not_attempted | unknown | 마감 미확인
 - [[비즈테크아이] QMS 구축 프로젝트 분석/설계 담당자 모집 (경력)](https://careers.lg.com/apply/detail?id=1002288) | LG Careers | not_attempted | unknown | 마감 미확인
+- [[비즈테크아이] 데이터엔지니어링 PL 모집 (경력)](https://careers.lg.com/apply/detail?id=1002372) | LG Careers | not_attempted | unknown | 마감 미확인
 - [[NAVER] AI 연구 엔지니어 (경력)](https://recruit.navercorp.com/rcrt/view.do?annoId=30005778&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=) | NAVER 계열 | detail_scope_unproven | unknown | 마감 미확인
 - [글로벌B2B 디지털 퍼포먼스 마케터 마케팅 퍼포먼스마케팅 경력 4~11년 정규직 CJ올리브영](https://career.oliveyoung.com/ko/o/240257) | CJ올리브영 | not_attempted | unknown | 마감 미확인
 - [리테일미디어 사업 기획/데이터분석 담당자 CJ올리브영](https://career.oliveyoung.com/ko/o/211310) | CJ올리브영 | not_attempted | unknown | 마감 미확인
@@ -338,6 +337,7 @@
 - [Card Operations Specialist 체크카드 ・ 운영 ・ 정산 ・ 사후관리 뱅크](https://toss.im/career/job-detail?job_id=7478795003&company=%ED%86%A0%EC%8A%A4%EB%B1%85%ED%81%AC) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [Commerce Seller Compliance Manager Operation ・ 셀러정책 ・ 품질관리 ・ 데이터분석 토스](https://toss.im/career/job-detail?job_id=8206880003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [Commission Manager 수수료 · 정산 · 환수 · 검증](https://toss.im/career/job-detail?job_id=5340733003&sub_position_id=5340733003&company=%ED%86%A0%EC%8A%A4%EC%9D%B8%EC%8A%88%EC%96%B4%EB%9F%B0%EC%8A%A4) | 토스 계열 | not_attempted | unknown | 마감 미확인
+- [Data Analyst (Search Understanding) 데이터분석 · 데이터사이언스 토스](https://toss.im/career/job-detail?job_id=8228200003&sub_position_id=8228200003&company=%ED%86%A0%EC%8A%A4&job_category=data) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [Data Analyst Data · 데이터분석 · SQL · Python](https://toss.im/career/job-detail?job_id=7998884003&company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [Data Analyst Data · 데이터분석 · SQL · Python 뱅크 플레이스 토스 증권](https://toss.im/career/job-detail?job_id=7998884003&job_category=data) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [Data Governance Manager Data · 데이터거버넌스 · 정책 · 카탈로그 뱅크](https://toss.im/career/job-detail?job_id=7702489003&sub_position_id=7702489003&company=%ED%86%A0%EC%8A%A4%EB%B1%85%ED%81%AC&job_category=data) | 토스 계열 | not_attempted | unknown | 마감 미확인
@@ -359,7 +359,7 @@
 - [Visual Designer (Design Platform Team) Design ・ Visual ・ Design System ・ Interaction 플레이스](https://toss.im/career/job-detail?job_id=6255627003) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [음성 검수 어시스턴트 데이터라벨링 · 음성라벨링 · 오퍼레이션 · 사무보조](https://toss.im/career/job-detail?job_id=8215133003&sub_position_id=8215133003&company=%ED%86%A0%EC%8A%A4) | 토스 계열 | not_attempted | unknown | 마감 미확인
 - [토스쇼핑 데이터 라벨러 (팀원) 부산 ・ 쇼핑 ・ 데이터 ・ 머신러닝 ・ 라벨링 ・ 사무보조 씨엑스](https://toss.im/career/job-detail?job_id=7481097003) | 토스 계열 | not_attempted | unknown | 마감 미확인
-- [네트워크 운영/관리 경력 채용](https://careers.woorifis.com/job_posting/TTYD7rpV) | 우리에프아이에스 | not_attempted | unknown | 마감 미확인
+- [x86서버 운영/관리 경력 채용](https://careers.woorifis.com/job_posting/WXI3Fr76) | 우리에프아이에스 | not_attempted | unknown | 마감 미확인
 - [단말 보안솔루션 운영 경력 채용](https://careers.woorifis.com/job_posting/Kyln9O5x) | 우리에프아이에스 | not_attempted | unknown | 마감 미확인
 - [인사 담당자 경력 채용](https://careers.woorifis.com/job_posting/iGBMTHrR) | 우리에프아이에스 | not_attempted | unknown | 마감 미확인
 - [글로벌 결제정산 담당자(계약직) (Global Marketplace ROW)](https://www.coupang.jobs/kr/jobs/8370284/글로벌-결제정산-담당자-계약직-global-marketplace-row/?gh_jid=8370284) | 쿠팡·쿠팡페이 | not_attempted | unknown | 마감 미확인
@@ -403,13 +403,13 @@
 - LG Careers: observed_partial | 최근 기준 12 / 이번 11 | 재시도 False
 - 금융투자협회: no_links | 최근 기준 0 / 이번 0 | 재시도 False
 - 우리에프아이에스: observed_partial | 최근 기준 15 / 이번 15 | 재시도 False
-- 신한은행: observed_partial | 최근 기준 12 / 이번 12 | 재시도 False
+- 신한은행: observed_partial | 최근 기준 12 / 이번 13 | 재시도 False
 - 신한DS: observed_partial | 최근 기준 4 / 이번 4 | 재시도 False
 - KB국민은행: no_links | 최근 기준 0 / 이번 0 | 재시도 False
 - 하나금융TI: observed_partial | 최근 기준 3 / 이번 3 | 재시도 False
 - 현대캐피탈: no_links | 최근 기준 0 / 이번 0 | 재시도 False
 - 카카오페이증권: observed_partial | 최근 기준 20 / 이번 20 | 재시도 False
-- 토스 계열: observed_partial | 최근 기준 120 / 이번 119 | 재시도 False
+- 토스 계열: observed_partial | 최근 기준 119 / 이번 120 | 재시도 False
 - NAVER 계열: observed_partial | 최근 기준 10 / 이번 7 | 재시도 False
 - 카카오: observed_partial | 최근 기준 24 / 이번 24 | 재시도 False
 - 쿠팡·쿠팡페이: restricted | 최근 기준 None / 이번 20 | 재시도 False
@@ -430,13 +430,13 @@
 - LG Careers: partial_list / 11건
 - 금융투자협회: not_collected / 0건
 - 우리에프아이에스: partial_list / 15건
-- 신한은행: partial_list / 12건
+- 신한은행: partial_list / 13건
 - 신한DS: partial_list / 4건
 - KB국민은행: not_collected / 0건
 - 하나금융TI: partial_list / 3건
 - 현대캐피탈: not_collected / 0건
 - 카카오페이증권: partial_list / 20건
-- 토스 계열: partial_list / 119건
+- 토스 계열: partial_list / 120건
 - NAVER 계열: partial_list / 7건
 - 카카오: partial_list / 24건
 - 쿠팡·쿠팡페이: partial_list / 20건

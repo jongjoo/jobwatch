@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-08T13:09:14+09:00",
-  "started_at": "2026-12-08T13:01:57+09:00",
-  "mode": "morning",
-  "run_id": "47983283556",
-  "code_sha": "75fec3e28dd517e9b7d709236b1eaf637022dfdb",
+  "generated_at": "2026-12-08T15:53:48+09:00",
+  "started_at": "2026-12-08T15:46:28+09:00",
+  "mode": "evening",
+  "run_id": "48004919272",
+  "code_sha": "227ec9d997bf8b6644c7ff5246eafedbaa86c264",
   "slot_date": "2026-12-08",
-  "trigger": "deployment_recovery",
+  "trigger": "cross_slot_recovery",
   "collection_status": "partial",
   "source_count": 25,
   "list_sources_with_items": 18,
@@ -14,8 +14,8 @@
   "detail_matched_count": 34,
   "detail_match_rate": 0.4359,
   "overall_recall": null,
-  "stored_job_count": 919,
-  "stored_related_count": 397,
+  "stored_job_count": 933,
+  "stored_related_count": 402,
   "supplemental_web_count": 19,
   "history_recheck_count": 8,
   "unconfigured": [
@@ -32,227 +32,122 @@
   "changes": [
     {
       "event": "first_discovered",
-      "id": "lg:1002490",
-      "title": "[LG CNS] 전략투자팀 Staff 모집 (경력)",
-      "url": "https://careers.lg.com/apply/detail?id=1002490",
-      "observed_at": "2026-12-08T13:01:57+09:00"
+      "id": "shinhanbank:https://shinhan.recruiter.co.kr/career/jobs/136906",
+      "title": "접수중 [신한은행] (26-12) 김포공항/청주공항 환전소 업무지원계약인력 채용 D-8 2026.12.08 ~ 2026.12.16 22:00 수시 일반채용 신입 (새 창)",
+      "url": "https://shinhan.recruiter.co.kr/career/jobs/136906",
+      "observed_at": "2026-12-08T15:46:28+09:00"
     },
     {
       "event": "first_discovered",
-      "id": "lg:1002471",
-      "title": "[생산기술원] 체험형 HR 인턴 모집 D-8 인턴",
-      "url": "https://careers.lg.com/apply/detail?id=1002471",
-      "observed_at": "2026-12-08T13:01:57+09:00"
+      "id": "toss:8228200003",
+      "title": "Data Analyst (Search Understanding) 데이터분석 · 데이터사이언스 토스",
+      "url": "https://toss.im/career/job-detail?job_id=8228200003&sub_position_id=8228200003&company=%ED%86%A0%EC%8A%A4&job_category=data",
+      "observed_at": "2026-12-08T15:46:28+09:00"
     },
     {
       "event": "detail_first_verified",
-      "id": "toss:5960616003:company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C",
-      "title": "Data Analytics Engineer Data · SQL · DW DM",
-      "url": "https://toss.im/career/job-detail?job_id=5960616003&company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C",
-      "observed_at": "2026-12-08T13:01:57+09:00"
+      "id": "toss:4695176003:company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C",
+      "title": "Data Engineer Data · 데이터플랫폼 · Airflow · Hadoop",
+      "url": "https://toss.im/career/job-detail?job_id=4695176003&company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C",
+      "observed_at": "2026-12-08T15:46:28+09:00"
     },
     {
       "event": "first_discovered",
-      "id": "toss:6677963003",
-      "title": "세일즈 어시스턴트 (단기계약직) 영업지원 · 인바운드 · 어시스턴트",
-      "url": "https://toss.im/career/job-detail?job_id=6677963003&sub_position_id=6677963003&company=%ED%86%A0%EC%8A%A4%ED%8E%98%EC%9D%B4%EB%A8%BC%EC%B8%A0",
-      "observed_at": "2026-12-08T13:01:57+09:00"
+      "id": "coupang:8302736",
+      "title": "Staff Backend Engineer (Fintech Data Platform)",
+      "url": "https://www.coupang.jobs/kr/jobs/8302736/staff-backend-engineer-fintech-data-platform/?gh_jid=8302736",
+      "observed_at": "2026-12-08T15:46:28+09:00"
     },
     {
       "event": "first_discovered",
-      "id": "naver:30005778",
-      "title": "[NAVER] AI 연구 엔지니어 (경력)",
-      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005778&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=",
-      "observed_at": "2026-12-08T13:01:57+09:00"
+      "id": "coupang:8332766",
+      "title": "Senior Accountant (Japan Accounting)",
+      "url": "https://www.coupang.jobs/kr/jobs/8332766/senior-accountant-japan-accounting/?gh_jid=8332766",
+      "observed_at": "2026-12-08T15:46:28+09:00"
     },
     {
       "event": "first_discovered",
-      "id": "coupang:8394976",
-      "title": "Senior Staff Data Security Engineer",
-      "url": "https://www.coupang.jobs/kr/jobs/8394976/senior-staff-data-security-engineer/?gh_jid=8394976",
-      "observed_at": "2026-12-08T13:01:57+09:00"
+      "id": "coupang:8455962",
+      "title": "Senior EHS Specialist 【資深職業安全衛生專員】(大園區)",
+      "url": "https://www.coupang.jobs/kr/jobs/8455962/senior-ehs-specialist-資深職業安全衛生專員-大園區/?gh_jid=8455962",
+      "observed_at": "2026-12-08T15:46:28+09:00"
     },
     {
       "event": "first_discovered",
-      "id": "coupang:8040821",
-      "title": "Principal, Program Management (Logistics Operation Center)",
-      "url": "https://www.coupang.jobs/kr/jobs/8040821/principal-program-management-logistics-operation-center/?gh_jid=8040821",
-      "observed_at": "2026-12-08T13:01:57+09:00"
+      "id": "coupang:8404952",
+      "title": "Senior, Technical Program Manager (Rocket Pay)",
+      "url": "https://www.coupang.jobs/kr/jobs/8404952/senior-technical-program-manager-rocket-pay/?gh_jid=8404952",
+      "observed_at": "2026-12-08T15:46:28+09:00"
     },
     {
       "event": "first_discovered",
-      "id": "coupang:8440128",
-      "title": "Principal, Program Management (Logistics Operation Center)",
-      "url": "https://www.coupang.jobs/kr/jobs/8440128/principal-program-management-logistics-operation-center/?gh_jid=8440128",
-      "observed_at": "2026-12-08T13:01:57+09:00"
+      "id": "coupang:8418381",
+      "title": "Staff Security Engineer (Platform Security)",
+      "url": "https://www.coupang.jobs/kr/jobs/8418381/staff-security-engineer-platform-security/?gh_jid=8418381",
+      "observed_at": "2026-12-08T15:46:28+09:00"
     },
     {
       "event": "first_discovered",
-      "id": "coupang:8146429",
-      "title": "廠務設備工程師(桃園)",
-      "url": "https://www.coupang.jobs/kr/jobs/8146429/廠務設備工程師-桃園/?gh_jid=8146429",
-      "observed_at": "2026-12-08T13:01:57+09:00"
+      "id": "coupang:8455818",
+      "title": "[쿠팡 자회사 떠나요] 영업 및 영업관리 (경력 3년 이상)",
+      "url": "https://www.coupang.jobs/kr/jobs/8455818/쿠팡-자회사-떠나요-영업-및-영업관리-경력-3년-이상/?gh_jid=8455818",
+      "observed_at": "2026-12-08T15:46:28+09:00"
     },
     {
       "event": "first_discovered",
-      "id": "coupang:8404687",
-      "title": "Quality Assurance Associate (Customer Experience)",
-      "url": "https://www.coupang.jobs/kr/jobs/8404687/quality-assurance-associate-customer-experience/?gh_jid=8404687",
-      "observed_at": "2026-12-08T13:01:57+09:00"
+      "id": "coupang:8460992",
+      "title": "Staff Front-end Engineer (Experimentation Platform)",
+      "url": "https://www.coupang.jobs/kr/jobs/8460992/staff-front-end-engineer-experimentation-platform/?gh_jid=8460992",
+      "observed_at": "2026-12-08T15:46:28+09:00"
     },
     {
       "event": "first_discovered",
-      "id": "coupang:8417787",
-      "title": "Staff Security Software Engineer",
-      "url": "https://www.coupang.jobs/kr/jobs/8417787/staff-security-software-engineer/?gh_jid=8417787",
-      "observed_at": "2026-12-08T13:01:57+09:00"
+      "id": "coupang:8410899",
+      "title": "[쿠팡] 고객경험 운영 담당자 (신입)",
+      "url": "https://www.coupang.jobs/kr/jobs/8410899/쿠팡-고객경험-운영-담당자-신입/?gh_jid=8410899",
+      "observed_at": "2026-12-08T15:46:28+09:00"
     },
     {
       "event": "first_discovered",
-      "id": "coupang:8225023",
-      "title": "Manager, HRM (桃園大園 or 桃園觀音)",
-      "url": "https://www.coupang.jobs/kr/jobs/8225023/manager-hrm-桃園大園-or-桃園觀音/?gh_jid=8225023",
-      "observed_at": "2026-12-08T13:01:57+09:00"
+      "id": "coupang:8461093",
+      "title": "[쿠팡] Senior Program Management (리테일 전략기획 PM)",
+      "url": "https://www.coupang.jobs/kr/jobs/8461093/쿠팡-senior-program-management-리테일-전략기획-pm/?gh_jid=8461093",
+      "observed_at": "2026-12-08T15:46:28+09:00"
     },
     {
       "event": "first_discovered",
-      "id": "coupang:8442190",
-      "title": "[쿠팡로지스틱스서비스] Process Innovation Specialist (Quickflex Process Inspection)",
-      "url": "https://www.coupang.jobs/kr/jobs/8442190/쿠팡로지스틱스서비스-process-innovation-specialist-quickflex-process-inspection/?gh_jid=8442190",
-      "observed_at": "2026-12-08T13:01:57+09:00"
+      "id": "coupang:8428698",
+      "title": "[쿠팡] 리테일 이커머스 Program Management (기획·운영 PM)",
+      "url": "https://www.coupang.jobs/kr/jobs/8428698/쿠팡-리테일-이커머스-program-management-기획-운영-pm/?gh_jid=8428698",
+      "observed_at": "2026-12-08T15:46:28+09:00"
     },
     {
       "event": "first_discovered",
-      "id": "coupang:8336224",
-      "title": "Data Analysis Director",
-      "url": "https://www.coupang.jobs/kr/jobs/8336224/data-analysis-director/?gh_jid=8336224",
-      "observed_at": "2026-12-08T13:01:57+09:00"
+      "id": "coupang:7945637",
+      "title": "SAP S/4 HANA Solution Architect",
+      "url": "https://www.coupang.jobs/kr/jobs/7945637/sap-s4-hana-solution-architect/?gh_jid=7945637",
+      "observed_at": "2026-12-08T15:46:28+09:00"
     },
     {
       "event": "first_discovered",
-      "id": "coupang:8226078",
-      "title": "Principal, Employee Relation",
-      "url": "https://www.coupang.jobs/kr/jobs/8226078/principal-employee-relation/?gh_jid=8226078",
-      "observed_at": "2026-12-08T13:01:57+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:7915251",
-      "title": "Director, Employee Relation",
-      "url": "https://www.coupang.jobs/kr/jobs/7915251/director-employee-relation/?gh_jid=7915251",
-      "observed_at": "2026-12-08T13:01:57+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8210081",
-      "title": "HRBP Director",
-      "url": "https://www.coupang.jobs/kr/jobs/8210081/hrbp-director/?gh_jid=8210081",
-      "observed_at": "2026-12-08T13:01:57+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:7515067",
-      "title": "Director, Employee Relation",
-      "url": "https://www.coupang.jobs/kr/jobs/7515067/director-employee-relation/?gh_jid=7515067",
-      "observed_at": "2026-12-08T13:01:57+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8245207",
-      "title": "[쿠팡로지스틱스서비스] 급여 담당자 (5년 이상)",
-      "url": "https://www.coupang.jobs/kr/jobs/8245207/쿠팡로지스틱스서비스-급여-담당자-5년-이상/?gh_jid=8245207",
-      "observed_at": "2026-12-08T13:01:57+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8455797",
-      "title": "[쿠팡] 물류보안&손실방지 (동/서부권역 담당)",
-      "url": "https://www.coupang.jobs/kr/jobs/8455797/쿠팡-물류보안손실방지-동서부권역-담당/?gh_jid=8455797",
-      "observed_at": "2026-12-08T13:01:57+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "autoever:https://career.hyundai-autoever.com/ko/o/245500",
-      "title": "[HMG AI 팩토리] 정보보호 및 IT 보안 관리 Core Tech(AI/DATA/Cloud/보안) [HMG AI 팩토리] Security Strategy 경력 5년 이상 정규직",
-      "url": "https://career.hyundai-autoever.com/ko/o/245500",
-      "observed_at": "2026-12-08T13:01:57+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "autoever:https://career.hyundai-autoever.com/ko/o/245498",
-      "title": "[HMG AI 팩토리] GPUaaS 운영 관리 Core Tech(AI/DATA/Cloud/보안) [HMG AI 팩토리] 경력 10년 이상 정규직",
-      "url": "https://career.hyundai-autoever.com/ko/o/245498",
-      "observed_at": "2026-12-08T13:01:57+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/240192",
-      "title": "리테일미디어 사업관리/전략 리드 경영지원(사업관리/재무) 사업관리 경력 13~8년 CJ올리브영",
-      "url": "https://career.oliveyoung.com/ko/o/240192",
-      "observed_at": "2026-12-08T13:01:57+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "hanwha:20255",
-      "title": "[한화생명] Media&Marketing실 '디지털 채널 및 콘텐츠 담당' 경력채용(대리~과장급)",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20255",
-      "observed_at": "2026-12-08T13:01:57+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "hanwha:20276",
-      "title": "경력직 채용_재무팀",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20276",
-      "observed_at": "2026-12-08T13:01:57+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "hanwha:20253",
-      "title": "경력직 채용_RSP운용팀 (LDI 주식 운용)",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20253",
-      "observed_at": "2026-12-08T13:01:57+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "hanwha:20251",
-      "title": "[판교R&D센터] 우주용 태양광 어레이(PVA) 공정 및 구조 개발",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20251",
-      "observed_at": "2026-12-08T13:01:57+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "hanwha:20250",
-      "title": "[판교R&D센터] 우주용 태양전지 CIC/SCA 공정 및 구조 개발",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20250",
-      "observed_at": "2026-12-08T13:01:57+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "hanwha:20219",
-      "title": "[한화투자증권] 경력 변호사 채용(차장급)",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20219",
-      "observed_at": "2026-12-08T13:01:57+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/247598",
-      "title": "법인지원 담당자 (신입/계약직)* Operations 신입 계약직 넥스트증권 여의도 본사",
-      "url": "https://nextsecurities.career.greetinghr.com/ko/o/247598",
-      "observed_at": "2026-12-08T13:01:57+09:00"
+      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/247806",
+      "title": "비서(사무지원) 담당자 (계약직) 경영지원 비서 경력 2년 이상 계약직 CJ올리브영",
+      "url": "https://career.oliveyoung.com/ko/o/247806",
+      "observed_at": "2026-12-08T15:46:28+09:00"
     },
     {
       "event": "detail_changed_review",
       "id": "samsung:no:23547",
       "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
       "url": "https://www.samsungcareers.com/hr/?no=23547",
-      "observed_at": "2026-12-08T13:01:57+09:00"
+      "observed_at": "2026-12-08T15:46:28+09:00"
     },
     {
       "event": "detail_changed_review",
       "id": "samsung:no:23523",
       "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
       "url": "https://www.samsungcareers.com/hr/?no=23523",
-      "observed_at": "2026-12-08T13:01:57+09:00"
+      "observed_at": "2026-12-08T15:46:28+09:00"
     }
   ],
   "watchlist": [
@@ -542,6 +437,7 @@
       "minimum_pages_with_items_met": false,
       "list_observation_count": 0,
       "configured_routes_unvisited": [
+        "https://www.samsungcareers.com/hr/",
         "https://www.samsungcareers.com/subsid/detail/C90?taskCode=G11007"
       ],
       "restricted_hosts": [],
@@ -686,7 +582,7 @@
       "source": "shinhanbank",
       "name": "신한은행",
       "group": "금융",
-      "identified": 12,
+      "identified": 13,
       "related": 2,
       "status": "partial_list",
       "unique_pages": 2,
@@ -700,8 +596,8 @@
         "status": "observed_partial",
         "baseline_count": 12,
         "baseline_samples": 12,
-        "observed_count": 12,
-        "count_ratio": 1.0,
+        "observed_count": 13,
+        "count_ratio": 1.0833,
         "route_drops": [],
         "missing_routes": [],
         "retry_allowed": false,
@@ -709,8 +605,8 @@
           "status": "observed_partial",
           "baseline_count": 12,
           "baseline_samples": 12,
-          "observed_count": 12,
-          "count_ratio": 1.0,
+          "observed_count": 13,
+          "count_ratio": 1.0833,
           "route_drops": [],
           "missing_routes": [],
           "retry_allowed": false
@@ -910,8 +806,8 @@
       "source": "toss",
       "name": "토스 계열",
       "group": "금융/플랫폼",
-      "identified": 119,
-      "related": 71,
+      "identified": 120,
+      "related": 72,
       "status": "partial_list",
       "unique_pages": 8,
       "repeated_pages": 0,
@@ -922,19 +818,19 @@
       "errors": [],
       "health": {
         "status": "observed_partial",
-        "baseline_count": 120,
+        "baseline_count": 119,
         "baseline_samples": 12,
-        "observed_count": 119,
-        "count_ratio": 0.9917,
+        "observed_count": 120,
+        "count_ratio": 1.0084,
         "route_drops": [],
         "missing_routes": [],
         "retry_allowed": false,
         "initial": {
           "status": "observed_partial",
-          "baseline_count": 120,
+          "baseline_count": 119,
           "baseline_samples": 12,
-          "observed_count": 119,
-          "count_ratio": 0.9917,
+          "observed_count": 120,
+          "count_ratio": 1.0084,
           "route_drops": [],
           "missing_routes": [],
           "retry_allowed": false
@@ -1021,7 +917,7 @@
       "name": "쿠팡·쿠팡페이",
       "group": "플랫폼",
       "identified": 20,
-      "related": 2,
+      "related": 5,
       "status": "partial_list",
       "unique_pages": 1,
       "repeated_pages": 1,
@@ -1451,7 +1347,7 @@
       "health": {
         "status": "observed_partial",
         "baseline_count": 38,
-        "baseline_samples": 3,
+        "baseline_samples": 4,
         "observed_count": 34,
         "count_ratio": 0.8947,
         "route_drops": [],
@@ -1460,7 +1356,7 @@
         "initial": {
           "status": "observed_partial",
           "baseline_count": 38,
-          "baseline_samples": 3,
+          "baseline_samples": 4,
           "observed_count": 34,
           "count_ratio": 0.8947,
           "route_drops": [],
@@ -1495,8 +1391,8 @@
         "MSA"
       ],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:05:35+09:00",
-      "detail_checked_at": "2026-12-08T13:05:35+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:50:03+09:00",
+      "detail_checked_at": "2026-12-08T15:50:03+09:00"
     },
     {
       "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/iBa82s53",
@@ -1509,15 +1405,15 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "matched_detail_review",
       "employment": "permanent_text",
       "geography": "unknown",
       "experience": "경력 7년 이상",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:05:33+09:00",
-      "detail_checked_at": "2026-12-08T13:05:33+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:50:01+09:00",
+      "detail_checked_at": "2026-12-08T15:50:01+09:00"
     },
     {
       "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/iytpdOlF",
@@ -1530,15 +1426,15 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "matched_detail_review",
       "employment": "permanent_text",
       "geography": "unknown",
       "experience": "경력 7년 이상",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:05:31+09:00",
-      "detail_checked_at": "2026-12-08T13:05:31+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:49:59+09:00",
+      "detail_checked_at": "2026-12-08T15:49:59+09:00"
     },
     {
       "id": "kakaostyle:https://career.kakaostyle.com/job_posting/1nvcIqTA",
@@ -1551,7 +1447,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T17:20:23+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "matched_detail_review",
       "employment": "permanent_text",
       "geography": "unknown",
@@ -1567,8 +1463,8 @@
       "experience_years": 7,
       "experience_bound": "minimum",
       "detail_adapter": "kakaostyle_v1",
-      "last_detail_attempt_at": "2026-12-08T13:07:38+09:00",
-      "detail_checked_at": "2026-12-08T13:07:38+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:52:11+09:00",
+      "detail_checked_at": "2026-12-08T15:52:11+09:00"
     },
     {
       "id": "kakaostyle:https://career.kakaostyle.com/job_posting/W2RjpUDV",
@@ -1581,7 +1477,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T17:20:23+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "matched_detail_review",
       "employment": "permanent_text",
       "geography": "unknown",
@@ -1595,8 +1491,8 @@
       "experience_years": 5,
       "experience_bound": "minimum",
       "detail_adapter": "kakaostyle_v1",
-      "last_detail_attempt_at": "2026-12-08T13:07:39+09:00",
-      "detail_checked_at": "2026-12-08T13:07:39+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:52:13+09:00",
+      "detail_checked_at": "2026-12-08T15:52:13+09:00"
     },
     {
       "id": "kakaostyle:https://career.kakaostyle.com/job_posting/4CYXPV46",
@@ -1609,7 +1505,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T17:20:23+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "matched_detail_review",
       "employment": "permanent_text",
       "geography": "unknown",
@@ -1626,8 +1522,8 @@
       "experience_years": 7,
       "experience_bound": "minimum",
       "detail_adapter": "kakaostyle_v1",
-      "last_detail_attempt_at": "2026-12-08T13:07:41+09:00",
-      "detail_checked_at": "2026-12-08T13:07:41+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:52:15+09:00",
+      "detail_checked_at": "2026-12-08T15:52:15+09:00"
     },
     {
       "id": "kakaostyle:https://career.kakaostyle.com/job_posting/PRRnrNZa",
@@ -1640,7 +1536,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T17:20:23+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "matched_detail_review",
       "employment": "permanent_text",
       "geography": "unknown",
@@ -1656,8 +1552,8 @@
       "experience_years": 6,
       "experience_bound": "maximum",
       "detail_adapter": "kakaostyle_v1",
-      "last_detail_attempt_at": "2026-12-08T13:07:42+09:00",
-      "detail_checked_at": "2026-12-08T13:07:42+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:52:16+09:00",
+      "detail_checked_at": "2026-12-08T15:52:16+09:00"
     },
     {
       "id": "toss:6095529003",
@@ -1670,7 +1566,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "matched_detail_review",
       "employment": "permanent_text",
       "geography": "unknown",
@@ -1681,8 +1577,8 @@
         "Redis"
       ],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:05:41+09:00",
-      "detail_checked_at": "2026-12-08T13:05:41+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:50:09+09:00",
+      "detail_checked_at": "2026-12-08T15:50:09+09:00"
     },
     {
       "id": "toss:6085421003",
@@ -1695,14 +1591,14 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "matched_detail_review",
       "employment": "unknown",
       "geography": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:05:44+09:00",
-      "detail_checked_at": "2026-12-08T13:05:44+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:50:12+09:00",
+      "detail_checked_at": "2026-12-08T15:50:12+09:00"
     },
     {
       "id": "toss:4071141003",
@@ -1715,14 +1611,14 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "matched_detail_review",
       "employment": "unknown",
       "geography": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:05:46+09:00",
-      "detail_checked_at": "2026-12-08T13:05:46+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:50:14+09:00",
+      "detail_checked_at": "2026-12-08T15:50:14+09:00"
     },
     {
       "id": "toss:7519850003",
@@ -1735,7 +1631,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "matched_detail_review",
       "employment": "permanent_text",
       "geography": "unknown",
@@ -1746,8 +1642,8 @@
         "Redis"
       ],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:05:47+09:00",
-      "detail_checked_at": "2026-12-08T13:05:47+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:50:16+09:00",
+      "detail_checked_at": "2026-12-08T15:50:16+09:00"
     },
     {
       "id": "toss:4521687003",
@@ -1774,8 +1670,8 @@
         "Grafana"
       ],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:05:49+09:00",
-      "detail_checked_at": "2026-12-08T13:05:49+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:50:18+09:00",
+      "detail_checked_at": "2026-12-08T15:50:18+09:00"
     },
     {
       "id": "toss:4076131003",
@@ -1802,8 +1698,8 @@
         "Grafana"
       ],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:05:51+09:00",
-      "detail_checked_at": "2026-12-08T13:05:51+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:50:19+09:00",
+      "detail_checked_at": "2026-12-08T15:50:19+09:00"
     },
     {
       "id": "woorifis:https://careers.woorifis.com/job_posting/95TSWFxh",
@@ -1816,7 +1712,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "matched_detail_review",
       "employment": "permanent_text",
       "geography": "unknown",
@@ -1825,8 +1721,8 @@
         "SQL"
       ],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:05:12+09:00",
-      "detail_checked_at": "2026-12-08T13:05:12+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:49:39+09:00",
+      "detail_checked_at": "2026-12-08T15:49:39+09:00"
     },
     {
       "id": "autoever:https://career.hyundai-autoever.com/ko/o/220755",
@@ -1839,13 +1735,27 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "detail_scope_unproven",
       "employment": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:06:21+09:00",
-      "detail_checked_at": "2026-12-08T13:06:21+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:50:49+09:00",
+      "detail_checked_at": "2026-12-08T15:50:49+09:00"
+    },
+    {
+      "id": "coupang:8302736",
+      "source": "coupang",
+      "source_name": "쿠팡·쿠팡페이",
+      "group": "플랫폼",
+      "title": "Staff Backend Engineer (Fintech Data Platform)",
+      "url": "https://www.coupang.jobs/kr/jobs/8302736/staff-backend-engineer-fintech-data-platform/?gh_jid=8302736",
+      "verification_priority": 0,
+      "listed": true,
+      "discovery": "list",
+      "first_seen": "2026-12-08T15:46:28+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
+      "detail_status": "not_attempted"
     },
     {
       "id": "kakao:S-4757",
@@ -1858,13 +1768,13 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "identity_unproven",
       "employment": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:06:12+09:00",
-      "detail_checked_at": "2026-12-08T13:06:12+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:50:47+09:00",
+      "detail_checked_at": "2026-12-08T15:50:47+09:00"
     },
     {
       "id": "kakao:S-4752",
@@ -1881,8 +1791,8 @@
       "employment": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:07:17+09:00",
-      "detail_checked_at": "2026-12-08T13:07:17+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:51:53+09:00",
+      "detail_checked_at": "2026-12-08T15:51:53+09:00"
     },
     {
       "id": "kakao:S-4786",
@@ -1895,13 +1805,13 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "identity_unproven",
       "employment": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:06:28+09:00",
-      "detail_checked_at": "2026-12-08T13:06:28+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:51:03+09:00",
+      "detail_checked_at": "2026-12-08T15:51:03+09:00"
     },
     {
       "id": "kakao:S-4784",
@@ -1914,13 +1824,13 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "identity_unproven",
       "employment": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:06:45+09:00",
-      "detail_checked_at": "2026-12-08T13:06:45+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:51:20+09:00",
+      "detail_checked_at": "2026-12-08T15:51:20+09:00"
     },
     {
       "id": "kakao:S-4785",
@@ -1933,13 +1843,13 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "identity_unproven",
       "employment": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:07:01+09:00",
-      "detail_checked_at": "2026-12-08T13:07:01+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:51:37+09:00",
+      "detail_checked_at": "2026-12-08T15:51:37+09:00"
     },
     {
       "id": "mobility:https://kakaomobility.career.greetinghr.com/ko/o/236791",
@@ -1956,8 +1866,8 @@
       "employment": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:06:25+09:00",
-      "detail_checked_at": "2026-12-08T13:06:25+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:50:53+09:00",
+      "detail_checked_at": "2026-12-08T15:50:53+09:00"
     },
     {
       "id": "mobility:https://kakaomobility.career.greetinghr.com/ko/o/236686",
@@ -1974,8 +1884,8 @@
       "employment": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:06:40+09:00",
-      "detail_checked_at": "2026-12-08T13:06:40+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:51:09+09:00",
+      "detail_checked_at": "2026-12-08T15:51:09+09:00"
     },
     {
       "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/238020",
@@ -1988,9 +1898,13 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-06T18:28:18+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
-      "detail_status": "not_attempted",
-      "last_detail_attempt_at": "2026-12-07T11:00:12+09:00"
+      "last_seen": "2026-12-08T15:46:28+09:00",
+      "detail_status": "identity_unproven",
+      "employment": "unknown",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-08T15:53:04+09:00",
+      "detail_checked_at": "2026-12-08T15:53:04+09:00"
     },
     {
       "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/237998",
@@ -2003,13 +1917,13 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-06T18:28:18+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "identity_unproven",
       "employment": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:07:59+09:00",
-      "detail_checked_at": "2026-12-08T13:07:59+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:53:19+09:00",
+      "detail_checked_at": "2026-12-08T15:53:19+09:00"
     },
     {
       "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/245528",
@@ -2022,13 +1936,13 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-06T18:28:18+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "identity_unproven",
       "employment": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:08:30+09:00",
-      "detail_checked_at": "2026-12-08T13:08:30+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:53:33+09:00",
+      "detail_checked_at": "2026-12-08T15:53:33+09:00"
     },
     {
       "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/232377",
@@ -2041,13 +1955,13 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-06T18:28:18+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "identity_unproven",
       "employment": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:08:45+09:00",
-      "detail_checked_at": "2026-12-08T13:08:45+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:53:47+09:00",
+      "detail_checked_at": "2026-12-08T15:53:47+09:00"
     },
     {
       "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/245530",
@@ -2060,13 +1974,9 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-06T18:28:18+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
-      "detail_status": "identity_unproven",
-      "employment": "unknown",
-      "technologies": [],
-      "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:08:59+09:00",
-      "detail_checked_at": "2026-12-08T13:08:59+09:00"
+      "last_seen": "2026-12-08T15:46:28+09:00",
+      "detail_status": "not_attempted",
+      "last_detail_attempt_at": "2026-12-08T13:08:59+09:00"
     },
     {
       "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/245533",
@@ -2079,13 +1989,9 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-06T18:28:18+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
-      "detail_status": "identity_unproven",
-      "employment": "unknown",
-      "technologies": [],
-      "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:09:13+09:00",
-      "detail_checked_at": "2026-12-08T13:09:13+09:00"
+      "last_seen": "2026-12-08T15:46:28+09:00",
+      "detail_status": "not_attempted",
+      "last_detail_attempt_at": "2026-12-08T13:09:13+09:00"
     },
     {
       "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/245526",
@@ -2098,9 +2004,13 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-06T18:28:18+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
-      "detail_status": "not_attempted",
-      "last_detail_attempt_at": "2026-12-07T10:59:58+09:00"
+      "last_seen": "2026-12-08T15:46:28+09:00",
+      "detail_status": "identity_unproven",
+      "employment": "unknown",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-08T15:52:32+09:00",
+      "detail_checked_at": "2026-12-08T15:52:32+09:00"
     },
     {
       "id": "oliveyoung:https://career.oliveyoung.com/ko/o/243825",
@@ -2113,9 +2023,13 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
-      "detail_status": "not_attempted",
-      "last_detail_attempt_at": "2026-12-07T10:59:17+09:00"
+      "last_seen": "2026-12-08T15:46:28+09:00",
+      "detail_status": "identity_unproven",
+      "employment": "unknown",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-08T15:51:25+09:00",
+      "detail_checked_at": "2026-12-08T15:51:25+09:00"
     },
     {
       "id": "oliveyoung:https://career.oliveyoung.com/ko/o/213410",
@@ -2128,13 +2042,13 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "identity_unproven",
       "employment": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:06:57+09:00",
-      "detail_checked_at": "2026-12-08T13:06:57+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:51:55+09:00",
+      "detail_checked_at": "2026-12-08T15:51:55+09:00"
     },
     {
       "id": "oliveyoung:https://career.oliveyoung.com/ko/o/234451",
@@ -2147,13 +2061,13 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "identity_unproven",
       "employment": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:07:28+09:00",
-      "detail_checked_at": "2026-12-08T13:07:28+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:52:10+09:00",
+      "detail_checked_at": "2026-12-08T15:52:10+09:00"
     },
     {
       "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211248",
@@ -2181,13 +2095,13 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "identity_unproven",
       "employment": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:07:42+09:00",
-      "detail_checked_at": "2026-12-08T13:07:42+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:52:26+09:00",
+      "detail_checked_at": "2026-12-08T15:52:26+09:00"
     },
     {
       "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211291",
@@ -2200,13 +2114,13 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "identity_unproven",
       "employment": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:07:56+09:00",
-      "detail_checked_at": "2026-12-08T13:07:56+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:52:41+09:00",
+      "detail_checked_at": "2026-12-08T15:52:41+09:00"
     },
     {
       "id": "oliveyoung:https://career.oliveyoung.com/ko/o/211293",
@@ -2219,13 +2133,9 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
-      "detail_status": "identity_unproven",
-      "employment": "unknown",
-      "technologies": [],
-      "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:08:11+09:00",
-      "detail_checked_at": "2026-12-08T13:08:11+09:00"
+      "last_seen": "2026-12-08T15:46:28+09:00",
+      "detail_status": "not_attempted",
+      "last_detail_attempt_at": "2026-12-08T13:08:11+09:00"
     },
     {
       "id": "hanwha:20251",
@@ -2238,7 +2148,7 @@
       "listed": true,
       "discovery": "public_json_link",
       "first_seen": "2026-12-08T13:01:57+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "matched_detail_review",
       "employment": "permanent_text",
       "deadline": "2026-12-09",
@@ -2246,8 +2156,8 @@
       "geography": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:07:14+09:00",
-      "detail_checked_at": "2026-12-08T13:07:14+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:51:44+09:00",
+      "detail_checked_at": "2026-12-08T15:51:44+09:00"
     },
     {
       "id": "hanwha:20250",
@@ -2260,7 +2170,7 @@
       "listed": true,
       "discovery": "public_json_link",
       "first_seen": "2026-12-08T13:01:57+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "matched_detail_review",
       "employment": "permanent_text",
       "deadline": "2026-12-09",
@@ -2268,29 +2178,32 @@
       "geography": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:07:23+09:00",
-      "detail_checked_at": "2026-12-08T13:07:23+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:51:53+09:00",
+      "detail_checked_at": "2026-12-08T15:51:53+09:00"
     },
     {
-      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/4p2vKgZe",
+      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/p8sLPrHG",
       "source": "kakaopaysec",
       "source_name": "카카오페이증권",
       "group": "금융/플랫폼",
-      "title": "플랫폼 업무기획 담당자(시니어)",
-      "url": "https://career.kakaopaysec.com/job_posting/4p2vKgZe",
+      "title": "클라우드 보안 담당자(시니어)",
+      "url": "https://career.kakaopaysec.com/job_posting/p8sLPrHG",
       "verification_priority": 1,
       "listed": true,
       "discovery": "list",
-      "first_seen": "2026-12-05T11:28:01+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "first_seen": "2026-12-02T13:04:30+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "matched_detail_review",
-      "employment": "permanent_text",
+      "employment": "nonpermanent_or_mixed",
       "geography": "unknown",
       "experience": "경력 7년 이상",
-      "technologies": [],
+      "technologies": [
+        "Kubernetes",
+        "MSA"
+      ],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:05:40+09:00",
-      "detail_checked_at": "2026-12-08T13:05:40+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:50:04+09:00",
+      "detail_checked_at": "2026-12-08T15:50:04+09:00"
     },
     {
       "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/rrskdOF6",
@@ -2303,15 +2216,15 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "matched_detail_review",
       "employment": "permanent_text",
       "geography": "unknown",
       "experience": "경력 10년 이상",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:05:36+09:00",
-      "detail_checked_at": "2026-12-08T13:05:36+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:50:06+09:00",
+      "detail_checked_at": "2026-12-08T15:50:06+09:00"
     },
     {
       "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/SVVQeONa",
@@ -2324,7 +2237,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "matched_detail_review",
       "employment": "permanent_text",
       "geography": "unknown",
@@ -2334,8 +2247,8 @@
         "Grafana"
       ],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:05:38+09:00",
-      "detail_checked_at": "2026-12-08T13:05:38+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:50:08+09:00",
+      "detail_checked_at": "2026-12-08T15:50:08+09:00"
     },
     {
       "id": "naver:30005773",
@@ -2348,7 +2261,7 @@
       "listed": true,
       "discovery": "public_card_navigation",
       "first_seen": "2026-12-02T13:58:28+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "matched_detail_review",
       "employment": "full_time_only_not_permanent_proof",
       "deadline": "2026-12-16",
@@ -2361,8 +2274,8 @@
         "Grafana"
       ],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:06:15+09:00",
-      "detail_checked_at": "2026-12-08T13:06:15+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:50:44+09:00",
+      "detail_checked_at": "2026-12-08T15:50:44+09:00"
     },
     {
       "id": "naver:30005755",
@@ -2375,7 +2288,7 @@
       "listed": true,
       "discovery": "public_card_navigation",
       "first_seen": "2026-12-02T13:58:28+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "matched_detail_review",
       "employment": "full_time_only_not_permanent_proof",
       "deadline": "2026-12-13",
@@ -2384,8 +2297,8 @@
       "geography": "korea",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:06:10+09:00",
-      "detail_checked_at": "2026-12-08T13:06:10+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:50:40+09:00",
+      "detail_checked_at": "2026-12-08T15:50:40+09:00"
     },
     {
       "id": "naver:30005751",
@@ -2398,7 +2311,7 @@
       "listed": true,
       "discovery": "public_card_navigation",
       "first_seen": "2026-12-02T13:58:28+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "matched_detail_review",
       "employment": "full_time_only_not_permanent_proof",
       "deadline": "2026-12-13",
@@ -2407,8 +2320,8 @@
       "geography": "korea",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:06:12+09:00",
-      "detail_checked_at": "2026-12-08T13:06:12+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:50:42+09:00",
+      "detail_checked_at": "2026-12-08T15:50:42+09:00"
     },
     {
       "id": "samsung:no:23523",
@@ -2427,8 +2340,8 @@
       "experience": "경력 2년 이상",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:05:17+09:00",
-      "detail_checked_at": "2026-12-08T13:05:17+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:49:43+09:00",
+      "detail_checked_at": "2026-12-08T15:49:43+09:00"
     },
     {
       "id": "samsung:no:23547",
@@ -2449,28 +2362,28 @@
         "Spring"
       ],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:05:23+09:00",
-      "detail_checked_at": "2026-12-08T13:05:23+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:49:49+09:00",
+      "detail_checked_at": "2026-12-08T15:49:49+09:00"
     },
     {
-      "id": "toss:5960616003:company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C",
+      "id": "toss:4695176003:company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C",
       "source": "toss",
       "source_name": "토스 계열",
       "group": "금융/플랫폼",
-      "title": "Data Analytics Engineer Data · SQL · DW DM",
-      "url": "https://toss.im/career/job-detail?job_id=5960616003&company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C",
+      "title": "Data Engineer Data · 데이터플랫폼 · Airflow · Hadoop",
+      "url": "https://toss.im/career/job-detail?job_id=4695176003&company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C",
       "verification_priority": 1,
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-06T18:28:18+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "matched_detail_review",
       "employment": "unknown",
       "geography": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:05:43+09:00",
-      "detail_checked_at": "2026-12-08T13:05:43+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:50:11+09:00",
+      "detail_checked_at": "2026-12-08T15:50:11+09:00"
     },
     {
       "id": "woorifis:https://careers.woorifis.com/job_posting/8EJjdCKB",
@@ -2483,7 +2396,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "matched_detail_review",
       "employment": "permanent_text",
       "geography": "unknown",
@@ -2493,8 +2406,8 @@
         "Spring"
       ],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:05:13+09:00",
-      "detail_checked_at": "2026-12-08T13:05:13+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:49:40+09:00",
+      "detail_checked_at": "2026-12-08T15:49:40+09:00"
     },
     {
       "id": "woorifis:https://careers.woorifis.com/job_posting/9PoX7kBx",
@@ -2507,15 +2420,15 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "matched_detail_review",
       "employment": "permanent_text",
       "geography": "unknown",
       "experience": "경력 5년 이상",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:05:16+09:00",
-      "detail_checked_at": "2026-12-08T13:05:16+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:49:42+09:00",
+      "detail_checked_at": "2026-12-08T15:49:42+09:00"
     },
     {
       "id": "autoever:https://career.hyundai-autoever.com/ko/o/247425",
@@ -2528,7 +2441,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-05T11:28:01+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T18:32:40+09:00"
     },
@@ -2543,9 +2456,13 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
-      "detail_status": "not_attempted",
-      "last_detail_attempt_at": "2026-12-05T22:50:45+09:00"
+      "last_seen": "2026-12-08T15:46:28+09:00",
+      "detail_status": "detail_scope_unproven",
+      "employment": "unknown",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-08T15:51:49+09:00",
+      "detail_checked_at": "2026-12-08T15:51:49+09:00"
     },
     {
       "id": "autoever:https://career.hyundai-autoever.com/ko/o/238037",
@@ -2558,9 +2475,13 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
-      "detail_status": "not_attempted",
-      "last_detail_attempt_at": "2026-12-06T10:47:37+09:00"
+      "last_seen": "2026-12-08T15:46:28+09:00",
+      "detail_status": "detail_scope_unproven",
+      "employment": "unknown",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-08T15:52:04+09:00",
+      "detail_checked_at": "2026-12-08T15:52:04+09:00"
     },
     {
       "id": "autoever:https://career.hyundai-autoever.com/ko/o/213468",
@@ -2573,7 +2494,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T10:47:52+09:00"
     },
@@ -2588,7 +2509,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T10:48:07+09:00"
     },
@@ -2603,7 +2524,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T10:48:22+09:00"
     },
@@ -2618,7 +2539,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T16:36:39+09:00"
     },
@@ -2633,7 +2554,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T16:36:53+09:00"
     },
@@ -2648,7 +2569,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T16:37:07+09:00"
     },
@@ -2663,7 +2584,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T16:37:21+09:00"
     },
@@ -2678,7 +2599,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T18:26:05+09:00"
     },
@@ -2693,13 +2614,9 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-08T13:01:57+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
-      "detail_status": "detail_scope_unproven",
-      "employment": "unknown",
-      "technologies": [],
-      "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:06:37+09:00",
-      "detail_checked_at": "2026-12-08T13:06:37+09:00"
+      "last_seen": "2026-12-08T15:46:28+09:00",
+      "detail_status": "not_attempted",
+      "last_detail_attempt_at": "2026-12-08T13:06:37+09:00"
     },
     {
       "id": "autoever:https://career.hyundai-autoever.com/ko/o/238644",
@@ -2712,7 +2629,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T18:26:19+09:00"
     },
@@ -2727,7 +2644,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T18:25:36+09:00"
     },
@@ -2742,7 +2659,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T18:26:33+09:00"
     },
@@ -2757,7 +2674,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T18:26:48+09:00"
     },
@@ -2772,7 +2689,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T18:32:26+09:00"
     },
@@ -2787,7 +2704,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T18:32:54+09:00"
     },
@@ -2802,7 +2719,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T18:33:09+09:00"
     },
@@ -2817,7 +2734,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T18:33:23+09:00"
     },
@@ -2832,7 +2749,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T18:39:56+09:00"
     },
@@ -2847,7 +2764,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T18:40:11+09:00"
     },
@@ -2862,7 +2779,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T18:40:26+09:00"
     },
@@ -2877,7 +2794,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T18:40:41+09:00"
     },
@@ -2892,7 +2809,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T18:40:56+09:00"
     },
@@ -2907,7 +2824,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-07T10:57:35+09:00"
     },
@@ -2922,7 +2839,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-07T10:57:50+09:00"
     },
@@ -2937,7 +2854,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-07T10:58:04+09:00"
     },
@@ -2952,7 +2869,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-07T10:58:18+09:00"
     },
@@ -2967,7 +2884,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-07T10:58:32+09:00"
     },
@@ -2982,13 +2899,9 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
-      "detail_status": "detail_scope_unproven",
-      "employment": "unknown",
-      "technologies": [],
-      "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:06:52+09:00",
-      "detail_checked_at": "2026-12-08T13:06:52+09:00"
+      "last_seen": "2026-12-08T15:46:28+09:00",
+      "detail_status": "not_attempted",
+      "last_detail_attempt_at": "2026-12-08T13:06:52+09:00"
     },
     {
       "id": "autoever:https://career.hyundai-autoever.com/ko/o/246190",
@@ -3001,13 +2914,9 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
-      "detail_status": "detail_scope_unproven",
-      "employment": "unknown",
-      "technologies": [],
-      "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:07:07+09:00",
-      "detail_checked_at": "2026-12-08T13:07:07+09:00"
+      "last_seen": "2026-12-08T15:46:28+09:00",
+      "detail_status": "not_attempted",
+      "last_detail_attempt_at": "2026-12-08T13:07:07+09:00"
     },
     {
       "id": "autoever:https://career.hyundai-autoever.com/ko/o/247146",
@@ -3020,13 +2929,9 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
-      "detail_status": "detail_scope_unproven",
-      "employment": "unknown",
-      "technologies": [],
-      "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:07:22+09:00",
-      "detail_checked_at": "2026-12-08T13:07:22+09:00"
+      "last_seen": "2026-12-08T15:46:28+09:00",
+      "detail_status": "not_attempted",
+      "last_detail_attempt_at": "2026-12-08T13:07:22+09:00"
     },
     {
       "id": "autoever:https://career.hyundai-autoever.com/ko/o/215441",
@@ -3039,13 +2944,9 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
-      "detail_status": "detail_scope_unproven",
-      "employment": "unknown",
-      "technologies": [],
-      "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:07:36+09:00",
-      "detail_checked_at": "2026-12-08T13:07:36+09:00"
+      "last_seen": "2026-12-08T15:46:28+09:00",
+      "detail_status": "not_attempted",
+      "last_detail_attempt_at": "2026-12-08T13:07:36+09:00"
     },
     {
       "id": "autoever:https://career.hyundai-autoever.com/ko/o/247148",
@@ -3058,9 +2959,13 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
-      "detail_status": "not_attempted",
-      "last_detail_attempt_at": "2026-12-05T22:49:43+09:00"
+      "last_seen": "2026-12-08T15:46:28+09:00",
+      "detail_status": "detail_scope_unproven",
+      "employment": "unknown",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-08T15:51:03+09:00",
+      "detail_checked_at": "2026-12-08T15:51:03+09:00"
     },
     {
       "id": "autoever:https://career.hyundai-autoever.com/ko/o/235625",
@@ -3073,9 +2978,13 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
-      "detail_status": "not_attempted",
-      "last_detail_attempt_at": "2026-12-05T22:50:14+09:00"
+      "last_seen": "2026-12-08T15:46:28+09:00",
+      "detail_status": "detail_scope_unproven",
+      "employment": "unknown",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-08T15:51:19+09:00",
+      "detail_checked_at": "2026-12-08T15:51:19+09:00"
     },
     {
       "id": "autoever:https://career.hyundai-autoever.com/ko/o/243073",
@@ -3088,9 +2997,13 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
-      "detail_status": "not_attempted",
-      "last_detail_attempt_at": "2026-12-05T22:50:30+09:00"
+      "last_seen": "2026-12-08T15:46:28+09:00",
+      "detail_status": "detail_scope_unproven",
+      "employment": "unknown",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-08T15:51:35+09:00",
+      "detail_checked_at": "2026-12-08T15:51:35+09:00"
     },
     {
       "id": "bnksec:https://careers.bnkfn.co.kr/ko/o/245906",
@@ -3108,8 +3021,8 @@
       "employment": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:07:50+09:00",
-      "detail_checked_at": "2026-12-08T13:07:50+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:52:21+09:00",
+      "detail_checked_at": "2026-12-08T15:52:21+09:00"
     },
     {
       "id": "bnksec:https://careers.bnkfn.co.kr/ko/o/247461",
@@ -3122,13 +3035,27 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-05T11:28:01+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "identity_unproven",
       "employment": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:07:49+09:00",
-      "detail_checked_at": "2026-12-08T13:07:49+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:52:20+09:00",
+      "detail_checked_at": "2026-12-08T15:52:20+09:00"
+    },
+    {
+      "id": "coupang:7945637",
+      "source": "coupang",
+      "source_name": "쿠팡·쿠팡페이",
+      "group": "플랫폼",
+      "title": "SAP S/4 HANA Solution Architect",
+      "url": "https://www.coupang.jobs/kr/jobs/7945637/sap-s4-hana-solution-architect/?gh_jid=7945637",
+      "verification_priority": 1,
+      "listed": true,
+      "discovery": "list",
+      "first_seen": "2026-12-08T15:46:28+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
+      "detail_status": "not_attempted"
     },
     {
       "id": "coupang:8394976",
@@ -3141,7 +3068,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-08T13:01:57+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -3249,6 +3176,20 @@
       }
     },
     {
+      "id": "coupang:8460992",
+      "source": "coupang",
+      "source_name": "쿠팡·쿠팡페이",
+      "group": "플랫폼",
+      "title": "Staff Front-end Engineer (Experimentation Platform)",
+      "url": "https://www.coupang.jobs/kr/jobs/8460992/staff-front-end-engineer-experimentation-platform/?gh_jid=8460992",
+      "verification_priority": 1,
+      "listed": true,
+      "discovery": "list",
+      "first_seen": "2026-12-08T15:46:28+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
+      "detail_status": "not_attempted"
+    },
+    {
       "id": "coupang:8172668",
       "source": "coupang",
       "source_name": "쿠팡·쿠팡페이",
@@ -3313,6 +3254,20 @@
       }
     },
     {
+      "id": "coupang:8418381",
+      "source": "coupang",
+      "source_name": "쿠팡·쿠팡페이",
+      "group": "플랫폼",
+      "title": "Staff Security Engineer (Platform Security)",
+      "url": "https://www.coupang.jobs/kr/jobs/8418381/staff-security-engineer-platform-security/?gh_jid=8418381",
+      "verification_priority": 1,
+      "listed": true,
+      "discovery": "list",
+      "first_seen": "2026-12-08T15:46:28+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
+      "detail_status": "not_attempted"
+    },
+    {
       "id": "coupang:8376991",
       "source": "coupang",
       "source_name": "쿠팡·쿠팡페이",
@@ -3352,8 +3307,8 @@
       "title": "Staff Security Software Engineer",
       "url": "https://www.coupang.jobs/kr/jobs/8417787/staff-security-software-engineer/?gh_jid=8417787",
       "verification_priority": 1,
-      "listed": true,
-      "discovery": "list",
+      "listed": false,
+      "discovery": "history_recheck",
       "first_seen": "2026-12-08T13:01:57+09:00",
       "last_seen": "2026-12-08T13:01:57+09:00",
       "detail_status": "not_attempted"
@@ -3370,12 +3325,8 @@
       "discovery": "history_recheck",
       "first_seen": "2026-12-03T19:20:29+09:00",
       "last_seen": "2026-12-06T18:35:25+09:00",
-      "detail_status": "identity_unproven",
-      "employment": "unknown",
-      "technologies": [],
-      "application": "unverified",
+      "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-08T13:08:32+09:00",
-      "detail_checked_at": "2026-12-08T13:08:32+09:00",
       "previous_verified": {
         "detail_checked_at": "2026-12-06T18:40:33+09:00",
         "employment": "permanent_text",
@@ -3410,8 +3361,8 @@
       "employment": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:07:40+09:00",
-      "detail_checked_at": "2026-12-08T13:07:40+09:00",
+      "last_detail_attempt_at": "2026-12-08T15:52:28+09:00",
+      "detail_checked_at": "2026-12-08T15:52:28+09:00",
       "previous_verified": {
         "detail_checked_at": "2026-12-07T10:58:08+09:00",
         "employment": "nonpermanent_or_mixed",
@@ -3446,8 +3397,8 @@
       "employment": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:08:15+09:00",
-      "detail_checked_at": "2026-12-08T13:08:15+09:00",
+      "last_detail_attempt_at": "2026-12-08T15:53:01+09:00",
+      "detail_checked_at": "2026-12-08T15:53:01+09:00",
       "previous_verified": {
         "detail_checked_at": "2026-12-07T10:58:21+09:00",
         "employment": "nonpermanent_or_mixed",
@@ -3482,8 +3433,8 @@
       "employment": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:07:57+09:00",
-      "detail_checked_at": "2026-12-08T13:07:57+09:00",
+      "last_detail_attempt_at": "2026-12-08T15:52:44+09:00",
+      "detail_checked_at": "2026-12-08T15:52:44+09:00",
       "previous_verified": {
         "detail_checked_at": "2026-12-07T10:58:14+09:00",
         "employment": "permanent_text",
@@ -3514,8 +3465,12 @@
       "discovery": "history_recheck",
       "first_seen": "2026-12-02T16:12:39+09:00",
       "last_seen": "2026-12-04T08:29:39+09:00",
-      "detail_status": "not_attempted",
-      "last_detail_attempt_at": "2026-12-07T10:58:52+09:00",
+      "detail_status": "identity_unproven",
+      "employment": "unknown",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-08T15:52:10+09:00",
+      "detail_checked_at": "2026-12-08T15:52:10+09:00",
       "previous_verified": {
         "detail_checked_at": "2026-12-04T08:34:38+09:00",
         "employment": "nonpermanent_or_mixed",
@@ -3545,7 +3500,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-05T22:50:44+09:00"
     },
@@ -3560,7 +3515,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T10:48:14+09:00"
     },
@@ -3575,7 +3530,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T16:37:16+09:00"
     },
@@ -3590,7 +3545,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T18:26:43+09:00"
     },
@@ -3605,7 +3560,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T18:33:18+09:00"
     },
@@ -3620,7 +3575,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T18:40:55+09:00"
     },
@@ -3635,7 +3590,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-07T10:58:47+09:00"
     },
@@ -3650,13 +3605,9 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
-      "detail_status": "identity_unproven",
-      "employment": "unknown",
-      "technologies": [],
-      "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:07:33+09:00",
-      "detail_checked_at": "2026-12-08T13:07:33+09:00"
+      "last_seen": "2026-12-08T15:46:28+09:00",
+      "detail_status": "not_attempted",
+      "last_detail_attempt_at": "2026-12-08T13:07:33+09:00"
     },
     {
       "id": "kakao:S-4781",
@@ -3669,9 +3620,13 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
-      "detail_status": "not_attempted",
-      "last_detail_attempt_at": "2026-12-04T05:01:33+09:00"
+      "last_seen": "2026-12-08T15:46:28+09:00",
+      "detail_status": "identity_unproven",
+      "employment": "unknown",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-08T15:52:10+09:00",
+      "detail_checked_at": "2026-12-08T15:52:10+09:00"
     },
     {
       "id": "kakao:S-4778",
@@ -3684,7 +3639,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-04T08:34:50+09:00"
     },
@@ -3699,7 +3654,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-05T11:33:18+09:00"
     },
@@ -3714,7 +3669,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-05T20:24:09+09:00"
     },
@@ -3729,33 +3684,30 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-05T20:30:22+09:00"
     },
     {
-      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/p8sLPrHG",
+      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/4p2vKgZe",
       "source": "kakaopaysec",
       "source_name": "카카오페이증권",
       "group": "금융/플랫폼",
-      "title": "클라우드 보안 담당자(시니어)",
-      "url": "https://career.kakaopaysec.com/job_posting/p8sLPrHG",
+      "title": "플랫폼 업무기획 담당자(시니어)",
+      "url": "https://career.kakaopaysec.com/job_posting/4p2vKgZe",
       "verification_priority": 1,
       "listed": true,
       "discovery": "list",
-      "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "first_seen": "2026-12-05T11:28:01+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
-      "last_detail_attempt_at": "2026-12-07T10:56:43+09:00",
+      "last_detail_attempt_at": "2026-12-08T13:05:40+09:00",
       "previous_verified": {
-        "detail_checked_at": "2026-12-07T10:56:43+09:00",
-        "employment": "nonpermanent_or_mixed",
+        "detail_checked_at": "2026-12-08T13:05:40+09:00",
+        "employment": "permanent_text",
         "deadline": null,
         "deadline_time": null,
-        "technologies": [
-          "Kubernetes",
-          "MSA"
-        ],
+        "technologies": [],
         "workplace": null,
         "workplace_country": null,
         "geography": "unknown",
@@ -3764,7 +3716,7 @@
         "experience_bound": null,
         "detail_adapter": null,
         "posted_date": null,
-        "detail_hash": "7d8c90dc167e4d1ce3d4",
+        "detail_hash": "10abfeeda5234a5408b2",
         "detail_hash_version": 2
       }
     },
@@ -3783,8 +3735,8 @@
       "employment": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:05:38+09:00",
-      "detail_checked_at": "2026-12-08T13:05:38+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:50:05+09:00",
+      "detail_checked_at": "2026-12-08T15:50:05+09:00"
     },
     {
       "id": "kofia:43181",
@@ -3801,8 +3753,8 @@
       "employment": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:06:05+09:00",
-      "detail_checked_at": "2026-12-08T13:06:05+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:50:32+09:00",
+      "detail_checked_at": "2026-12-08T15:50:32+09:00"
     },
     {
       "id": "lg:1002035",
@@ -3820,8 +3772,8 @@
       "employment": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:05:52+09:00",
-      "detail_checked_at": "2026-12-08T13:05:52+09:00",
+      "last_detail_attempt_at": "2026-12-08T15:50:18+09:00",
+      "detail_checked_at": "2026-12-08T15:50:18+09:00",
       "previous_verified": {
         "detail_checked_at": "2026-12-06T18:38:39+09:00",
         "employment": "unknown",
@@ -3851,13 +3803,13 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:37:14+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "identity_unproven",
       "employment": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:05:25+09:00",
-      "detail_checked_at": "2026-12-08T13:05:25+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:49:51+09:00",
+      "detail_checked_at": "2026-12-08T15:49:51+09:00"
     },
     {
       "id": "lg:1001513",
@@ -3875,8 +3827,8 @@
       "employment": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:05:38+09:00",
-      "detail_checked_at": "2026-12-08T13:05:38+09:00",
+      "last_detail_attempt_at": "2026-12-08T15:50:05+09:00",
+      "detail_checked_at": "2026-12-08T15:50:05+09:00",
       "previous_verified": {
         "detail_checked_at": "2026-12-06T18:38:37+09:00",
         "employment": "unknown",
@@ -3906,13 +3858,13 @@
       "listed": true,
       "discovery": "public_card_navigation",
       "first_seen": "2026-12-02T13:58:28+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "detail_scope_unproven",
       "employment": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:06:08+09:00",
-      "detail_checked_at": "2026-12-08T13:06:08+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:50:37+09:00",
+      "detail_checked_at": "2026-12-08T15:50:37+09:00"
     },
     {
       "id": "naver:30005710",
@@ -3930,8 +3882,8 @@
       "employment": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:06:29+09:00",
-      "detail_checked_at": "2026-12-08T13:06:29+09:00",
+      "last_detail_attempt_at": "2026-12-08T15:50:58+09:00",
+      "detail_checked_at": "2026-12-08T15:50:58+09:00",
       "previous_verified": {
         "detail_checked_at": "2026-12-06T18:39:24+09:00",
         "employment": "full_time_only_not_permanent_proof",
@@ -3976,7 +3928,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-06T18:28:18+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T18:41:30+09:00"
     },
@@ -3991,7 +3943,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-06T18:28:18+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-07T10:59:16+09:00"
     },
@@ -4006,13 +3958,9 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-06T18:28:18+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
-      "detail_status": "identity_unproven",
-      "employment": "unknown",
-      "technologies": [],
-      "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:08:14+09:00",
-      "detail_checked_at": "2026-12-08T13:08:14+09:00"
+      "last_seen": "2026-12-08T15:46:28+09:00",
+      "detail_status": "not_attempted",
+      "last_detail_attempt_at": "2026-12-08T13:08:14+09:00"
     },
     {
       "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/238292",
@@ -4025,8 +3973,13 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-06T18:28:18+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
-      "detail_status": "not_attempted"
+      "last_seen": "2026-12-08T15:46:28+09:00",
+      "detail_status": "identity_unproven",
+      "employment": "unknown",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-08T15:52:48+09:00",
+      "detail_checked_at": "2026-12-08T15:52:48+09:00"
     },
     {
       "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/245534",
@@ -4039,7 +3992,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-06T18:28:18+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -4067,7 +4020,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-06T18:28:18+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -4095,7 +4048,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-06T18:28:18+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -4109,7 +4062,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-06T18:28:18+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -4123,7 +4076,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-04T08:33:52+09:00"
     },
@@ -4138,7 +4091,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-04T08:34:07+09:00"
     },
@@ -4153,7 +4106,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-04T08:34:22+09:00"
     },
@@ -4168,7 +4121,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-04T08:34:37+09:00"
     },
@@ -4183,7 +4136,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-04T08:34:52+09:00"
     },
@@ -4227,7 +4180,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-05T11:32:16+09:00"
     },
@@ -4270,7 +4223,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-05T11:32:30+09:00"
     },
@@ -4285,7 +4238,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-05T11:32:44+09:00"
     },
@@ -4300,7 +4253,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-05T11:32:59+09:00"
     },
@@ -4315,7 +4268,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-05T11:33:13+09:00"
     },
@@ -4330,7 +4283,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-05T11:33:27+09:00"
     },
@@ -4345,7 +4298,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-05T20:23:05+09:00"
     },
@@ -4360,7 +4313,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-05T20:23:20+09:00"
     },
@@ -4375,7 +4328,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-05T20:23:34+09:00"
     },
@@ -4390,7 +4343,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-05T20:23:48+09:00"
     },
@@ -4405,7 +4358,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-05T20:24:03+09:00"
     },
@@ -4420,7 +4373,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-05T20:24:17+09:00"
     },
@@ -4450,7 +4403,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-05T20:29:44+09:00"
     },
@@ -4465,7 +4418,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-05T20:29:57+09:00"
     },
@@ -4480,7 +4433,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-05T20:30:12+09:00"
     },
@@ -4495,7 +4448,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-05T20:30:26+09:00"
     },
@@ -4510,7 +4463,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-05T20:30:40+09:00"
     },
@@ -4525,7 +4478,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-05T22:49:55+09:00"
     },
@@ -4540,7 +4493,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T10:47:38+09:00"
     },
@@ -4555,7 +4508,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T16:36:28+09:00"
     },
@@ -4570,7 +4523,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T18:26:00+09:00"
     },
@@ -4585,7 +4538,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T18:32:35+09:00"
     },
@@ -4600,7 +4553,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T18:39:59+09:00"
     },
@@ -4630,13 +4583,9 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
-      "detail_status": "identity_unproven",
-      "employment": "unknown",
-      "technologies": [],
-      "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:07:12+09:00",
-      "detail_checked_at": "2026-12-08T13:07:12+09:00"
+      "last_seen": "2026-12-08T15:46:28+09:00",
+      "detail_status": "not_attempted",
+      "last_detail_attempt_at": "2026-12-08T13:07:12+09:00"
     },
     {
       "id": "oliveyoung:https://career.oliveyoung.com/ko/o/239638",
@@ -4649,8 +4598,13 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
-      "detail_status": "not_attempted"
+      "last_seen": "2026-12-08T15:46:28+09:00",
+      "detail_status": "identity_unproven",
+      "employment": "unknown",
+      "technologies": [],
+      "application": "unverified",
+      "last_detail_attempt_at": "2026-12-08T15:51:41+09:00",
+      "detail_checked_at": "2026-12-08T15:51:41+09:00"
     },
     {
       "id": "oliveyoung:https://career.oliveyoung.com/ko/o/233823",
@@ -4663,7 +4617,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -4677,7 +4631,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -4691,7 +4645,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -4705,7 +4659,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -4719,7 +4673,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -4733,7 +4687,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -4747,7 +4701,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -4761,7 +4715,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -4775,7 +4729,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -4789,7 +4743,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -4803,7 +4757,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -4817,7 +4771,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -4831,7 +4785,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -4845,7 +4799,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T18:26:42+09:00"
     },
@@ -4860,7 +4814,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -4874,7 +4828,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -4888,7 +4842,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -4902,7 +4856,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -4916,7 +4870,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -4930,7 +4884,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -4944,13 +4898,13 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-05T11:28:01+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "identity_unproven",
       "employment": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:05:39+09:00",
-      "detail_checked_at": "2026-12-08T13:05:39+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:50:13+09:00",
+      "detail_checked_at": "2026-12-08T15:50:13+09:00"
     },
     {
       "id": "shinhands:https://shinhands.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=271677&systemKindCode=MRS2",
@@ -4963,13 +4917,13 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "identity_unproven",
       "employment": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:05:55+09:00",
-      "detail_checked_at": "2026-12-08T13:05:55+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:50:30+09:00",
+      "detail_checked_at": "2026-12-08T15:50:30+09:00"
     },
     {
       "id": "toss:7825510003",
@@ -4982,7 +4936,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-06T18:28:18+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T18:31:37+09:00",
       "previous_verified": {
@@ -5014,7 +4968,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T17:20:23+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-04T08:33:08+09:00",
       "previous_verified": {
@@ -5046,7 +5000,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-02T13:32:46+09:00"
     },
@@ -5061,7 +5015,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T17:20:23+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-04T08:33:10+09:00",
       "previous_verified": {
@@ -5093,7 +5047,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-02T13:33:47+09:00"
     },
@@ -5108,7 +5062,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-02T13:34:02+09:00"
     },
@@ -5155,7 +5109,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-02T13:40:15+09:00",
       "previous_verified": {
@@ -5216,7 +5170,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-02T13:40:33+09:00",
       "previous_verified": {
@@ -5342,7 +5296,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-02T13:40:36+09:00",
       "previous_verified": {
@@ -5376,7 +5330,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-02T13:40:38+09:00",
       "previous_verified": {
@@ -5436,7 +5390,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-06T18:28:18+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T18:39:16+09:00"
     },
@@ -5451,7 +5405,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-06T18:28:18+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-07T10:57:00+09:00"
     },
@@ -5466,9 +5420,41 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-02T14:02:16+09:00"
+    },
+    {
+      "id": "toss:5960616003:company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C",
+      "source": "toss",
+      "source_name": "토스 계열",
+      "group": "금융/플랫폼",
+      "title": "Data Analytics Engineer Data · SQL · DW DM",
+      "url": "https://toss.im/career/job-detail?job_id=5960616003&company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C",
+      "verification_priority": 1,
+      "listed": true,
+      "discovery": "list",
+      "first_seen": "2026-12-06T18:28:18+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
+      "detail_status": "not_attempted",
+      "last_detail_attempt_at": "2026-12-08T13:05:43+09:00",
+      "previous_verified": {
+        "detail_checked_at": "2026-12-08T13:05:43+09:00",
+        "employment": "unknown",
+        "deadline": null,
+        "deadline_time": null,
+        "technologies": [],
+        "workplace": null,
+        "workplace_country": null,
+        "geography": "unknown",
+        "experience": null,
+        "experience_years": null,
+        "experience_bound": null,
+        "detail_adapter": null,
+        "posted_date": null,
+        "detail_hash": "488e44c1a1d4ce9a0f04",
+        "detail_hash_version": 2
+      }
     },
     {
       "id": "toss:5960616003",
@@ -5481,23 +5467,9 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-04T08:33:31+09:00"
-    },
-    {
-      "id": "toss:4695176003:company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C",
-      "source": "toss",
-      "source_name": "토스 계열",
-      "group": "금융/플랫폼",
-      "title": "Data Engineer Data · 데이터플랫폼 · Airflow · Hadoop",
-      "url": "https://toss.im/career/job-detail?job_id=4695176003&company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C",
-      "verification_priority": 1,
-      "listed": true,
-      "discovery": "list",
-      "first_seen": "2026-12-06T18:28:18+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
-      "detail_status": "not_attempted"
     },
     {
       "id": "toss:4695176003",
@@ -5510,7 +5482,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-05T11:31:39+09:00",
       "previous_verified": {
@@ -5542,7 +5514,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-05T11:31:41+09:00",
       "previous_verified": {
@@ -5574,7 +5546,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-05T11:31:44+09:00",
       "previous_verified": {
@@ -5606,7 +5578,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-05T11:31:45+09:00",
       "previous_verified": {
@@ -5638,7 +5610,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-05T20:22:26+09:00",
       "previous_verified": {
@@ -5734,7 +5706,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-05T20:22:30+09:00",
       "previous_verified": {
@@ -5798,7 +5770,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-05T20:22:33+09:00",
       "previous_verified": {
@@ -5830,7 +5802,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-05T20:28:45+09:00",
       "previous_verified": {
@@ -5862,7 +5834,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-05T20:28:47+09:00",
       "previous_verified": {
@@ -5894,7 +5866,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-05T20:28:48+09:00",
       "previous_verified": {
@@ -5926,7 +5898,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-05T20:28:49+09:00",
       "previous_verified": {
@@ -6005,7 +5977,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-05T22:49:00+09:00",
       "previous_verified": {
@@ -6084,7 +6056,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-06T18:28:18+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -6098,7 +6070,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T18:25:12+09:00",
       "previous_verified": {
@@ -6130,7 +6102,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -6172,7 +6144,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -6186,7 +6158,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -6200,7 +6172,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -6214,7 +6186,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -6242,7 +6214,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -6256,7 +6228,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T18:25:16+09:00",
       "previous_verified": {
@@ -6291,7 +6263,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -6305,7 +6277,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -6319,7 +6291,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -6333,7 +6305,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -6347,7 +6319,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -6361,7 +6333,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T18:25:17+09:00",
       "previous_verified": {
@@ -6396,7 +6368,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -6410,7 +6382,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -6522,7 +6494,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -6550,7 +6522,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -6578,7 +6550,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -6620,7 +6592,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -6634,7 +6606,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -6652,25 +6624,28 @@
       "detail_status": "not_attempted"
     },
     {
-      "id": "lg:1002372",
+      "id": "lg:1002287",
       "source": "lg",
       "source_name": "LG Careers",
       "group": "LG",
-      "title": "[비즈테크아이] 데이터엔지니어링 PL 모집 (경력)",
-      "url": "https://careers.lg.com/apply/detail?id=1002372",
+      "title": "[비즈테크아이] QMS 구축 프로젝트 PM/PL 모집 (경력)",
+      "url": "https://careers.lg.com/apply/detail?id=1002287",
       "verification_priority": 2,
       "listed": false,
       "discovery": "web_discovery",
-      "first_seen": "2026-12-02T13:58:28+09:00",
+      "first_seen": "2026-12-03T20:59:56+09:00",
       "detail_status": "matched_detail_review",
       "employment": "nonpermanent_or_mixed",
       "deadline": "2026-12-31",
       "geography": "unknown",
+      "experience": "경력 10년 이상",
       "technologies": [],
       "application": "unverified",
+      "experience_years": 10,
+      "experience_bound": "minimum",
       "detail_adapter": "lg_v1",
-      "last_detail_attempt_at": "2026-12-08T13:06:09+09:00",
-      "detail_checked_at": "2026-12-08T13:06:09+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:50:37+09:00",
+      "detail_checked_at": "2026-12-08T15:50:37+09:00"
     },
     {
       "id": "lg:1001511",
@@ -6683,7 +6658,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:37:14+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "matched_detail_review",
       "employment": "unknown",
       "deadline": "2026-12-20",
@@ -6694,8 +6669,8 @@
       "experience_years": 5,
       "experience_bound": "minimum",
       "detail_adapter": "lg_v1",
-      "last_detail_attempt_at": "2026-12-08T13:05:54+09:00",
-      "detail_checked_at": "2026-12-08T13:05:54+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:50:20+09:00",
+      "detail_checked_at": "2026-12-08T15:50:20+09:00"
     },
     {
       "id": "shinhanbank:https://shinhan.recruiter.co.kr/career/jobs/129990",
@@ -6708,14 +6683,14 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:37:14+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "matched_detail_review",
       "employment": "unknown",
       "geography": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:05:25+09:00",
-      "detail_checked_at": "2026-12-08T13:05:25+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:49:53+09:00",
+      "detail_checked_at": "2026-12-08T15:49:53+09:00"
     },
     {
       "id": "shinhanbank:https://shinhan.recruiter.co.kr/career/jobs/135618",
@@ -6728,15 +6703,15 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:37:14+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "matched_detail_review",
       "employment": "unknown",
       "geography": "unknown",
       "experience": "경력 5년 이상",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:05:29+09:00",
-      "detail_checked_at": "2026-12-08T13:05:29+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:49:58+09:00",
+      "detail_checked_at": "2026-12-08T15:49:58+09:00"
     },
     {
       "id": "woorifis:https://careers.woorifis.com/job_posting/MC7Udsm4",
@@ -6749,7 +6724,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "matched_detail_review",
       "employment": "permanent_text",
       "geography": "unknown",
@@ -6759,8 +6734,8 @@
         "SQL"
       ],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:05:17+09:00",
-      "detail_checked_at": "2026-12-08T13:05:17+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:49:45+09:00",
+      "detail_checked_at": "2026-12-08T15:49:45+09:00"
     },
     {
       "id": "woorifis:https://careers.woorifis.com/job_posting/DsJt5G2F",
@@ -6773,36 +6748,36 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "matched_detail_review",
       "employment": "permanent_text",
       "geography": "unknown",
       "experience": "경력 5 ~ 15년 ",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:05:19+09:00",
-      "detail_checked_at": "2026-12-08T13:05:19+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:49:47+09:00",
+      "detail_checked_at": "2026-12-08T15:49:47+09:00"
     },
     {
-      "id": "woorifis:https://careers.woorifis.com/job_posting/WXI3Fr76",
+      "id": "woorifis:https://careers.woorifis.com/job_posting/TTYD7rpV",
       "source": "woorifis",
       "source_name": "우리에프아이에스",
       "group": "금융",
-      "title": "x86서버 운영/관리 경력 채용",
-      "url": "https://careers.woorifis.com/job_posting/WXI3Fr76",
+      "title": "네트워크 운영/관리 경력 채용",
+      "url": "https://careers.woorifis.com/job_posting/TTYD7rpV",
       "verification_priority": 2,
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "matched_detail_review",
       "employment": "permanent_text",
       "geography": "unknown",
-      "experience": "경력 2 ~ 15년 ",
+      "experience": "경력 5 ~ 15년 ",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:05:20+09:00",
-      "detail_checked_at": "2026-12-08T13:05:20+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:49:43+09:00",
+      "detail_checked_at": "2026-12-08T15:49:43+09:00"
     },
     {
       "id": "autoever:https://career.hyundai-autoever.com/ko/o/245495",
@@ -6815,7 +6790,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-05T11:28:01+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -6829,7 +6804,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-08T13:01:57+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -6843,7 +6818,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -6857,7 +6832,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -6871,7 +6846,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T21:22:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -6885,13 +6860,13 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "identity_unproven",
       "employment": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:07:05+09:00",
-      "detail_checked_at": "2026-12-08T13:07:05+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:51:35+09:00",
+      "detail_checked_at": "2026-12-08T15:51:35+09:00"
     },
     {
       "id": "hanwha:20230",
@@ -6936,7 +6911,7 @@
       "listed": true,
       "discovery": "public_json_link",
       "first_seen": "2026-12-08T13:01:57+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -7170,7 +7145,7 @@
       "listed": true,
       "discovery": "public_json_link",
       "first_seen": "2026-12-08T13:01:57+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -7184,7 +7159,7 @@
       "listed": true,
       "discovery": "public_json_link",
       "first_seen": "2026-12-08T13:01:57+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -7262,7 +7237,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T20:29:34+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -7340,13 +7315,13 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:37:14+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "identity_unproven",
       "employment": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:06:07+09:00",
-      "detail_checked_at": "2026-12-08T13:06:07+09:00",
+      "last_detail_attempt_at": "2026-12-08T15:50:34+09:00",
+      "detail_checked_at": "2026-12-08T15:50:34+09:00",
       "previous_verified": {
         "detail_checked_at": "2026-12-07T10:57:04+09:00",
         "employment": "unknown",
@@ -7362,37 +7337,6 @@
         "detail_adapter": "lg_v1",
         "posted_date": null,
         "detail_hash": "88975667d6247c3b3b10",
-        "detail_hash_version": 4
-      }
-    },
-    {
-      "id": "lg:1002287",
-      "source": "lg",
-      "source_name": "LG Careers",
-      "group": "LG",
-      "title": "[비즈테크아이] QMS 구축 프로젝트 PM/PL 모집 (경력)",
-      "url": "https://careers.lg.com/apply/detail?id=1002287",
-      "verification_priority": 2,
-      "listed": false,
-      "discovery": "web_discovery",
-      "first_seen": "2026-12-03T20:59:56+09:00",
-      "detail_status": "not_attempted",
-      "last_detail_attempt_at": "2026-12-04T04:59:41+09:00",
-      "previous_verified": {
-        "detail_checked_at": "2026-12-04T04:59:41+09:00",
-        "employment": "nonpermanent_or_mixed",
-        "deadline": "2026-12-31",
-        "deadline_time": null,
-        "technologies": [],
-        "workplace": null,
-        "workplace_country": null,
-        "geography": "unknown",
-        "experience": "경력 10년 이상",
-        "experience_years": 10,
-        "experience_bound": "minimum",
-        "detail_adapter": "lg_v1",
-        "posted_date": null,
-        "detail_hash": "abd62fcfe421b39ec3c8",
         "detail_hash_version": 4
       }
     },
@@ -7428,6 +7372,37 @@
       }
     },
     {
+      "id": "lg:1002372",
+      "source": "lg",
+      "source_name": "LG Careers",
+      "group": "LG",
+      "title": "[비즈테크아이] 데이터엔지니어링 PL 모집 (경력)",
+      "url": "https://careers.lg.com/apply/detail?id=1002372",
+      "verification_priority": 2,
+      "listed": false,
+      "discovery": "web_discovery",
+      "first_seen": "2026-12-02T13:58:28+09:00",
+      "detail_status": "not_attempted",
+      "last_detail_attempt_at": "2026-12-08T13:06:09+09:00",
+      "previous_verified": {
+        "detail_checked_at": "2026-12-08T13:06:09+09:00",
+        "employment": "nonpermanent_or_mixed",
+        "deadline": "2026-12-31",
+        "deadline_time": null,
+        "technologies": [],
+        "workplace": null,
+        "workplace_country": null,
+        "geography": "unknown",
+        "experience": null,
+        "experience_years": null,
+        "experience_bound": null,
+        "detail_adapter": "lg_v1",
+        "posted_date": null,
+        "detail_hash": "30a09d05bb3040a626ce",
+        "detail_hash_version": 4
+      }
+    },
+    {
       "id": "naver:30005778",
       "source": "naver",
       "source_name": "NAVER 계열",
@@ -7438,13 +7413,13 @@
       "listed": true,
       "discovery": "public_card_navigation",
       "first_seen": "2026-12-08T13:01:57+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "detail_scope_unproven",
       "employment": "unknown",
       "technologies": [],
       "application": "unverified",
-      "last_detail_attempt_at": "2026-12-08T13:06:45+09:00",
-      "detail_checked_at": "2026-12-08T13:06:45+09:00"
+      "last_detail_attempt_at": "2026-12-08T15:51:15+09:00",
+      "detail_checked_at": "2026-12-08T15:51:15+09:00"
     },
     {
       "id": "oliveyoung:https://career.oliveyoung.com/ko/o/240257",
@@ -7457,7 +7432,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -7471,7 +7446,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -7485,7 +7460,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-02T13:33:16+09:00"
     },
@@ -7514,7 +7489,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-02T13:40:32+09:00"
     },
@@ -7615,7 +7590,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-02T14:01:42+09:00",
       "previous_verified": {
@@ -7634,6 +7609,20 @@
       }
     },
     {
+      "id": "toss:8228200003",
+      "source": "toss",
+      "source_name": "토스 계열",
+      "group": "금융/플랫폼",
+      "title": "Data Analyst (Search Understanding) 데이터분석 · 데이터사이언스 토스",
+      "url": "https://toss.im/career/job-detail?job_id=8228200003&sub_position_id=8228200003&company=%ED%86%A0%EC%8A%A4&job_category=data",
+      "verification_priority": 2,
+      "listed": true,
+      "discovery": "list",
+      "first_seen": "2026-12-08T15:46:28+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
+      "detail_status": "not_attempted"
+    },
+    {
       "id": "toss:7998884003:company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C",
       "source": "toss",
       "source_name": "토스 계열",
@@ -7644,7 +7633,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-06T18:28:18+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -7658,7 +7647,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -7672,7 +7661,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -7686,7 +7675,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -7700,7 +7689,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -7714,7 +7703,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -7910,7 +7899,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -7928,21 +7917,21 @@
       "detail_status": "not_attempted"
     },
     {
-      "id": "woorifis:https://careers.woorifis.com/job_posting/TTYD7rpV",
+      "id": "woorifis:https://careers.woorifis.com/job_posting/WXI3Fr76",
       "source": "woorifis",
       "source_name": "우리에프아이에스",
       "group": "금융",
-      "title": "네트워크 운영/관리 경력 채용",
-      "url": "https://careers.woorifis.com/job_posting/TTYD7rpV",
+      "title": "x86서버 운영/관리 경력 채용",
+      "url": "https://careers.woorifis.com/job_posting/WXI3Fr76",
       "verification_priority": 2,
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
-      "last_detail_attempt_at": "2026-12-07T10:56:27+09:00",
+      "last_detail_attempt_at": "2026-12-08T13:05:20+09:00",
       "previous_verified": {
-        "detail_checked_at": "2026-12-07T10:56:27+09:00",
+        "detail_checked_at": "2026-12-08T13:05:20+09:00",
         "employment": "permanent_text",
         "deadline": null,
         "deadline_time": null,
@@ -7950,12 +7939,12 @@
         "workplace": null,
         "workplace_country": null,
         "geography": "unknown",
-        "experience": "경력 5 ~ 15년 ",
+        "experience": "경력 2 ~ 15년 ",
         "experience_years": null,
         "experience_bound": null,
         "detail_adapter": null,
         "posted_date": null,
-        "detail_hash": "dd98deb2c7fbae9a47ce",
+        "detail_hash": "3c91e96e535096cdc794",
         "detail_hash_version": 2
       }
     },
@@ -8048,7 +8037,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T18:25:09+09:00"
     },
@@ -8077,7 +8066,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-02T14:01:46+09:00",
       "previous_verified": {
@@ -8106,7 +8095,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T17:20:23+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -8120,7 +8109,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:37:14+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-02T16:17:24+09:00"
     },
@@ -8135,7 +8124,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:37:14+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-02T16:17:38+09:00"
     },
@@ -8150,7 +8139,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:37:14+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-02T14:03:31+09:00"
     },
@@ -8165,7 +8154,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:37:14+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-02T16:17:52+09:00"
     },
@@ -8180,7 +8169,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:37:14+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-02T16:18:06+09:00"
     },
@@ -8195,7 +8184,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:37:14+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-02T16:16:56+09:00"
     },
@@ -8210,7 +8199,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:37:14+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-02T16:17:10+09:00"
     },
@@ -8225,7 +8214,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-07T10:53:24+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -8299,7 +8288,7 @@
       "listed": true,
       "discovery": "public_card_navigation",
       "first_seen": "2026-12-02T13:58:28+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-02T14:03:23+09:00"
     },
@@ -8314,7 +8303,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -8343,7 +8332,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-05T11:31:42+09:00",
       "previous_verified": {
@@ -8382,7 +8371,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -8438,7 +8427,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T16:12:39+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -8452,7 +8441,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -8466,7 +8455,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -8480,7 +8469,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted"
     },
     {
@@ -8494,7 +8483,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:30:51+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T16:35:55+09:00"
     },
@@ -8509,7 +8498,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-02T14:01:26+09:00"
     },
@@ -8524,7 +8513,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-02T14:01:42+09:00"
     },
@@ -8571,7 +8560,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-06T18:24:32+09:00",
       "previous_verified": {
@@ -8603,7 +8592,7 @@
       "listed": true,
       "discovery": "list",
       "first_seen": "2026-12-02T13:04:30+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00",
+      "last_seen": "2026-12-08T15:46:28+09:00",
       "detail_status": "not_attempted",
       "last_detail_attempt_at": "2026-12-02T13:39:55+09:00",
       "previous_verified": {
@@ -8637,13 +8626,13 @@
       "status": "list_only",
       "detail_url": null,
       "application": "unverified",
-      "observed_at": "2026-12-08T13:04:34+09:00",
+      "observed_at": "2026-12-08T15:49:10+09:00",
       "list_urls": [
         "https://recruit.shinhaninvest.com/recruit/list.do",
         "https://recruit.shinhansec.com/recruit/list.do"
       ],
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00"
+      "last_seen": "2026-12-08T15:46:28+09:00"
     },
     {
       "observation_id": "shinhansec:list:385b34bdb107286b7259",
@@ -8656,13 +8645,13 @@
       "status": "list_only",
       "detail_url": null,
       "application": "unverified",
-      "observed_at": "2026-12-08T13:04:34+09:00",
+      "observed_at": "2026-12-08T15:49:10+09:00",
       "list_urls": [
         "https://recruit.shinhaninvest.com/recruit/list.do",
         "https://recruit.shinhansec.com/recruit/list.do"
       ],
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00"
+      "last_seen": "2026-12-08T15:46:28+09:00"
     },
     {
       "observation_id": "shinhansec:list:31e42d11d3872ae0238d",
@@ -8675,13 +8664,13 @@
       "status": "list_only",
       "detail_url": null,
       "application": "unverified",
-      "observed_at": "2026-12-08T13:04:34+09:00",
+      "observed_at": "2026-12-08T15:49:10+09:00",
       "list_urls": [
         "https://recruit.shinhaninvest.com/recruit/list.do",
         "https://recruit.shinhansec.com/recruit/list.do"
       ],
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00"
+      "last_seen": "2026-12-08T15:46:28+09:00"
     },
     {
       "observation_id": "shinhansec:list:937f88050b7222fd6455",
@@ -8694,13 +8683,13 @@
       "status": "list_only",
       "detail_url": null,
       "application": "unverified",
-      "observed_at": "2026-12-08T13:04:34+09:00",
+      "observed_at": "2026-12-08T15:49:10+09:00",
       "list_urls": [
         "https://recruit.shinhaninvest.com/recruit/list.do",
         "https://recruit.shinhansec.com/recruit/list.do"
       ],
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00"
+      "last_seen": "2026-12-08T15:46:28+09:00"
     },
     {
       "observation_id": "shinhansec:list:709795f3a137a1efa754",
@@ -8713,13 +8702,13 @@
       "status": "list_only",
       "detail_url": null,
       "application": "unverified",
-      "observed_at": "2026-12-08T13:04:34+09:00",
+      "observed_at": "2026-12-08T15:49:10+09:00",
       "list_urls": [
         "https://recruit.shinhaninvest.com/recruit/list.do",
         "https://recruit.shinhansec.com/recruit/list.do"
       ],
       "first_seen": "2026-12-03T20:59:56+09:00",
-      "last_seen": "2026-12-08T13:01:57+09:00"
+      "last_seen": "2026-12-08T15:46:28+09:00"
     }
   ],
   "list_only_source_count": 1,
@@ -8934,10 +8923,10 @@
   "recovered_sources": [],
   "list_observation_ledger_count": 15,
   "list_index_correlated_count": 0,
-  "priority_detail_eligible": 36,
+  "priority_detail_eligible": 37,
   "priority_detail_attempt_count": 32,
   "priority_detail_matched_count": 14,
-  "priority_detail_planned_count": 34,
+  "priority_detail_planned_count": 35,
   "detail_planned_count": 86,
   "detail_queue_audits": [
     {
@@ -9032,7 +9021,7 @@
     },
     {
       "source": "toss",
-      "eligible": 113,
+      "eligible": 114,
       "planned": 7,
       "attempted": 7,
       "core_eligible": 6,
@@ -9059,11 +9048,11 @@
     },
     {
       "source": "coupang",
-      "eligible": 8,
+      "eligible": 12,
       "planned": 6,
       "attempted": 0,
-      "core_eligible": 0,
-      "core_planned": 0,
+      "core_eligible": 1,
+      "core_planned": 1,
       "core_attempted": 0
     },
     {
@@ -9174,10 +9163,10 @@
     "unverified": 4
   },
   "verification_deprioritized_count": 35,
-  "existing_detail_recheck_count": 74,
-  "new_detail_check_count": 4,
+  "existing_detail_recheck_count": 78,
+  "new_detail_check_count": 0,
   "sources_with_any_list_evidence": 19,
-  "first_detail_eligible": 73,
-  "first_detail_attempt_count": 6,
-  "first_detail_matched_count": 3
+  "first_detail_eligible": 71,
+  "first_detail_attempt_count": 3,
+  "first_detail_matched_count": 1
 }

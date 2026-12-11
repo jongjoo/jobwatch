@@ -1,105 +1,7 @@
 {
-  "generated_at": "2026-12-11T07:42:21+09:00",
+  "generated_at": "2026-12-11T19:24:35+09:00",
   "window_days": 7,
   "events": [
-    {
-      "event": "detail_first_verified",
-      "id": "lg:1001511",
-      "title": "[정보보안센터] 개인정보정책팀 Manager 경력채용",
-      "url": "https://careers.lg.com/apply/detail?id=1001511",
-      "observed_at": "2026-12-04T08:29:39+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "lg:1002062",
-      "title": "[CTO] Speech AI 경력 채용",
-      "url": "https://careers.lg.com/apply/detail?id=1002062",
-      "observed_at": "2026-12-04T08:29:39+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "lg:1002441",
-      "title": "[VS본부] 차량용 차세대 통신(Smart Antenna·5G/6G) 분야 경력 채용",
-      "url": "https://careers.lg.com/apply/detail?id=1002441",
-      "observed_at": "2026-12-04T08:29:39+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "toss:6088346003",
-      "title": "Business Development Manager 사업개발 ・ B2B제휴 ・ 파트너십 플레이스",
-      "url": "https://toss.im/career/job-detail?job_id=6088346003",
-      "observed_at": "2026-12-04T08:29:39+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "toss:7990802003:company=%ED%86%A0%EC%8A%A4",
-      "title": "AI Engineer LLM ・ RAG ・ Agent 토스 증권",
-      "url": "https://toss.im/career/job-detail?job_id=7990802003&company=%ED%86%A0%EC%8A%A4",
-      "observed_at": "2026-12-04T08:29:39+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "toss:8219288003:company=%ED%86%A0%EC%8A%A4",
-      "title": "AI Platform Engineer AI ・ Agent ・ Agent Platform 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8219288003&company=%ED%86%A0%EC%8A%A4",
-      "observed_at": "2026-12-04T08:29:39+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "toss:8000575003:company=%ED%86%A0%EC%8A%A4",
-      "title": "AI Solution Engineer AI Solution ・ AI Solution Engineer ・ Forward Deployed Engineer 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8000575003&company=%ED%86%A0%EC%8A%A4",
-      "observed_at": "2026-12-04T08:29:39+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "toss:7702581003:company=%ED%86%A0%EC%8A%A4%EB%B1%85%ED%81%AC",
-      "title": "AIOps Platform Engineer Infra ・ AIOps ・ 자동화 ・ 플랫폼 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=7702581003&company=%ED%86%A0%EC%8A%A4%EB%B1%85%ED%81%AC",
-      "observed_at": "2026-12-04T08:29:39+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8187816",
-      "title": "Sr. Staff Back-end engineer [Promise Platform]",
-      "url": "https://www.coupang.jobs/kr/jobs/8187816/sr-staff-back-end-engineer-promise-platform/?gh_jid=8187816",
-      "observed_at": "2026-12-04T08:29:39+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8436646",
-      "title": "Senior Staff Cloud Backend Engineer",
-      "url": "https://www.coupang.jobs/kr/jobs/8436646/senior-staff-cloud-backend-engineer/?gh_jid=8436646",
-      "observed_at": "2026-12-04T08:29:39+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8205728",
-      "title": "Senior Staff Cloud Backend Engineer",
-      "url": "https://www.coupang.jobs/kr/jobs/8205728/senior-staff-cloud-backend-engineer/?gh_jid=8205728",
-      "observed_at": "2026-12-04T08:29:39+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:7342961",
-      "title": "Senior Staff Backend Engineer, Security",
-      "url": "https://www.coupang.jobs/kr/jobs/7342961/senior-staff-backend-engineer-security/?gh_jid=7342961",
-      "observed_at": "2026-12-04T08:29:39+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8107448",
-      "title": "Sr. Staff Observability Software Engineer",
-      "url": "https://www.coupang.jobs/kr/jobs/8107448/sr-staff-observability-software-engineer/?gh_jid=8107448",
-      "observed_at": "2026-12-04T08:29:39+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "samsung:no:23547",
-      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
-      "url": "https://www.samsungcareers.com/hr/?no=23547",
-      "observed_at": "2026-12-04T08:29:39+09:00"
-    },
     {
       "event": "first_discovered",
       "id": "shinhanbank:https://shinhan.recruiter.co.kr/career/jobs/136004",
@@ -2146,6 +2048,186 @@
       "title": "[Coupang Pay] Sr. Compliance Specialist (AML)",
       "url": "https://www.coupang.jobs/kr/jobs/8168544/coupang-pay-sr-compliance-specialist-aml/?gh_jid=8168544",
       "observed_at": "2026-12-11T07:35:33+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "lg:1002507",
+      "title": "[정보보안센터] 디바이스 모의해킹 담당자",
+      "url": "https://careers.lg.com/apply/detail?id=1002507",
+      "observed_at": "2026-12-11T19:17:52+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/JRIaqpEW",
+      "title": "DevOps 엔지니어(SRE)(시니어)",
+      "url": "https://career.kakaopaysec.com/job_posting/JRIaqpEW",
+      "observed_at": "2026-12-11T19:17:52+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:7702579003",
+      "title": "Infrastructure Operations Engineer SE · 백업 · 인프라 · 데이터보호 뱅크",
+      "url": "https://toss.im/career/job-detail?job_id=7702579003&sub_position_id=7702579003&company=%ED%86%A0%EC%8A%A4%EB%B1%85%ED%81%AC&job_category=engineering",
+      "observed_at": "2026-12-11T19:17:52+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "toss:8232299003",
+      "title": "토스증권 적극 채용",
+      "url": "https://toss.im/career/job-detail?job_id=8232299003",
+      "observed_at": "2026-12-11T19:17:52+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "toss:8232257003",
+      "title": "수신 상품 Manager (개인사업자) 상품기획 · 개인사업자 · 수신상품 · 사업개발",
+      "url": "https://toss.im/career/job-detail?job_id=8232257003&sub_position_id=8232257003&company=%ED%86%A0%EC%8A%A4%EB%B1%85%ED%81%AC",
+      "observed_at": "2026-12-11T19:17:52+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "toss:5872176003",
+      "title": "여신 상품 Manager (주택담보대출) 상품기획 · 운영 · 규정 · 제도",
+      "url": "https://toss.im/career/job-detail?job_id=5872176003&sub_position_id=5872176003&company=%ED%86%A0%EC%8A%A4%EB%B1%85%ED%81%AC",
+      "observed_at": "2026-12-11T19:17:52+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8465793",
+      "title": "[쿠팡] 광고영업 담당자 (대형 광고주)",
+      "url": "https://www.coupang.jobs/kr/jobs/8465793/쿠팡-광고영업-담당자-대형-광고주/?gh_jid=8465793",
+      "observed_at": "2026-12-11T19:17:52+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8466204",
+      "title": "Senior Staff Back-end Engineer (AI Security Engineering)",
+      "url": "https://www.coupang.jobs/kr/jobs/8466204/senior-staff-back-end-engineer-ai-security-engineering/?gh_jid=8466204",
+      "observed_at": "2026-12-11T19:17:52+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8475912",
+      "title": "[쿠팡] HRIS Specialist, Workday Operation (6개월 계약직)",
+      "url": "https://www.coupang.jobs/kr/jobs/8475912/쿠팡-hris-specialist-workday-operation-6개월-계약직/?gh_jid=8475912",
+      "observed_at": "2026-12-11T19:17:52+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8475743",
+      "title": "[Coupang] HRIS Specialist, Workday Operation (6 month Contract)",
+      "url": "https://www.coupang.jobs/kr/jobs/8475743/coupang-hris-specialist-workday-operation-6-month-contract/?gh_jid=8475743",
+      "observed_at": "2026-12-11T19:17:52+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8471659",
+      "title": "[쿠팡] 주거 및 임대차 운영 담당자 (Sr. Real Estate)",
+      "url": "https://www.coupang.jobs/kr/jobs/8471659/쿠팡-주거-및-임대차-운영-담당자-sr-real-estate/?gh_jid=8471659",
+      "observed_at": "2026-12-11T19:17:52+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8475876",
+      "title": "[쿠팡] 마켓플레이스 프로그램 매니저",
+      "url": "https://www.coupang.jobs/kr/jobs/8475876/쿠팡-마켓플레이스-프로그램-매니저/?gh_jid=8475876",
+      "observed_at": "2026-12-11T19:17:52+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:6137112",
+      "title": "Manager, Back-end Engineering (Global Operations Technology)",
+      "url": "https://www.coupang.jobs/kr/jobs/6137112/manager-back-end-engineering-global-operations-technology/?gh_jid=6137112",
+      "observed_at": "2026-12-11T19:17:52+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8242294",
+      "title": "Logistics Training Specialist (CLS) /物流營運訓練專員 (CLS)",
+      "url": "https://www.coupang.jobs/kr/jobs/8242294/logistics-training-specialist-cls-物流營運訓練專員-cls/?gh_jid=8242294",
+      "observed_at": "2026-12-11T19:17:52+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8475741",
+      "title": "[쿠팡] 카탈로그 운영 이슈 관리 및 프로세스 개선 PM",
+      "url": "https://www.coupang.jobs/kr/jobs/8475741/쿠팡-카탈로그-운영-이슈-관리-및-프로세스-개선-pm/?gh_jid=8475741",
+      "observed_at": "2026-12-11T19:17:52+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8475745",
+      "title": "[쿠팡] Data Protection & Governance (주니어)",
+      "url": "https://www.coupang.jobs/kr/jobs/8475745/쿠팡-data-protection-governance-주니어/?gh_jid=8475745",
+      "observed_at": "2026-12-11T19:17:52+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8471900",
+      "title": "Product Manager (Eats Merchant)",
+      "url": "https://www.coupang.jobs/kr/jobs/8471900/product-manager-eats-merchant/?gh_jid=8471900",
+      "observed_at": "2026-12-11T19:17:52+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8413124",
+      "title": "Senior Program Manager - Audit Ops",
+      "url": "https://www.coupang.jobs/kr/jobs/8413124/senior-program-manager-audit-ops/?gh_jid=8413124",
+      "observed_at": "2026-12-11T19:17:52+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8385253",
+      "title": "Program Manager, Audit AI Ops",
+      "url": "https://www.coupang.jobs/kr/jobs/8385253/program-manager-audit-ai-ops/?gh_jid=8385253",
+      "observed_at": "2026-12-11T19:17:52+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8475678",
+      "title": "[쿠팡CFS] 2026년 하반기 물류리더 START 1기 신입 팀캡틴 공개채용",
+      "url": "https://www.coupang.jobs/kr/jobs/8475678/쿠팡cfs-2026년-하반기-물류리더-start-1기-신입-팀캡틴-공개채용/?gh_jid=8475678",
+      "observed_at": "2026-12-11T19:17:52+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8364516",
+      "title": "Manager, Compliance-onboarding excellence",
+      "url": "https://www.coupang.jobs/kr/jobs/8364516/manager-compliance-onboarding-excellence/?gh_jid=8364516",
+      "observed_at": "2026-12-11T19:17:52+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "hanwha:20257",
+      "title": "한화문화재단, 퐁피두센터 한화 전시 코디네이터, 아트상품 AMD 채용",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20257",
+      "observed_at": "2026-12-11T19:17:52+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23547",
+      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
+      "url": "https://www.samsungcareers.com/hr/?no=23547",
+      "observed_at": "2026-12-11T19:17:52+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23523",
+      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
+      "url": "https://www.samsungcareers.com/hr/?no=23523",
+      "observed_at": "2026-12-11T19:17:52+09:00"
+    },
+    {
+      "event": "first_list_only_discovery",
+      "id": "samsung:list:4a70ff05d5c65d88d505",
+      "title": "삼성전기 경력사원 채용(패키지 구매 부문)",
+      "url": "https://www.samsungcareers.com/hr/?ty=B",
+      "source": "samsung",
+      "observed_at": "2026-12-11T19:17:52+09:00",
+      "deadline": "2026-12-24",
+      "start_date": "2026-12-11",
+      "list_role_hint": null,
+      "application": "unverified"
     }
   ]
 }

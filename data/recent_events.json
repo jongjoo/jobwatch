@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:24:35+09:00",
+  "generated_at": "2026-12-12T08:31:25+09:00",
   "window_days": 7,
   "events": [
     {
@@ -2228,6 +2228,76 @@
       "start_date": "2026-12-11",
       "list_role_hint": null,
       "application": "unverified"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:8210340003",
+      "title": "Kafka Engineer Data Engineering · 데이터 · Kafka · 로그 뱅크",
+      "url": "https://toss.im/career/job-detail?job_id=8210340003&sub_position_id=8210340003&company=%ED%86%A0%EC%8A%A4%EB%B1%85%ED%81%AC&job_category=data",
+      "observed_at": "2026-12-12T08:24:43+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8476222",
+      "title": "Staff Security Infra Architect (Global Operations & Transportation)",
+      "url": "https://www.coupang.jobs/kr/jobs/8476222/staff-security-infra-architect-global-operations-transportation/?gh_jid=8476222",
+      "observed_at": "2026-12-12T08:24:43+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8412883",
+      "title": "Staff Security Architect (Global Operations & Transportation)",
+      "url": "https://www.coupang.jobs/kr/jobs/8412883/staff-security-architect-global-operations-transportation/?gh_jid=8412883",
+      "observed_at": "2026-12-12T08:24:43+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8245005",
+      "title": "Senior Staff Platform Security Architect",
+      "url": "https://www.coupang.jobs/kr/jobs/8245005/senior-staff-platform-security-architect/?gh_jid=8245005",
+      "observed_at": "2026-12-12T08:24:43+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:7948448",
+      "title": "Staff Security Engineer (Global Operation & Transportation)",
+      "url": "https://www.coupang.jobs/kr/jobs/7948448/staff-security-engineer-global-operation-transportation/?gh_jid=7948448",
+      "observed_at": "2026-12-12T08:24:43+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8104761",
+      "title": "Director, Category Growth Marketing",
+      "url": "https://www.coupang.jobs/kr/jobs/8104761/director-category-growth-marketing/?gh_jid=8104761",
+      "observed_at": "2026-12-12T08:24:43+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8466033",
+      "title": "Staff, Technical Account Manager (Rocket Pay)",
+      "url": "https://www.coupang.jobs/kr/jobs/8466033/staff-technical-account-manager-rocket-pay/?gh_jid=8466033",
+      "observed_at": "2026-12-12T08:24:43+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "cj:https://recruit.cj.net/recruit/ko/recruit/recruit/detail.fo?zz_jo_num=8869",
+      "title": "D-4 CJ푸드빌 신입 CJ푸드빌 음성공장 베이커리 생산직 신입사원 모집 New 2026.12.10 ~ 2026.12.16",
+      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/detail.fo?zz_jo_num=8869",
+      "observed_at": "2026-12-12T08:24:43+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23547",
+      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
+      "url": "https://www.samsungcareers.com/hr/?no=23547",
+      "observed_at": "2026-12-12T08:24:43+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23523",
+      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
+      "url": "https://www.samsungcareers.com/hr/?no=23523",
+      "observed_at": "2026-12-12T08:24:43+09:00"
     }
   ]
 }

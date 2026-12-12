@@ -1,231 +1,7 @@
 {
-  "generated_at": "2026-12-12T08:31:25+09:00",
+  "generated_at": "2026-12-12T19:40:52+09:00",
   "window_days": 7,
   "events": [
-    {
-      "event": "first_discovered",
-      "id": "shinhanbank:https://shinhan.recruiter.co.kr/career/jobs/136004",
-      "title": "접수중 2027년 신한은행 동계 체험형 청년인턴 채용 D-5 2026.12.04 ~ 2026.12.10 14:00 인턴 일반채용 신입 (새 창)",
-      "url": "https://shinhan.recruiter.co.kr/career/jobs/136004",
-      "observed_at": "2026-12-05T11:28:01+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "shinhands:https://shinhands.recruiter.co.kr/app/jobnotice/view?jobnoticeSn=274587&systemKindCode=MRS2",
-      "title": "DBA 경력직 수시채용 (~채용 시 마감)",
-      "url": "https://shinhands.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=274587",
-      "observed_at": "2026-12-05T11:28:01+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/4p2vKgZe",
-      "title": "플랫폼 업무기획 담당자(시니어)",
-      "url": "https://career.kakaopaysec.com/job_posting/4p2vKgZe",
-      "observed_at": "2026-12-05T11:28:01+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8223198003",
-      "title": "토스쇼핑 집중 채용",
-      "url": "https://toss.im/career/job-detail?job_id=8223198003",
-      "observed_at": "2026-12-05T11:28:01+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7739173003",
-      "title": "토스뱅크 집중 채용",
-      "url": "https://toss.im/career/job-detail?job_id=6355421003&sub_position_id=7739173003&company=%ED%86%A0%EC%8A%A4%EB%B1%85%ED%81%AC",
-      "observed_at": "2026-12-05T11:28:01+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:6672293003",
-      "title": "토스씨엑스 채용",
-      "url": "https://toss.im/career/job-detail?job_id=6672293003&gh_src=e169b3903us&utm_source=toss_careerpage&utm_medium=banner&utm_campaign=2612_FDS",
-      "observed_at": "2026-12-05T11:28:01+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7809186003:company=%ED%86%A0%EC%8A%A4%EB%B1%85%ED%81%AC",
-      "title": "토스뱅크 채용",
-      "url": "https://toss.im/career/job-detail?job_id=7809186003&company=%ED%86%A0%EC%8A%A4%EB%B1%85%ED%81%AC",
-      "observed_at": "2026-12-05T11:28:01+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8196377003:company=%ED%86%A0%EC%8A%A4",
-      "title": "토스 집중 채용",
-      "url": "https://toss.im/career/job-detail?job_id=8196377003&company=%ED%86%A0%EC%8A%A4",
-      "observed_at": "2026-12-05T11:28:01+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:8207887003:company=%ED%86%A0%EC%8A%A4",
-      "title": "카테고리 MD (전 부문) MD 집중채용 · MD · Merchandiser · Brand Manage",
-      "url": "https://toss.im/career/job-detail?job_id=8207887003&company=%ED%86%A0%EC%8A%A4",
-      "observed_at": "2026-12-05T11:28:01+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:7657114003",
-      "title": "보훈특별채용 인재풀 등록 인재풀 · 보훈",
-      "url": "https://toss.im/career/job-detail?job_id=7997905003&sub_position_id=7657114003&company=%ED%86%A0%EC%8A%A4%EB%B1%85%ED%81%AC",
-      "observed_at": "2026-12-05T11:28:01+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "toss:5586214003:company=%ED%86%A0%EC%8A%A4%EB%B1%85%ED%81%AC",
-      "title": "수신 상품 Manager 상품기획 · 운영 · 규정 · 제도",
-      "url": "https://toss.im/career/job-detail?job_id=5586214003&company=%ED%86%A0%EC%8A%A4%EB%B1%85%ED%81%AC",
-      "observed_at": "2026-12-05T11:28:01+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "naver:30005787",
-      "title": "[네이버웹툰] 웹툰 제작 오퍼레이터 (퀄리티업·컬러링) (계약직)",
-      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005787&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=",
-      "observed_at": "2026-12-05T11:28:01+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8376991",
-      "title": "Staff Security Engineer (Vendor Security Assurance)",
-      "url": "https://www.coupang.jobs/kr/jobs/8376991/staff-security-engineer-vendor-security-assurance/?gh_jid=8376991",
-      "observed_at": "2026-12-05T11:28:01+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8351526",
-      "title": "Staff AI Engineer",
-      "url": "https://www.coupang.jobs/kr/jobs/8351526/staff-ai-engineer/?gh_jid=8351526",
-      "observed_at": "2026-12-05T11:28:01+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:7938018",
-      "title": "Staff Security Engineer (Data Security Engineering)",
-      "url": "https://www.coupang.jobs/kr/jobs/7938018/staff-security-engineer-data-security-engineering/?gh_jid=7938018",
-      "observed_at": "2026-12-05T11:28:01+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8438926",
-      "title": "[Ads Quality] Senior Staff Machine Learning Engineer I",
-      "url": "https://www.coupang.jobs/kr/jobs/8438926/ads-quality-senior-staff-machine-learning-engineer-i/?gh_jid=8438926",
-      "observed_at": "2026-12-05T11:28:01+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8225027",
-      "title": "[Ads Quality Global Ranking] Senior Staff Machine Learning Engineer I",
-      "url": "https://www.coupang.jobs/kr/jobs/8225027/ads-quality-global-ranking-senior-staff-machine-learning-engineer-i/?gh_jid=8225027",
-      "observed_at": "2026-12-05T11:28:01+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8200033",
-      "title": "Staff Data Scientist (Catalog)",
-      "url": "https://www.coupang.jobs/kr/jobs/8200033/staff-data-scientist-catalog/?gh_jid=8200033",
-      "observed_at": "2026-12-05T11:28:01+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8172668",
-      "title": "Staff IAM Engineer (IAM Architecture & Governance)",
-      "url": "https://www.coupang.jobs/kr/jobs/8172668/staff-iam-engineer-iam-architecture-governance/?gh_jid=8172668",
-      "observed_at": "2026-12-05T11:28:01+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8248650",
-      "title": "Integrated Marketing Specialist (Offline Focus)",
-      "url": "https://www.coupang.jobs/kr/jobs/8248650/integrated-marketing-specialist-offline-focus/?gh_jid=8248650",
-      "observed_at": "2026-12-05T11:28:01+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "autoever:https://career.hyundai-autoever.com/ko/o/247425",
-      "title": "[EnIT] IT PM - Robot Integration PM Enterprise IT IT PM 경력 7~20년 정규직 서울/경기 2026. 12. 28, 14:59까지 D -23",
-      "url": "https://career.hyundai-autoever.com/ko/o/247425",
-      "observed_at": "2026-12-05T11:28:01+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "autoever:https://career.hyundai-autoever.com/ko/o/245495",
-      "title": "[HMG AI 팩토리] GPUaaS 기술 관리 Core Tech(AI/DATA/Cloud/보안) [HMG AI 팩토리] 경력 8년 이상 정규직",
-      "url": "https://career.hyundai-autoever.com/ko/o/245495",
-      "observed_at": "2026-12-05T11:28:01+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "cj:https://recruit.cj.net/recruit/ko/recruit/recruit/detail.fo?zz_jo_num=8866",
-      "title": "D-5 CJ프레시웨이 경력 [CJ프레시웨이] 푸드서비스 수시채용 (영양사·조리사·서비스) New 2026.12.04 ~ 2026.12.10",
-      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/detail.fo?zz_jo_num=8866",
-      "observed_at": "2026-12-05T11:28:01+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "hanwha:20240",
-      "title": "[한화생명] 대체투자사업부 '글로벌 실물자산(부동산/인프라), PD 투자 및 운용' 경력채용(과~차장급)",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20240",
-      "observed_at": "2026-12-05T11:28:01+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "bnksec:https://careers.bnkfn.co.kr/ko/o/247461",
-      "title": "디자이너 경력직 채용 관리 IT/디지털 디지털전략 경력 3년 이상 BNK투자증권 2026. 12. 20, 14:59까지 D -15",
-      "url": "https://careers.bnkfn.co.kr/ko/o/247461",
-      "observed_at": "2026-12-05T11:28:01+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "samsung:no:23547",
-      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
-      "url": "https://www.samsungcareers.com/hr/?no=23547",
-      "observed_at": "2026-12-05T11:28:01+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "toss:4695176003",
-      "title": "Data Engineer Data ・ 데이터플랫폼 ・ Airflow ・ Hadoop 토스 외 4개 계열사",
-      "url": "https://toss.im/career/job-detail?job_id=4695176003",
-      "observed_at": "2026-12-05T11:28:01+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "toss:7858223003",
-      "title": "Developer Relations Manager DevRel ・ 기술조직문화 ・ 개발자경험 ・ 기술브랜딩 토스",
-      "url": "https://toss.im/career/job-detail?job_id=7858223003",
-      "observed_at": "2026-12-05T11:28:01+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "toss:6078684003",
-      "title": "Device Hardware Quality Engineer HW 신뢰성 검증 ・ 양산 품질 관리 ・ EMS/ODM 파트너 관리 플레이스",
-      "url": "https://toss.im/career/job-detail?job_id=6078684003",
-      "observed_at": "2026-12-05T11:28:01+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "toss:4071151003",
-      "title": "DevOps Engineer Kubernetes ・ Istio ・ CI/CD ・ Cloud Native 토스 외 3개 계열사",
-      "url": "https://toss.im/career/job-detail?job_id=4071151003",
-      "observed_at": "2026-12-05T11:28:01+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "toss:4773317003",
-      "title": "DevOps Engineer [산업기능요원/전문연구요원] 병특 ・ 개발 ・ CI/CD ・ Kubernetes 토스",
-      "url": "https://toss.im/career/job-detail?job_id=4773317003",
-      "observed_at": "2026-12-05T11:28:01+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "toss:6576715003:company=%ED%86%A0%EC%8A%A4",
-      "title": "Android Developer 개발 ・ Android ・ Kotlin 토스",
-      "url": "https://toss.im/career/job-detail?job_id=6576715003&company=%ED%86%A0%EC%8A%A4",
-      "observed_at": "2026-12-05T11:28:01+09:00"
-    },
     {
       "event": "first_discovered",
       "id": "coupang:8428609",
@@ -2298,6 +2074,27 @@
       "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
       "url": "https://www.samsungcareers.com/hr/?no=23523",
       "observed_at": "2026-12-12T08:24:43+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:7998953003",
+      "title": "ML Engineer (Ads) Ads · Retrieval · Machine Learning · 광고 토스",
+      "url": "https://toss.im/career/job-detail?job_id=7998953003&job_category=data",
+      "observed_at": "2026-12-12T19:33:53+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23547",
+      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
+      "url": "https://www.samsungcareers.com/hr/?no=23547",
+      "observed_at": "2026-12-12T19:33:53+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23523",
+      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
+      "url": "https://www.samsungcareers.com/hr/?no=23523",
+      "observed_at": "2026-12-12T19:33:53+09:00"
     }
   ]
 }

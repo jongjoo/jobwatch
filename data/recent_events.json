@@ -1,182 +1,7 @@
 {
-  "generated_at": "2026-12-12T19:40:52+09:00",
+  "generated_at": "2026-12-13T07:14:01+09:00",
   "window_days": 7,
   "events": [
-    {
-      "event": "first_discovered",
-      "id": "coupang:8428609",
-      "title": "[쿠팡] 로켓배송 스포츠용품 직매입MD/브랜드매니저 채용 (Leisure) (경력)",
-      "url": "https://www.coupang.jobs/kr/jobs/8428609/쿠팡-로켓배송-스포츠용품-직매입md브랜드매니저-채용-leisure-경력/?gh_jid=8428609",
-      "observed_at": "2026-12-05T20:18:46+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8239021",
-      "title": "Senior Staff Data Scientist",
-      "url": "https://www.coupang.jobs/kr/jobs/8239021/senior-staff-data-scientist/?gh_jid=8239021",
-      "observed_at": "2026-12-05T20:18:46+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8063701",
-      "title": "Staff Data Engineer",
-      "url": "https://www.coupang.jobs/kr/jobs/8063701/staff-data-engineer/?gh_jid=8063701",
-      "observed_at": "2026-12-05T20:18:46+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:7892589",
-      "title": "Staff Technical Program Manager - Engineering Controls & Compliance",
-      "url": "https://www.coupang.jobs/kr/jobs/7892589/staff-technical-program-manager-engineering-controls-compliance/?gh_jid=7892589",
-      "observed_at": "2026-12-05T20:18:46+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "samsung:no:23523",
-      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
-      "url": "https://www.samsungcareers.com/hr/?no=23523",
-      "observed_at": "2026-12-05T20:18:46+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "toss:6544397003",
-      "title": "Device Software Quality Engineer (Android) 엔지니어 ・ 하드웨어 플레이스",
-      "url": "https://toss.im/career/job-detail?job_id=6544397003",
-      "observed_at": "2026-12-05T20:18:46+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "toss:8009265003",
-      "title": "FDS Manager (토스앱 플랫폼 / 뱅크) FDS ・ 금융 ・ 고객관리 ・ 상담 ・ 모니터링 ・ 이상거래 씨엑스",
-      "url": "https://toss.im/career/job-detail?job_id=8009265003",
-      "observed_at": "2026-12-05T20:18:46+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "toss:5682361003",
-      "title": "Financial Systems Manager (SAP) 재무시스템 ・ 회계시스템 ・ 시스템운영 토스",
-      "url": "https://toss.im/career/job-detail?job_id=5682361003",
-      "observed_at": "2026-12-05T20:18:46+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "toss:7996773003",
-      "title": "Forward Deployed Engineer FDE ・ Forward Deployed Engineer ・ Forward Deployed 토스",
-      "url": "https://toss.im/career/job-detail?job_id=7996773003",
-      "observed_at": "2026-12-05T20:18:46+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "toss:8032705003",
-      "title": "Fraud Risk Manager 이상거래탐지시스템 ・ 리스크 ・ 결제 ・ 정산 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8032705003",
-      "observed_at": "2026-12-05T20:18:46+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "toss:6615122003",
-      "title": "Frontend Developer (보훈특별채용) 개발 ・ Frontend ・ TypeScript ・ JavaScript ・ 보훈 증권",
-      "url": "https://toss.im/career/job-detail?job_id=6615122003",
-      "observed_at": "2026-12-05T20:18:46+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "samsung:no:23523",
-      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
-      "url": "https://www.samsungcareers.com/hr/?no=23523",
-      "observed_at": "2026-12-05T20:25:11+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "toss:7545902003",
-      "title": "Frontend Platform Engineer 개발 ・ Frontend ・ TypeScript ・ JavaScript 토스 증권",
-      "url": "https://toss.im/career/job-detail?job_id=7545902003",
-      "observed_at": "2026-12-05T20:25:11+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "toss:7719156003",
-      "title": "IDC Infrastructure Engineer (Network & System) 인프라 ・ 네트워크 ・ 시스템 ・ IDC 증권",
-      "url": "https://toss.im/career/job-detail?job_id=7719156003",
-      "observed_at": "2026-12-05T20:25:11+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "toss:4270742003",
-      "title": "IDC Manager 인프라 ・ IDC 토스 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=4270742003",
-      "observed_at": "2026-12-05T20:25:11+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "toss:7497931003",
-      "title": "IT Audit Manager IT자체감사 ・ IT내부통제 토스 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=7497931003",
-      "observed_at": "2026-12-05T20:25:11+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "toss:8047098003",
-      "title": "IT Audit Team Leader IT자체감사 ・ IT내부통제 ・ IT컴플라이언스 토스",
-      "url": "https://toss.im/career/job-detail?job_id=8047098003",
-      "observed_at": "2026-12-05T20:25:11+09:00"
-    },
-    {
-      "event": "detail_recovered",
-      "id": "lg:1001513",
-      "title": "[정보보안센터] 퍼블릭 클라우드 보안 경력채용",
-      "url": "https://careers.lg.com/apply/detail?id=1001513",
-      "observed_at": "2026-12-05T22:45:08+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "samsung:no:23547",
-      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
-      "url": "https://www.samsungcareers.com/hr/?no=23547",
-      "observed_at": "2026-12-05T22:45:08+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "toss:8042416003",
-      "title": "IT Governance Manager IT거버넌스 ・ 협력사점검 ・ 업무위수탁 ・ 제3자리스크 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=8042416003",
-      "observed_at": "2026-12-05T22:45:08+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "toss:6600650003",
-      "title": "ML Backend Engineer ML ・ Backend ・ Python ・ 모델서빙 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=6600650003",
-      "observed_at": "2026-12-05T22:45:08+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "toss:6620395003",
-      "title": "Network Software Engineer golang ・ 백엔드 ・ 제로트러스트 ・ 네트워크 토스",
-      "url": "https://toss.im/career/job-detail?job_id=6620395003",
-      "observed_at": "2026-12-05T22:45:08+09:00"
-    },
-    {
-      "event": "detail_recovered",
-      "id": "toss:4071141003",
-      "title": "Server Developer Kotlin ・ Java ・ Spring ・ Backend 토스 외 6개 계열사",
-      "url": "https://toss.im/career/job-detail?job_id=4071141003",
-      "observed_at": "2026-12-05T22:45:08+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "toss:6095529003",
-      "title": "Server Developer (Ads) Kotlin ・ Java ・ Spring ・ Backend 토스",
-      "url": "https://toss.im/career/job-detail?job_id=6095529003",
-      "observed_at": "2026-12-05T22:45:08+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "toss:6085421003",
-      "title": "Server Developer (Commerce) Kotlin ・ Java ・ Spring ・ Backend 토스",
-      "url": "https://toss.im/career/job-detail?job_id=6085421003",
-      "observed_at": "2026-12-05T22:45:08+09:00"
-    },
     {
       "event": "detail_changed_review",
       "id": "lg:1002216",
@@ -2095,6 +1920,13 @@
       "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
       "url": "https://www.samsungcareers.com/hr/?no=23523",
       "observed_at": "2026-12-12T19:33:53+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:7992223003",
+      "title": "ML Engineer (Commerce) Machine Learning · MLE · 모델 서빙 토스",
+      "url": "https://toss.im/career/job-detail?job_id=7992223003&job_category=data",
+      "observed_at": "2026-12-13T07:06:57+09:00"
     }
   ]
 }

@@ -1,105 +1,7 @@
 {
-  "generated_at": "2026-12-14T06:35:41+09:00",
+  "generated_at": "2026-12-14T18:06:23+09:00",
   "window_days": 7,
   "events": [
-    {
-      "event": "first_discovered",
-      "id": "lg:1001677",
-      "title": "[LG CNS] 생명보험/손해보험/증권부문 모집 (경력)",
-      "url": "https://careers.lg.com/apply/detail?id=1001677",
-      "observed_at": "2026-12-07T10:53:24+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "lg:1002309",
-      "title": "[Consumer부문] 전남소매영업팀 회계/정산 계약직 채용",
-      "url": "https://careers.lg.com/apply/detail?id=1002309",
-      "observed_at": "2026-12-07T10:53:24+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8245219",
-      "title": "[Coupang] Senior Manager, HRM",
-      "url": "https://www.coupang.jobs/kr/jobs/8245219/coupang-senior-manager-hrm/?gh_jid=8245219",
-      "observed_at": "2026-12-07T10:53:24+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8188914",
-      "title": "Senior Product Manager - Coupang Play",
-      "url": "https://www.coupang.jobs/kr/jobs/8188914/senior-product-manager-coupang-play/?gh_jid=8188914",
-      "observed_at": "2026-12-07T10:53:24+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/214255",
-      "title": "글로벌B2B 리테일 운영 담당자 영업 리테일운영 경력 3~7년 정규직 CJ올리브영",
-      "url": "https://career.oliveyoung.com/ko/o/214255",
-      "observed_at": "2026-12-07T10:53:24+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "hanwha:20260",
-      "title": "[한화63시티] 기술지원팀 전기부문 경력 채용 (계약직)",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20260",
-      "observed_at": "2026-12-07T10:53:24+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "hanwha:20256",
-      "title": "[한화토탈에너지스] 2026년 NCC, PP공장 생산운전 전문직 경력사원 채용",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20256",
-      "observed_at": "2026-12-07T10:53:24+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "hanwha:20249",
-      "title": "[한화투자증권] 투자금융2팀 인수금융 경력 채용",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20249",
-      "observed_at": "2026-12-07T10:53:24+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "hanwha:20245",
-      "title": "(주)한화 글로벌부문 ESH실 안전보건기획 팀장 채용",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20245",
-      "observed_at": "2026-12-07T10:53:24+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "hanwha:20247",
-      "title": "[한화생명] 대체투자사업부 '국내 실물자산(부동산/인프라), 인수금융 투자 및 운용' 경력채용(과~차장급)",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20247",
-      "observed_at": "2026-12-07T10:53:24+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "hanwha:20240",
-      "title": "[한화생명] 대체투자사업부 '글로벌 실물자산(부동산/인프라), PD 투자 및 운용' 경력채용(과~차장급)",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20240",
-      "observed_at": "2026-12-07T10:53:24+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "samsung:no:23547",
-      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
-      "url": "https://www.samsungcareers.com/hr/?no=23547",
-      "observed_at": "2026-12-07T10:53:24+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "samsung:no:23523",
-      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
-      "url": "https://www.samsungcareers.com/hr/?no=23523",
-      "observed_at": "2026-12-07T10:53:24+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "lg:1002288",
-      "title": "[비즈테크아이] QMS 구축 프로젝트 분석/설계 담당자 모집 (경력)",
-      "url": "https://careers.lg.com/apply/detail?id=1002288",
-      "observed_at": "2026-12-07T10:53:24+09:00"
-    },
     {
       "event": "first_discovered",
       "id": "lg:1002490",
@@ -1549,6 +1451,125 @@
       "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
       "url": "https://www.samsungcareers.com/hr/?no=23523",
       "observed_at": "2026-12-14T06:28:51+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "lg:1002500",
+      "title": "[CHO부문] 체험형(채용비연계형) 대학생 인턴 _ 채용브랜딩 / HR AX D-20 인턴",
+      "url": "https://careers.lg.com/apply/detail?id=1002500",
+      "observed_at": "2026-12-14T17:59:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/Tn0YNay5",
+      "title": "QA 엔지니어(시니어)",
+      "url": "https://career.kakaopaysec.com/job_posting/Tn0YNay5",
+      "observed_at": "2026-12-14T17:59:39+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:5398782003",
+      "title": "Network Security Engineer 인프라 · 네트워크 · 방화벽 · 보안 증권",
+      "url": "https://toss.im/career/job-detail?job_id=5398782003&job_category=engineering",
+      "observed_at": "2026-12-14T17:59:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8257912",
+      "title": "[쿠팡이츠서비스] Rider Marketing Team Lead (Supply Marketing)",
+      "url": "https://www.coupang.jobs/kr/jobs/8257912/쿠팡이츠서비스-rider-marketing-team-lead-supply-marketing/?gh_jid=8257912",
+      "observed_at": "2026-12-14T17:59:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8275787",
+      "title": "[쿠팡풀필먼트서비스] 물류센터 운영 및 공정 관리자 (양지4센터)",
+      "url": "https://www.coupang.jobs/kr/jobs/8275787/쿠팡풀필먼트서비스-물류센터-운영-및-공정-관리자-양지4센터/?gh_jid=8275787",
+      "observed_at": "2026-12-14T17:59:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8179121",
+      "title": "[쿠팡풀필먼트서비스] 물류센터 운영 및 공정 관리자 (용인5센터)",
+      "url": "https://www.coupang.jobs/kr/jobs/8179121/쿠팡풀필먼트서비스-물류센터-운영-및-공정-관리자-용인5센터/?gh_jid=8179121",
+      "observed_at": "2026-12-14T17:59:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8404803",
+      "title": "Director, Linehaul Operation",
+      "url": "https://www.coupang.jobs/kr/jobs/8404803/director-linehaul-operation/?gh_jid=8404803",
+      "observed_at": "2026-12-14T17:59:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8475776",
+      "title": "Senior Total Rewards Specialist",
+      "url": "https://www.coupang.jobs/kr/jobs/8475776/senior-total-rewards-specialist/?gh_jid=8475776",
+      "observed_at": "2026-12-14T17:59:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8073903",
+      "title": "Senior Linehaul Manager - Middle Mile Transportation",
+      "url": "https://www.coupang.jobs/kr/jobs/8073903/senior-linehaul-manager-middle-mile-transportation/?gh_jid=8073903",
+      "observed_at": "2026-12-14T17:59:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8302815",
+      "title": "Staff Backend Engineer",
+      "url": "https://www.coupang.jobs/kr/jobs/8302815/staff-backend-engineer/?gh_jid=8302815",
+      "observed_at": "2026-12-14T17:59:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8394834",
+      "title": "Category Selection 전략 기획 & PM",
+      "url": "https://www.coupang.jobs/kr/jobs/8394834/category-selection-전략-기획-pm/?gh_jid=8394834",
+      "observed_at": "2026-12-14T17:59:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8358203",
+      "title": "[쿠팡] 로켓배송 직매입 BM/MD (신선식품)",
+      "url": "https://www.coupang.jobs/kr/jobs/8358203/쿠팡-로켓배송-직매입-bmmd-신선식품/?gh_jid=8358203",
+      "observed_at": "2026-12-14T17:59:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8484178",
+      "title": "Principal, Brand Management (로켓배송 Fruit MD)",
+      "url": "https://www.coupang.jobs/kr/jobs/8484178/principal-brand-management-로켓배송-fruit-md/?gh_jid=8484178",
+      "observed_at": "2026-12-14T17:59:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8466414",
+      "title": "[쿠팡] Ads 라이브 커머스 PD(계약직)",
+      "url": "https://www.coupang.jobs/kr/jobs/8466414/쿠팡-ads-라이브-커머스-pd-계약직/?gh_jid=8466414",
+      "observed_at": "2026-12-14T17:59:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8472675",
+      "title": "Staff Back-end Engineer (Security Service Engineering)",
+      "url": "https://www.coupang.jobs/kr/jobs/8472675/staff-back-end-engineer-security-service-engineering/?gh_jid=8472675",
+      "observed_at": "2026-12-14T17:59:39+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23547",
+      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
+      "url": "https://www.samsungcareers.com/hr/?no=23547",
+      "observed_at": "2026-12-14T17:59:39+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23523",
+      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
+      "url": "https://www.samsungcareers.com/hr/?no=23523",
+      "observed_at": "2026-12-14T17:59:39+09:00"
     }
   ]
 }

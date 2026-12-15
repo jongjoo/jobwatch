@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:06:23+09:00",
+  "generated_at": "2026-12-15T10:40:04+09:00",
   "window_days": 7,
   "events": [
     {
@@ -1570,6 +1570,116 @@
       "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
       "url": "https://www.samsungcareers.com/hr/?no=23523",
       "observed_at": "2026-12-14T17:59:39+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "toss:8231415003",
+      "title": "IDC Infrastructure Engineer 인프라 · IDC 토스",
+      "url": "https://toss.im/career/job-detail?job_id=8231415003&job_category=engineering",
+      "observed_at": "2026-12-15T10:33:50+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8280199",
+      "title": "[쿠팡] 카탈로그 정책 담당자 (경력 1년 이상)",
+      "url": "https://www.coupang.jobs/kr/jobs/8280199/쿠팡-카탈로그-정책-담당자-경력-1년-이상/?gh_jid=8280199",
+      "observed_at": "2026-12-15T10:33:50+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8475880",
+      "title": "[쿠팡CFS] 물류센터 물리보안 담당자(Security&Loss Prevention) (인천4센터)",
+      "url": "https://www.coupang.jobs/kr/jobs/8475880/쿠팡cfs-물류센터-물리보안-담당자-securityloss-prevention-인천4센터/?gh_jid=8475880",
+      "observed_at": "2026-12-15T10:33:50+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8475878",
+      "title": "[쿠팡CFS] 물류센터 물리보안 담당자(Security&Loss Prevention) (이천2센터)",
+      "url": "https://www.coupang.jobs/kr/jobs/8475878/쿠팡cfs-물류센터-물리보안-담당자-securityloss-prevention-이천2센터/?gh_jid=8475878",
+      "observed_at": "2026-12-15T10:33:50+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8475882",
+      "title": "[쿠팡CFS] 물류센터 물리보안 담당자(Security&Loss Prevention) (안산2센터)",
+      "url": "https://www.coupang.jobs/kr/jobs/8475882/쿠팡cfs-물류센터-물리보안-담당자-securityloss-prevention-안산2센터/?gh_jid=8475882",
+      "observed_at": "2026-12-15T10:33:50+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8485004",
+      "title": "Sr. Manager, HRBP",
+      "url": "https://www.coupang.jobs/kr/jobs/8485004/sr-manager-hrbp/?gh_jid=8485004",
+      "observed_at": "2026-12-15T10:33:50+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8175796",
+      "title": "[쿠팡이츠서비스] 자동화 Tech Program Manager (Business & Operations)",
+      "url": "https://www.coupang.jobs/kr/jobs/8175796/쿠팡이츠서비스-자동화-tech-program-manager-business-operations/?gh_jid=8175796",
+      "observed_at": "2026-12-15T10:33:50+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8484557",
+      "title": "[쿠팡CFS] 2026 하반기 고교졸업자 물류사원 공개 채용",
+      "url": "https://www.coupang.jobs/kr/jobs/8484557/쿠팡cfs-2026-하반기-고교졸업자-물류사원-공개-채용/?gh_jid=8484557",
+      "observed_at": "2026-12-15T10:33:50+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "cj:https://recruit.cj.net/recruit/ko/recruit/recruit/detail.fo?zz_jo_num=8872",
+      "title": "D-13 CJ푸드빌 신입·경력 [CJ푸드빌] 커먼이츠(신규브랜드) 인턴매니저(신입/경력 무관) 모집 New 2026.12.14 ~ 2026.12.28",
+      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/detail.fo?zz_jo_num=8872",
+      "observed_at": "2026-12-15T10:33:50+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "hanwha:20279",
+      "title": "[한화모멘텀㈜] 특허 및 지식재산(IP) 관리 경력 채용",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20279",
+      "observed_at": "2026-12-15T10:33:50+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "hanwha:20266",
+      "title": "[한화솔루션 큐셀] 탠덤 모듈 공정관리 엔지니어 채용(진천 근무)",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20266",
+      "observed_at": "2026-12-15T10:33:50+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23547",
+      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
+      "url": "https://www.samsungcareers.com/hr/?no=23547",
+      "observed_at": "2026-12-15T10:33:50+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "toss:4521687003",
+      "title": "서버 개발자 (Platform)",
+      "url": "https://toss.im/career/job-detail?job_id=4521687003",
+      "observed_at": "2026-12-15T10:33:50+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23523",
+      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
+      "url": "https://www.samsungcareers.com/hr/?no=23523",
+      "observed_at": "2026-12-15T10:33:50+09:00"
+    },
+    {
+      "event": "first_list_only_discovery",
+      "id": "samsung:list:72f823db1f575605d46d",
+      "title": "삼성E&A 프로젝트계약직 경력사원 채용(사업, 설계, 시공, 안전/보건, 품질)",
+      "url": "https://www.samsungcareers.com/hr/?ty=B",
+      "source": "samsung",
+      "observed_at": "2026-12-15T10:33:50+09:00",
+      "deadline": "2026-12-28",
+      "start_date": "2026-12-15",
+      "list_role_hint": null,
+      "application": "unverified"
     }
   ]
 }

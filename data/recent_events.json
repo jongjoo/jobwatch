@@ -1,154 +1,7 @@
 {
-  "generated_at": "2026-12-16T18:19:34+09:00",
+  "generated_at": "2026-12-17T10:32:22+09:00",
   "window_days": 7,
   "events": [
-    {
-      "event": "first_discovered",
-      "id": "lg:1002501",
-      "title": "[Consumer부문] 강남영업추진팀 회계/정산 계약직 채용",
-      "url": "https://careers.lg.com/apply/detail?id=1002501",
-      "observed_at": "2026-12-10T05:52:50+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "lg:1002441",
-      "title": "[VS본부] 차량용 차세대 통신(Smart Antenna·5G/6G) 분야 경력 채용",
-      "url": "https://careers.lg.com/apply/detail?id=1002441",
-      "observed_at": "2026-12-10T05:52:50+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "toss:7922647003",
-      "title": "IT Strategy Manager IT기획 · IT전략 · 기술전략 토스",
-      "url": "https://toss.im/career/job-detail?job_id=7922647003&sub_position_id=7922647003&company=%ED%86%A0%EC%8A%A4&job_category=engineering",
-      "observed_at": "2026-12-10T05:52:50+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "naver:30005773",
-      "title": "[NAVER CLOUD] LINE WORKS AI Infrastructure Operations Engineer (경력)",
-      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005773&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=",
-      "observed_at": "2026-12-10T05:52:50+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8210320",
-      "title": "Catalog Process Engineer",
-      "url": "https://www.coupang.jobs/kr/jobs/8210320/catalog-process-engineer/?gh_jid=8210320",
-      "observed_at": "2026-12-10T05:52:50+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8418706",
-      "title": "Director, Global Security_Governance & Program Management",
-      "url": "https://www.coupang.jobs/kr/jobs/8418706/director-global-security_governance-program-management/?gh_jid=8418706",
-      "observed_at": "2026-12-10T05:52:50+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8416425",
-      "title": "[쿠팡] 광고 영업 팀장 (중소형 광고주)",
-      "url": "https://www.coupang.jobs/kr/jobs/8416425/쿠팡-광고-영업-팀장-중소형-광고주/?gh_jid=8416425",
-      "observed_at": "2026-12-10T05:52:50+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8465627",
-      "title": "Staff IT Operations Engineer",
-      "url": "https://www.coupang.jobs/kr/jobs/8465627/staff-it-operations-engineer/?gh_jid=8465627",
-      "observed_at": "2026-12-10T05:52:50+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8445081",
-      "title": "Director, Product Design – Ads UX",
-      "url": "https://www.coupang.jobs/kr/jobs/8445081/director-product-design-ads-ux/?gh_jid=8445081",
-      "observed_at": "2026-12-10T05:52:50+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8461244",
-      "title": "Director, Product Management – Ads",
-      "url": "https://www.coupang.jobs/kr/jobs/8461244/director-product-management-ads/?gh_jid=8461244",
-      "observed_at": "2026-12-10T05:52:50+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "autoever:https://career.hyundai-autoever.com/ko/o/247972",
-      "title": "[SDx] IT PM - 물류 자동화설비 및 시스템 구축, SI 프로젝트 관리 SDx(스마트제조) Project Manager 경력 10년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -18",
-      "url": "https://career.hyundai-autoever.com/ko/o/247972",
-      "observed_at": "2026-12-10T05:52:50+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "autoever:https://career.hyundai-autoever.com/ko/o/239563",
-      "title": "[EnIT] 그룹웨어 시스템 운영 및 개발 (금융) Enterprise IT Solution Developer 경력 3년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -18",
-      "url": "https://career.hyundai-autoever.com/ko/o/239563",
-      "observed_at": "2026-12-10T05:52:50+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "autoever:https://career.hyundai-autoever.com/ko/o/237978",
-      "title": "[EnIT] 정보보안 솔루션 구축 및 운영 (금융) Enterprise IT [04] VehicleIT검증 Project Manager 경력 10년 이상 정규직 서울/경기 2026. 12. 28, 14:59까지 D -18",
-      "url": "https://career.hyundai-autoever.com/ko/o/237978",
-      "observed_at": "2026-12-10T05:52:50+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/248004",
-      "title": "도심물류매장 MFC 운영(무기계약직) - 안양점 물류 MFC운영 신입 계약직 MFC 안양",
-      "url": "https://career.oliveyoung.com/ko/o/248004",
-      "observed_at": "2026-12-10T05:52:50+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/248003",
-      "title": "도심물류매장 MFC 운영(무기계약직) - 송파점 물류 MFC운영 신입 계약직 MFC 송파",
-      "url": "https://career.oliveyoung.com/ko/o/248003",
-      "observed_at": "2026-12-10T05:52:50+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/248002",
-      "title": "도심물류매장 MFC 운영(무기계약직) - 성남점 물류 MFC운영 신입 계약직 MFC 성남",
-      "url": "https://career.oliveyoung.com/ko/o/248002",
-      "observed_at": "2026-12-10T05:52:50+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/248000",
-      "title": "도심물류매장 MFC 운영(무기계약직) - 경주점 물류 MFC운영 신입 계약직 MFC 경주",
-      "url": "https://career.oliveyoung.com/ko/o/248000",
-      "observed_at": "2026-12-10T05:52:50+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/247999",
-      "title": "도심물류매장 MFC 운영(무기계약직) - 오산점 물류 MFC운영 신입 계약직 MFC 오산",
-      "url": "https://career.oliveyoung.com/ko/o/247999",
-      "observed_at": "2026-12-10T05:52:50+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "oliveyoung:https://career.oliveyoung.com/ko/o/247998",
-      "title": "도심물류매장 MFC 운영(무기계약직) - 고양점 물류 MFC운영 신입 계약직 MFC 고양",
-      "url": "https://career.oliveyoung.com/ko/o/247998",
-      "observed_at": "2026-12-10T05:52:50+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "cj:https://recruit.cj.net/recruit/ko/recruit/recruit/detail.fo?zz_jo_num=8868",
-      "title": "D-5 CJ올리브영 신입 [CJ올리브영] 매장 신입 직원(CURATOR) 모집(일반전형) New 2026.12.09 ~ 2026.12.15",
-      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/detail.fo?zz_jo_num=8868",
-      "observed_at": "2026-12-10T05:52:50+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "hanwha:20225",
-      "title": "한화시스템 유무인복합체계 개발 분야 경력사원 채용",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20225",
-      "observed_at": "2026-12-10T05:52:50+09:00"
-    },
     {
       "event": "first_discovered",
       "id": "lg:1002492",
@@ -1367,6 +1220,118 @@
       "title": "Backend Engineer (Recommendation) Engineer 경력 5년 이상 정규직 넥스트증권 강남 오피스",
       "url": "https://nextsecurities.career.greetinghr.com/ko/o/248804",
       "observed_at": "2026-12-16T18:12:35+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "lg:1001393",
+      "title": "[CTO] DevOps(클라우드컴퓨팅) 경력채용",
+      "url": "https://careers.lg.com/apply/detail?id=1001393",
+      "observed_at": "2026-12-17T10:25:52+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "lg:1001537",
+      "title": "[CTO] Application Architect 경력채용",
+      "url": "https://careers.lg.com/apply/detail?id=1001537",
+      "observed_at": "2026-12-17T10:25:52+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "lg:1001889",
+      "title": "[정보보안센터] AI보안 담당자 경력채용",
+      "url": "https://careers.lg.com/apply/detail?id=1001889",
+      "observed_at": "2026-12-17T10:25:52+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "lg:1002035",
+      "title": "[CTO] ixi O mVoIP 내재화 개발 PM 경력 채용",
+      "url": "https://careers.lg.com/apply/detail?id=1002035",
+      "observed_at": "2026-12-17T10:25:52+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "lg:1002050",
+      "title": "[정보보안센터] 무선망 보안 엔지니어 신입(석/박사)/경력 채용",
+      "url": "https://careers.lg.com/apply/detail?id=1002050",
+      "observed_at": "2026-12-17T10:25:52+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "lg:1002298",
+      "title": "[정보보안센터] 보안사업지원 TF 리더 경력채용",
+      "url": "https://careers.lg.com/apply/detail?id=1002298",
+      "observed_at": "2026-12-17T10:25:52+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:8236659003",
+      "title": "AI Engineer Machine Learning · AI · LLM 토스 증권",
+      "url": "https://toss.im/career/job-detail?job_id=8236659003&job_category=data",
+      "observed_at": "2026-12-17T10:25:52+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8258113",
+      "title": "[쿠팡] 리테일 운영기획 매니저 (프로세스 개선 및 AI 활용)",
+      "url": "https://www.coupang.jobs/kr/jobs/8258113/쿠팡-리테일-운영기획-매니저-프로세스-개선-및-ai-활용/?gh_jid=8258113",
+      "observed_at": "2026-12-17T10:25:52+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8493256",
+      "title": "Staff Network Engineer",
+      "url": "https://www.coupang.jobs/kr/jobs/8493256/staff-network-engineer/?gh_jid=8493256",
+      "observed_at": "2026-12-17T10:25:52+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8493254",
+      "title": "Senior Staff Network Engineer - Enterprise Firewall Architect",
+      "url": "https://www.coupang.jobs/kr/jobs/8493254/senior-staff-network-engineer-enterprise-firewall-architect/?gh_jid=8493254",
+      "observed_at": "2026-12-17T10:25:52+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8190065",
+      "title": "[쿠팡로지스틱스서비스] 안전관리자 (화성2 캠프)",
+      "url": "https://www.coupang.jobs/kr/jobs/8190065/쿠팡로지스틱스서비스-안전관리자-화성2-캠프/?gh_jid=8190065",
+      "observed_at": "2026-12-17T10:25:52+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8432746",
+      "title": "Staff, System Engineer (FC System Architect)",
+      "url": "https://www.coupang.jobs/kr/jobs/8432746/staff-system-engineer-fc-system-architect/?gh_jid=8432746",
+      "observed_at": "2026-12-17T10:25:52+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8491755",
+      "title": "[쿠팡] 사내 변호사 (Commerce Strategy)",
+      "url": "https://www.coupang.jobs/kr/jobs/8491755/쿠팡-사내-변호사-commerce-strategy/?gh_jid=8491755",
+      "observed_at": "2026-12-17T10:25:52+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8472791",
+      "title": "[쿠팡풀필먼트서비스] 공인노무사",
+      "url": "https://www.coupang.jobs/kr/jobs/8472791/쿠팡풀필먼트서비스-공인노무사/?gh_jid=8472791",
+      "observed_at": "2026-12-17T10:25:52+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "hanwha:20275",
+      "title": "[한화투자증권] 디지털 자산관리(고액자산가 자산관리) 경력 채용",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20275",
+      "observed_at": "2026-12-17T10:25:52+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "hanwha:20288",
+      "title": "한화문화재단, 퐁피두센터 한화 아트상품 AMD 채용",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20288",
+      "observed_at": "2026-12-17T10:25:52+09:00"
     }
   ]
 }

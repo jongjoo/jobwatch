@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:53:31+09:00",
+  "generated_at": "2026-12-17T20:30:50+09:00",
   "window_days": 7,
   "events": [
     {
@@ -1327,6 +1327,27 @@
       "title": "IT Admin Security 경력 2년 이상 정규직 넥스트증권 여의도 본사",
       "url": "https://nextsecurities.career.greetinghr.com/ko/o/248857",
       "observed_at": "2026-12-17T18:46:33+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "lg:1001889",
+      "title": "[정보보안센터] AI보안 담당자 경력채용",
+      "url": "https://careers.lg.com/apply/detail?id=1001889",
+      "observed_at": "2026-12-17T20:23:16+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:4700949003",
+      "title": "Site Reliability Engineer MSA · Kubernetes · Kotlin · Java 토스 뱅크 플레이스",
+      "url": "https://toss.im/career/job-detail?job_id=4700949003&job_category=engineering",
+      "observed_at": "2026-12-17T20:23:16+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23547",
+      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
+      "url": "https://www.samsungcareers.com/hr/?no=23547",
+      "observed_at": "2026-12-17T20:23:16+09:00"
     }
   ]
 }

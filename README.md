@@ -1,6 +1,10 @@
 # JobWatch
 
-Public recruitment discovery and history collector. Runs at 07:20 and 17:20 KST using standard GitHub-hosted runners. No private APIs, paid services, credentials, or personal profiles are required.
+Public recruitment discovery and history collector. Uses standard GitHub-hosted runners. Primary collection is scheduled for 05:17 and 15:17 KST with backup and recovery triggers; see [AGENTS.md](AGENTS.md) for the current slot contract. No private APIs, paid services, credentials, or personal profiles are required.
+
+## Operations
+
+[AGENTS.md](AGENTS.md) is the short operating contract. [docs/BRIEFING.md](docs/BRIEFING.md) is loaded only on briefing rounds. Official sources and third-party discovery rules are maintained in `sources.json` and `discovery_sources.json`. Keep private matching preferences in the automation rather than this repository.
 
 ## Data
 

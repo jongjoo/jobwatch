@@ -7,6 +7,7 @@ on:
       - 'collector.py'
       - 'schedule_gate.py'
       - 'reliability.py'
+      - 'health_index.py'
       - 'adapters/**'
       - 'sources.json'
       - 'tests/**'
@@ -18,6 +19,7 @@ on:
       - 'collector.py'
       - 'schedule_gate.py'
       - 'reliability.py'
+      - 'health_index.py'
       - 'adapters/**'
       - 'sources.json'
       - 'tests/**'
@@ -127,12 +129,20 @@ jobs:
           if [ -f data/report_index.json ]; then
             python -c 'import json; d=json.load(open("data/report_index.json")); print("::warning::Collection status: %s, sources with links: %s/%s; overall recall not measured" % (d["collection_status"],d["list_sources_with_items"],d["source_count"]))'
           fi
+      - name: Build compact operations health
+        id: health
+        if: steps.collect.outcome == 'success'
+        env:
+          MODE: ${{ steps.gate_final.outputs.mode }}
+        run: python health_index.py --run-id "$GITHUB_RUN_ID" --code-sha "$(git rev-parse HEAD)" --mode "$MODE"
       - name: Save evidence and history
         if: ${{ always() && steps.collect.outcome == 'success' }}
         run: |
           git config user.name 'jobwatch-bot'
           git config user.email 'jobwatch-bot@users.noreply.github.com'
           git add data/state.json data/latest.json data/latest.md data/report_index.json data/recent_events.json data/history
+          # A failed projection must not prevent saving validated existing reports.
+          if [ "${{ steps.health.outcome }}" = "success" ]; then git add data/health.json; fi
           for p in data/report_morning.json data/report_evening.json; do
             if [ -f "$p" ]; then git add "$p"; fi
           done

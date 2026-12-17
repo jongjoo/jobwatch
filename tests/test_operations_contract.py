@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def test_runbook_entry_points_exist():
     runbook = (ROOT / "AGENTS.md").read_text(encoding="utf-8")
-    for path in ("docs/BRIEFING.md", "sources.json", "discovery_sources.json"):
+    for path in ("docs/BRIEFING.md", "docs/ROADMAP.md", "sources.json", "discovery_sources.json"):
         assert path in runbook
         assert (ROOT / path).is_file()
 

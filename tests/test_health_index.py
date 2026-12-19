@@ -63,6 +63,8 @@ def test_mismatched_run_and_slot_never_overwrite_previous_health(tmp_path):
     dump(tmp_path, "report_morning.json", snapshot(run="9"))
     with pytest.raises(ValueError, match="current execution"):
         write_health(tmp_path, "9", "abc", "morning")
+    with pytest.raises(ValueError, match="current execution"):
+        write_health(tmp_path, "10", "wrong-revision", "morning")
     with pytest.raises(ValueError, match="report and index differ"):
         write_health(tmp_path, "10", "abc", "morning")
     assert old.read_bytes() == before

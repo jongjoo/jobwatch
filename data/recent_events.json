@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T08:50:28+09:00",
+  "generated_at": "2026-12-19T18:18:16+09:00",
   "window_days": 7,
   "events": [
     {
@@ -1376,6 +1376,27 @@
       "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
       "url": "https://www.samsungcareers.com/hr/?no=23523",
       "observed_at": "2026-12-19T08:44:02+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "lg:1002050",
+      "title": "[정보보안센터] 무선망 보안 엔지니어 신입(석/박사)/경력 채용",
+      "url": "https://careers.lg.com/apply/detail?id=1002050",
+      "observed_at": "2026-12-19T18:10:07+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:7884532003",
+      "title": "이체/출납 도메인 운영 Manager 증권 · 서비스/상품기획&운영 · 이체출납 · 원장 · 업무개발",
+      "url": "https://toss.im/career/job-detail?job_id=7884532003&sub_position_id=7884532003&company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C",
+      "observed_at": "2026-12-19T18:10:07+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23547",
+      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
+      "url": "https://www.samsungcareers.com/hr/?no=23547",
+      "observed_at": "2026-12-19T18:10:07+09:00"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T20:51:00+09:00",
+  "updated_at": "2026-12-19T18:09:40+09:00",
   "jobs": {
     "https://www.samsungcareers.com/hr/?no=23547": {
       "company": "삼성생명",
@@ -278,6 +278,20 @@
       "verification_status": "official_index_detail_application_unverified",
       "evidence_urls": [
         "https://careers.lg.com/apply/detail?id=1002288"
+      ]
+    },
+    "https://career.kakaopaysec.com/job_posting/iWWBkQ7Z": {
+      "company": "카카오페이증권",
+      "title": "워크플랫폼 백엔드 개발자(시니어)",
+      "url": "https://career.kakaopaysec.com/job_posting/iWWBkQ7Z",
+      "first_seen": "2026-12-19T18:00:46+09:00",
+      "last_checked_at": "2026-12-19T18:09:40+09:00",
+      "posted_date": null,
+      "deadline": null,
+      "employment": "정규직",
+      "verification_status": "official_detail_verified_application_unverified",
+      "evidence_urls": [
+        "https://career.kakaopaysec.com/job_posting/iWWBkQ7Z"
       ]
     }
   }

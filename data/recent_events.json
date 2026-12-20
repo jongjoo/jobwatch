@@ -1,42 +1,7 @@
 {
-  "generated_at": "2026-12-20T08:09:56+09:00",
+  "generated_at": "2026-12-20T21:14:43+09:00",
   "window_days": 7,
   "events": [
-    {
-      "event": "detail_first_verified",
-      "id": "toss:7825079003",
-      "title": "ML Engineer Machine Learning · MLE · CSS 토스 뱅크 증권",
-      "url": "https://toss.im/career/job-detail?job_id=7825079003&job_category=data",
-      "observed_at": "2026-12-13T17:36:28+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "hanwha:20251",
-      "title": "[공고연장][판교R&D센터] 우주용 태양광 어레이(PVA) 공정 및 구조 개발",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20251",
-      "observed_at": "2026-12-13T17:36:28+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "hanwha:20250",
-      "title": "[공고연장][판교R&D센터] 우주용 태양전지 CIC/SCA 공정 및 구조 개발",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20250",
-      "observed_at": "2026-12-13T17:36:28+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "hanwha:20225",
-      "title": "한화시스템 유무인복합체계 개발 분야 경력사원 채용",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20225",
-      "observed_at": "2026-12-13T17:36:28+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "hanwha:20223",
-      "title": "한화시스템 서보시스템 엔지니어 경력사원 채용",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20223",
-      "observed_at": "2026-12-13T17:36:28+09:00"
-    },
     {
       "event": "detail_first_verified",
       "id": "toss:4071172003",
@@ -1404,6 +1369,20 @@
       "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
       "url": "https://www.samsungcareers.com/hr/?no=23523",
       "observed_at": "2026-12-20T08:03:38+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23547",
+      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
+      "url": "https://www.samsungcareers.com/hr/?no=23547",
+      "observed_at": "2026-12-20T21:08:30+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:8061646003",
+      "title": "IT SOX Manager 재무 ・ IT SOX ・ ITGC ・ 내부회계 증권",
+      "url": "https://toss.im/career/job-detail?job_id=8061646003",
+      "observed_at": "2026-12-20T21:08:30+09:00"
     }
   ]
 }

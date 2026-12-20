@@ -1,98 +1,7 @@
 {
-  "generated_at": "2026-12-20T21:14:43+09:00",
+  "generated_at": "2026-12-21T08:44:38+09:00",
   "window_days": 7,
   "events": [
-    {
-      "event": "detail_first_verified",
-      "id": "toss:4071172003",
-      "title": "Network Engineer 인프라 · 네트워크 · 스위치 · 방화벽 토스 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=4071172003&job_category=engineering",
-      "observed_at": "2026-12-14T06:28:51+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8364554",
-      "title": "Director, Back-end Engineering",
-      "url": "https://www.coupang.jobs/kr/jobs/8364554/director-back-end-engineering/?gh_jid=8364554",
-      "observed_at": "2026-12-14T06:28:51+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8317376",
-      "title": "Product Manager (1 year Contract)",
-      "url": "https://www.coupang.jobs/kr/jobs/8317376/product-manager-1-year-contract/?gh_jid=8317376",
-      "observed_at": "2026-12-14T06:28:51+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8398456",
-      "title": "[쿠팡] 이츠 로켓나우 상품·프로모션 마케팅 기획자",
-      "url": "https://www.coupang.jobs/kr/jobs/8398456/쿠팡-이츠-로켓나우-상품-프로모션-마케팅-기획자/?gh_jid=8398456",
-      "observed_at": "2026-12-14T06:28:51+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8287891",
-      "title": "[쿠팡] 물류부동산 개발 및 투자 전문가 채용",
-      "url": "https://www.coupang.jobs/kr/jobs/8287891/쿠팡-물류부동산-개발-및-투자-전문가-채용/?gh_jid=8287891",
-      "observed_at": "2026-12-14T06:28:51+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8455844",
-      "title": "[쿠팡] 부동산 자금조달 및 자산유동화 담당자 채용 (Corporate Real Estate Finance)",
-      "url": "https://www.coupang.jobs/kr/jobs/8455844/쿠팡-부동산-자금조달-및-자산유동화-담당자-채용-corporate-real-estate-finance/?gh_jid=8455844",
-      "observed_at": "2026-12-14T06:28:51+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "hanwha:20277",
-      "title": "경력직 채용_지속가능전략팀 (ESG 전문인력)",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20277",
-      "observed_at": "2026-12-14T06:28:51+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "hanwha:20279",
-      "title": "[한화모멘텀㈜] 특허 및 지식재산(IP) 관리 경력 채용",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20279",
-      "observed_at": "2026-12-14T06:28:51+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "hanwha:20269",
-      "title": "한화손보(주) 계약직 채용 - 전속영업부문 사무보조 채용(충북)",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20269",
-      "observed_at": "2026-12-14T06:28:51+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "hanwha:20268",
-      "title": "한화손보(주) 계약직 채용 - GA지점 총무 채용(충주)",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20268",
-      "observed_at": "2026-12-14T06:28:51+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "hanwha:20267",
-      "title": "경력직 채용_기관컨설팅2센터",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20267",
-      "observed_at": "2026-12-14T06:28:51+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "hanwha:20266",
-      "title": "[한화솔루션 큐셀] 탠덤 모듈 공정관리 엔지니어 채용(진천 근무)",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20266",
-      "observed_at": "2026-12-14T06:28:51+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "samsung:no:23523",
-      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
-      "url": "https://www.samsungcareers.com/hr/?no=23523",
-      "observed_at": "2026-12-14T06:28:51+09:00"
-    },
     {
       "event": "first_discovered",
       "id": "lg:1002500",
@@ -1383,6 +1292,62 @@
       "title": "IT SOX Manager 재무 ・ IT SOX ・ ITGC ・ 내부회계 증권",
       "url": "https://toss.im/career/job-detail?job_id=8061646003",
       "observed_at": "2026-12-20T21:08:30+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "lg:1001393",
+      "title": "[CTO] DevOps(클라우드컴퓨팅) 경력채용",
+      "url": "https://careers.lg.com/apply/detail?id=1001393",
+      "observed_at": "2026-12-21T08:36:25+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "lg:1001537",
+      "title": "[CTO] Application Architect 경력채용",
+      "url": "https://careers.lg.com/apply/detail?id=1001537",
+      "observed_at": "2026-12-21T08:36:25+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "lg:1002035",
+      "title": "[CTO] ixi O mVoIP 내재화 개발 PM 경력 채용",
+      "url": "https://careers.lg.com/apply/detail?id=1002035",
+      "observed_at": "2026-12-21T08:36:25+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "lg:1002391",
+      "title": "[CTO] 클라우드 인프라 엔지니어 경력채용",
+      "url": "https://careers.lg.com/apply/detail?id=1002391",
+      "observed_at": "2026-12-21T08:36:25+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8416340",
+      "title": "[쿠팡] 전기·전자제품·2차전지 Product Compliance 매니저",
+      "url": "https://www.coupang.jobs/kr/jobs/8416340/쿠팡-전기-전자제품-2차전지-product-compliance-매니저/?gh_jid=8416340",
+      "observed_at": "2026-12-21T08:36:25+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23547",
+      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
+      "url": "https://www.samsungcareers.com/hr/?no=23547",
+      "observed_at": "2026-12-21T08:36:25+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:8009033003",
+      "title": "IT Security Specialist IT ・ IT 지원 ・ 정보보안 ・ IT 자산관리 증권",
+      "url": "https://toss.im/career/job-detail?job_id=8009033003",
+      "observed_at": "2026-12-21T08:36:25+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23523",
+      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
+      "url": "https://www.samsungcareers.com/hr/?no=23523",
+      "observed_at": "2026-12-21T08:36:25+09:00"
     }
   ]
 }

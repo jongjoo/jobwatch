@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:16:49+09:00",
+  "generated_at": "2026-12-22T15:50:52+09:00",
   "window_days": 7,
   "events": [
     {
@@ -1364,6 +1364,151 @@
       "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
       "url": "https://www.samsungcareers.com/hr/?no=23523",
       "observed_at": "2026-12-22T11:10:38+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "lg:1002050",
+      "title": "[정보보안센터] 무선망 보안 엔지니어 신입(석/박사)/경력 채용",
+      "url": "https://careers.lg.com/apply/detail?id=1002050",
+      "observed_at": "2026-12-22T15:44:16+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:6118752003",
+      "title": "ML Engineer ML · 모델서빙 · Python · Product 뱅크 증권 토스",
+      "url": "https://toss.im/career/job-detail?job_id=6118752003&job_category=data",
+      "observed_at": "2026-12-22T15:44:16+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8508471",
+      "title": "[쿠팡] Compliance Audit & Risk Management 담당자",
+      "url": "https://www.coupang.jobs/kr/jobs/8508471/쿠팡-compliance-audit-risk-management-담당자/?gh_jid=8508471",
+      "observed_at": "2026-12-22T15:44:16+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8155633",
+      "title": "Staff Data Analyst (Pricing)",
+      "url": "https://www.coupang.jobs/kr/jobs/8155633/staff-data-analyst-pricing/?gh_jid=8155633",
+      "observed_at": "2026-12-22T15:44:16+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8317338",
+      "title": "Principal, Customer Service Program Management",
+      "url": "https://www.coupang.jobs/kr/jobs/8317338/principal-customer-service-program-management/?gh_jid=8317338",
+      "observed_at": "2026-12-22T15:44:16+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8461332",
+      "title": "[Coupang] Head of Privacy Compliance",
+      "url": "https://www.coupang.jobs/kr/jobs/8461332/coupang-head-of-privacy-compliance/?gh_jid=8461332",
+      "observed_at": "2026-12-22T15:44:16+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8391824",
+      "title": "[CES] Director, Program Management (Head of Instant Commerce Operation Design)",
+      "url": "https://www.coupang.jobs/kr/jobs/8391824/ces-director-program-management-head-of-instant-commerce-operation-design/?gh_jid=8391824",
+      "observed_at": "2026-12-22T15:44:16+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8394571",
+      "title": "[쿠팡] Senior Principal, CIC Compliance (Coupang Intelligent Cloud)",
+      "url": "https://www.coupang.jobs/kr/jobs/8394571/쿠팡-senior-principal-cic-compliance-coupang-intelligent-cloud/?gh_jid=8394571",
+      "observed_at": "2026-12-22T15:44:16+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8433221",
+      "title": "[Coupang] Senior Principal, CIC Compliance (Coupang Intelligent Cloud)",
+      "url": "https://www.coupang.jobs/kr/jobs/8433221/coupang-senior-principal-cic-compliance-coupang-intelligent-cloud/?gh_jid=8433221",
+      "observed_at": "2026-12-22T15:44:16+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8401309",
+      "title": "Director, Financial Planning & Analysis",
+      "url": "https://www.coupang.jobs/kr/jobs/8401309/director-financial-planning-analysis/?gh_jid=8401309",
+      "observed_at": "2026-12-22T15:44:16+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8364669",
+      "title": "Associate General Counsel, Global Litigation",
+      "url": "https://www.coupang.jobs/kr/jobs/8364669/associate-general-counsel-global-litigation/?gh_jid=8364669",
+      "observed_at": "2026-12-22T15:44:16+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8370832",
+      "title": "Director, Account Management (Eats Sales)",
+      "url": "https://www.coupang.jobs/kr/jobs/8370832/director-account-management-eats-sales/?gh_jid=8370832",
+      "observed_at": "2026-12-22T15:44:16+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8345102",
+      "title": "Director, Legal Counsel (Fair Trade Legal)",
+      "url": "https://www.coupang.jobs/kr/jobs/8345102/director-legal-counsel-fair-trade-legal/?gh_jid=8345102",
+      "observed_at": "2026-12-22T15:44:16+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8330368",
+      "title": "Director, Search Marketing",
+      "url": "https://www.coupang.jobs/kr/jobs/8330368/director-search-marketing/?gh_jid=8330368",
+      "observed_at": "2026-12-22T15:44:16+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8397940",
+      "title": "Director, Program Management (Catalog Product Ops - Marketplace)",
+      "url": "https://www.coupang.jobs/kr/jobs/8397940/director-program-management-catalog-product-ops-marketplace/?gh_jid=8397940",
+      "observed_at": "2026-12-22T15:44:16+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8323382",
+      "title": "[쿠팡] Head of CIC Compliance (Coupang Intelligent Cloud)",
+      "url": "https://www.coupang.jobs/kr/jobs/8323382/쿠팡-head-of-cic-compliance-coupang-intelligent-cloud/?gh_jid=8323382",
+      "observed_at": "2026-12-22T15:44:16+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8280284",
+      "title": "[Coupang] Head of CIC Compliance (Coupang Intelligent Cloud)",
+      "url": "https://www.coupang.jobs/kr/jobs/8280284/coupang-head-of-cic-compliance-coupang-intelligent-cloud/?gh_jid=8280284",
+      "observed_at": "2026-12-22T15:44:16+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8175882",
+      "title": "Senior Principal, Legal Counsel (Investigation Legal)",
+      "url": "https://www.coupang.jobs/kr/jobs/8175882/senior-principal-legal-counsel-investigation-legal/?gh_jid=8175882",
+      "observed_at": "2026-12-22T15:44:16+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8166210",
+      "title": "Associate General Counsel, Cloud Infrastructure & Technology (Coupang Intelligent Cloud)",
+      "url": "https://www.coupang.jobs/kr/jobs/8166210/associate-general-counsel-cloud-infrastructure-technology-coupang-intelligent-cloud/?gh_jid=8166210",
+      "observed_at": "2026-12-22T15:44:16+09:00"
+    },
+    {
+      "event": "first_list_only_discovery",
+      "id": "shinhansec:list:3a6da960600d889a5029",
+      "title": "대학생 체험형 인턴사원 공개채용_AI솔루션부",
+      "url": "https://recruit.shinhansec.com/recruit/list.do",
+      "source": "shinhansec",
+      "observed_at": "2026-12-22T15:44:16+09:00",
+      "deadline": "2027-01-04",
+      "start_date": null,
+      "list_role_hint": null,
+      "application": "unverified"
     }
   ]
 }

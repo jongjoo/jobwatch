@@ -1,119 +1,7 @@
 {
-  "generated_at": "2026-12-22T15:50:52+09:00",
+  "generated_at": "2026-12-23T09:37:06+09:00",
   "window_days": 7,
   "events": [
-    {
-      "event": "first_discovered",
-      "id": "lg:1002368",
-      "title": "[Enterprise부문] AIDC 전기엔지니어 경력채용",
-      "url": "https://careers.lg.com/apply/detail?id=1002368",
-      "observed_at": "2026-12-15T16:37:56+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "lg:1002369",
-      "title": "[Enterprise부문] AIDC 기계엔지니어 경력채용",
-      "url": "https://careers.lg.com/apply/detail?id=1002369",
-      "observed_at": "2026-12-15T16:37:56+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "toss:7734083003",
-      "title": "Node.js Developer 개발 · Typescript · Nest.js · Node.js 토스",
-      "url": "https://toss.im/career/job-detail?job_id=7734083003&sub_position_id=7734083003&company=%ED%86%A0%EC%8A%A4&job_category=engineering",
-      "observed_at": "2026-12-15T16:37:56+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8212610",
-      "title": "Principal, Risk (Security GRC)",
-      "url": "https://www.coupang.jobs/kr/jobs/8212610/principal-risk-security-grc/?gh_jid=8212610",
-      "observed_at": "2026-12-15T16:37:56+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8344995",
-      "title": "[Coupang Pay] 핀테크 사업개발 담당자 (Fintech Business Development 1)",
-      "url": "https://www.coupang.jobs/kr/jobs/8344995/coupang-pay-핀테크-사업개발-담당자-fintech-business-development-1/?gh_jid=8344995",
-      "observed_at": "2026-12-15T16:37:56+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8472776",
-      "title": "[쿠팡풀필먼트서비스] 물류센터 선임 재고관리자 (이천 2센터 / ICQA)",
-      "url": "https://www.coupang.jobs/kr/jobs/8472776/쿠팡풀필먼트서비스-물류센터-선임-재고관리자-이천-2센터-icqa/?gh_jid=8472776",
-      "observed_at": "2026-12-15T16:37:56+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8486705",
-      "title": "Senior Marketing Designer (쿠팡이츠 Q-Commerce)",
-      "url": "https://www.coupang.jobs/kr/jobs/8486705/senior-marketing-designer-쿠팡이츠-q-commerce/?gh_jid=8486705",
-      "observed_at": "2026-12-15T16:37:56+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8475682",
-      "title": "Group Product Manager",
-      "url": "https://www.coupang.jobs/kr/jobs/8475682/group-product-manager/?gh_jid=8475682",
-      "observed_at": "2026-12-15T16:37:56+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8486844",
-      "title": "Staff Data Scientist, Product Analytics",
-      "url": "https://www.coupang.jobs/kr/jobs/8486844/staff-data-scientist-product-analytics/?gh_jid=8486844",
-      "observed_at": "2026-12-15T16:37:56+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8484553",
-      "title": "[CPLB] 오퍼레이션 프로세스 자동화(AX) 담당자 (신입~3년)",
-      "url": "https://www.coupang.jobs/kr/jobs/8484553/cplb-오퍼레이션-프로세스-자동화-ax-담당자-신입-3년/?gh_jid=8484553",
-      "observed_at": "2026-12-15T16:37:56+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8108436",
-      "title": "Principal, Brand Management",
-      "url": "https://www.coupang.jobs/kr/jobs/8108436/principal-brand-management/?gh_jid=8108436",
-      "observed_at": "2026-12-15T16:37:56+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8486703",
-      "title": "Head / Senior Manager of Brand Solutions",
-      "url": "https://www.coupang.jobs/kr/jobs/8486703/head-senior-manager-of-brand-solutions/?gh_jid=8486703",
-      "observed_at": "2026-12-15T16:37:56+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8440541",
-      "title": "[쿠팡] 이츠 B2B 퀵커머스 Account Manager",
-      "url": "https://www.coupang.jobs/kr/jobs/8440541/쿠팡-이츠-b2b-퀵커머스-account-manager/?gh_jid=8440541",
-      "observed_at": "2026-12-15T16:37:56+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "hanwha:20277",
-      "title": "경력직 채용_지속가능전략팀 (ESG 전문인력)",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20277",
-      "observed_at": "2026-12-15T16:37:56+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "hanwha:20267",
-      "title": "경력직 채용_기관컨설팅2센터",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20267",
-      "observed_at": "2026-12-15T16:37:56+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "samsung:no:23547",
-      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
-      "url": "https://www.samsungcareers.com/hr/?no=23547",
-      "observed_at": "2026-12-15T16:37:56+09:00"
-    },
     {
       "event": "first_discovered",
       "id": "lg:1001518",
@@ -1509,6 +1397,160 @@
       "start_date": null,
       "list_role_hint": null,
       "application": "unverified"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/8LyefT1U",
+      "title": "브랜드 마케팅팀 팀장",
+      "url": "https://career.kakaopaysec.com/job_posting/8LyefT1U",
+      "observed_at": "2026-12-23T09:30:47+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "toss:6959638003:company=%ED%86%A0%EC%8A%A4%ED%8E%98%EC%9D%B4%EB%A8%BC%EC%B8%A0",
+      "title": "Security Engineer 엔드포인트 · 네트워크 · 솔루션 · 접근통제",
+      "url": "https://toss.im/career/job-detail?job_id=6959638003&company=%ED%86%A0%EC%8A%A4%ED%8E%98%EC%9D%B4%EB%A8%BC%EC%B8%A0",
+      "observed_at": "2026-12-23T09:30:47+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "naver:30005775",
+      "title": "[NAVER CLOUD] AI Factory 사업개발 및 세일즈 (경력)",
+      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005775&sw=&subJobCdArr=&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=",
+      "observed_at": "2026-12-23T09:30:47+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8391900",
+      "title": "[쿠팡이츠서비스] Rider Marketing Growth Analyst",
+      "url": "https://www.coupang.jobs/kr/jobs/8391900/쿠팡이츠서비스-rider-marketing-growth-analyst/?gh_jid=8391900",
+      "observed_at": "2026-12-23T09:30:47+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8394703",
+      "title": "[쿠팡이츠서비스] Rider CRM 마케터",
+      "url": "https://www.coupang.jobs/kr/jobs/8394703/쿠팡이츠서비스-rider-crm-마케터/?gh_jid=8394703",
+      "observed_at": "2026-12-23T09:30:47+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8505857",
+      "title": "Senior Manager, Seller Acquisition Marketing (3P Marketplace)",
+      "url": "https://www.coupang.jobs/kr/jobs/8505857/senior-manager-seller-acquisition-marketing-3p-marketplace/?gh_jid=8505857",
+      "observed_at": "2026-12-23T09:30:47+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8505878",
+      "title": "Product Compliance Operations Auditor",
+      "url": "https://www.coupang.jobs/kr/jobs/8505878/product-compliance-operations-auditor/?gh_jid=8505878",
+      "observed_at": "2026-12-23T09:30:47+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8505880",
+      "title": "Product Compliance Post-Onboarding Auditor",
+      "url": "https://www.coupang.jobs/kr/jobs/8505880/product-compliance-post-onboarding-auditor/?gh_jid=8505880",
+      "observed_at": "2026-12-23T09:30:47+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8508432",
+      "title": "[CN SMB Tail] Account Executive_SH/SZ",
+      "url": "https://www.coupang.jobs/kr/jobs/8508432/cn-smb-tail-account-executive_shsz/?gh_jid=8508432",
+      "observed_at": "2026-12-23T09:30:47+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8508668",
+      "title": "[CPLB] 패션 PB 상품기획 BM (시니어)",
+      "url": "https://www.coupang.jobs/kr/jobs/8508668/cplb-패션-pb-상품기획-bm-시니어/?gh_jid=8508668",
+      "observed_at": "2026-12-23T09:30:47+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8187643",
+      "title": "Senior Principal, HR Compliance",
+      "url": "https://www.coupang.jobs/kr/jobs/8187643/senior-principal-hr-compliance/?gh_jid=8187643",
+      "observed_at": "2026-12-23T09:30:47+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8508706",
+      "title": "Principal, Program Management (Security PMO)",
+      "url": "https://www.coupang.jobs/kr/jobs/8508706/principal-program-management-security-pmo/?gh_jid=8508706",
+      "observed_at": "2026-12-23T09:30:47+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8158557",
+      "title": "Manager, Taiwan Pricing Operation",
+      "url": "https://www.coupang.jobs/kr/jobs/8158557/manager-taiwan-pricing-operation/?gh_jid=8158557",
+      "observed_at": "2026-12-23T09:30:47+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8508464",
+      "title": "[쿠팡] Growth Marketing Junior (계약직)",
+      "url": "https://www.coupang.jobs/kr/jobs/8508464/쿠팡-growth-marketing-junior-계약직/?gh_jid=8508464",
+      "observed_at": "2026-12-23T09:30:47+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8500005",
+      "title": "[쿠팡] 글로벌 보안 및 리스크 운영담당자",
+      "url": "https://www.coupang.jobs/kr/jobs/8500005/쿠팡-글로벌-보안-및-리스크-운영담당자/?gh_jid=8500005",
+      "observed_at": "2026-12-23T09:30:47+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8344981",
+      "title": "Senior System Engineer - Fintech IT Innovation",
+      "url": "https://www.coupang.jobs/kr/jobs/8344981/senior-system-engineer-fintech-it-innovation/?gh_jid=8344981",
+      "observed_at": "2026-12-23T09:30:47+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8492362",
+      "title": "[CES] CX 운영기획 담당자 (Customer Service & Analytics)",
+      "url": "https://www.coupang.jobs/kr/jobs/8492362/ces-cx-운영기획-담당자-customer-service-analytics/?gh_jid=8492362",
+      "observed_at": "2026-12-23T09:30:47+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8505713",
+      "title": "Head of Rider Operations",
+      "url": "https://www.coupang.jobs/kr/jobs/8505713/head-of-rider-operations/?gh_jid=8505713",
+      "observed_at": "2026-12-23T09:30:47+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8508626",
+      "title": "Senior Data Analyst (Analytics Team) - Coupang Play",
+      "url": "https://www.coupang.jobs/kr/jobs/8508626/senior-data-analyst-analytics-team-coupang-play/?gh_jid=8508626",
+      "observed_at": "2026-12-23T09:30:47+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "hanwha:20286",
+      "title": "경력직 채용_커뮤니케이션팀 (언론홍보)",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20286",
+      "observed_at": "2026-12-23T09:30:47+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kakaostyle:https://career.kakaostyle.com/job_posting/fKsvqTPj",
+      "title": "Product Owner (추천)",
+      "url": "https://career.kakaostyle.com/job_posting/fKsvqTPj",
+      "observed_at": "2026-12-23T09:30:47+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23547",
+      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
+      "url": "https://www.samsungcareers.com/hr/?no=23547",
+      "observed_at": "2026-12-23T09:30:47+09:00"
     }
   ]
 }

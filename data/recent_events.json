@@ -1,42 +1,7 @@
 {
-  "generated_at": "2026-12-24T22:54:37+09:00",
+  "generated_at": "2026-12-25T09:23:46+09:00",
   "window_days": 7,
   "events": [
-    {
-      "event": "detail_first_verified",
-      "id": "toss:7795677003",
-      "title": "Systems Engineer 인프라 · 시스템 · GPU 토스 인슈어런스 페이먼츠 증권",
-      "url": "https://toss.im/career/job-detail?job_id=7795677003&job_category=engineering",
-      "observed_at": "2026-12-18T08:39:28+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8498785",
-      "title": "Search Product Analysis Specialist",
-      "url": "https://www.coupang.jobs/kr/jobs/8498785/search-product-analysis-specialist/?gh_jid=8498785",
-      "observed_at": "2026-12-18T08:39:28+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8336218",
-      "title": "Sr. Program Manager, Equipment management",
-      "url": "https://www.coupang.jobs/kr/jobs/8336218/sr-program-manager-equipment-management/?gh_jid=8336218",
-      "observed_at": "2026-12-18T08:39:28+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "samsung:no:23547",
-      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
-      "url": "https://www.samsungcareers.com/hr/?no=23547",
-      "observed_at": "2026-12-18T08:39:28+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "samsung:no:23523",
-      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
-      "url": "https://www.samsungcareers.com/hr/?no=23523",
-      "observed_at": "2026-12-18T08:39:28+09:00"
-    },
     {
       "event": "first_discovered",
       "id": "lg:1002532",
@@ -1493,6 +1458,20 @@
       "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
       "url": "https://www.samsungcareers.com/hr/?no=23523",
       "observed_at": "2026-12-24T22:47:54+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:7782764003",
+      "title": "Purchasing Manager 구매 ・ SW ・ HW ・ IT 증권",
+      "url": "https://toss.im/career/job-detail?job_id=7782764003",
+      "observed_at": "2026-12-25T09:17:00+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23523",
+      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
+      "url": "https://www.samsungcareers.com/hr/?no=23523",
+      "observed_at": "2026-12-25T09:17:00+09:00"
     }
   ]
 }

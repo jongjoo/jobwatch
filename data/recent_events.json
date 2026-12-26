@@ -1,28 +1,7 @@
 {
-  "generated_at": "2026-12-26T09:07:56+09:00",
+  "generated_at": "2026-12-26T22:04:28+09:00",
   "window_days": 7,
   "events": [
-    {
-      "event": "detail_changed_review",
-      "id": "lg:1002050",
-      "title": "[정보보안센터] 무선망 보안 엔지니어 신입(석/박사)/경력 채용",
-      "url": "https://careers.lg.com/apply/detail?id=1002050",
-      "observed_at": "2026-12-19T18:10:07+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "toss:7884532003",
-      "title": "이체/출납 도메인 운영 Manager 증권 · 서비스/상품기획&운영 · 이체출납 · 원장 · 업무개발",
-      "url": "https://toss.im/career/job-detail?job_id=7884532003&sub_position_id=7884532003&company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C",
-      "observed_at": "2026-12-19T18:10:07+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "samsung:no:23547",
-      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
-      "url": "https://www.samsungcareers.com/hr/?no=23547",
-      "observed_at": "2026-12-19T18:10:07+09:00"
-    },
     {
       "event": "detail_first_verified",
       "id": "toss:8232299003",
@@ -1250,6 +1229,20 @@
       "title": "Security Engineering Team Leader 보안 ・ 팀리더 ・ 보안플랫폼 ・ 보안자동화 증권",
       "url": "https://toss.im/career/job-detail?job_id=8039740003",
       "observed_at": "2026-12-26T09:01:09+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:8047083003",
+      "title": "Security Operations Engineer SIEM ・ 보안관제 ・ 침해사고 대응 ・ ELK Stack 페이먼츠",
+      "url": "https://toss.im/career/job-detail?job_id=8047083003",
+      "observed_at": "2026-12-26T21:57:51+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23523",
+      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
+      "url": "https://www.samsungcareers.com/hr/?no=23523",
+      "observed_at": "2026-12-26T21:57:51+09:00"
     }
   ]
 }

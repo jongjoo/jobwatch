@@ -1,42 +1,7 @@
 {
-  "generated_at": "2026-12-26T22:04:28+09:00",
+  "generated_at": "2026-12-27T08:48:33+09:00",
   "window_days": 7,
   "events": [
-    {
-      "event": "detail_first_verified",
-      "id": "toss:8232299003",
-      "title": "토스증권 Data Engineer 적극 채용 (~12/31) 이벤트 데이터엔지니어링 · 데이터엔지니어 · 데이터 증권",
-      "url": "https://toss.im/career/job-detail?job_id=8232299003&sub_position_id=8232299003&company=%ED%86%A0%EC%8A%A4%EC%A6%9D%EA%B6%8C&job_category=data",
-      "observed_at": "2026-12-20T08:03:38+09:00"
-    },
-    {
-      "event": "detail_recovered",
-      "id": "hanwha:20274",
-      "title": "한화시스템 해외지역(중동) 방공레이다 FSR(기술지원) 경력사원 채용",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20274",
-      "observed_at": "2026-12-20T08:03:38+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "samsung:no:23547",
-      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
-      "url": "https://www.samsungcareers.com/hr/?no=23547",
-      "observed_at": "2026-12-20T08:03:38+09:00"
-    },
-    {
-      "event": "web_first_checked",
-      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/iWWBkQ7Z",
-      "title": "워크플랫폼 백엔드 개발자(시니어)",
-      "url": "https://career.kakaopaysec.com/job_posting/iWWBkQ7Z",
-      "observed_at": "2026-12-20T08:03:38+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "samsung:no:23523",
-      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
-      "url": "https://www.samsungcareers.com/hr/?no=23523",
-      "observed_at": "2026-12-20T08:03:38+09:00"
-    },
     {
       "event": "detail_changed_review",
       "id": "samsung:no:23547",
@@ -1243,6 +1208,27 @@
       "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
       "url": "https://www.samsungcareers.com/hr/?no=23523",
       "observed_at": "2026-12-26T21:57:51+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "lg:1002035",
+      "title": "[CTO] ixi O mVoIP 내재화 개발 PM 경력 채용",
+      "url": "https://careers.lg.com/apply/detail?id=1002035",
+      "observed_at": "2026-12-27T08:41:47+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23547",
+      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
+      "url": "https://www.samsungcareers.com/hr/?no=23547",
+      "observed_at": "2026-12-27T08:41:47+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:7687346003",
+      "title": "System Security Team Leader 보안 ・ 시스템보안 ・ 단말보안 ・ 리더십 뱅크",
+      "url": "https://toss.im/career/job-detail?job_id=7687346003",
+      "observed_at": "2026-12-27T08:41:47+09:00"
     }
   ]
 }

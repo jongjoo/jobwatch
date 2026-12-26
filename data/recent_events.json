@@ -1,56 +1,7 @@
 {
-  "generated_at": "2026-12-25T22:50:35+09:00",
+  "generated_at": "2026-12-26T09:07:56+09:00",
   "window_days": 7,
   "events": [
-    {
-      "event": "detail_first_verified",
-      "id": "toss:8232257003",
-      "title": "수신 상품 Manager (개인사업자) 상품기획 · 개인사업자 · 수신상품 · 사업개발",
-      "url": "https://toss.im/career/job-detail?job_id=8232257003&sub_position_id=8232257003&company=%ED%86%A0%EC%8A%A4%EB%B1%85%ED%81%AC",
-      "observed_at": "2026-12-19T08:44:02+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "naver:30005818",
-      "title": "[네이버랩스] Frontend Engineer (3D Graphics, 인턴십)",
-      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005818&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=",
-      "observed_at": "2026-12-19T08:44:02+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakao:S-4810",
-      "title": "[공동체] 카카오페이 인프라 보안 엔지니어 - 네트워크 보안",
-      "url": "https://careers.kakao.com/jobs/S-4810?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1",
-      "observed_at": "2026-12-19T08:44:02+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakao:S-4809",
-      "title": "[공동체] 카카오페이 서버 개발자 - 기반 플랫폼",
-      "url": "https://careers.kakao.com/jobs/S-4809?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1",
-      "observed_at": "2026-12-19T08:44:02+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakao:S-4807",
-      "title": "[공동체] (계약직) 카카오페이 기술 지원 담당자 - 온라인 결제 서비스",
-      "url": "https://careers.kakao.com/jobs/S-4807?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1",
-      "observed_at": "2026-12-19T08:44:02+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "samsung:no:23547",
-      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
-      "url": "https://www.samsungcareers.com/hr/?no=23547",
-      "observed_at": "2026-12-19T08:44:02+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "samsung:no:23523",
-      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
-      "url": "https://www.samsungcareers.com/hr/?no=23523",
-      "observed_at": "2026-12-19T08:44:02+09:00"
-    },
     {
       "event": "detail_changed_review",
       "id": "lg:1002050",
@@ -1271,6 +1222,34 @@
       "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
       "url": "https://www.samsungcareers.com/hr/?no=23523",
       "observed_at": "2026-12-25T22:41:50+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "hanwha:20000",
+      "title": "[한화생명] IT개발팀 'Backend Developer' 경력채용(사원~대리)",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20000",
+      "observed_at": "2026-12-26T09:01:09+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "hanwha:20294",
+      "title": "[한화투자증권] 투자금융1팀 인수/인프라 금융 투자 담당 경력 채용",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20294",
+      "observed_at": "2026-12-26T09:01:09+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23547",
+      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
+      "url": "https://www.samsungcareers.com/hr/?no=23547",
+      "observed_at": "2026-12-26T09:01:09+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:8039740003",
+      "title": "Security Engineering Team Leader 보안 ・ 팀리더 ・ 보안플랫폼 ・ 보안자동화 증권",
+      "url": "https://toss.im/career/job-detail?job_id=8039740003",
+      "observed_at": "2026-12-26T09:01:09+09:00"
     }
   ]
 }

@@ -1,21 +1,7 @@
 {
-  "generated_at": "2026-12-27T08:48:33+09:00",
+  "generated_at": "2026-12-27T22:17:05+09:00",
   "window_days": 7,
   "events": [
-    {
-      "event": "detail_changed_review",
-      "id": "samsung:no:23547",
-      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
-      "url": "https://www.samsungcareers.com/hr/?no=23547",
-      "observed_at": "2026-12-20T21:08:30+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "toss:8061646003",
-      "title": "IT SOX Manager 재무 ・ IT SOX ・ ITGC ・ 내부회계 증권",
-      "url": "https://toss.im/career/job-detail?job_id=8061646003",
-      "observed_at": "2026-12-20T21:08:30+09:00"
-    },
     {
       "event": "detail_recovered",
       "id": "lg:1001393",
@@ -1229,6 +1215,27 @@
       "title": "System Security Team Leader 보안 ・ 시스템보안 ・ 단말보안 ・ 리더십 뱅크",
       "url": "https://toss.im/career/job-detail?job_id=7687346003",
       "observed_at": "2026-12-27T08:41:47+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8455855",
+      "title": "[쿠팡풀필먼트서비스] 물류센터 운영 및 공정 관리자 (양지 5센터)",
+      "url": "https://www.coupang.jobs/kr/jobs/8455855/쿠팡풀필먼트서비스-물류센터-운영-및-공정-관리자-양지-5센터/?gh_jid=8455855",
+      "observed_at": "2026-12-27T22:10:44+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "hanwha:20296",
+      "title": "[한화투자증권] 컴플라이언스팀 책무구조도 등 내부통제 업무 경력 채용",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20296",
+      "observed_at": "2026-12-27T22:10:44+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23547",
+      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
+      "url": "https://www.samsungcareers.com/hr/?no=23547",
+      "observed_at": "2026-12-27T22:10:44+09:00"
     }
   ]
 }

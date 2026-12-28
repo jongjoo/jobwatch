@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:38:25+09:00",
+  "generated_at": "2026-12-29T05:57:08+09:00",
   "window_days": 7,
   "events": [
     {
@@ -1500,6 +1500,146 @@
       "start_date": "2026-12-28",
       "list_role_hint": null,
       "application": "unverified"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43717",
+      "title": "[교보자산운용] 연금WM 디지털마케팅(사원~대리급) 채용공고 (~1/3)",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43717&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-29T05:48:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43716",
+      "title": "[하나자산운용] 펀드오퍼레이션(운용지원) 채용 (인턴, 육아휴직 대체)",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43716&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-29T05:48:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43715",
+      "title": "PIB부(부서장) 채용 공고",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43715&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-29T05:48:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43714",
+      "title": "[한양증권] FI전략센터 영업직무 및 세틀직원 채용 공고",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43714&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-29T05:48:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43713",
+      "title": "[유안타증권] 신탁솔루션팀 신입/경력직원 채용(~1/12)",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43713&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-29T05:48:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43712",
+      "title": "퍼시픽자산운용(운용본부 펀드회계팀)채용 공고의 건",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43712&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-29T05:48:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43711",
+      "title": "퍼시픽자산운용(투자2본부 2팀) 채용공고",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43711&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-29T05:48:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43710",
+      "title": "퍼시픽자산운용 (투자2본부 3팀)채용 공고의 건",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43710&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-29T05:48:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43709",
+      "title": "CM2부(채권 세일즈 및 세틀) 채용 공고",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43709&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-29T05:48:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43708",
+      "title": "[우리자산운용] 대체투자부문별 경력직 채용공고(~1/10 : 기간연장)",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43708&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-29T05:48:14+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:7575603003",
+      "title": "ML Engineer 머신러닝 · ML Engineer · LLM · NLP 증권 토스",
+      "url": "https://toss.im/career/job-detail?job_id=7575603003&job_category=data",
+      "observed_at": "2026-12-29T05:48:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8497227",
+      "title": "[Opportunistic Hire] Staff Software Engineer",
+      "url": "https://www.coupang.jobs/kr/jobs/8497227/opportunistic-hire-staff-software-engineer/?gh_jid=8497227",
+      "observed_at": "2026-12-29T05:48:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8445746",
+      "title": "Sr. Staff Software Engineer",
+      "url": "https://www.coupang.jobs/kr/jobs/8445746/sr-staff-software-engineer/?gh_jid=8445746",
+      "observed_at": "2026-12-29T05:48:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8444589",
+      "title": "Sr. Staff Software Engineer",
+      "url": "https://www.coupang.jobs/kr/jobs/8444589/sr-staff-software-engineer/?gh_jid=8444589",
+      "observed_at": "2026-12-29T05:48:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8500133",
+      "title": "Staff Software Engineer",
+      "url": "https://www.coupang.jobs/kr/jobs/8500133/staff-software-engineer/?gh_jid=8500133",
+      "observed_at": "2026-12-29T05:48:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8508371",
+      "title": "[쿠팡] 이츠 B2B 퀵커머스 Account Manager",
+      "url": "https://www.coupang.jobs/kr/jobs/8508371/쿠팡-이츠-b2b-퀵커머스-account-manager/?gh_jid=8508371",
+      "observed_at": "2026-12-29T05:48:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8511085",
+      "title": "Senior Procurement Specialist (Packaging Procurement)",
+      "url": "https://www.coupang.jobs/kr/jobs/8511085/senior-procurement-specialist-packaging-procurement/?gh_jid=8511085",
+      "observed_at": "2026-12-29T05:48:14+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "cj:https://recruit.cj.net/recruit/ko/recruit/recruit/detail.fo?zz_jo_num=8883",
+      "title": "D-19 한국복합물류 신입·경력 CJ대한통운 자회사 한국복합물류 중부 영업직 경력 및 신입사원 모집 New 2026.12.28 ~ 2027.01.17",
+      "url": "https://recruit.cj.net/recruit/ko/recruit/recruit/detail.fo?zz_jo_num=8883",
+      "observed_at": "2026-12-29T05:48:14+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23547",
+      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
+      "url": "https://www.samsungcareers.com/hr/?no=23547",
+      "observed_at": "2026-12-29T05:48:14+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23523",
+      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
+      "url": "https://www.samsungcareers.com/hr/?no=23523",
+      "observed_at": "2026-12-29T05:48:14+09:00"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T18:09:40+09:00",
+  "updated_at": "2026-12-29T08:00:36+09:00",
   "jobs": {
     "https://www.samsungcareers.com/hr/?no=23547": {
       "company": "삼성생명",
@@ -292,6 +292,34 @@
       "verification_status": "official_detail_verified_application_unverified",
       "evidence_urls": [
         "https://career.kakaopaysec.com/job_posting/iWWBkQ7Z"
+      ]
+    },
+    "https://recruit.ably.team/job_posting/xXRs86i9": {
+      "company": "에이블리",
+      "title": "시니어 백엔드 엔지니어 (상품/재고)",
+      "url": "https://recruit.ably.team/job_posting/xXRs86i9",
+      "first_seen": "2026-12-29T08:00:36+09:00",
+      "last_checked_at": "2026-12-29T08:00:36+09:00",
+      "posted_date": null,
+      "deadline": "상시 모집",
+      "employment": "정규직",
+      "verification_status": "official_detail_verified",
+      "evidence_urls": [
+        "https://recruit.ably.team/job_posting/xXRs86i9"
+      ]
+    },
+    "https://www.coupang.jobs/kr/jobs/8146685/senior-back-end-engineer-developer-experience/": {
+      "company": "쿠팡",
+      "title": "Senior Back-end Engineer (Developer Experience)",
+      "url": "https://www.coupang.jobs/kr/jobs/8146685/senior-back-end-engineer-developer-experience/",
+      "first_seen": "2026-12-29T08:00:36+09:00",
+      "last_checked_at": "2026-12-29T08:00:36+09:00",
+      "posted_date": null,
+      "deadline": "채용 시 마감",
+      "employment": "정규직",
+      "verification_status": "official_detail_verified",
+      "evidence_urls": [
+        "https://www.coupang.jobs/kr/jobs/8146685/senior-back-end-engineer-developer-experience/"
       ]
     }
   }

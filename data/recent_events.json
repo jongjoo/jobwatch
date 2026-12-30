@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T10:30:42+09:00",
+  "generated_at": "2026-12-30T15:31:57+09:00",
   "window_days": 7,
   "events": [
     {
@@ -1381,6 +1381,307 @@
       "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
       "url": "https://www.samsungcareers.com/hr/?no=23523",
       "observed_at": "2026-12-30T10:22:23+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43736",
+      "title": "[에프앤자산평가] 대체평가2본부(자문) 정규직원 채용(~27/01/10)",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43736&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43735",
+      "title": "[마스터자산운용] 액티브 주식형 펀드 책임운용역 채용",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43735&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43734",
+      "title": "[유화증권] 정보시스템팀 신입·경력 채용 공고",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43734&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43733",
+      "title": "[브이자산운용] 운용지원팀(경력직) 채용공고",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43733&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43732",
+      "title": "[브이자산운용] 상품마케팅팀(경력직) 채용공고",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43732&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43707",
+      "title": "[에이펙스자산운용] 투자운용본부 채용공고",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43707&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43686",
+      "title": "[산은인프라자산운용] 자산운용부문 채용(발전플랜트·발전관리·도로ESG·철도환경)",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43686&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43685",
+      "title": "[오스카자산운용] 투자운용본부 펀드 설정 및 운용 담당 경력직 (과/차장급) 채용",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43685&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43674",
+      "title": "[BNK투자증권] 대표이사 비서 경력직원 채용 (~12/31)",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43674&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43673",
+      "title": "[갤럭시아에프엔] 국내 최초 수익증권투자중개업(조각투자) 예비인가 승인 기업 인재 채용",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43673&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43672",
+      "title": "[신한은행] 투자자산수탁부 국민연금공단 업무지원계약인력 채용",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43672&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43671",
+      "title": "[현대차증권] 경인권역 지점업무/텔러 채용",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43671&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43670",
+      "title": "[KIS자산평가] 파생평가본부 TR실 파견직 채용 공고",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43670&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43669",
+      "title": "[제이알투자운용] 해외사업개발실 베트남 부동산 개발·운용 핵심 인재 채용",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43669&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43668",
+      "title": "[에프앤가이드] 각 부문 채용 공고",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43668&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43666",
+      "title": "[한화투자증권] 연급기획팀 퇴직연금 RK 및 운영 경력 채용",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43666&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43665",
+      "title": "[리판자산운용] 투자운용본부 신입/경력 직원 채용 (~2027.01.20)",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43665&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43664",
+      "title": "[와이드크릭자산운용] 투자운용부문 PM&IR팀 전환형인턴 채용공고 (~12/31)",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43664&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43663",
+      "title": "[코레이트자산운용] 준법감시본부 경력직 채용 (차장급)",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43663&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43662",
+      "title": "[코레이트자산운용] 준법감시본부 사내변호사 채용 (과장급)",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43662&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43661",
+      "title": "[IBK투자증권] PB 경력직 채용공고(상시)",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43661&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43660",
+      "title": "[IBK투자증권] 자산관리영업본부(PB-청주) 채용 공고",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43660&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43659",
+      "title": "[현대차증권] 마케팅팀 콘텐츠 제작 아르바이트 채용",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43659&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43658",
+      "title": "[부국증권] 금융솔루션부문 신입직원 채용 공고",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43658&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43656",
+      "title": "[신한자산운용] 부동산구조화투자본부 부동산구조화투자팀 채용(차장급)",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43656&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43655",
+      "title": "에프앤자산평가 평가사업본부(주식파생실) 인턴직원 채용(~27/01/03)",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43655&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43654",
+      "title": "[신한펀드파트너스] 정규직 경력직(펀드회계_전주) 직원 채용(~12/23)",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43654&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43653",
+      "title": "[한국펀드평가] 기관컨설팅1본부 신입/경력 직원 채용공고",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43653&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "naver:30005888",
+      "title": "확인하지 않은 새 공고, [네이버랩스] 극한 환경을 위한 로봇 구동팩/냉각 시스템 개발 (인턴십)",
+      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005888&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=&sortType=",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8521763",
+      "title": "[쿠팡] 로켓배송 직매입 BM/MD (신선식품: 수산물)",
+      "url": "https://www.coupang.jobs/kr/jobs/8521763/쿠팡-로켓배송-직매입-bmmd-신선식품-수산물/?gh_jid=8521763",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8419776",
+      "title": "[쿠팡이츠서비스] Rider Marketing 팀장 (Supply Marketing)",
+      "url": "https://www.coupang.jobs/kr/jobs/8419776/쿠팡이츠서비스-rider-marketing-팀장-supply-marketing/?gh_jid=8419776",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8521744",
+      "title": "[쿠팡이츠서비스] 가맹점 보상 운영 담당자",
+      "url": "https://www.coupang.jobs/kr/jobs/8521744/쿠팡이츠서비스-가맹점-보상-운영-담당자/?gh_jid=8521744",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8512770",
+      "title": "Senior Designer",
+      "url": "https://www.coupang.jobs/kr/jobs/8512770/senior-designer/?gh_jid=8512770",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8521732",
+      "title": "HRM Specialist (CLS)_神岡",
+      "url": "https://www.coupang.jobs/kr/jobs/8521732/hrm-specialist-cls-_神岡/?gh_jid=8521732",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8521727",
+      "title": "[쿠팡] 비즈니스 분석가(Business Analyst_Retail)",
+      "url": "https://www.coupang.jobs/kr/jobs/8521727/쿠팡-비즈니스-분석가-business-analyst_retail/?gh_jid=8521727",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8521729",
+      "title": "Senior Staff Technical Program Manager (CIC)",
+      "url": "https://www.coupang.jobs/kr/jobs/8521729/senior-staff-technical-program-manager-cic/?gh_jid=8521729",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8521404",
+      "title": "Senior Staff Technical Program Manager (CIC)",
+      "url": "https://www.coupang.jobs/kr/jobs/8521404/senior-staff-technical-program-manager-cic/?gh_jid=8521404",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "hanwha:20298",
+      "title": "한화손보(주) 계약직 채용 - GA지점 총무 채용(충북)",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20298",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "hanwha:19742",
+      "title": "[상시] 생산운전 오퍼레이터 경력 Pool 등록",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19742",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "hanwha:18500",
+      "title": "[한화시스템/ICT] 인재 Pool 등록_경력",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=18500",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "hanwha:17886",
+      "title": "[한화이센셜] 후공정(Laser) 경력사원 채용",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=17886",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "hanwha:17596",
+      "title": "[한화시스템/ICT] AI 인재Pool 등록",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=17596",
+      "observed_at": "2026-12-30T15:25:27+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kakaostyle:https://career.kakaostyle.com/job_posting/LKe3AJON",
+      "title": "MD (소호패션)",
+      "url": "https://career.kakaostyle.com/job_posting/LKe3AJON",
+      "observed_at": "2026-12-30T15:25:27+09:00"
     }
   ]
 }

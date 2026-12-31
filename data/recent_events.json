@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:13:10+09:00",
+  "generated_at": "2026-12-31T15:28:04+09:00",
   "window_days": 7,
   "events": [
     {
@@ -1544,6 +1544,97 @@
       "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
       "url": "https://www.samsungcareers.com/hr/?no=23523",
       "observed_at": "2026-12-31T10:04:45+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "lg:1002549",
+      "title": "[LG CNS] MS Active Directory 아키텍트 모집 (경력)",
+      "url": "https://careers.lg.com/apply/detail?id=1002549",
+      "observed_at": "2026-12-31T15:21:28+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43748",
+      "title": "[한국투자증권] 연금혁신본부 퇴직연금 세무전문가(세무사) 경력직 채용",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43748&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-31T15:21:28+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43747",
+      "title": "[한국투자증권] 연금혁신본부 연금컨설팅부 퇴직연금 계리사 채용",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43747&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2026-12-31T15:21:28+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "woorifis:https://careers.woorifis.com/job_posting/8NQcVidM",
+      "title": "EUC기기 운영",
+      "url": "https://careers.woorifis.com/job_posting/8NQcVidM",
+      "observed_at": "2026-12-31T15:21:28+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "woorifis:https://careers.woorifis.com/job_posting/VI8GuPhC",
+      "title": "IT HELPDESK 상담원(계약직)",
+      "url": "https://careers.woorifis.com/job_posting/VI8GuPhC",
+      "observed_at": "2026-12-31T15:21:28+09:00"
+    },
+    {
+      "event": "detail_first_verified",
+      "id": "toss:8000575003",
+      "title": "AI Solution Engineer AI Solution · AI Solution Engineer · Forward Deployed Engineer 토스",
+      "url": "https://toss.im/career/job-detail?job_id=8000575003&sub_position_id=8000575003&company=%ED%86%A0%EC%8A%A4&job_category=data",
+      "observed_at": "2026-12-31T15:21:28+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kakao:S-4814",
+      "title": "[공동체] 카카오페이 시스템 엔지니어 - 클라우드 인프라",
+      "url": "https://careers.kakao.com/jobs/S-4814?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1",
+      "observed_at": "2026-12-31T15:21:28+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8508407",
+      "title": "[쿠팡로지스틱스서비스] 안전보건 컴플라이언스 담당자 (12년 이상)",
+      "url": "https://www.coupang.jobs/kr/jobs/8508407/쿠팡로지스틱스서비스-안전보건-컴플라이언스-담당자-12년-이상/?gh_jid=8508407",
+      "observed_at": "2026-12-31T15:21:28+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8332798",
+      "title": "[쿠팡] Global CX Policy Governance Manager",
+      "url": "https://www.coupang.jobs/kr/jobs/8332798/쿠팡-global-cx-policy-governance-manager/?gh_jid=8332798",
+      "observed_at": "2026-12-31T15:21:28+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8222171",
+      "title": "[쿠팡] CS 프로세스 및 시스템 기획 (경력 5년 이상)",
+      "url": "https://www.coupang.jobs/kr/jobs/8222171/쿠팡-cs-프로세스-및-시스템-기획-경력-5년-이상/?gh_jid=8222171",
+      "observed_at": "2026-12-31T15:21:28+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "hanwha:20313",
+      "title": "(주)한화보은사업장 전문직(생산) 계약직 채용",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20313",
+      "observed_at": "2026-12-31T15:21:28+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "hanwha:20303",
+      "title": "[한화오션에코텍] 의장설계 신입/경력 채용",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20303",
+      "observed_at": "2026-12-31T15:21:28+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23523",
+      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
+      "url": "https://www.samsungcareers.com/hr/?no=23523",
+      "observed_at": "2026-12-31T15:21:28+09:00"
     }
   ]
 }

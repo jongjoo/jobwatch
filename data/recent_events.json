@@ -1,238 +1,7 @@
 {
-  "generated_at": "2026-12-31T15:28:04+09:00",
+  "generated_at": "2027-01-01T10:35:00+09:00",
   "window_days": 7,
   "events": [
-    {
-      "event": "first_discovered",
-      "id": "kofia:43697",
-      "title": "[삼성자산운용] PD투자본부 대체펀드관리 계약직 채용 안내 (~1/10)",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43697&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
-      "observed_at": "2026-12-24T22:47:54+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kofia:43696",
-      "title": "[NH-Amundi자산운용] 마케팅부문 WM연금마케팅본부 경력직원 채용공고",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43696&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
-      "observed_at": "2026-12-24T22:47:54+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kofia:43695",
-      "title": "[NH-Amundi자산운용] ETF투자부문 ETF운용팀 경력직원 채용공고",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43695&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
-      "observed_at": "2026-12-24T22:47:54+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kofia:43694",
-      "title": "[헤리티지자산운용] 사내변호사 경력직 채용",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43694&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
-      "observed_at": "2026-12-24T22:47:54+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kofia:43693",
-      "title": "[헤리티지자산운용] 부동산PF부문 경력직 채용공고(과장급)",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43693&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
-      "observed_at": "2026-12-24T22:47:54+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kofia:43692",
-      "title": "[흥국자산운용] LDI대체투자본부 경력직 채용공고",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43692&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
-      "observed_at": "2026-12-24T22:47:54+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kofia:43691",
-      "title": "미래에셋증권 리서치센터 RA AS채용(국내.글로벌 제약바이오 총 1명)",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43691&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
-      "observed_at": "2026-12-24T22:47:54+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kofia:43690",
-      "title": "[케이알투자증권] 채권부문 전략금융본부 인턴(채권세틀업무) 채용",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43690&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
-      "observed_at": "2026-12-24T22:47:54+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kofia:43689",
-      "title": "[한화투자증권] IT지원팀 클라우드 운영 경력 채용",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43689&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
-      "observed_at": "2026-12-24T22:47:54+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kofia:43688",
-      "title": "[한화투자증권] IT지원팀 클라우드 TA(TechnicalArchitect) 경력 채용",
-      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43688&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
-      "observed_at": "2026-12-24T22:47:54+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "toss:4071141003",
-      "title": "Server Developer Kotlin · Java · Spring · Backend 토스 인슈어런스 페이먼츠 뱅크 플레이스 증권",
-      "url": "https://toss.im/career/job-detail?job_id=4071141003&job_category=engineering",
-      "observed_at": "2026-12-24T22:47:54+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "naver:30005823",
-      "title": "확인하지 않은 새 공고, [NAVER CLOUD] AI Factory 전문 인재 채용 (경력)",
-      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005823&sw=&subJobCdArr=1010001%2C1010002%2C1010003%2C1010004%2C1010005%2C1010006%2C1010007%2C1010008%2C1010009%2C1010020%2C1020001%2C1030001%2C1030002%2C1040001%2C1040002%2C1040003%2C1050001%2C1050002%2C1060001&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=&sortType=",
-      "observed_at": "2026-12-24T22:47:54+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakao:S-4712",
-      "title": "[공동체] 카카오모빌리티 MLOps 엔지니어",
-      "url": "https://careers.kakao.com/jobs/S-4712?skillSet=&part=TECHNOLOGY&company=SUBSIDIARY&employeeType=&page=1",
-      "observed_at": "2026-12-24T22:47:54+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8284184",
-      "title": "Director, HRBP",
-      "url": "https://www.coupang.jobs/kr/jobs/8284184/director-hrbp/?gh_jid=8284184",
-      "observed_at": "2026-12-24T22:47:54+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8508784",
-      "title": "Program Management, Growth Marketing",
-      "url": "https://www.coupang.jobs/kr/jobs/8508784/program-management-growth-marketing/?gh_jid=8508784",
-      "observed_at": "2026-12-24T22:47:54+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8508628",
-      "title": "Manager, Mid-Market Account Management",
-      "url": "https://www.coupang.jobs/kr/jobs/8508628/manager-mid-market-account-management/?gh_jid=8508628",
-      "observed_at": "2026-12-24T22:47:54+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8288345",
-      "title": "Director, Public Relation",
-      "url": "https://www.coupang.jobs/kr/jobs/8288345/director-public-relation/?gh_jid=8288345",
-      "observed_at": "2026-12-24T22:47:54+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8505686",
-      "title": "[쿠팡 Ads] Sr. Manager, Business Development(신규 광고 영업 팀장)",
-      "url": "https://www.coupang.jobs/kr/jobs/8505686/쿠팡-ads-sr-manager-business-development-신규-광고-영업-팀장/?gh_jid=8505686",
-      "observed_at": "2026-12-24T22:47:54+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8376987",
-      "title": "Staff Back-end Engineer",
-      "url": "https://www.coupang.jobs/kr/jobs/8376987/staff-back-end-engineer/?gh_jid=8376987",
-      "observed_at": "2026-12-24T22:47:54+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8512547",
-      "title": "Digital Strategy & Social Media Senior Manager; Global Public Affairs",
-      "url": "https://www.coupang.jobs/kr/jobs/8512547/digital-strategy-social-media-senior-manager-global-public-affairs/?gh_jid=8512547",
-      "observed_at": "2026-12-24T22:47:54+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8512544",
-      "title": "Managing Director, Owned Storytelling",
-      "url": "https://www.coupang.jobs/kr/jobs/8512544/managing-director-owned-storytelling/?gh_jid=8512544",
-      "observed_at": "2026-12-24T22:47:54+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8512520",
-      "title": "[Coupang Ads] Customer Engagement & Programs Manager (계약직)",
-      "url": "https://www.coupang.jobs/kr/jobs/8512520/coupang-ads-customer-engagement-programs-manager-계약직/?gh_jid=8512520",
-      "observed_at": "2026-12-24T22:47:54+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "coupang:8510944",
-      "title": "[Coupang Ads] Program Manager, Ads Trust & Product Support (광고 리스크 관리)",
-      "url": "https://www.coupang.jobs/kr/jobs/8510944/coupang-ads-program-manager-ads-trust-product-support-광고-리스크-관리/?gh_jid=8510944",
-      "observed_at": "2026-12-24T22:47:54+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "autoever:https://career.hyundai-autoever.com/ko/o/249614",
-      "title": "[Tech] Platform Engineer - GPU 인프라 엔지니어 Core Tech(AI/DATA/Cloud/보안) Platform Engineer 경력 8년 이상 정규직 서울/경기",
-      "url": "https://career.hyundai-autoever.com/ko/o/249614",
-      "observed_at": "2026-12-24T22:47:54+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "kakaostyle:https://career.kakaostyle.com/job_posting/bbriZpZ7",
-      "title": "[계약직] 자금 담당자",
-      "url": "https://career.kakaostyle.com/job_posting/bbriZpZ7",
-      "observed_at": "2026-12-24T22:47:54+09:00"
-    },
-    {
-      "event": "first_discovered",
-      "id": "nextsec:https://nextsecurities.career.greetinghr.com/ko/o/249580",
-      "title": "AI/ML Ops Engineer Engineer 경력 5년 이상 정규직 넥스트증권 강남 오피스",
-      "url": "https://nextsecurities.career.greetinghr.com/ko/o/249580",
-      "observed_at": "2026-12-24T22:47:54+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "samsung:no:23547",
-      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
-      "url": "https://www.samsungcareers.com/hr/?no=23547",
-      "observed_at": "2026-12-24T22:47:54+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "toss:4076131003",
-      "title": "서버 개발자 (Platform/Product)",
-      "url": "https://toss.im/career/job-detail?job_id=4076131003",
-      "observed_at": "2026-12-24T22:47:54+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "toss:4521687003",
-      "title": "서버 개발자 (Platform)",
-      "url": "https://toss.im/career/job-detail?job_id=4521687003",
-      "observed_at": "2026-12-24T22:47:54+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "toss:4696989003",
-      "title": "Purchasing Manager (IT) 구매 ・ IT 뱅크",
-      "url": "https://toss.im/career/job-detail?job_id=4696989003",
-      "observed_at": "2026-12-24T22:47:54+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "samsung:no:23523",
-      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
-      "url": "https://www.samsungcareers.com/hr/?no=23523",
-      "observed_at": "2026-12-24T22:47:54+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "toss:7782764003",
-      "title": "Purchasing Manager 구매 ・ SW ・ HW ・ IT 증권",
-      "url": "https://toss.im/career/job-detail?job_id=7782764003",
-      "observed_at": "2026-12-25T09:17:00+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "samsung:no:23523",
-      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
-      "url": "https://www.samsungcareers.com/hr/?no=23523",
-      "observed_at": "2026-12-25T09:17:00+09:00"
-    },
     {
       "event": "detail_changed_review",
       "id": "samsung:no:23547",
@@ -1635,6 +1404,167 @@
       "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
       "url": "https://www.samsungcareers.com/hr/?no=23523",
       "observed_at": "2026-12-31T15:21:28+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "lg:1002524",
+      "title": "[LG CNS] Robotics 분야 모집(경력)",
+      "url": "https://careers.lg.com/apply/detail?id=1002524",
+      "observed_at": "2027-01-01T10:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "lg:1002049",
+      "title": "[LG CNS] 제조AX사업 사업개발영역 모집(경력)",
+      "url": "https://careers.lg.com/apply/detail?id=1002049",
+      "observed_at": "2027-01-01T10:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "lg:1002394",
+      "title": "[CTO] TPM 경력채용",
+      "url": "https://careers.lg.com/apply/detail?id=1002394",
+      "observed_at": "2027-01-01T10:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "lg:1002393",
+      "title": "[CTO] SRE 경력채용",
+      "url": "https://careers.lg.com/apply/detail?id=1002393",
+      "observed_at": "2027-01-01T10:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43753",
+      "title": "하나은행 나라사랑사업부 나라사랑카드 발급소 상시청 (경인)_발급직원 채용",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43753&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2027-01-01T10:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43752",
+      "title": "[삼성자산운용] 투자리서치센터 글로벌매크로전략팀 경력 채용 안내 (~1/10)",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43752&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2027-01-01T10:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43751",
+      "title": "[한화자산운용] 인프라투자그룹 경력직 채용 (~1/14)",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43751&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2027-01-01T10:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43750",
+      "title": "[토스증권] 절세 상품 운영 Manager(ISA)",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43750&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2027-01-01T10:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43749",
+      "title": "[IBK투자증권] 인사부 채용 공고",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43749&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2027-01-01T10:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "kofia:43687",
+      "title": "[피앤케이자산운용] 주택매입금융본부 사원, 대리급 채용 공고",
+      "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43687&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=",
+      "observed_at": "2027-01-01T10:28:18+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "toss:6576715003",
+      "title": "Android Developer 개발 · Android · Kotlin 토스",
+      "url": "https://toss.im/career/job-detail?job_id=6576715003&sub_position_id=6576715003&company=%ED%86%A0%EC%8A%A4&job_category=engineering",
+      "observed_at": "2027-01-01T10:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8200018",
+      "title": "Sr. Staff, Technical Program Management (Coupang Intelligent Cloud)",
+      "url": "https://www.coupang.jobs/kr/jobs/8200018/sr-staff-technical-program-management-coupang-intelligent-cloud/?gh_jid=8200018",
+      "observed_at": "2027-01-01T10:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8522038",
+      "title": "Principal, Program Management",
+      "url": "https://www.coupang.jobs/kr/jobs/8522038/principal-program-management/?gh_jid=8522038",
+      "observed_at": "2027-01-01T10:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/250379",
+      "title": "[SDx] Service Engineer - Kubernetes 인프라 운영 SDx(스마트제조) Service Engineer 경력 2~13년 정규직 현대오토에버 2027. 01. 28, 14:59까지 D -27",
+      "url": "https://career.hyundai-autoever.com/ko/o/250379",
+      "observed_at": "2027-01-01T10:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/250378",
+      "title": "[SDx] Service Engineer - DBA 인프라 운영 SDx(스마트제조) Service Engineer 경력 2~13년 정규직 현대오토에버 2027. 01. 28, 14:59까지 D -27",
+      "url": "https://career.hyundai-autoever.com/ko/o/250378",
+      "observed_at": "2027-01-01T10:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "autoever:https://career.hyundai-autoever.com/ko/o/250376",
+      "title": "[SDx] Service Engineer - 생산IT 시스템 개발 및 운영 SDx(스마트제조) Service Engineer 경력 4~13년 정규직 안성 2027. 01. 28, 14:59까지 D -27",
+      "url": "https://career.hyundai-autoever.com/ko/o/250376",
+      "observed_at": "2027-01-01T10:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "hanwha:20330",
+      "title": "[한화63시티] 기술지원팀 전기부문 경력 채용 (계약직)",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20330",
+      "observed_at": "2027-01-01T10:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "hanwha:20212",
+      "title": "[한화에어로스페이스] LS사업부 현장 전문계약직 사원 채용공고",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20212",
+      "observed_at": "2027-01-01T10:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "hanwha:20323",
+      "title": "[한화투자증권] IT지원팀 클라우드 TA(TechnicalArchitect) 경력 채용",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20323",
+      "observed_at": "2027-01-01T10:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "hanwha:20322",
+      "title": "[한화투자증권] IT지원팀 클라우드 운영 경력 채용",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20322",
+      "observed_at": "2027-01-01T10:28:18+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "hanwha:20307",
+      "title": "[한화투자증권] 연금기획팀 퇴직연금 RK 및 운영 경력 채용",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20307",
+      "observed_at": "2027-01-01T10:28:18+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23547",
+      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
+      "url": "https://www.samsungcareers.com/hr/?no=23547",
+      "observed_at": "2027-01-01T10:28:18+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23523",
+      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
+      "url": "https://www.samsungcareers.com/hr/?no=23523",
+      "observed_at": "2027-01-01T10:28:18+09:00"
     }
   ]
 }

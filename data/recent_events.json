@@ -1,21 +1,7 @@
 {
-  "generated_at": "2027-01-02T10:20:40+09:00",
+  "generated_at": "2027-01-02T22:45:17+09:00",
   "window_days": 7,
   "events": [
-    {
-      "event": "detail_first_verified",
-      "id": "toss:8047083003",
-      "title": "Security Operations Engineer SIEM ・ 보안관제 ・ 침해사고 대응 ・ ELK Stack 페이먼츠",
-      "url": "https://toss.im/career/job-detail?job_id=8047083003",
-      "observed_at": "2026-12-26T21:57:51+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "samsung:no:23523",
-      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
-      "url": "https://www.samsungcareers.com/hr/?no=23523",
-      "observed_at": "2026-12-26T21:57:51+09:00"
-    },
     {
       "event": "detail_recovered",
       "id": "lg:1002035",
@@ -1572,6 +1558,20 @@
       "title": "[CTO] 클라우드 인프라 엔지니어 경력채용",
       "url": "https://careers.lg.com/apply/detail?id=1002391",
       "observed_at": "2027-01-02T10:13:53+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "toss:8219288003:company=%ED%86%A0%EC%8A%A4",
+      "title": "AI Platform Engineer AI · Agent · Agent Platform",
+      "url": "https://toss.im/career/job-detail?job_id=8219288003&company=%ED%86%A0%EC%8A%A4",
+      "observed_at": "2027-01-02T22:38:32+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23523",
+      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
+      "url": "https://www.samsungcareers.com/hr/?no=23523",
+      "observed_at": "2027-01-02T22:38:32+09:00"
     }
   ]
 }

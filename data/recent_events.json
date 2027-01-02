@@ -1,56 +1,7 @@
 {
-  "generated_at": "2027-01-01T16:01:12+09:00",
+  "generated_at": "2027-01-02T10:20:40+09:00",
   "window_days": 7,
   "events": [
-    {
-      "event": "detail_changed_review",
-      "id": "samsung:no:23547",
-      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
-      "url": "https://www.samsungcareers.com/hr/?no=23547",
-      "observed_at": "2026-12-25T22:41:50+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "toss:6959638003",
-      "title": "Security Engineer 엔드포인트 ・ 네트워크 ・ 솔루션 ・ 접근통제 토스 외 4개 계열사",
-      "url": "https://toss.im/career/job-detail?job_id=6959638003",
-      "observed_at": "2026-12-25T22:41:50+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "samsung:no:23523",
-      "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
-      "url": "https://www.samsungcareers.com/hr/?no=23523",
-      "observed_at": "2026-12-25T22:41:50+09:00"
-    },
-    {
-      "event": "detail_recovered",
-      "id": "hanwha:20000",
-      "title": "[한화생명] IT개발팀 'Backend Developer' 경력채용(사원~대리)",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20000",
-      "observed_at": "2026-12-26T09:01:09+09:00"
-    },
-    {
-      "event": "detail_recovered",
-      "id": "hanwha:20294",
-      "title": "[한화투자증권] 투자금융1팀 인수/인프라 금융 투자 담당 경력 채용",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20294",
-      "observed_at": "2026-12-26T09:01:09+09:00"
-    },
-    {
-      "event": "detail_changed_review",
-      "id": "samsung:no:23547",
-      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
-      "url": "https://www.samsungcareers.com/hr/?no=23547",
-      "observed_at": "2026-12-26T09:01:09+09:00"
-    },
-    {
-      "event": "detail_first_verified",
-      "id": "toss:8039740003",
-      "title": "Security Engineering Team Leader 보안 ・ 팀리더 ・ 보안플랫폼 ・ 보안자동화 증권",
-      "url": "https://toss.im/career/job-detail?job_id=8039740003",
-      "observed_at": "2026-12-26T09:01:09+09:00"
-    },
     {
       "event": "detail_first_verified",
       "id": "toss:8047083003",
@@ -1593,6 +1544,34 @@
       "title": "경력사원 채용(연구개발, 제조기술, 상품기획/영업, 품질, 건설/환경안전)",
       "url": "https://www.samsungcareers.com/hr/?no=23523",
       "observed_at": "2027-01-01T15:54:34+09:00"
+    },
+    {
+      "event": "first_discovered",
+      "id": "coupang:8435865",
+      "title": "[쿠팡이츠서비스] 가맹점 CX 운영 기획 담당자(일본어 가능자 우대)",
+      "url": "https://www.coupang.jobs/kr/jobs/8435865/쿠팡이츠서비스-가맹점-cx-운영-기획-담당자-일본어-가능자-우대/?gh_jid=8435865",
+      "observed_at": "2027-01-02T10:13:53+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "samsung:no:23547",
+      "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
+      "url": "https://www.samsungcareers.com/hr/?no=23547",
+      "observed_at": "2027-01-02T10:13:53+09:00"
+    },
+    {
+      "event": "detail_changed_review",
+      "id": "kakaopaysec:https://career.kakaopaysec.com/job_posting/rRc98jGW",
+      "title": "매매 백엔드 개발자(시니어)",
+      "url": "https://career.kakaopaysec.com/job_posting/rRc98jGW",
+      "observed_at": "2027-01-02T10:13:53+09:00"
+    },
+    {
+      "event": "detail_recovered",
+      "id": "lg:1002391",
+      "title": "[CTO] 클라우드 인프라 엔지니어 경력채용",
+      "url": "https://careers.lg.com/apply/detail?id=1002391",
+      "observed_at": "2027-01-02T10:13:53+09:00"
     }
   ]
 }
